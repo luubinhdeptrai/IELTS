@@ -36955,3 +36955,526 @@ Common structures:
 **Spelling correction:** `Refination` is not the standard contemporary word to learn for “tinh luyện, tinh chế”. Use **`refining`** for an industrial process or ongoing action (`oil refining`, `refining metal`), **`refinement`** for the process or result of improving or purifying (`refinement of a design`), and **`refine`** for the verb (`refine crude oil`). `Refining` is **not** identical to `recycling`: refining purifies or improves material, while recycling involves recovering/reprocessing waste for reuse. In a technology article, `refining a model` means **improving or fine-tuning** a model, not physically purifying it.
 
 ---
+## 647. Astonishing UK /əˈstɒn.ɪ.ʃɪŋ/ US /əˈstɑː.nɪ.ʃɪŋ/
+
+* **Part of speech:** adjective (B2)
+* **Vietnamese meaning:** đáng kinh ngạc, gây sửng sốt vì quá bất ngờ *(main meaning)*; phi thường, vượt xa kỳ vọng *(depending on context)*
+
+### Usage
+
+`Astonishing` describes something so surprising or remarkable that it makes people feel amazed or shocked. It can refer to positive achievements (`astonishing progress`) or negative findings (`an astonishing lack of preparation`). It is stronger than `surprising` and is useful in news reports, scientific writing, and everyday descriptions.
+
+Common structures:
+
+* `an astonishing + noun`: một điều/thành tích/sự việc đáng kinh ngạc
+* `It is astonishing that + clause`: thật đáng kinh ngạc khi...
+* `astonishingly + adjective/adverb`: một cách đáng kinh ngạc
+
+### Examples
+
+1. **The researchers made an astonishing discovery about the deep ocean.**
+   → Các nhà nghiên cứu đã có một phát hiện đáng kinh ngạc về đại dương sâu thẳm.
+
+2. **It is astonishing that the small team completed the project in just two weeks.**
+   → Thật đáng kinh ngạc khi nhóm nhỏ đó hoàn thành dự án chỉ trong hai tuần.
+
+### Common collocations
+
+* **astonishing achievement**: thành tựu đáng kinh ngạc
+* **astonishing discovery**: phát hiện gây sửng sốt
+* **astonishing speed**: tốc độ đáng kinh ngạc
+* **astonishingly high**: cao đến mức đáng kinh ngạc
+
+### Synonyms
+
+* **amazing** /əˈmeɪ.zɪŋ/ *(adjective)*: đáng kinh ngạc, tuyệt vời; thường tích cực hơn
+* **remarkable** UK /rɪˈmɑː.kə.bəl/ US /rɪˈmɑːr.kə.bəl/ *(adjective)*: đáng chú ý, khác thường; không nhất thiết gây sốc
+* **stunning** /ˈstʌn.ɪŋ/ *(adjective)*: gây choáng ngợp, sửng sốt; cũng dùng để khen vẻ đẹp
+
+### Word family
+
+* **astonish** UK /əˈstɒn.ɪʃ/ US /əˈstɑː.nɪʃ/ *(transitive verb)*: làm ai kinh ngạc  
+  *Example:* The results astonished the entire research team.  
+  → Kết quả khiến toàn bộ nhóm nghiên cứu kinh ngạc.
+
+* **astonished** UK /əˈstɒn.ɪʃt/ US /əˈstɑː.nɪʃt/ *(adjective)*: cảm thấy kinh ngạc  
+  *Example:* We were astonished by how quickly the city had changed.  
+  → Chúng tôi kinh ngạc trước việc thành phố đã thay đổi nhanh đến thế.
+
+* **astonishingly** UK /əˈstɒn.ɪ.ʃɪŋ.li/ US /əˈstɑː.nɪ.ʃɪŋ.li/ *(adverb)*: một cách đáng kinh ngạc  
+  *Example:* The new software runs astonishingly fast on older computers.  
+  → Phần mềm mới chạy nhanh đến đáng kinh ngạc trên các máy tính đời cũ.
+
+### Notes
+
+`Astonishing` describes the **thing causing surprise**; `astonished` describes the **person feeling surprise**. Say `The results were astonishing` but `I was astonished by the results`. Although `astonishing` is often positive, it can describe troubling facts too: `an astonishing number of errors`.
+
+---
+
+## 648. At a(n) … rate /ət ə ... reɪt/; /ət ən ... reɪt/
+
+* **Part of speech:** prepositional expression (pattern)
+* **Vietnamese meaning:** với tốc độ/mức độ ... *(when referring to the pace of change)*; với tỷ lệ ... *(when referring to a measurable frequency or proportion)*
+
+### Usage
+
+`At a(n) ... rate` is a flexible pattern for describing **how fast something happens** or **the rate at which something changes**. An adjective normally fills the gap: `at a rapid rate`, `at an alarming rate`, or `at a steady rate`. Choose `a` before a consonant sound and `an` before a vowel sound. You can also use `at a rate of + number + unit`, such as `at a rate of 100 requests per second`.
+
+Common structures:
+
+* `grow/increase/decline at a + adjective + rate`: tăng/giảm với tốc độ ...
+* `change at an + adjective + rate`: thay đổi với tốc độ ...
+* `at a rate of + number + units per time`: với tốc độ/tỷ lệ ... trên mỗi đơn vị thời gian
+* `at an annual rate of + percentage`: với tốc độ/tỷ lệ tính theo năm là ...
+
+### Examples
+
+1. **The city's population is growing at an astonishing rate.**
+   → Dân số thành phố đang tăng với tốc độ đáng kinh ngạc.
+
+2. **The server can process requests at a rate of 500 per second.**
+   → Máy chủ có thể xử lý yêu cầu với tốc độ 500 yêu cầu mỗi giây.
+
+### Common collocations
+
+* **at a rapid rate**: với tốc độ nhanh
+* **at an alarming rate**: với tốc độ đáng báo động
+* **at a steady rate**: với tốc độ ổn định
+* **at an annual rate of 5%**: với tốc độ/tỷ lệ 5% tính theo năm
+
+### Synonyms
+
+* **at a pace of ...** /ət ə ˈpeɪs əv/ *(prepositional expression)*: với nhịp độ ...; tự nhiên khi nói về tiến độ công việc
+* **at a speed of ...** /ət ə ˈspiːd əv/ *(prepositional expression)*: với tốc độ ...; thường nhấn mạnh tốc độ di chuyển hoặc vận hành
+* **at a frequency of ...** /ət ə ˈfriː.kwən.si əv/ *(prepositional expression)*: với tần suất ...; dùng cho số lần lặp lại, không đồng nghĩa với mọi loại `rate`
+
+### Word family
+
+* **rate** /reɪt/ *(countable noun)*: tốc độ; tỷ lệ; mức phí  
+  *Example:* The unemployment rate fell slightly last month.  
+  → Tỷ lệ thất nghiệp giảm nhẹ vào tháng trước.
+
+* **growth rate** UK /ˈɡrəʊθ reɪt/ US /ˈɡroʊθ reɪt/ *(noun phrase)*: tốc độ tăng trưởng  
+  *Example:* The company reported a higher growth rate this year.  
+  → Công ty báo cáo tốc độ tăng trưởng cao hơn trong năm nay.
+
+* **rate of change** /ˌreɪt əv ˈtʃeɪndʒ/ *(noun phrase)*: tốc độ biến thiên/thay đổi  
+  *Example:* Scientists measured the rate of change in sea level.  
+  → Các nhà khoa học đo tốc độ thay đổi của mực nước biển.
+
+### Notes
+
+This is a **sentence pattern**, not a fixed phrase with one missing word. `At a rate of 5% per year` states a measurable rate; `at a rapid rate` describes the rate qualitatively. Do not confuse `at a rate of` with `by 5%`: `sales rose by 5%` states the size of an increase, while `sales grew at an annual rate of 5%` describes growth over time. For grammar, use `an alarming rate` and `a rapid rate`.
+
+---
+
+## 649. On track to do something UK /ɒn ˈtræk tə duː/ US /ɑːn ˈtræk tə duː/
+
+* **Part of speech:** adjective-like idiomatic expression (usually after `be`)
+* **Vietnamese meaning:** đang đi đúng hướng/đúng tiến độ để đạt được điều gì; có triển vọng đạt mục tiêu nếu tiếp tục như hiện tại
+
+### Usage
+
+`Be on track to do something` means that current progress suggests a person, team, or organization is **likely to achieve a future goal**. It does not guarantee success. The expression appears often in business reports, project management, education, and news. `Track` originally suggests a route or path.
+
+Common structures:
+
+* `be on track to + base verb`: đang trên đà/đúng tiến độ để làm gì
+* `remain/stay on track to + base verb`: tiếp tục giữ đúng tiến độ để ...
+* `be on track for + noun`: đang trên đà đạt được điều gì
+* `get back on track`: trở lại đúng hướng sau khi bị chậm hoặc gặp khó khăn
+
+### Examples
+
+1. **The development team is on track to release the app before December.**
+   → Nhóm phát triển đang đúng tiến độ để phát hành ứng dụng trước tháng Mười Hai.
+
+2. **If emissions continue to fall, the country may be on track to meet its climate target.**
+   → Nếu lượng khí thải tiếp tục giảm, quốc gia đó có thể đang trên đà đạt mục tiêu khí hậu.
+
+### Common collocations
+
+* **on track to achieve a goal**: đang trên đà đạt mục tiêu
+* **on track to meet a deadline**: đúng tiến độ để kịp thời hạn
+* **on track for growth**: đang trên đà tăng trưởng
+* **get back on track**: quay trở lại đúng hướng/tiến độ
+
+### Synonyms
+
+* **be on course to ...** UK /bi ɒn ˈkɔːs tə/ US /bi ɑːn ˈkɔːrs tə/ *(expression)*: đang trên đà để ...; gần nghĩa nhất
+* **be likely to ...** /bi ˈlaɪ.kli tə/ *(expression)*: có khả năng sẽ ...; không nhất thiết dựa trên tiến độ
+* **be well positioned to ...** /bi ˌwel pəˈzɪʃ.ənd tə/ *(expression)*: ở vị thế thuận lợi để ...; nhấn mạnh điều kiện và lợi thế
+
+### Word family
+
+* **on track** UK /ɒn ˈtræk/ US /ɑːn ˈtræk/ *(expression)*: đúng hướng, đúng tiến độ  
+  *Example:* Despite the delay, our project is still on track.  
+  → Dù có chậm trễ, dự án của chúng tôi vẫn đúng tiến độ.
+
+* **off track** UK /ɒf ˈtræk/ US /ɑːf ˈtræk/ *(expression)*: lệch hướng, chệch tiến độ  
+  *Example:* Unexpected bugs pushed the project off track.  
+  → Những lỗi bất ngờ khiến dự án chệch tiến độ.
+
+* **back on track** /ˌbæk ɒn ˈtræk/; US /ˌbæk ɑːn ˈtræk/ *(expression)*: trở lại đúng hướng  
+  *Example:* After fixing the database issue, the team got back on track.  
+  → Sau khi khắc phục sự cố cơ sở dữ liệu, nhóm đã trở lại đúng tiến độ.
+
+### Notes
+
+Use the **to-infinitive**: `on track to finish`, not `on track finishing`. With a noun, use `on track for a record year`. The expression expresses a **forecast based on current progress**, not a promise. `On schedule` focuses more narrowly on meeting a timetable; `on track` can refer to any goal, including sales, graduation, or emissions targets.
+
+---
+
+## 650. Catch up with /ˌkætʃ ˈʌp wɪð/ (also /wɪθ/)
+
+* **Part of speech:** phrasal-prepositional verb (B2)
+* **Vietnamese meaning:** bắt kịp/theo kịp ai hoặc điều gì *(progress, speed, ability)*; gặp lại, trò chuyện để cập nhật tình hình *(social context)*; hậu quả của việc gì cuối cùng cũng tác động đến ai *(figurative)*
+
+### Usage
+
+`Catch up with` means to reach someone ahead of you physically or to reach the same level of progress or knowledge. It also means to reconnect and exchange news with someone. In a figurative sense, problems or consequences can `catch up with` a person after a delay. This phrase normally keeps `with` before its object.
+
+Common structures:
+
+* `catch up with + person/competitor`: bắt kịp ai/đối thủ
+* `catch up with + developments/technology`: theo kịp những tiến bộ/công nghệ
+* `catch up with + friend`: gặp lại bạn để trò chuyện, cập nhật tình hình
+* `catch up with + someone` (consequences): hậu quả cuối cùng cũng ập đến với ai
+
+### Examples
+
+1. **Smaller companies are struggling to catch up with advances in artificial intelligence.**
+   → Các công ty nhỏ hơn đang chật vật theo kịp những tiến bộ trong trí tuệ nhân tạo.
+
+2. **Let's catch up with each other over coffee this weekend.**
+   → Cuối tuần này chúng ta hãy gặp nhau uống cà phê và trò chuyện cập nhật tình hình nhé.
+
+3. **Years of poor sleep eventually caught up with him.**
+   → Nhiều năm ngủ không đủ cuối cùng cũng gây hậu quả cho anh ấy.
+
+### Common collocations
+
+* **catch up with competitors**: bắt kịp các đối thủ cạnh tranh
+* **catch up with the latest developments**: theo kịp những diễn biến mới nhất
+* **catch up with old friends**: gặp lại và trò chuyện với bạn cũ
+* **the past catches up with someone**: quá khứ cuối cùng cũng quay lại gây ảnh hưởng cho ai
+
+### Synonyms
+
+* **keep pace with** /ˌkiːp ˈpeɪs wɪð/ *(verb phrase)*: theo kịp tốc độ phát triển; nhấn mạnh không bị tụt lại
+* **draw level with** /ˌdrɔː ˈlev.əl wɪð/ *(verb phrase)*: bắt kịp để đạt cùng mức/vị trí
+* **reconnect with** /ˌriː.kəˈnekt wɪð/ *(verb phrase)*: nối lại liên lạc/mối quan hệ; gần nghĩa trong ngữ cảnh xã giao
+
+### Word family
+
+* **catch up** /ˌkætʃ ˈʌp/ *(phrasal verb)*: bắt kịp tiến độ; bù đắp phần bị thiếu  
+  *Example:* I missed two classes, so I need to catch up.  
+  → Tôi đã nghỉ hai buổi học, nên cần học bù để theo kịp.
+
+* **catch up on** /ˌkætʃ ˈʌp ɒn/; US /ˌkætʃ ˈʌp ɑːn/ *(phrasal-prepositional verb)*: làm bù/đọc bù để cập nhật những việc còn tồn  
+  *Example:* I spent Sunday catching up on unread emails.  
+  → Tôi dành Chủ nhật để đọc bù những email chưa đọc.
+
+* **catch-up** /ˈkætʃ.ʌp/ *(countable noun; attributive adjective)*: buổi gặp cập nhật tình hình; hoạt động học/làm bù  
+  *Example:* We scheduled a short catch-up after the holiday.  
+  → Chúng tôi lên lịch một buổi trao đổi ngắn sau kỳ nghỉ.
+
+### Notes
+
+Distinguish **`catch up with + person/competitor/development`** from **`catch up on + missed work/news/sleep`**. For example, `catch up with a friend` means meet and talk, but `catch up on emails` means deal with emails you have not read. Past tense: `caught up with`, not `catched up with`.
+
+---
+
+## 651. Burst UK /bɜːst/ US /bɝːst/
+
+* **Part of speech:** transitive and intransitive verb; countable noun (B2)
+* **Vietnamese meaning:** vỡ, nổ tung, bục ra do áp suất hoặc lực *(verb)*; đột ngột bùng phát/bắt đầu mạnh mẽ *(verb)*; đợt bùng phát hoặc cơn ngắn nhưng mạnh *(noun)*
+
+### Usage
+
+As a verb, `burst` describes something breaking open suddenly, often because pressure has built up: `a pipe bursts`. It also appears in common figurative patterns such as `burst into laughter` and `burst out crying`. As a noun, `a burst` is a short, sudden period of activity or emotion.
+
+Common structures:
+
+* `something bursts`: vật gì nổ/vỡ bất ngờ
+* `burst into + noun`: đột nhiên bật lên/bùng lên (laughter, tears, flames)
+* `burst out + -ing`: đột ngột bắt đầu làm gì (laughing, crying)
+* `a burst of + noun`: một đợt/cơn bùng phát ngắn
+
+### Examples
+
+1. **A water pipe burst during the night and flooded the kitchen.**
+   → Một đường ống nước bị vỡ trong đêm và làm ngập nhà bếp.
+
+2. **Everyone burst into laughter when the speaker told the joke.**
+   → Mọi người bật cười khi người diễn giả kể câu chuyện đùa.
+
+3. **The team completed several tasks in a sudden burst of energy.**
+   → Nhóm hoàn thành nhiều nhiệm vụ trong một đợt tràn đầy năng lượng bất ngờ.
+
+### Common collocations
+
+* **burst into tears**: bật khóc
+* **burst out laughing**: phá lên cười
+* **burst into flames**: đột nhiên bốc cháy
+* **a burst of energy**: một đợt bùng lên của năng lượng
+
+### Synonyms
+
+* **explode** UK /ɪkˈspləʊd/ US /ɪkˈsploʊd/ *(verb)*: phát nổ; thường gợi vụ nổ mạnh
+* **rupture** /ˈrʌp.tʃər/ *(verb)*: bị vỡ/rách do áp lực; trang trọng hoặc kỹ thuật hơn
+* **erupt** /ɪˈrʌpt/ *(verb)*: bùng phát đột ngột; thường dùng cho núi lửa, bạo lực hoặc cảm xúc
+
+### Word family
+
+* **burst** /bɜːst/; US /bɝːst/ *(verb/noun)*: vỡ, bùng nổ; một đợt bùng phát  
+  *Example:* The balloon burst when it touched the sharp branch.  
+  → Quả bóng bay nổ khi chạm vào cành cây sắc nhọn.
+
+* **bursting** UK /ˈbɜː.stɪŋ/ US /ˈbɝː.stɪŋ/ *(present participle/adjective)*: đang vỡ/bùng; đầy ắp (nghĩa bóng)  
+  *Example:* She was bursting with excitement before the trip.  
+  → Cô ấy vô cùng háo hức trước chuyến đi.
+
+* **outburst** UK /ˈaʊt.bɜːst/ US /ˈaʊt.bɝːst/ *(countable noun)*: cơn bộc phát cảm xúc/giận dữ  
+  *Example:* His angry outburst surprised everyone in the meeting.  
+  → Cơn giận bộc phát của anh ấy khiến mọi người trong cuộc họp ngạc nhiên.
+
+### Notes
+
+`Burst` is **irregular**: **burst – burst – burst** (present, past, past participle), not `bursted`. Compare `burst into laughter` (noun) with `burst out laughing` (`-ing` verb). `Burst` and `explode` overlap, but a balloon or pipe commonly `bursts`, while a bomb `explodes`.
+
+---
+
+## 652. Wipe out (something) /ˌwaɪp ˈaʊt/
+
+* **Part of speech:** separable phrasal verb (C1)
+* **Vietnamese meaning:** tiêu diệt/xóa sổ hoàn toàn *(people, species, diseases, etc.)*; quét sạch/làm mất hết *(money, gains, records, etc.)*; làm ai kiệt sức *(informal, usually `be wiped out`)*
+
+### Usage
+
+`Wipe out` means to destroy, eliminate, or remove something completely or on a very large scale. It frequently appears in reports about environmental damage, disasters, public health, and financial losses. In informal speech, `wiped out` can mean extremely tired. The phrasal verb is separable when it takes an object.
+
+Common structures:
+
+* `wipe out + population/species/disease`: xóa sổ quần thể/loài/bệnh tật
+* `wipe out + savings/profits/gains`: làm mất sạch tiền tiết kiệm/lợi nhuận/thành quả
+* `wipe + object + out`: xóa sạch thứ gì
+* `be wiped out`: bị tiêu diệt hoặc (informal) kiệt sức
+
+### Examples
+
+1. **The wildfire wiped out large areas of forest.**
+   → Vụ cháy rừng đã thiêu rụi những khu rừng rộng lớn.
+
+2. **A sudden market crash wiped out much of his savings.**
+   → Một đợt sụp đổ thị trường bất ngờ đã làm mất phần lớn tiền tiết kiệm của anh ấy.
+
+3. **After the long journey, we were completely wiped out.**
+   → Sau chuyến đi dài, chúng tôi mệt rã rời.
+
+### Common collocations
+
+* **wipe out a species**: xóa sổ một loài
+* **wipe out a population**: tiêu diệt một quần thể/cộng đồng
+* **wipe out savings**: làm mất sạch tiền tiết kiệm
+* **completely wiped out**: bị xóa sổ hoàn toàn; kiệt sức (tùy ngữ cảnh)
+
+### Synonyms
+
+* **eradicate** /ɪˈræd.ɪ.keɪt/ *(transitive verb)*: loại bỏ triệt để, đặc biệt bệnh tật hoặc vấn đề
+* **eliminate** /ɪˈlɪm.ɪ.neɪt/ *(transitive verb)*: loại bỏ; nghĩa rộng hơn và ít nhấn mạnh sự tàn phá
+* **devastate** /ˈdev.ə.steɪt/ *(transitive verb)*: tàn phá nghiêm trọng; không nhất thiết phá hủy hoàn toàn
+
+### Word family
+
+* **wipe** /waɪp/ *(transitive verb)*: lau, chùi  
+  *Example:* Please wipe the table after dinner.  
+  → Vui lòng lau bàn sau bữa tối.
+
+* **wipe out** /ˌwaɪp ˈaʊt/ *(phrasal verb)*: xóa sổ, làm mất sạch  
+  *Example:* The disease nearly wiped out the local bird population.  
+  → Căn bệnh gần như xóa sổ quần thể chim địa phương.
+
+* **wiped out** /ˌwaɪpt ˈaʊt/ *(adjective phrase/past-participle form)*: bị xóa sổ; mệt rã rời (informal)  
+  *Example:* I'm wiped out after working all day.  
+  → Tôi mệt rã rời sau khi làm việc cả ngày.
+
+### Notes
+
+With a **pronoun object**, put it between the verb and particle: **`wipe it out`**, not `wipe out it`. With a noun, both `wipe out the population` and `wipe the population out` are possible. `Wipe out` may imply complete destruction, but it can also be used with a **partial quantity** (`wipe out most of the profits`). Do not confuse it with `wipe off`, which means physically removing something from a surface.
+
+---
+
+## 653. Fiscal /ˈfɪs.kəl/
+
+* **Part of speech:** adjective (C2 in some learner classifications)
+* **Vietnamese meaning:** thuộc về ngân sách nhà nước, thuế và chi tiêu của chính phủ *(especially in economics)*; thuộc về năm tài chính hoặc các vấn đề tài khóa
+
+### Usage
+
+`Fiscal` describes government revenue, taxation, public spending, and budgets. It is especially common in economic news and policy writing: `fiscal policy`, `fiscal deficit`, and `fiscal year`. In some business contexts, it also describes an organization's financial/accounting year. It is not a general replacement for `financial`.
+
+Common structures:
+
+* `fiscal + policy/deficit/discipline`: tài khóa + chính sách/thâm hụt/kỷ luật
+* `fiscal year`: năm tài chính
+* `fiscal measures/stimulus`: biện pháp/gói kích thích tài khóa
+* `fiscal responsibility`: trách nhiệm quản lý ngân sách/tài khóa
+
+### Examples
+
+1. **The government introduced new fiscal measures to support small businesses.**
+   → Chính phủ đưa ra các biện pháp tài khóa mới để hỗ trợ các doanh nghiệp nhỏ.
+
+2. **The company reported higher revenue in the final quarter of its fiscal year.**
+   → Công ty báo cáo doanh thu cao hơn trong quý cuối của năm tài chính.
+
+### Common collocations
+
+* **fiscal policy**: chính sách tài khóa
+* **fiscal deficit**: thâm hụt ngân sách
+* **fiscal year**: năm tài chính
+* **fiscal stimulus**: kích thích tài khóa
+
+### Synonyms
+
+* **budgetary** UK /ˈbʌdʒ.ɪ.tər.i/ US /ˈbʌdʒ.ɪ.ter.i/ *(adjective)*: thuộc về ngân sách; gần nghĩa trong bối cảnh ngân sách
+* **financial** /faɪˈnæn.ʃəl/ *(adjective)*: thuộc về tài chính nói chung; phạm vi rộng hơn `fiscal`
+* **tax-related** /ˈtæks rɪˌleɪ.tɪd/ *(adjective)*: liên quan đến thuế; chỉ một phần nghĩa của `fiscal`
+
+### Word family
+
+* **fiscal** /ˈfɪs.kəl/ *(adjective)*: thuộc về tài khóa/năm tài chính  
+  *Example:* The minister announced a new fiscal plan.  
+  → Bộ trưởng công bố một kế hoạch tài khóa mới.
+
+* **fiscally** /ˈfɪs.kəl.i/ *(adverb)*: về mặt tài khóa/ngân sách  
+  *Example:* The city aims to remain fiscally responsible.  
+  → Thành phố đặt mục tiêu quản lý ngân sách một cách có trách nhiệm.
+
+* **fiscal year** UK /ˌfɪs.kəl ˈjɪər/ US /ˌfɪs.kəl ˈjɪr/ *(countable noun phrase)*: năm tài chính  
+  *Example:* Our fiscal year ends in March.  
+  → Năm tài chính của chúng tôi kết thúc vào tháng Ba.
+
+### Notes
+
+**`Fiscal` vs. `financial` vs. `monetary`:** `fiscal policy` concerns **taxes and government spending**, whereas `monetary policy` concerns **interest rates, money, and central banking**. `Financial` is broader and can refer to personal, business, or government money matters (`financial problems`, `financial statements`). Avoid `fiscal problems` when you simply mean someone's personal money difficulties. A `fiscal year` need not match the calendar year.
+
+---
+
+## 654. Commensurate UK /kəˈmen.sjə.rət/ US /kəˈmen.sɚ.ət/
+
+* **Part of speech:** adjective (formal)
+* **Vietnamese meaning:** tương xứng, phù hợp về mức độ/giá trị/quy mô với một điều gì; cân xứng với trách nhiệm, năng lực, chi phí hoặc rủi ro
+
+### Usage
+
+`Commensurate` means **appropriate in size, amount, degree, or importance when compared with something else**. It is a formal word used in job advertisements, legal reasoning, professional writing, and public policy. It is most commonly followed by `with`.
+
+Common structures:
+
+* `be commensurate with + noun`: tương xứng với điều gì
+* `salary/pay commensurate with experience`: mức lương tương xứng với kinh nghiệm
+* `reward commensurate with + effort/contribution`: phần thưởng tương xứng với nỗ lực/đóng góp
+* `risk commensurate with + expected benefit`: rủi ro tương xứng với lợi ích dự kiến
+
+### Examples
+
+1. **The employer offers a salary commensurate with the applicant's experience.**
+   → Nhà tuyển dụng đưa ra mức lương tương xứng với kinh nghiệm của ứng viên.
+
+2. **The punishment should be commensurate with the seriousness of the offense.**
+   → Hình phạt phải tương xứng với mức độ nghiêm trọng của hành vi vi phạm.
+
+### Common collocations
+
+* **salary commensurate with experience**: lương tương xứng với kinh nghiệm
+* **rewards commensurate with effort**: phần thưởng tương xứng với nỗ lực
+* **commensurate with the risks**: tương xứng với những rủi ro
+* **commensurate with responsibilities**: tương xứng với trách nhiệm
+
+### Synonyms
+
+* **proportionate** UK /prəˈpɔː.ʃən.ət/ US /prəˈpɔːr.ʃən.ət/ *(adjective)*: tương xứng theo tỷ lệ; gần nghĩa nhất trong nhiều ngữ cảnh
+* **appropriate** /əˈprəʊ.pri.ət/; US /əˈproʊ.pri.ət/ *(adjective)*: phù hợp; không nhất thiết nhấn mạnh sự tương xứng về mức độ
+* **equivalent** /ɪˈkwɪv.ə.lənt/ *(adjective)*: tương đương về giá trị/chức năng; có thể ngụ ý ngang bằng chứ không chỉ tương xứng
+
+### Word family
+
+* **commensurate** /kəˈmen.sɚ.ət/ *(adjective)*: tương xứng  
+  *Example:* Compensation must be commensurate with the level of responsibility.  
+  → Mức đãi ngộ phải tương xứng với mức độ trách nhiệm.
+
+* **commensurately** /kəˈmen.sɚ.ət.li/ *(adverb; uncommon)*: một cách tương xứng  
+  *Example:* As responsibilities increase, compensation should increase commensurately.  
+  → Khi trách nhiệm tăng lên, mức đãi ngộ cũng nên tăng tương xứng.
+
+* **proportionate** UK /prəˈpɔː.ʃən.ət/ US /prəˈpɔːr.ʃən.ət/ *(related adjective, not a member of the same morphological family)*: tương xứng về tỷ lệ  
+  *Example:* The response should be proportionate to the threat.  
+  → Biện pháp ứng phó cần tương xứng với mức độ đe dọa.
+
+### Notes
+
+The normal preposition is **`with`**: `commensurate with experience`, not `commensurate to experience` in standard professional usage. It usually means **appropriately matched**, not necessarily **exactly equal**. The word is formal; in casual speech, `match`, `fit`, or `be appropriate for` may sound more natural. `Commensurate` is not closely related to `commiserate` (to express sympathy).
+
+---
+
+## 655. Behind something lies something UK /bɪˈhaɪnd ... laɪz/ US /bɪˈhaɪnd ... laɪz/
+
+* **Part of speech:** inversion construction; figurative or literal sentence pattern
+* **Vietnamese meaning:** đằng sau một hiện tượng/thành công/vấn đề là một nguyên nhân, sự thật hoặc yếu tố ẩn phía sau; theo nghĩa đen: phía sau một nơi/vật có một thứ gì đó
+
+### Usage
+
+`Behind X lies Y` places **the location, situation, or visible result (`X`) first**, then introduces **the underlying cause, explanation, or hidden reality (`Y`)**. This word order is an example of **subject–verb inversion** after an initial prepositional phrase: the grammatical subject `Y` comes after the verb `lie`. It is common in articles, analysis, essays, and storytelling. The verb `lie` here means **exist, be located, or be hidden**, not **tell an untruth**.
+
+Common structures:
+
+* `Behind + singular noun + lies + singular subject`: đằng sau ... là ... (chủ ngữ số ít)
+* `Behind + noun + lie + plural subject`: đằng sau ... là ... (chủ ngữ số nhiều)
+* `Behind + success/change/problem + lies/lie + underlying reason(s)`: đằng sau thành công/thay đổi/vấn đề là (các) nguyên nhân
+* `Behind + noun + lay + subject`: dạng quá khứ của cấu trúc này
+
+### Examples
+
+1. **Behind the company's rapid growth lies a carefully planned strategy.**
+   → Đằng sau tốc độ tăng trưởng nhanh của công ty là một chiến lược được hoạch định cẩn thận.
+
+2. **Behind the apparent success lie several serious financial problems.**
+   → Đằng sau thành công tưởng chừng rõ ràng đó là một số vấn đề tài chính nghiêm trọng.
+
+3. **Behind the old house lay a beautiful garden.**
+   → Phía sau ngôi nhà cũ là một khu vườn xinh đẹp.
+
+### Common collocations
+
+* **behind the success lies ...**: đằng sau thành công là ...
+* **behind the problem lies ...**: đằng sau vấn đề là ...
+* **behind the decision lie ...**: đằng sau quyết định là ... (khi chủ ngữ phía sau ở số nhiều)
+* **behind the scenes**: ở hậu trường, phía sau những gì công chúng nhìn thấy (cụm khác, liên quan về ý nghĩa)
+
+### Synonyms
+
+* **underlie** /ˌʌn.dəˈlaɪ/; US /ˌʌn.dɚˈlaɪ/ *(transitive verb)*: là nguyên nhân/cơ sở sâu xa của điều gì
+* **be at the root of** /bi ət ðə ˈruːt əv/ *(verb phrase)*: là nguyên nhân gốc rễ của điều gì
+* **explain** /ɪkˈspleɪn/ *(transitive verb)*: giải thích nguyên nhân; ít nhấn mạnh yếu tố tiềm ẩn
+
+### Word family
+
+* **lie** /laɪ/ *(intransitive verb)*: nằm, tọa lạc, tồn tại  
+  *Example:* The answer lies in how the data was collected.  
+  → Câu trả lời nằm ở cách dữ liệu được thu thập.
+
+* **underlying** /ˌʌn.dəˈlaɪ.ɪŋ/; US /ˌʌn.dɚˈlaɪ.ɪŋ/ *(adjective)*: tiềm ẩn, cơ bản, nằm bên dưới  
+  *Example:* We need to identify the underlying cause of the failure.  
+  → Chúng ta cần xác định nguyên nhân sâu xa của sự thất bại.
+
+* **underlie** /ˌʌn.dəˈlaɪ/; US /ˌʌn.dɚˈlaɪ/ *(transitive verb)*: là nền tảng/nguyên nhân sâu xa của điều gì  
+  *Example:* Several economic factors underlie the recent price increases.  
+  → Một số yếu tố kinh tế là nguyên nhân sâu xa của các đợt tăng giá gần đây.
+
+### Notes
+
+**Agreement depends on `Y`, not on `X`.** `Behind the success **lies a strategy**` (singular subject) but `Behind the success **lie several factors**` (plural subject). In ordinary word order, these become `A strategy lies behind the success` and `Several factors lie behind the success`. The past tense of `lie` meaning **be located** is **`lay`** (`lie – lay – lain`); do not confuse this with `lie` meaning **tell an untruth** (`lie – lied – lied`). This inversion sounds more literary or analytical than the everyday order `Y lies behind X`.
+
+---
