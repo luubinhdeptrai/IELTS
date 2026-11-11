@@ -37478,3 +37478,520 @@ Common structures:
 **Agreement depends on `Y`, not on `X`.** `Behind the success **lies a strategy**` (singular subject) but `Behind the success **lie several factors**` (plural subject). In ordinary word order, these become `A strategy lies behind the success` and `Several factors lie behind the success`. The past tense of `lie` meaning **be located** is **`lay`** (`lie – lay – lain`); do not confuse this with `lie` meaning **tell an untruth** (`lie – lied – lied`). This inversion sounds more literary or analytical than the everyday order `Y lies behind X`.
 
 ---
+## 656. Dark horse UK /ˌdɑːk ˈhɔːs/ US /ˌdɑːrk ˈhɔːrs/
+
+* **Part of speech:** countable noun phrase (idiom)
+* **Vietnamese meaning:** người/đội/ứng viên ít được biết đến hoặc ít được chú ý nhưng có khả năng thành công bất ngờ; nhân tố bí ẩn có thể tạo bất ngờ
+
+### Usage
+
+A `dark horse` is a person, team, company, or candidate whose abilities or chances of success are not widely known. The expression often suggests **unexpected potential**, especially in competitions, elections, business, and sports. It does not necessarily mean that someone is weak or expected to lose.
+
+Common structures:
+
+* `be a dark horse in + competition/election`: là nhân tố có thể gây bất ngờ trong một cuộc thi/cuộc bầu cử
+* `emerge as a dark horse`: nổi lên như một ứng viên/đối thủ bất ngờ
+* `a dark-horse candidate/contender`: một ứng viên/đối thủ có thể gây bất ngờ (hyphenated before a noun)
+
+### Examples
+
+1. **The young tennis player is a dark horse in this year's tournament.**
+   → Tay vợt trẻ là một nhân tố có thể gây bất ngờ trong giải đấu năm nay.
+
+2. **Few analysts expected the small company to succeed, but it emerged as a dark horse in the AI market.**
+   → Ít nhà phân tích kỳ vọng công ty nhỏ đó thành công, nhưng nó đã nổi lên như một nhân tố bất ngờ trong thị trường AI.
+
+### Common collocations
+
+* **a dark-horse candidate**: ứng viên ít được chú ý nhưng có thể thắng bất ngờ
+* **a dark horse in the race**: nhân tố bất ngờ trong cuộc đua
+* **emerge as a dark horse**: nổi lên như một nhân tố có khả năng gây bất ngờ
+* **a dark-horse contender**: đối thủ tiềm ẩn khả năng chiến thắng
+
+### Synonyms
+
+* **outsider** UK /ˌaʊtˈsaɪ.də/ US /ˌaʊtˈsaɪ.dɚ/ *(countable noun)*: người/đội không được xem là ứng viên hàng đầu; nhấn mạnh vị thế bên ngoài nhóm được kỳ vọng thắng
+* **underdog** UK /ˈʌn.də.dɒɡ/ US /ˈʌn.dɚ.dɑːɡ/ *(countable noun)*: bên yếu thế, thường được dự đoán sẽ thua; không nhất thiết là nhân tố bí ẩn
+* **surprise contender** /səˈpraɪz kənˈten.də/; US /sɚˈpraɪz kənˈten.dɚ/ *(noun phrase)*: đối thủ/ứng viên bất ngờ trở nên đáng gờm
+
+### Word family
+
+* **dark horse** UK /ˌdɑːk ˈhɔːs/ US /ˌdɑːrk ˈhɔːrs/ *(countable noun phrase)*: nhân tố bất ngờ  
+  *Example:* She may be the dark horse of the competition.  
+  → Cô ấy có thể là nhân tố bất ngờ của cuộc thi.
+
+* **dark-horse candidate** UK /ˌdɑːk hɔːs ˈkæn.dɪ.dət/ US /ˌdɑːrk hɔːrs ˈkæn.də.dət/ *(noun phrase)*: ứng viên ít được chú ý nhưng có triển vọng bất ngờ  
+  *Example:* The dark-horse candidate gained support in the final week.  
+  → Ứng viên ít được chú ý bất ngờ nhận thêm sự ủng hộ trong tuần cuối.
+
+* **underdog** UK /ˈʌn.də.dɒɡ/ US /ˈʌn.dɚ.dɑːɡ/ *(related noun; not a morphological derivative)*: bên yếu thế  
+  *Example:* The underdog won despite facing a much stronger opponent.  
+  → Đội yếu thế đã giành chiến thắng dù phải đối đầu với đối thủ mạnh hơn nhiều.
+
+### Notes
+
+**`Dark horse` vs. `underdog`:** A `dark horse` has **hidden or underestimated potential**; an `underdog` is **expected to lose**. Someone can be both, but the expressions emphasize different things. In ordinary text, write `a dark horse`; before another noun, the adjective-like form is often hyphenated: `a dark-horse candidate`. The expression is figurative; it does not refer to an actual horse in these contexts.
+
+---
+
+## 657. Formidable UK /ˈfɔː.mɪ.də.bəl/ US /ˈfɔːr.mə.də.bəl/
+
+* **Part of speech:** adjective
+* **Vietnamese meaning:** đáng gờm/đáng nể vì rất mạnh hoặc có năng lực *(người, đối thủ)*; khó khăn, to lớn và gây e ngại *(thử thách, nhiệm vụ, trở ngại)*; gây ấn tượng mạnh bởi quy mô hoặc sức mạnh
+
+### Usage
+
+`Formidable` describes someone or something that inspires respect, fear, or concern because of **great strength, skill, size, or difficulty**. It can have a positive tone (`formidable talent`) or suggest a difficult challenge (`formidable obstacle`). It is somewhat formal and common in news reporting and academic writing.
+
+Common structures:
+
+* `a formidable + opponent/competitor`: một đối thủ đáng gờm
+* `a formidable + challenge/task/obstacle`: một thử thách/nhiệm vụ/trở ngại lớn và khó
+* `formidable + skills/reputation/resources`: kỹ năng/danh tiếng/nguồn lực đáng nể
+
+### Examples
+
+1. **The start-up faces formidable competition from established technology companies.**
+   → Công ty khởi nghiệp phải đối mặt với sự cạnh tranh đáng gờm từ các công ty công nghệ lâu đời.
+
+2. **Building a reliable distributed system is a formidable challenge for a small team.**
+   → Xây dựng một hệ thống phân tán đáng tin cậy là thách thức rất lớn đối với một nhóm nhỏ.
+
+### Common collocations
+
+* **formidable opponent**: đối thủ đáng gờm
+* **formidable challenge**: thử thách lớn, khó vượt qua
+* **formidable reputation**: danh tiếng đáng nể
+* **formidable obstacle**: trở ngại lớn
+
+### Synonyms
+
+* **daunting** UK /ˈdɔːn.tɪŋ/ US /ˈdɑːn.tɪŋ/ *(adjective)*: gây nản lòng hoặc e ngại vì quá khó; nhấn mạnh cảm giác của người đối diện
+* **powerful** /ˈpaʊə.fəl/; US /ˈpaʊ.ɚ.fəl/ *(adjective)*: mạnh mẽ, có quyền lực; không nhất thiết khó đối phó
+* **impressive** /ɪmˈpres.ɪv/ *(adjective)*: gây ấn tượng; không nhất thiết gây sợ hãi hoặc khó khăn
+
+### Word family
+
+* **formidable** /ˈfɔː.mɪ.də.bəl/ *(adjective)*: đáng gờm; khó khăn lớn  
+  *Example:* She is a formidable negotiator.  
+  → Cô ấy là một nhà đàm phán đáng gờm.
+
+* **formidably** /ˈfɔː.mɪ.də.bli/ *(adverb)*: một cách đáng gờm/đáng nể  
+  *Example:* The project is formidably complex.  
+  → Dự án này phức tạp ở mức đáng e ngại.
+
+* **formidability** /ˌfɔː.mɪ.dəˈbɪl.ə.ti/ *(uncountable noun; formal)*: sức mạnh hoặc mức độ đáng gờm  
+  *Example:* Their recent victories demonstrated the team's formidability.  
+  → Những chiến thắng gần đây chứng tỏ sức mạnh đáng gờm của đội.
+
+### Notes
+
+`Formidable` is stronger than `difficult` or `strong`: it often combines the idea of **difficulty or power with respect or intimidation**. It does **not** simply mean `famous` or `excellent`. The adverb `formidably` exists, but the adjective is far more useful for everyday learning. For a purely positive compliment without a sense of challenge, `impressive` may be more natural.
+
+---
+
+## 658. Wafer UK /ˈweɪ.fə/ US /ˈweɪ.fɚ/
+
+* **Part of speech:** countable noun
+* **Vietnamese meaning:** tấm bán dẫn mỏng, thường bằng silicon, dùng để chế tạo vi mạch *(technology)*; bánh xốp giòn mỏng *(food)*; tấm/vật rất mỏng (trong một số ngữ cảnh kỹ thuật)
+
+### Usage
+
+In semiconductor manufacturing, a `wafer` is a **thin, flat, usually circular slice of semiconductor material** (commonly silicon) on which many integrated circuits can be fabricated. In food contexts, a `wafer` is a thin, crisp biscuit or a layer of a wafer snack. Context determines the meaning: `silicon wafer` is technical, while `chocolate wafer` is food-related.
+
+Common structures:
+
+* `silicon/semiconductor wafer`: tấm wafer silicon/tấm bán dẫn
+* `manufacture/process wafers`: sản xuất/xử lý các tấm wafer
+* `wafer fabrication`: quy trình chế tạo trên tấm wafer
+* `wafer + snack/biscuit`: bánh xốp mỏng
+
+### Examples
+
+1. **A single silicon wafer can contain hundreds of individual chips before they are separated.**
+   → Một tấm wafer silicon có thể chứa hàng trăm chip riêng lẻ trước khi chúng được tách ra.
+
+2. **The factory is investing in equipment that can inspect semiconductor wafers for defects.**
+   → Nhà máy đang đầu tư thiết bị có thể kiểm tra các tấm wafer bán dẫn để phát hiện lỗi.
+
+3. **She bought a packet of chocolate wafers at the supermarket.**
+   → Cô ấy mua một gói bánh xốp sô-cô-la ở siêu thị.
+
+### Common collocations
+
+* **silicon wafer**: tấm wafer silicon
+* **semiconductor wafer**: tấm nền bán dẫn dùng chế tạo chip
+* **wafer fabrication**: quá trình chế tạo mạch trên wafer
+* **wafer-thin slices**: những lát mỏng như giấy
+
+### Synonyms
+
+* **semiconductor substrate** /ˌsem.i.kənˈdʌk.tə ˈsʌb.streɪt/; US /ˌsem.i.kənˈdʌk.tɚ ˈsʌb.streɪt/ *(noun phrase)*: vật liệu nền bán dẫn; gần nghĩa trong công nghệ nhưng không phải mọi substrate đều là wafer
+* **thin slice** /ˌθɪn ˈslaɪs/ *(noun phrase)*: lát mỏng; mô tả hình dạng, không phải thuật ngữ chuyên ngành tương đương
+* **crisp biscuit** /ˌkrɪsp ˈbɪs.kɪt/ *(noun phrase)*: bánh quy giòn; chỉ gần nghĩa thực phẩm
+
+### Word family
+
+* **wafer** UK /ˈweɪ.fə/ US /ˈweɪ.fɚ/ *(countable noun)*: wafer bán dẫn; bánh xốp mỏng  
+  *Example:* Engineers examined the wafer under a microscope.  
+  → Các kỹ sư quan sát tấm wafer dưới kính hiển vi.
+
+* **wafer-thin** /ˌweɪ.fəˈθɪn/; US /ˌweɪ.fɚˈθɪn/ *(adjective)*: cực kỳ mỏng  
+  *Example:* The chef cut the vegetables into wafer-thin slices.  
+  → Đầu bếp cắt rau củ thành những lát cực mỏng.
+
+* **wafer fabrication** /ˈweɪ.fə ˌfæb.rɪˈkeɪ.ʃən/ *(noun phrase)*: việc chế tạo vi mạch trên wafer  
+  *Example:* Wafer fabrication requires precise environmental controls.  
+  → Quá trình chế tạo vi mạch trên wafer đòi hỏi kiểm soát môi trường rất chính xác.
+
+### Notes
+
+A **wafer is not the same as a finished chip**. A wafer is the substrate on which numerous chip structures are manufactured; individual dies are later separated and packaged into chips. `Wafer` is also a common everyday food word, so always use surrounding words to infer the intended meaning. `Wafer-thin` is often figurative: `a wafer-thin majority` means a very narrow majority.
+
+---
+
+## 659. High-end /ˌhaɪˈend/
+
+* **Part of speech:** adjective (usually before a noun)
+* **Vietnamese meaning:** cao cấp, thuộc phân khúc đắt tiền/chất lượng cao; có thông số, tính năng hoặc hiệu suất thuộc nhóm cao trên thị trường
+
+### Usage
+
+`High-end` describes products, services, hotels, equipment, or market segments that occupy the **upper end of a price, quality, or performance range**. It is particularly common in technology, fashion, cars, and consumer goods. The meaning often includes premium positioning, but high price does not automatically guarantee good value.
+
+Common structures:
+
+* `high-end + product/device/laptop`: sản phẩm/thiết bị/laptop cao cấp
+* `high-end + market/segment`: thị trường/phân khúc cao cấp
+* `high-end + brand/service`: thương hiệu/dịch vụ cao cấp
+
+### Examples
+
+1. **The company designs high-end laptops for engineers and video editors.**
+   → Công ty thiết kế laptop cao cấp dành cho kỹ sư và người dựng video.
+
+2. **A high-end smartphone can be expensive without offering every feature you need.**
+   → Một chiếc điện thoại cao cấp có thể đắt tiền mà vẫn không có đầy đủ mọi tính năng bạn cần.
+
+### Common collocations
+
+* **high-end smartphone**: điện thoại thông minh cao cấp
+* **high-end equipment**: thiết bị cao cấp
+* **high-end market**: thị trường phân khúc cao cấp
+* **high-end fashion**: thời trang cao cấp
+
+### Synonyms
+
+* **premium** /ˈpriː.mi.əm/ *(adjective)*: thuộc hạng cao cấp; thường mang tính định vị thương hiệu
+* **luxury** /ˈlʌk.ʃər.i/ *(adjective/noun modifier)*: xa xỉ, sang trọng; nhấn mạnh tính đắt đỏ và trải nghiệm hơn hiệu năng
+* **top-of-the-range** /ˌtɒp.əv.ðəˈreɪndʒ/; US /ˌtɑːp.əv.ðəˈreɪndʒ/ *(adjective)*: thuộc dòng cao nhất trong một dải sản phẩm
+
+### Word family
+
+* **high-end** /ˌhaɪˈend/ *(adjective)*: cao cấp  
+  *Example:* They manufacture high-end audio equipment.  
+  → Họ sản xuất thiết bị âm thanh cao cấp.
+
+* **higher-end** /ˌhaɪ.ərˈend/ *(comparative adjective)*: thuộc phân khúc cao hơn  
+  *Example:* The higher-end model has more memory.  
+  → Phiên bản thuộc phân khúc cao hơn có nhiều bộ nhớ hơn.
+
+* **low-end** /ˌləʊˈend/; US /ˌloʊˈend/ *(related contrasting adjective)*: thuộc phân khúc thấp, bình dân  
+  *Example:* Low-end devices often use less powerful processors.  
+  → Các thiết bị phân khúc thấp thường dùng bộ xử lý kém mạnh hơn.
+
+### Notes
+
+Write **`high-end laptop`** with a hyphen before the noun. In a sentence such as `This laptop is high-end`, the hyphen is also commonly retained. `High-end` is not necessarily synonymous with `expensive`: the former implies **market tier**, while the latter describes **price alone**. The antonym is often `low-end`; `mid-range` refers to the middle market segment.
+
+---
+
+## 660. Partnership agreement UK /ˈpɑːt.nə.ʃɪp əˌɡriː.mənt/ US /ˈpɑːrt.nɚ.ʃɪp əˌɡriː.mənt/
+
+* **Part of speech:** countable noun phrase
+* **Vietnamese meaning:** thỏa thuận/hợp đồng hợp tác giữa các bên; văn bản xác định mục tiêu, vai trò, trách nhiệm và điều khoản hợp tác
+
+### Usage
+
+A `partnership agreement` is an agreement between two or more parties that sets out **how they will work together**. In business and law, the expression may describe a formal agreement between partners in a legal partnership, or more broadly an agreement for a collaborative commercial relationship. Its legal effect depends on the jurisdiction, wording, and parties involved.
+
+Common structures:
+
+* `sign/enter into a partnership agreement`: ký/giao kết thỏa thuận hợp tác
+* `negotiate a partnership agreement`: đàm phán thỏa thuận hợp tác
+* `a partnership agreement between A and B`: thỏa thuận hợp tác giữa A và B
+* `under the terms of a partnership agreement`: theo các điều khoản của một thỏa thuận hợp tác
+
+### Examples
+
+1. **The two technology companies signed a partnership agreement to develop AI-powered tools.**
+   → Hai công ty công nghệ đã ký thỏa thuận hợp tác để phát triển các công cụ ứng dụng AI.
+
+2. **The partnership agreement defines each company's responsibilities and how costs will be shared.**
+   → Thỏa thuận hợp tác xác định trách nhiệm của từng công ty và cách phân chia chi phí.
+
+### Common collocations
+
+* **sign a partnership agreement**: ký thỏa thuận hợp tác
+* **strategic partnership agreement**: thỏa thuận hợp tác chiến lược
+* **negotiate the terms of a partnership agreement**: đàm phán các điều khoản hợp tác
+* **renew a partnership agreement**: gia hạn thỏa thuận hợp tác
+
+### Synonyms
+
+* **collaboration agreement** /kəˌlæb.əˈreɪ.ʃən əˌɡriː.mənt/ *(noun phrase)*: thỏa thuận cộng tác; thường tập trung vào làm việc chung
+* **cooperation agreement** /kəʊˌɒp.ərˈeɪ.ʃən əˌɡriː.mənt/; US /koʊˌɑː.pəˈreɪ.ʃən əˌɡriː.mənt/ *(noun phrase)*: thỏa thuận hợp tác; nghĩa rộng, không nhất thiết tạo quan hệ đối tác pháp lý
+* **joint-venture agreement** /ˌdʒɔɪnt ˈven.tʃər əˌɡriː.mənt/ *(noun phrase)*: thỏa thuận liên doanh; chỉ gần nghĩa khi hợp tác được tổ chức dưới dạng liên doanh
+
+### Word family
+
+* **partnership** UK /ˈpɑːt.nə.ʃɪp/ US /ˈpɑːrt.nɚ.ʃɪp/ *(countable/uncountable noun)*: quan hệ đối tác, sự hợp tác  
+  *Example:* The partnership helped both companies reach new customers.  
+  → Quan hệ đối tác giúp cả hai công ty tiếp cận khách hàng mới.
+
+* **partner** UK /ˈpɑːt.nə/ US /ˈpɑːrt.nɚ/ *(countable noun/verb)*: đối tác; hợp tác với  
+  *Example:* The university partnered with a software company on the project.  
+  → Trường đại học hợp tác với một công ty phần mềm trong dự án.
+
+* **agreement** /əˈɡriː.mənt/ *(countable noun)*: thỏa thuận, sự đồng ý  
+  *Example:* Both parties reviewed the agreement before signing it.  
+  → Hai bên xem xét thỏa thuận trước khi ký.
+
+### Notes
+
+A `partnership agreement` **does not automatically mean that two companies have merged or formed a separate legal entity**. In legal contexts it may specifically govern a business partnership; in business news it can be used more broadly for cooperation. A `memorandum of understanding (MOU)` often records intentions, while a partnership agreement may set out binding obligations—but **whether any document is legally binding depends on its terms and applicable law**, not its label alone. Use `an agreement between A and B`, not `an agreement of A and B` for this basic relationship.
+
+---
+
+## 661. Ultrafast UK /ˌʌl.trəˈfɑːst/ US /ˌʌl.trəˈfæst/
+
+* **Part of speech:** adjective (also written `ultra-fast`)
+* **Vietnamese meaning:** cực nhanh, siêu nhanh, nhanh hơn rất nhiều so với thông thường; trong khoa học: liên quan đến các quá trình diễn ra trong khoảng thời gian cực ngắn
+
+### Usage
+
+`Ultrafast` emphasizes **extremely high speed**. It is used in advertising (`ultrafast internet`), technology (`ultrafast charging`), and science (`ultrafast lasers`, `ultrafast dynamics`). In scientific writing, it can refer to phenomena on extremely short timescales, such as picoseconds or femtoseconds, depending on the field; the adjective alone does not specify a fixed speed.
+
+Common structures:
+
+* `ultrafast + internet/connection`: internet/kết nối cực nhanh
+* `ultrafast + charging/data transfer`: sạc/truyền dữ liệu siêu nhanh
+* `ultrafast + laser/pulse/measurement`: laser/xung/phép đo cực nhanh
+
+### Examples
+
+1. **The company is developing ultrafast charging technology for electric vehicles.**
+   → Công ty đang phát triển công nghệ sạc siêu nhanh cho xe điện.
+
+2. **Researchers used an ultrafast laser to study changes in the material.**
+   → Các nhà nghiên cứu dùng laser cực nhanh để nghiên cứu những thay đổi trong vật liệu.
+
+### Common collocations
+
+* **ultrafast charging**: sạc siêu nhanh
+* **ultrafast broadband**: internet băng thông rộng siêu nhanh
+* **ultrafast laser**: laser xung cực ngắn/tốc độ cực nhanh
+* **ultrafast data transfer**: truyền dữ liệu cực nhanh
+
+### Synonyms
+
+* **extremely fast** /ɪkˈstriːm.li fɑːst/; US /ɪkˈstriːm.li fæst/ *(adjective phrase)*: cực kỳ nhanh; cách diễn đạt thông dụng
+* **high-speed** /ˌhaɪˈspiːd/ *(adjective)*: tốc độ cao; không nhất thiết nhanh đến mức `ultrafast`
+* **rapid** /ˈræp.ɪd/ *(adjective)*: nhanh chóng; rộng nghĩa và ít nhấn mạnh mức độ cực đoan
+
+### Word family
+
+* **ultrafast** /ˌʌl.trəˈfɑːst/ *(adjective)*: cực nhanh  
+  *Example:* Ultrafast networks can transmit large files quickly.  
+  → Mạng cực nhanh có thể truyền các tệp lớn một cách nhanh chóng.
+
+* **ultra-fast** /ˌʌl.trəˈfɑːst/ *(alternative spelling, adjective)*: cách viết có dấu nối của `ultrafast`  
+  *Example:* The device supports ultra-fast charging.  
+  → Thiết bị hỗ trợ sạc siêu nhanh.
+
+* **ultrafast spectroscopy** /ˌʌl.trəˈfɑːst spekˈtrɒs.kə.pi/; US /ˌʌl.trəˈfæst spekˈtrɑː.skə.pi/ *(related noun phrase)*: quang phổ học nghiên cứu các quá trình cực nhanh  
+  *Example:* Ultrafast spectroscopy helps scientists investigate molecular reactions.  
+  → Quang phổ học siêu nhanh giúp các nhà khoa học nghiên cứu phản ứng phân tử.
+
+### Notes
+
+`Ultra-` is an intensifying prefix meaning **extremely**. Both spellings `ultrafast` and `ultra-fast` occur; use one consistently. In advertising, `ultrafast` is a relative marketing description, not a guaranteed numerical specification—check actual transfer speeds, charging power, or timings when precision matters. Distinguish `fast` (nhanh), `high-speed` (tốc độ cao), and `ultrafast` (cực nhanh).
+
+---
+
+## 662. Mass production /ˌmæs prəˈdʌk.ʃən/
+
+* **Part of speech:** uncountable noun phrase
+* **Vietnamese meaning:** sản xuất hàng loạt, sản xuất số lượng lớn các sản phẩm được tiêu chuẩn hóa bằng quy trình lặp lại
+
+### Usage
+
+`Mass production` is the manufacture of **large quantities of standardized goods**, often using machinery, assembly lines, and repeatable processes. It is common in discussions of factories, automobiles, electronics, and manufacturing costs. It contrasts with making one prototype, producing items individually, or making small custom batches.
+
+Common structures:
+
+* `begin/start mass production`: bắt đầu sản xuất hàng loạt
+* `move from prototyping to mass production`: chuyển từ làm mẫu thử sang sản xuất hàng loạt
+* `mass production of + product`: sản xuất hàng loạt một loại sản phẩm
+* `mass-production + noun`: dùng dạng có gạch nối trước một danh từ khác khi cần
+
+### Examples
+
+1. **The manufacturer plans to begin mass production of the new battery next year.**
+   → Nhà sản xuất dự định bắt đầu sản xuất hàng loạt loại pin mới vào năm sau.
+
+2. **Mass production can reduce the cost per unit when factories operate efficiently.**
+   → Sản xuất hàng loạt có thể giảm chi phí trên mỗi sản phẩm khi nhà máy hoạt động hiệu quả.
+
+### Common collocations
+
+* **begin mass production**: bắt đầu sản xuất hàng loạt
+* **mass production of chips**: sản xuất hàng loạt chip
+* **mass-production facilities**: cơ sở phục vụ sản xuất hàng loạt
+* **mass production techniques**: kỹ thuật sản xuất hàng loạt
+
+### Synonyms
+
+* **large-scale manufacturing** /ˌlɑːdʒ skeɪl ˌmæn.jəˈfæk.tʃər.ɪŋ/; US /ˌlɑːrdʒ skeɪl ˌmæn.jəˈfæk.tʃɚ.ɪŋ/ *(noun phrase)*: sản xuất quy mô lớn; gần nghĩa nhưng không nhất thiết cùng một mẫu sản phẩm tiêu chuẩn
+* **volume production** /ˈvɒl.juːm prəˈdʌk.ʃən/; US /ˈvɑːl.juːm prəˈdʌk.ʃən/ *(noun phrase)*: sản xuất với sản lượng lớn
+* **serial production** /ˈsɪə.ri.əl prəˈdʌk.ʃən/; US /ˈsɪr.i.əl prəˈdʌk.ʃən/ *(noun phrase)*: sản xuất theo loạt liên tiếp; cách dùng phổ biến trong một số ngành kỹ thuật
+
+### Word family
+
+* **mass-produce** /ˌmæs prəˈdjuːs/; US /ˌmæs prəˈduːs/ *(transitive verb)*: sản xuất hàng loạt  
+  *Example:* The factory mass-produces electronic components.  
+  → Nhà máy sản xuất hàng loạt linh kiện điện tử.
+
+* **mass-produced** /ˌmæs prəˈdjuːst/; US /ˌmæs prəˈduːst/ *(adjective)*: được sản xuất hàng loạt  
+  *Example:* Mass-produced furniture is often cheaper than custom-made furniture.  
+  → Đồ nội thất sản xuất hàng loạt thường rẻ hơn đồ đặt làm riêng.
+
+* **production** /prəˈdʌk.ʃən/ *(uncountable noun)*: sự sản xuất, quá trình sản xuất  
+  *Example:* Production increased after the company installed new machines.  
+  → Sản lượng tăng sau khi công ty lắp đặt máy móc mới.
+
+### Notes
+
+`Mass production` is generally **uncountable**: say `begin mass production`, not `begin a mass production` in normal usage. The verb is `mass-produce`, and the adjective is `mass-produced`. **`Mass production` vs. `batch production`:** mass production focuses on high volumes of standardized items; batch production makes items in distinct lots and can allow more variation. Mass production may lower unit costs, but it can also increase up-front investment in machinery.
+
+---
+
+## 663. Have room for /hæv ˈruːm fɔː/ (UK); /hæv ˈruːm fɔːr/ (US)
+
+* **Part of speech:** verb phrase / idiomatic expression
+* **Vietnamese meaning:** có chỗ/không gian cho ai hoặc cái gì *(literal)*; có thời gian, nguồn lực hoặc khả năng tiếp nhận thêm *(figurative)*; còn dư địa/cơ hội để cải thiện, thay đổi hoặc phát triển
+
+### Usage
+
+`Have room for` means **have enough space or capacity for something**, either physically or figuratively. It can refer to an empty seat, available storage, spare time, a budget, or an opportunity to improve. The noun `room` in this expression is generally **uncountable** when it means space or capacity.
+
+Common structures:
+
+* `have room for + person/thing`: có chỗ cho ai/cái gì
+* `have room for + improvement/growth`: còn dư địa để cải thiện/phát triển
+* `make room for + person/thing`: nhường/tạo chỗ cho ai/cái gì (related but different expression)
+* `not have room for + something`: không có chỗ/khả năng dành cho điều gì
+
+### Examples
+
+1. **We have room for two more passengers in the car.**
+   → Chúng tôi còn chỗ cho thêm hai hành khách trên xe.
+
+2. **The application works well, but it still has room for improvement.**
+   → Ứng dụng hoạt động tốt, nhưng vẫn còn chỗ để cải thiện.
+
+3. **Our budget doesn't have room for another expensive subscription.**
+   → Ngân sách của chúng tôi không còn dư địa cho một gói đăng ký đắt tiền nữa.
+
+### Common collocations
+
+* **have room for improvement**: còn khả năng/dư địa cải thiện
+* **have room for growth**: còn dư địa phát triển
+* **have room for more people**: còn chỗ cho thêm người
+* **have no room for error**: không có chỗ cho sai sót
+
+### Synonyms
+
+* **have space for** /hæv speɪs fɔː/; US /hæv speɪs fɔːr/ *(verb phrase)*: có không gian/chỗ cho; phù hợp nhất với nghĩa vật lý
+* **have capacity for** /hæv kəˈpæs.ə.ti fɔː/; US /hæv kəˈpæs.ə.t̬i fɔːr/ *(verb phrase)*: có khả năng tiếp nhận; thường dùng cho hệ thống hoặc nguồn lực
+* **be able to accommodate** /bi ˈeɪ.bəl tə əˈkɒm.ə.deɪt/; US /bi ˈeɪ.bəl tə əˈkɑː.mə.deɪt/ *(verb phrase)*: có thể bố trí/đáp ứng thêm; trang trọng hơn
+
+### Word family
+
+* **have room for** /hæv ruːm fɔː/ *(verb phrase)*: có chỗ/dư địa cho  
+  *Example:* The team has room for one more developer.  
+  → Nhóm vẫn còn chỗ cho một lập trình viên nữa.
+
+* **make room for** /meɪk ruːm fɔː/ *(related verb phrase)*: tạo/nhường chỗ cho  
+  *Example:* We removed old files to make room for new data.  
+  → Chúng tôi xóa các tệp cũ để tạo chỗ cho dữ liệu mới.
+
+* **room for improvement** /ˌruːm fər ɪmˈpruːv.mənt/ *(noun phrase)*: dư địa cải thiện  
+  *Example:* The first version leaves plenty of room for improvement.  
+  → Phiên bản đầu tiên vẫn còn nhiều điểm có thể cải thiện.
+
+### Notes
+
+Do not confuse **`have room for`** (đã có sẵn chỗ/dư địa) with **`make room for`** (chủ động tạo/nhường chỗ). `Have room for improvement` is a natural, often tactful way to say something is **not perfect yet**; it does not necessarily mean the result is poor. In `There's room for improvement`, `room` means capacity or potential, not a physical room in a building. Use `room` without `a` in this meaning: `We have room for improvement`, not `We have a room for improvement`.
+
+---
+
+## 664. Groundbreaking /ˈɡraʊndˌbreɪ.kɪŋ/
+
+* **Part of speech:** adjective; also a noun in the specific context of beginning a construction project
+* **Vietnamese meaning:** mang tính đột phá, tiên phong và tạo ra thay đổi quan trọng *(research/invention/achievement)*; *(noun, especially American English)* lễ động thổ, lễ khởi công
+
+### Usage
+
+As an adjective, `groundbreaking` describes an **innovation, discovery, achievement, or approach that is unusually new and influential**. It implies more than simply being recent or impressive: it changes existing methods, knowledge, or possibilities. In construction, `a groundbreaking ceremony` marks the symbolic start of building work; in American English, `a groundbreaking` can also refer to that event.
+
+Common structures:
+
+* `groundbreaking + research/discovery`: nghiên cứu/phát hiện mang tính đột phá
+* `groundbreaking + technology/innovation`: công nghệ/đổi mới đột phá
+* `a groundbreaking + achievement/development`: thành tựu/bước phát triển mang tính bước ngoặt
+* `groundbreaking ceremony`: lễ động thổ/lễ khởi công
+
+### Examples
+
+1. **The scientists published groundbreaking research on a new method of detecting disease.**
+   → Các nhà khoa học công bố nghiên cứu đột phá về một phương pháp mới để phát hiện bệnh.
+
+2. **The team developed a groundbreaking battery design that could improve energy storage.**
+   → Nhóm đã phát triển thiết kế pin mang tính đột phá có thể cải thiện khả năng lưu trữ năng lượng.
+
+3. **The university held a groundbreaking ceremony for its new research center.**
+   → Trường đại học tổ chức lễ động thổ cho trung tâm nghiên cứu mới.
+
+### Common collocations
+
+* **groundbreaking research**: nghiên cứu đột phá
+* **groundbreaking discovery**: phát hiện mang tính đột phá
+* **groundbreaking innovation**: đổi mới sáng tạo mang tính đột phá
+* **groundbreaking ceremony**: lễ động thổ/lễ khởi công
+
+### Synonyms
+
+* **revolutionary** UK /ˌrev.əˈluː.ʃən.ər.i/ US /ˌrev.əˈluː.ʃən.er.i/ *(adjective)*: mang tính cách mạng, làm thay đổi sâu sắc một lĩnh vực; thường mạnh hơn `groundbreaking`
+* **pioneering** UK /ˌpaɪəˈnɪə.rɪŋ/ US /ˌpaɪəˈnɪr.ɪŋ/ *(adjective)*: tiên phong, mở đường cho người khác
+* **innovative** UK /ˈɪn.ə.və.tɪv/ US /ˈɪn.ə.veɪ.t̬ɪv/ *(adjective)*: sáng tạo, có phương pháp/ý tưởng mới; không nhất thiết tạo bước ngoặt lớn
+
+### Word family
+
+* **groundbreaking** /ˈɡraʊndˌbreɪ.kɪŋ/ *(adjective/noun)*: đột phá; lễ động thổ (danh từ trong ngữ cảnh xây dựng)  
+  *Example:* The discovery was groundbreaking for medical research.  
+  → Phát hiện đó mang tính đột phá đối với nghiên cứu y học.
+
+* **break new ground** /breɪk njuː ɡraʊnd/; US /breɪk nuː ɡraʊnd/ *(related idiom)*: khai phá hướng đi mới, tiên phong  
+  *Example:* The project breaks new ground in language technology.  
+  → Dự án mở ra hướng đi mới trong công nghệ ngôn ngữ.
+
+* **groundbreaking ceremony** /ˈɡraʊndˌbreɪ.kɪŋ ˈser.ə.mə.ni/ *(related noun phrase)*: lễ khởi công/động thổ  
+  *Example:* Officials attended the groundbreaking ceremony on Monday.  
+  → Các quan chức tham dự lễ động thổ vào thứ Hai.
+
+### Notes
+
+**`Groundbreaking` vs. `innovative`:** Something `innovative` is new or creative; something `groundbreaking` is sufficiently important to **change or advance a field**. Avoid calling every minor update `groundbreaking`, especially in formal writing. `Groundbreaking research` is figurative, while `groundbreaking ceremony` refers to construction. You may also see the spelling `ground-breaking`, but `groundbreaking` is widely used.
+
+---
