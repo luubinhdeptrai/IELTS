@@ -39608,3 +39608,671 @@ Common structures:
 `Pivot` suggests **a meaningful change of direction**, especially in strategy, rather than a small routine adjustment. `Pivot to` emphasizes the **new direction**, and `pivot away from` emphasizes the **old direction**. `Pivotal` means **crucial**; it does not usually mean physically capable of turning. In spreadsheets, a `pivot table` is a specific data-analysis feature, not just a table that rotates visually.
 
 ---
+
+> **Duplicate check:** None of the 11 requested items has a standalone entry in the supplied vocabulary file. These entries continue after #692 (*Pivot*). **Shell** is explained as an ordinary English word and, separately, as a proper name for an energy company.
+
+## 693. Vast UK /vɑːst/ US /væst/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** rộng lớn, bao la (diện tích/không gian); vô cùng lớn, khổng lồ (số lượng, mức độ, phạm vi)
+
+### Usage
+
+`Vast` describes something **extremely large in size, area, amount, or extent**. In everyday and academic English, it is used for landscapes, oceans, distances, resources, quantities of data, and abstract differences. It usually appears before a noun, although it can also follow a linking verb: `The desert is vast`.
+
+Common structures:
+
+- `a vast + area/region/expanse`: một khu vực/vùng đất rộng lớn
+- `a vast amount of + uncountable noun`: một lượng khổng lồ thứ gì
+- `the vast majority of + plural/uncountable noun`: đại đa số
+- `a vast difference between A and B`: sự khác biệt rất lớn giữa A và B
+
+### Examples
+
+1. **The researchers analyzed a vast amount of data collected from satellites.**  
+   → Các nhà nghiên cứu đã phân tích một lượng dữ liệu khổng lồ được thu thập từ vệ tinh.
+
+2. **Vast areas of forest have been affected by drought.**  
+   → Những khu vực rừng rộng lớn đã bị ảnh hưởng bởi hạn hán.
+
+3. **The vast majority of customers preferred the simpler design.**  
+   → Đại đa số khách hàng thích thiết kế đơn giản hơn.
+
+### Common collocations
+
+- **vast amounts of data**: lượng dữ liệu khổng lồ
+- **vast majority**: đại đa số
+- **vast resources**: nguồn tài nguyên khổng lồ
+- **vast difference**: khác biệt rất lớn
+
+### Synonyms
+
+- **enormous** /ɪˈnɔː.məs/ (UK); /ɪˈnɔːr.məs/ (US) _(adjective)_: cực kỳ lớn; phù hợp với cả vật thể và số lượng
+- **immense** /ɪˈmens/ _(adjective)_: bao la, vô cùng lớn; thường nhấn mạnh quy mô
+- **extensive** /ɪkˈsten.sɪv/ _(adjective)_: rộng khắp, có phạm vi lớn; nhấn mạnh độ bao phủ hơn kích thước tuyệt đối
+
+### Word family
+
+- **vast** UK /vɑːst/ US /væst/ _(adjective)_: rộng lớn, khổng lồ  
+  _Example:_ The company has a vast customer base.  
+  → Công ty có lượng khách hàng rất lớn.
+
+- **vastly** UK /ˈvɑːst.li/ US /ˈvæst.li/ _(adverb)_: rất nhiều, ở mức độ lớn  
+  _Example:_ The updated system is vastly more efficient.  
+  → Hệ thống được cập nhật hiệu quả hơn rất nhiều.
+
+- **vastness** UK /ˈvɑːst.nəs/ US /ˈvæst.nəs/ _(uncountable noun)_: sự bao la, rộng lớn  
+  _Example:_ The vastness of the ocean amazed the visitors.  
+  → Sự bao la của đại dương khiến du khách kinh ngạc.
+
+### Notes
+
+Use `a vast amount of information`, but `vast numbers of people`. `Vast` is stronger than merely `large`. The phrase `the vast majority` normally means **an overwhelming proportion**, not an exact numerical percentage.
+
+---
+
+## 694. Throwback to UK /ˈθrəʊ.bæk tuː/ US /ˈθroʊ.bæk tuː/
+
+- **Part of speech:** noun phrase (`a throwback to ...`); sometimes an informal reference to an old memory or style
+- **Vietnamese meaning:** điều gợi nhớ về thời kỳ trước; sự trở lại hoặc nét mang phong cách xưa; thứ gợi liên tưởng đến một giai đoạn trong quá khứ
+
+### Usage
+
+A `throwback` is something that **resembles or brings back an earlier period, style, idea, or practice**. In `a throwback to + period/style`, `to` introduces **what the thing reminds us of**. The expression can be neutral, nostalgic, positive, or mildly critical, depending on context. On social media, a `throwback` is often an old photo or memory shared again.
+
+Common structures:
+
+- `a throwback to + the 1990s/an earlier era`: điều gợi nhớ về thập niên 1990/một thời kỳ trước
+- `feel/look like a throwback to + time`: mang cảm giác/trông như quay về thời ...
+- `a nostalgic throwback`: điều gợi lại ký ức với sự hoài niệm
+- `Throwback Thursday (#TBT)`: trào lưu đăng lại ảnh/kỷ niệm cũ vào thứ Năm
+
+### Examples
+
+1. **The new phone's physical keyboard is a throwback to early smartphones.**  
+   → Bàn phím vật lý của chiếc điện thoại mới gợi nhớ đến những mẫu điện thoại thông minh đời đầu.
+
+2. **The restaurant's decoration feels like a throwback to the 1980s.**  
+   → Cách trang trí của nhà hàng mang cảm giác như trở về thập niên 1980.
+
+3. **She posted a throwback photo from her first day at university.**  
+   → Cô ấy đăng lại một bức ảnh kỷ niệm từ ngày đầu tiên vào đại học.
+
+### Common collocations
+
+- **a throwback to the past**: điều gợi lại quá khứ
+- **a nostalgic throwback**: thứ gợi ký ức hoài niệm
+- **throwback photo**: ảnh cũ được đăng lại
+- **a throwback to an earlier era**: nét gợi nhớ một thời kỳ trước
+
+### Synonyms
+
+- **reminiscent of** /ˌrem.ɪˈnɪs.ənt əv/ _(adjective phrase)_: gợi nhớ đến; gần nghĩa khi miêu tả nét tương đồng
+- **revival** /rɪˈvaɪ.vəl/ _(noun)_: sự hồi sinh; nhấn mạnh một phong cách/thực hành được mang trở lại
+- **reminiscence** /ˌrem.ɪˈnɪs.əns/ _(noun)_: sự hồi tưởng/kỷ niệm; tập trung vào trí nhớ hơn là đặc điểm của một vật
+
+### Word family
+
+- **throwback** UK /ˈθrəʊ.bæk/ US /ˈθroʊ.bæk/ _(countable noun)_: thứ gợi nhớ về quá khứ  
+  _Example:_ The soundtrack is a throwback to classic video games.  
+  → Nhạc nền gợi nhớ đến các trò chơi điện tử kinh điển.
+
+- **throwback photo** UK /ˈθrəʊ.bæk ˈfəʊ.təʊ/ US /ˈθroʊ.bæk ˈfoʊ.toʊ/ _(related noun phrase)_: bức ảnh cũ được chia sẻ lại  
+  _Example:_ He shared a throwback photo of his childhood home.  
+  → Anh ấy chia sẻ lại một bức ảnh cũ về ngôi nhà thời thơ ấu.
+
+- **throw back** UK /θrəʊ bæk/ US /θroʊ bæk/ _(phrasal verb; different construction)_: ném trả lại; đưa ai trở lại một tình huống (tùy ngữ cảnh)  
+  _Example:_ The fisherman threw the small fish back into the water.  
+  → Người đánh cá thả con cá nhỏ trở lại nước.
+
+### Notes
+
+`A throwback to` is **a noun-based expression**, not the same grammatical construction as the phrasal verb `throw back`. Say `This design is a throwback to the 1990s`, not `This design throwback to the 1990s`. The expression can also suggest an **outdated** approach if the speaker is critical.
+
+---
+
+## 695. Team up /tiːm ʌp/
+
+- **Part of speech:** intransitive phrasal verb
+- **Vietnamese meaning:** hợp tác, bắt tay với nhau; lập nhóm để thực hiện một việc
+
+### Usage
+
+`Team up` means **to join another person, group, or organization to work toward a shared purpose**. It is common in business, science, education, entertainment, and everyday teamwork. `Team up with` identifies the partner; `team up to` identifies the purpose. It often suggests a specific collaboration rather than a permanent merger.
+
+Common structures:
+
+- `team up with + person/company`: hợp tác với ai/công ty nào
+- `team up to + verb`: hợp tác để làm gì
+- `team up with A to do B`: hợp tác với A để làm B
+
+### Examples
+
+1. **Two technology companies teamed up to develop a more efficient battery.**  
+   → Hai công ty công nghệ hợp tác để phát triển một loại pin hiệu quả hơn.
+
+2. **Our class teamed up with local volunteers to clean the beach.**  
+   → Lớp chúng tôi bắt tay với các tình nguyện viên địa phương để dọn sạch bãi biển.
+
+3. **You can team up with a friend for the coding challenge.**  
+   → Bạn có thể lập nhóm với một người bạn để tham gia thử thách lập trình.
+
+### Common collocations
+
+- **team up with a company**: hợp tác với một công ty
+- **team up to develop something**: hợp tác để phát triển thứ gì
+- **team up on a project**: hợp tác trong một dự án
+
+### Synonyms
+
+- **collaborate** /kəˈlæb.ə.reɪt/ _(verb)_: cộng tác; trang trọng hơn
+- **join forces** /dʒɔɪn ˈfɔː.sɪz/ (UK); /dʒɔɪn ˈfɔːr.sɪz/ (US) _(verb phrase)_: hợp lực; nhấn mạnh kết hợp sức mạnh
+- **partner with** /ˈpɑːt.nə wɪð/ (UK); /ˈpɑːrt.nɚ wɪð/ (US) _(verb phrase)_: hợp tác với; thường dùng trong quan hệ kinh doanh
+
+### Word family
+
+- **team** /tiːm/ _(countable noun/verb)_: đội/nhóm; lập nhóm  
+  _Example:_ Our team finished the project early.  
+  → Nhóm chúng tôi hoàn thành dự án sớm.
+
+- **teammate** /ˈtiːm.meɪt/ _(countable noun)_: đồng đội, thành viên cùng nhóm  
+  _Example:_ Every teammate contributed to the presentation.  
+  → Mỗi thành viên trong nhóm đều đóng góp vào bài thuyết trình.
+
+- **teamwork** UK /ˈtiːm.wɜːk/ US /ˈtiːm.wɝːk/ _(uncountable noun)_: tinh thần/sự phối hợp làm việc nhóm  
+  _Example:_ Good teamwork helped the engineers solve the problem.  
+  → Sự phối hợp nhóm tốt giúp các kỹ sư giải quyết vấn đề.
+
+### Notes
+
+`Team up` is not normally used with a direct object: use `team up with another developer`, not `team up another developer`. `Team up` does **not** necessarily mean that two organizations legally merge. `Team up with` and `team up to` answer different questions: **with whom?** versus **for what purpose?**
+
+---
+
+## 696. Usher UK /ˈʌʃ.ə/ US /ˈʌʃ.ɚ/
+
+- **Part of speech:** countable noun; transitive verb
+- **Vietnamese meaning:** người hướng dẫn/đưa khách vào chỗ ngồi (noun); dẫn, đưa ai đến một nơi (verb); mở ra, báo hiệu sự bắt đầu của một thời kỳ hoặc thay đổi (trong cụm `usher in`)
+
+### Usage
+
+An `usher` is someone who **guides people to seats or places**, especially at a theater, wedding, or formal event. As a verb, `usher someone into/to ...` means to guide someone. The common figurative expression `usher in + something` means **to introduce or mark the beginning of a new era, trend, or change**. This use is frequent in news and historical writing.
+
+Common structures:
+
+- `an usher at a theater/wedding`: người hướng dẫn khách ở nhà hát/đám cưới
+- `usher somebody into/to + place`: dẫn ai đến/vào nơi nào
+- `usher in + a new era/period of change`: mở ra một kỷ nguyên/giai đoạn thay đổi mới
+- `be ushered into + room`: được dẫn vào phòng
+
+### Examples
+
+1. **An usher showed us to our seats before the concert began.**  
+   → Một nhân viên hướng dẫn đã đưa chúng tôi đến chỗ ngồi trước khi buổi hòa nhạc bắt đầu.
+
+2. **The receptionist ushered the visitors into the meeting room.**  
+   → Nhân viên lễ tân dẫn khách vào phòng họp.
+
+3. **The invention ushered in a new era of digital communication.**  
+   → Phát minh này mở ra một kỷ nguyên mới của truyền thông kỹ thuật số.
+
+### Common collocations
+
+- **usher in a new era**: mở ra kỷ nguyên mới
+- **usher somebody into a room**: dẫn ai vào phòng
+- **wedding usher**: người đón tiếp/hướng dẫn khách trong đám cưới
+
+### Synonyms
+
+- **guide** /ɡaɪd/ _(verb)_: hướng dẫn/dẫn đường; gần nghĩa đen
+- **escort** UK /ɪˈskɔːt/ US /ɪˈskɔːrt/ _(verb)_: hộ tống, đưa đi; thường trang trọng hơn
+- **herald** /ˈher.əld/ _(verb)_: báo hiệu/mở đầu; gần nghĩa với `usher in` theo nghĩa bóng
+
+### Word family
+
+- **usher** UK /ˈʌʃ.ə/ US /ˈʌʃ.ɚ/ _(noun/verb)_: người hướng dẫn; dẫn khách  
+  _Example:_ The usher directed late arrivals to the back row.  
+  → Người hướng dẫn đưa những người đến muộn tới hàng ghế sau.
+
+- **usher in** /ˈʌʃ.ər ɪn/ _(phrasal verb)_: mở ra, khởi đầu  
+  _Example:_ The reforms ushered in major economic changes.  
+  → Những cải cách đã mở ra các thay đổi kinh tế lớn.
+
+- **usherette** /ˌʌʃ.əˈret/ _(countable noun; dated)_: nữ nhân viên hướng dẫn chỗ ngồi, cách gọi đã lỗi thời  
+  _Example:_ The old film showed an usherette guiding cinema visitors.  
+  → Bộ phim cũ cho thấy một nữ nhân viên hướng dẫn khách vào rạp chiếu phim.
+
+### Notes
+
+`Usher in a new era` is a **figurative expression**, not someone physically leading an era into a room. Use `usher someone into a room` when there is a person being guided. `Usherette` is dated and gender-specific; `usher` is the standard neutral term today.
+
+---
+
+## 697. Upheaval /ʌpˈhiː.vəl/
+
+- **Part of speech:** countable and uncountable noun
+- **Vietnamese meaning:** sự biến động lớn, xáo trộn mạnh; tình trạng đảo lộn hoặc thay đổi sâu sắc trong xã hội, kinh tế, chính trị hoặc đời sống
+
+### Usage
+
+`Upheaval` refers to **major, often disruptive change**. It is commonly used in news articles about political unrest, economic restructuring, technology, society, and personal circumstances. It usually suggests **instability, uncertainty, or difficulty**, though change may eventually have positive results.
+
+Common structures:
+
+- `political/economic/social upheaval`: biến động chính trị/kinh tế/xã hội
+- `a period of upheaval`: một giai đoạn biến động
+- `cause/trigger upheaval`: gây ra biến động lớn
+- `upheaval in + industry/country`: sự xáo trộn lớn trong ngành/quốc gia
+
+### Examples
+
+1. **The sudden closure of major factories caused economic upheaval in the region.**  
+   → Việc các nhà máy lớn đóng cửa đột ngột gây ra biến động kinh tế nghiêm trọng trong khu vực.
+
+2. **Many families struggled during a period of political upheaval.**  
+   → Nhiều gia đình gặp khó khăn trong giai đoạn biến động chính trị.
+
+3. **The new technology brought significant upheaval to traditional publishing.**  
+   → Công nghệ mới gây ra sự xáo trộn lớn trong ngành xuất bản truyền thống.
+
+### Common collocations
+
+- **political upheaval**: biến động chính trị
+- **social upheaval**: biến động xã hội
+- **a period of upheaval**: giai đoạn xáo trộn lớn
+- **widespread upheaval**: biến động trên diện rộng
+
+### Synonyms
+
+- **turmoil** UK /ˈtɜː.mɔɪl/ US /ˈtɝː.mɔɪl/ _(noun)_: tình trạng hỗn loạn, rối ren; nhấn mạnh bất ổn
+- **disruption** /dɪsˈrʌp.ʃən/ _(noun)_: sự gián đoạn/xáo trộn; có thể ở quy mô nhỏ hơn
+- **unrest** /ʌnˈrest/ _(noun)_: bất ổn hoặc bất bình trong xã hội; thường liên quan đến phản đối
+
+### Word family
+
+- **upheaval** /ʌpˈhiː.vəl/ _(noun)_: biến động lớn  
+  _Example:_ The industry experienced years of upheaval.  
+  → Ngành này đã trải qua nhiều năm biến động.
+
+- **upheave** /ʌpˈhiːv/ _(verb; uncommon)_: nâng lên, đội lên, làm xáo trộn  
+  _Example:_ Geological forces can upheave layers of rock.  
+  → Các lực địa chất có thể nâng các lớp đá lên.
+
+- **upheaved** /ʌpˈhiːvd/ _(past form of `upheave`; uncommon)_: bị nâng lên, bị xáo trộn  
+  _Example:_ The layers were upheaved by movements beneath the earth.  
+  → Các lớp địa chất bị nâng lên do chuyển động bên dưới mặt đất.
+
+### Notes
+
+`Upheaval` is stronger than a routine `change`: it implies that established arrangements are **seriously disturbed**. In most writing, `political upheaval` and `economic upheaval` are more natural than invented combinations such as `an upheaval improvement`. The related verb `upheave` is uncommon; learners mainly need the noun.
+
+---
+
+## 698. Continent UK /ˈkɒn.tɪ.nənt/ US /ˈkɑːn.tən.ənt/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** châu lục, lục địa; một vùng đất liền rất lớn được coi là một đơn vị địa lý
+
+### Usage
+
+A `continent` is one of the Earth's major large land areas. **The number of continents depends on the geographic convention used**: a seven-continent model is common in English-language education, while some educational systems combine regions differently. In British English, `the Continent` can refer to **mainland Europe**, particularly from a British perspective.
+
+Common structures:
+
+- `on/across a continent`: trên/khắp một châu lục
+- `the African/European continent`: lục địa châu Phi/châu Âu
+- `continental + noun`: thuộc về châu lục hoặc phần lục địa
+- `the Continent` (British usage): châu Âu lục địa
+
+### Examples
+
+1. **Africa is the second-largest continent by land area.**  
+   → Châu Phi là châu lục lớn thứ hai theo diện tích đất liền.
+
+2. **The company operates across several continents.**  
+   → Công ty hoạt động trên nhiều châu lục.
+
+3. **The island is separated from the continent by a narrow stretch of sea.**  
+   → Hòn đảo được ngăn cách với đất liền bởi một dải biển hẹp.
+
+### Common collocations
+
+- **across the continent**: khắp châu lục
+- **continental Europe**: châu Âu lục địa
+- **the African continent**: lục địa châu Phi
+- **continental climate**: khí hậu lục địa
+
+### Synonyms
+
+- **landmass** /ˈlænd.mæs/ _(countable noun)_: khối đất liền; khái niệm địa lý, không nhất thiết là một châu lục
+- **mainland** /ˈmeɪn.lænd/ _(noun/adjective)_: phần đất liền chính, đối lập với đảo
+- **continental landmass** UK /ˌkɒn.tɪˈnen.təl ˈlænd.mæs/ US /ˌkɑːn.tənˈen.təl ˈlænd.mæs/ _(noun phrase)_: khối đất của lục địa; cách diễn đạt mô tả, không hoàn toàn đồng nghĩa
+
+### Word family
+
+- **continent** UK /ˈkɒn.tɪ.nənt/ US /ˈkɑːn.tən.ənt/ _(noun)_: châu lục  
+  _Example:_ Each continent has diverse cultures and environments.  
+  → Mỗi châu lục có những nền văn hóa và môi trường đa dạng.
+
+- **continental** UK /ˌkɒn.tɪˈnen.təl/ US /ˌkɑːn.tənˈen.təl/ _(adjective)_: thuộc lục địa  
+  _Example:_ Inland regions often have a continental climate.  
+  → Các vùng nội địa thường có khí hậu lục địa.
+
+- **intercontinental** UK /ˌɪn.təˌkɒn.tɪˈnen.təl/ US /ˌɪn.t̬ɚˌkɑːn.tənˈen.təl/ _(adjective)_: liên lục địa  
+  _Example:_ Intercontinental flights often last many hours.  
+  → Các chuyến bay liên lục địa thường kéo dài nhiều giờ.
+
+### Notes
+
+`Continent` is not the same as `country`: a continent normally includes many countries. Nor is `continental` interchangeable with `international`. The term `the Continent` has a specific conventional meaning in British English, rather than referring to whichever continent is nearby.
+
+---
+
+## 699. Impetus /ˈɪm.pɪ.təs/
+
+- **Part of speech:** countable and uncountable noun
+- **Vietnamese meaning:** động lực thúc đẩy; cú hích hoặc yếu tố tạo đà cho một hành động, thay đổi, quá trình
+
+### Usage
+
+`Impetus` is **the force or reason that makes something begin, develop, or move faster**. It is formal and common in academic, business, and political writing. A policy, discovery, crisis, or investment may **give impetus to** a reform or a growing trend. The word emphasizes the **stimulus for progress or movement**, not merely a person's desire.
+
+Common structures:
+
+- `give/provide impetus to + noun`: tạo động lực cho điều gì
+- `the impetus for + change/reform`: động lực thúc đẩy sự thay đổi/cải cách
+- `gain impetus`: có thêm động lực/đà phát triển
+- `new/renewed impetus`: động lực mới/được khơi lại
+
+### Examples
+
+1. **Government investment gave new impetus to renewable energy projects.**  
+   → Đầu tư của chính phủ tạo động lực mới cho các dự án năng lượng tái tạo.
+
+2. **The shortage of skilled workers provided the impetus for training reforms.**  
+   → Tình trạng thiếu lao động có kỹ năng đã tạo động lực cho các cải cách đào tạo.
+
+3. **Demand for electric vehicles gained impetus as battery costs fell.**  
+   → Nhu cầu xe điện có thêm động lực khi chi phí pin giảm xuống.
+
+### Common collocations
+
+- **give impetus to**: tạo động lực thúc đẩy
+- **the impetus for change**: động lực cho sự thay đổi
+- **renewed impetus**: động lực mới được khơi dậy
+- **gain impetus**: có thêm đà phát triển
+
+### Synonyms
+
+- **stimulus** /ˈstɪm.jə.ləs/ _(noun)_: tác nhân kích thích/thúc đẩy; dùng nhiều trong kinh tế
+- **catalyst** /ˈkæt.əl.ɪst/ _(noun)_: chất xúc tác; yếu tố khiến thay đổi xảy ra
+- **driving force** /ˈdraɪ.vɪŋ fɔːs/ (UK); /ˈdraɪ.vɪŋ fɔːrs/ (US) _(noun phrase)_: động lực chủ đạo; nhấn mạnh sự thúc đẩy bền bỉ
+
+### Word family
+
+- **impetus** /ˈɪm.pɪ.təs/ _(noun)_: động lực, cú hích  
+  _Example:_ The new partnership gave the project fresh impetus.  
+  → Quan hệ hợp tác mới tạo đà phát triển cho dự án.
+
+- **impetuses** /ˈɪm.pɪ.tə.sɪz/ _(plural noun)_: những động lực/yếu tố thúc đẩy  
+  _Example:_ Several impetuses for reform emerged during the crisis.  
+  → Một số động lực thúc đẩy cải cách đã xuất hiện trong khủng hoảng.
+
+- **impetuous** /ɪmˈpetʃ.u.əs/ _(adjective; related by origin, not interchangeable)_: bốc đồng, hấp tấp  
+  _Example:_ An impetuous decision may create unnecessary risk.  
+  → Một quyết định hấp tấp có thể tạo ra rủi ro không cần thiết.
+
+### Notes
+
+Use `give impetus to a project` and `the impetus for reform`. **`Impetus` is a noun**, not a verb: do not say `the policy impetused growth`. The plural `impetuses` exists, but in many sentences the singular or uncountable use is more natural. `Impetuous` looks similar but means **rash/impulsive**, not “highly motivated.”
+
+---
+
+## 700. Shell /ʃel/
+
+- **Part of speech:** countable noun; transitive verb; proper noun when capitalized as the company name
+- **Vietnamese meaning:** vỏ cứng (trứng, hạt, động vật); lớp vỏ/bề ngoài của một vật hoặc công trình; đạn pháo; môi trường dòng lệnh (tin học); bắn phá (verb); **Shell** (tên riêng của một công ty năng lượng)
+
+### Usage
+
+As a noun, a `shell` is **a hard outer covering**, such as an eggshell, a seashell, or the exterior of a structure. A `shell` can also refer to an explosive artillery projectile. In computing, a **shell** is an interface through which users enter commands and interact with the operating system, such as a command-line shell. As a verb, `shell` can mean to **remove outer shells from nuts/beans** or to **bombard an area with artillery shells**. Capitalized **`Shell`** may refer to the energy company, depending on the news context.
+
+Common structures:
+
+- `an eggshell/a seashell`: vỏ trứng/vỏ sò
+- `a hard outer shell`: lớp vỏ cứng bên ngoài
+- `a shell command/script`: lệnh/script chạy trong shell
+- `shell a city/position`: bắn phá một thành phố/vị trí
+- `Shell's profits/operations`: lợi nhuận/hoạt động của Shell (tên công ty)
+
+### Examples
+
+1. **The turtle retreated into its shell when it sensed danger.**  
+   → Con rùa rụt vào mai khi cảm thấy nguy hiểm.
+
+2. **Developers often use a shell to run commands and automate tasks.**  
+   → Lập trình viên thường dùng shell để chạy lệnh và tự động hóa công việc.
+
+3. **The news report discussed Shell's investment plans in the energy sector.**  
+   → Bản tin thảo luận về kế hoạch đầu tư của Shell trong lĩnh vực năng lượng.
+
+4. **The soldiers reported that the village had been shelled overnight.**  
+   → Những người lính báo cáo rằng ngôi làng đã bị pháo kích trong đêm.
+
+### Common collocations
+
+- **hard shell**: vỏ cứng
+- **shell script**: tập lệnh shell
+- **artillery shell**: đạn pháo
+- **shell company**: công ty vỏ bọc (thuật ngữ kinh doanh/pháp lý, không phải tên riêng Shell)
+
+### Synonyms
+
+- **outer covering** /ˌaʊ.tə ˈkʌv.ər.ɪŋ/ (UK); /ˌaʊ.t̬ɚ ˈkʌv.ɚ.ɪŋ/ (US) _(noun phrase)_: lớp bao bọc ngoài; nghĩa khái quát
+- **carapace** /ˈkær.ə.peɪs/ _(noun)_: mai/vỏ cứng của một số động vật; nghĩa sinh học hẹp
+- **command interpreter** /kəˈmɑːnd ɪnˌtɜː.prɪ.tə/ (UK); /kəˈmænd ɪnˌtɝː.prə.t̬ɚ/ (US) _(noun phrase)_: bộ thông dịch lệnh; gần nghĩa kỹ thuật với shell
+
+### Word family
+
+- **shell** /ʃel/ _(noun/verb)_: vỏ; môi trường dòng lệnh; bỏ vỏ hoặc pháo kích  
+  _Example:_ She shelled the peas before cooking them.  
+  → Cô ấy bóc vỏ đậu trước khi nấu.
+
+- **shelled** /ʃeld/ _(adjective/verb form)_: được bóc vỏ; bị pháo kích, tùy ngữ cảnh  
+  _Example:_ Shelled nuts are convenient for cooking.  
+  → Các loại hạt đã bóc vỏ rất tiện để nấu ăn.
+
+- **shellfish** /ˈʃel.fɪʃ/ _(noun; singular/plural form)_: động vật có vỏ dùng làm hải sản  
+  _Example:_ The market sells fresh fish and shellfish.  
+  → Chợ bán cá và các loại hải sản có vỏ tươi.
+
+### Notes
+
+Capitalization matters: **Shell** can be a proper name; **shell** is the common English word. A `shell company` is a separate business term and does **not** mean “a company owned by Shell.” In computing, `shell` is not identical to `terminal`: the terminal provides an interface/window; a shell interprets commands entered there.
+
+---
+
+## 701. Ledger UK /ˈledʒ.ə/ US /ˈledʒ.ɚ/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** sổ cái, sổ ghi chép các giao dịch tài chính/kế toán; hệ thống ghi nhận giao dịch; sổ cái phân tán (trong thuật ngữ `distributed ledger`)
+
+### Usage
+
+A `ledger` is **a book or digital record that organizes financial transactions**. In accounting, a general ledger collects transactions across accounts. The term also appears in technology: a `distributed ledger` is a transaction record replicated or shared across multiple participants/systems. A ledger can be a **physical book or an electronic system**.
+
+Common structures:
+
+- `record an entry in a ledger`: ghi một bút toán vào sổ cái
+- `general ledger (GL)`: sổ cái tổng hợp
+- `maintain/update a ledger`: duy trì/cập nhật sổ cái
+- `distributed ledger technology (DLT)`: công nghệ sổ cái phân tán
+
+### Examples
+
+1. **The accountant recorded the payment in the company's general ledger.**  
+   → Kế toán ghi khoản thanh toán vào sổ cái tổng hợp của công ty.
+
+2. **The auditor compared the invoices with entries in the ledger.**  
+   → Kiểm toán viên đối chiếu các hóa đơn với các bút toán trong sổ cái.
+
+3. **Some financial systems use distributed ledgers to share transaction records.**  
+   → Một số hệ thống tài chính sử dụng sổ cái phân tán để chia sẻ các bản ghi giao dịch.
+
+### Common collocations
+
+- **general ledger**: sổ cái tổng hợp
+- **ledger entry**: bút toán trong sổ cái
+- **maintain a ledger**: duy trì sổ cái
+- **distributed ledger**: sổ cái phân tán
+
+### Synonyms
+
+- **account book** /əˈkaʊnt bʊk/ _(noun phrase)_: sổ kế toán; gần nghĩa nhất với sổ cái dạng truyền thống
+- **financial register** /faɪˈnæn.ʃəl ˈredʒ.ɪ.stə/ (UK); /faɪˈnæn.ʃəl ˈredʒ.ɪ.stɚ/ (US) _(noun phrase)_: sổ ghi tài chính; rộng hơn và không nhất thiết là sổ cái
+- **record** UK /ˈrek.ɔːd/ US /ˈrek.ɚd/ _(noun)_: hồ sơ/bản ghi; nghĩa rộng, không thay thế chính xác cho `ledger`
+
+### Word family
+
+- **ledger** UK /ˈledʒ.ə/ US /ˈledʒ.ɚ/ _(noun)_: sổ cái/sổ ghi giao dịch  
+  _Example:_ Every transaction must appear in the ledger.  
+  → Mọi giao dịch phải được ghi trong sổ cái.
+
+- **general ledger** /ˌdʒen.ər.əl ˈledʒ.ər/ _(related noun phrase)_: sổ cái tổng hợp  
+  _Example:_ The finance team reconciled the general ledger at month-end.  
+  → Bộ phận tài chính đối chiếu sổ cái tổng hợp vào cuối tháng.
+
+- **ledger entry** /ˈledʒ.ər ˈen.tri/ _(related noun phrase)_: một bút toán sổ cái  
+  _Example:_ The incorrect ledger entry was corrected.  
+  → Bút toán sổ cái không chính xác đã được điều chỉnh.
+
+### Notes
+
+A `ledger` is **not necessarily a cryptocurrency blockchain**. Some distributed ledgers use blockchain designs; others do not. In accounting, a `journal` records transactions as entries, while a `ledger` groups/posts them by account. In everyday technology articles, `ledger` can mean an organized transaction record without implying paper books.
+
+---
+
+## 702. Trail /treɪl/
+
+- **Part of speech:** countable noun; transitive and intransitive verb
+- **Vietnamese meaning:** đường mòn/lối đi; dấu vết hoặc chuỗi manh mối; theo sau/kéo lê (verb); bị dẫn trước, thua kém trong cuộc đua hoặc cuộc thăm dò (verb)
+
+### Usage
+
+As a noun, a `trail` is **a path through a natural area** or **a series of traces left by someone or something**. As a verb, it can mean to **follow behind**, **drag something along a surface**, or **be behind another person/team in results**. In finance and politics news, `trail` often means **to be lower than or behind a rival**.
+
+Common structures:
+
+- `a hiking/nature trail`: đường mòn đi bộ/khám phá thiên nhiên
+- `follow a trail of + clues/evidence`: lần theo dấu vết/manh mối
+- `trail behind + someone/team`: bị tụt lại phía sau
+- `trail somebody by + points/percentage points`: kém ai bao nhiêu điểm/điểm phần trăm
+- `an audit trail`: dấu vết kiểm toán/lịch sử thao tác
+
+### Examples
+
+1. **We followed a narrow trail through the forest.**  
+   → Chúng tôi đi theo một con đường mòn hẹp xuyên qua khu rừng.
+
+2. **Investigators followed a trail of digital evidence.**  
+   → Các điều tra viên lần theo một chuỗi dấu vết kỹ thuật số.
+
+3. **The team trailed its rival by ten points at halftime.**  
+   → Đội bóng bị đối thủ dẫn trước mười điểm khi kết thúc hiệp một.
+
+4. **The application keeps an audit trail of important changes.**  
+   → Ứng dụng lưu lại lịch sử kiểm toán của những thay đổi quan trọng.
+
+### Common collocations
+
+- **hiking trail**: đường mòn đi bộ đường dài
+- **a trail of evidence**: chuỗi dấu vết chứng cứ
+- **audit trail**: dấu vết kiểm toán
+- **trail behind**: tụt lại phía sau
+
+### Synonyms
+
+- **path** UK /pɑːθ/ US /pæθ/ _(noun)_: đường đi/lối mòn; gần nghĩa về địa hình
+- **track** /træk/ _(noun)_: vệt/dấu đường đi, đường mòn; tùy ngữ cảnh
+- **lag behind** /læɡ bɪˈhaɪnd/ _(verb phrase)_: tụt hậu, chậm hơn; gần nghĩa khi `trail` là động từ
+
+### Word family
+
+- **trail** /treɪl/ _(noun/verb)_: đường mòn; dấu vết; đi sau  
+  _Example:_ The hikers stayed on the marked trail.  
+  → Những người đi bộ đường dài ở trên con đường mòn đã được đánh dấu.
+
+- **trailing** /ˈtreɪ.lɪŋ/ _(adjective/verb form)_: theo sau, ở phía sau  
+  _Example:_ The trailing team scored just before the final whistle.  
+  → Đội đang bị dẫn trước ghi bàn ngay trước tiếng còi kết thúc.
+
+- **trailer** UK /ˈtreɪ.lə/ US /ˈtreɪ.lɚ/ _(countable noun)_: xe rơ-moóc; đoạn phim giới thiệu (từ có liên hệ lịch sử nhưng nghĩa hiện đại khác)  
+  _Example:_ We watched the trailer before choosing the movie.  
+  → Chúng tôi xem đoạn giới thiệu trước khi chọn phim.
+
+### Notes
+
+`Trail` is **not the same as `trial`**: `trail` /treɪl/ means path/trace/follow behind, whereas `trial` /ˈtraɪ.əl/ means test or court hearing. `Trail behind` often conveys **lower performance or a slower pace**, not necessarily physical distance. `Audit trail` is an important technical collocation meaning a record of who changed what and when.
+
+---
+
+## 703. Shipment /ˈʃɪp.mənt/
+
+- **Part of speech:** countable noun; sometimes uncountable for the process of shipping
+- **Vietnamese meaning:** lô hàng được vận chuyển; đợt/chuyến giao hàng; việc gửi hoặc vận chuyển hàng hóa
+
+### Usage
+
+A `shipment` is **a quantity of goods sent together from one location to another**, usually by a company or logistics provider. The word may refer to **the batch of goods** or **the act/process of shipping**. Despite its spelling, a shipment can travel by **ship, airplane, train, or truck**, not only by sea.
+
+Common structures:
+
+- `a shipment of + goods/products`: một lô hàng gồm ...
+- `receive/send/track a shipment`: nhận/gửi/theo dõi lô hàng
+- `delay a shipment`: trì hoãn lô hàng
+- `international shipment`: lô hàng quốc tế
+- `shipment tracking number`: mã theo dõi lô hàng
+
+### Examples
+
+1. **The warehouse received a shipment of electronic components this morning.**  
+   → Kho hàng nhận một lô linh kiện điện tử vào sáng nay.
+
+2. **The customer used a tracking number to check the shipment's status.**  
+   → Khách hàng dùng mã theo dõi để kiểm tra trạng thái lô hàng.
+
+3. **Heavy rain delayed several shipments to the port.**  
+   → Mưa lớn khiến một số lô hàng đến cảng bị chậm trễ.
+
+### Common collocations
+
+- **shipment of goods**: lô hàng hóa
+- **shipment tracking**: theo dõi lô hàng
+- **delayed shipment**: lô hàng bị chậm trễ
+- **international shipment**: lô hàng quốc tế
+
+### Synonyms
+
+- **consignment** /kənˈsaɪn.mənt/ _(noun)_: lô hàng được gửi/giao cho bên vận chuyển hoặc nhận bán hộ; khá gần nghĩa trong logistics
+- **delivery** /dɪˈlɪv.ər.i/ (UK); /dɪˈlɪv.ɚ.i/ (US) _(noun)_: việc giao hàng, đợt giao; nhấn mạnh tới khâu đến nơi
+- **cargo** UK /ˈkɑː.ɡəʊ/ US /ˈkɑːr.ɡoʊ/ _(noun)_: hàng hóa được chuyên chở; tập trung vào hàng hơn là một lô cụ thể
+
+### Word family
+
+- **ship** /ʃɪp/ _(verb/noun)_: gửi/vận chuyển hàng; tàu  
+  _Example:_ The store ships orders nationwide.  
+  → Cửa hàng vận chuyển đơn hàng trên toàn quốc.
+
+- **shipping** /ˈʃɪp.ɪŋ/ _(uncountable noun)_: hoạt động/chi phí vận chuyển hàng  
+  _Example:_ Shipping costs increased during the holiday season.  
+  → Chi phí vận chuyển tăng trong mùa lễ.
+
+- **shipment** /ˈʃɪp.mənt/ _(noun)_: lô hàng, đợt vận chuyển  
+  _Example:_ The shipment arrived two days late.  
+  → Lô hàng đến muộn hai ngày.
+
+### Notes
+
+Distinguish `shipment` (**a batch of goods being sent**) from `delivery` (**the action/event of bringing goods to the destination**) and `shipping` (**the transport process or service**). A shipment may contain many individual customer orders or packages. `Ship` as a verb does **not** require a ship as the transport vehicle.
+
+---
