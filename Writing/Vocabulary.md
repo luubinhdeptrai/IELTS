@@ -41155,3 +41155,1092 @@ Common structures:
 `Frugal` is not the same as `poor`: someone may be wealthy and still live frugally. Compare `frugal` (careful spending), `thrifty` (skillful saving), `cheap` (inexpensive; sometimes negatively unwilling to pay), and `stingy` (unwilling to be generous). `Frugal` usually praises **avoiding waste**, not simply spending as little as possible.
 
 ---
+## 719. Astounding /əˈstaʊn.dɪŋ/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** đáng kinh ngạc, gây sửng sốt vì quá bất ngờ hoặc phi thường _(90%)_; cực kỳ ấn tượng về quy mô, thành tích hoặc kết quả _(10%)_
+
+### Usage
+
+`Astounding` describes something so surprising, remarkable, or impressive that it is difficult to believe. It is stronger and more emphatic than `surprising`. The word commonly describes scientific discoveries, financial figures, performances, statistics, and unexpected results.
+
+Common structures:
+
+- `an astounding + discovery/result/achievement`: một phát hiện/kết quả/thành tích đáng kinh ngạc
+- `an astounding number/amount of + noun`: một số lượng cực kỳ lớn, gây sửng sốt
+- `it is astounding that + clause`: thật khó tin rằng…
+- `be absolutely/truly astounding`: thực sự gây kinh ngạc
+
+### Examples
+
+1. **The researchers made an astounding discovery about the ancient settlement.**  
+   → Các nhà nghiên cứu đã có một phát hiện đáng kinh ngạc về khu định cư cổ đại.
+
+2. **The company reported an astounding increase in revenue over just one year.**  
+   → Công ty báo cáo mức tăng doanh thu đáng kinh ngạc chỉ trong một năm.
+
+3. **It is astounding that such a small team completed the project so quickly.**  
+   → Thật đáng kinh ngạc khi một nhóm nhỏ như vậy lại hoàn thành dự án nhanh đến thế.
+
+### Common collocations
+
+- **astounding achievement**: thành tích phi thường
+- **astounding discovery**: phát hiện đáng kinh ngạc
+- **astounding success**: thành công vang dội, ngoài sức tưởng tượng
+- **an astounding amount**: một lượng lớn đáng kinh ngạc
+
+### Synonyms
+
+- **astonishing** /əˈstɒn.ɪ.ʃɪŋ/ _(adjective)_: đáng kinh ngạc; gần nghĩa nhất
+- **remarkable** /rɪˈmɑː.kə.bəl/ _(adjective)_: đáng chú ý vì khác thường hoặc xuất sắc
+- **staggering** /ˈstæɡ.ər.ɪŋ/ _(adjective)_: gây choáng ngợp, đặc biệt về số lượng/quy mô
+
+### Word family
+
+- **astound** /əˈstaʊnd/ _(transitive verb)_: làm ai kinh ngạc  
+  _Example:_ The team's performance astounded the audience.  
+  → Màn trình diễn của đội khiến khán giả kinh ngạc.
+
+- **astounded** /əˈstaʊn.dɪd/ _(adjective)_: cảm thấy kinh ngạc  
+  _Example:_ We were astounded by the final results.  
+  → Chúng tôi kinh ngạc trước kết quả cuối cùng.
+
+- **astoundingly** /əˈstaʊn.dɪŋ.li/ _(adverb)_: một cách đáng kinh ngạc  
+  _Example:_ The new engine is astoundingly efficient.  
+  → Động cơ mới có hiệu suất cao đến mức đáng kinh ngạc.
+
+### Notes
+
+`Astounding` describes the **thing that causes surprise**; `astounded` describes **the person who feels surprised**. Compare `an astounding result` with `I was astounded by the result`. `Astounding` and `astonishing` overlap strongly; `astounding` often sounds more emphatic. `Staggering` is particularly natural with large numbers and costs.
+
+---
+
+## 720. Commentator UK /ˈkɒm.ən.teɪ.tə/ US /ˈkɑː.mən.teɪ.t̬ɚ/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** bình luận viên thể thao hoặc người tường thuật sự kiện _(45%)_; nhà bình luận, người phân tích thời sự, chính trị hoặc các vấn đề xã hội _(55%)_
+
+### Usage
+
+A `commentator` provides spoken or written descriptions, explanations, or opinions about events. In sports, a commentator describes a match as it happens. In news and politics, a commentator usually analyzes events and offers a perspective rather than simply reporting facts.
+
+Common structures:
+
+- `a sports/football commentator`: bình luận viên thể thao/bóng đá
+- `a political/economic commentator`: nhà bình luận chính trị/kinh tế
+- `a commentator on + topic`: người bình luận về chủ đề nào đó
+- `commentators argue/suggest that + clause`: các nhà bình luận lập luận/cho rằng…
+
+### Examples
+
+1. **The football commentator described every moment of the dramatic final.**  
+   → Bình luận viên bóng đá tường thuật từng khoảnh khắc của trận chung kết đầy kịch tính.
+
+2. **Several economic commentators warned that higher interest rates could slow investment.**  
+   → Một số nhà bình luận kinh tế cảnh báo rằng lãi suất cao hơn có thể làm chậm đầu tư.
+
+3. **A political commentator questioned whether the proposed reforms were realistic.**  
+   → Một nhà bình luận chính trị đặt câu hỏi liệu những cải cách được đề xuất có thực tế hay không.
+
+### Common collocations
+
+- **sports commentator**: bình luận viên thể thao
+- **political commentator**: nhà bình luận chính trị
+- **economic commentator**: nhà bình luận kinh tế
+- **television commentator**: bình luận viên truyền hình
+
+### Synonyms
+
+- **analyst** /ˈæn.ə.lɪst/ _(noun)_: nhà phân tích; nhấn mạnh việc đánh giá thông tin
+- **pundit** /ˈpʌn.dɪt/ _(noun)_: chuyên gia bình luận về chính trị hoặc thể thao
+- **broadcaster** /ˈbrɔːdˌkɑː.stə/ _(noun)_: người làm phát thanh/truyền hình; nghĩa rộng hơn
+
+### Word family
+
+- **comment** /ˈkɒm.ent/ _(noun/verb)_: lời bình luận; bình luận  
+  _Example:_ The minister declined to comment on the allegations.  
+  → Bộ trưởng từ chối bình luận về các cáo buộc.
+
+- **commentary** /ˈkɒm.ən.tər.i/ _(noun)_: phần tường thuật/bình luận; bài phân tích  
+  _Example:_ The live commentary helped viewers follow the match.  
+  → Phần bình luận trực tiếp giúp khán giả theo dõi trận đấu.
+
+- **commentator** /ˈkɒm.ən.teɪ.tə/ _(noun)_: bình luận viên, nhà bình luận  
+  _Example:_ The commentator offered a different interpretation of the report.  
+  → Nhà bình luận đưa ra cách diễn giải khác về bản báo cáo.
+
+### Notes
+
+A `reporter` generally gathers and reports information; a `commentator` provides description, interpretation, or opinion. A sports `commentator` may narrate live action, while a political `commentator` usually discusses its significance. A commentator's opinion is **not automatically an established fact**.
+
+---
+
+## 721. Dwindle /ˈdwɪn.dəl/
+
+- **Part of speech:** intransitive verb
+- **Vietnamese meaning:** giảm dần, teo tóp hoặc cạn dần về số lượng/quy mô _(85%)_; yếu đi, trở nên ít quan trọng hoặc ít phổ biến hơn theo thời gian _(15%)_
+
+### Usage
+
+`Dwindle` means to become gradually smaller or fewer, often until only a small amount remains. It commonly describes money, supplies, populations, attendance, opportunities, and natural resources. Unlike `plunge`, which suggests a sharp and sudden drop, `dwindle` focuses on gradual reduction.
+
+Common structures:
+
+- `dwindle to + number/amount`: giảm dần xuống còn một con số/lượng nào đó
+- `dwindle from A to B`: giảm dần từ A xuống B
+- `dwindle away`: hao mòn, cạn kiệt dần
+- `dwindling + supplies/resources/population`: nguồn cung/tài nguyên/dân số đang giảm dần
+
+### Examples
+
+1. **The village's population has dwindled as young people move to larger cities.**  
+   → Dân số ngôi làng đã giảm dần khi người trẻ chuyển đến các thành phố lớn.
+
+2. **By the end of the expedition, the team's food supplies had dwindled to a few tins.**  
+   → Đến cuối chuyến thám hiểm, lương thực của đội chỉ còn vài hộp đồ ăn.
+
+3. **Support for the proposal gradually dwindled after the costs became clear.**  
+   → Sự ủng hộ dành cho đề xuất giảm dần sau khi chi phí được làm rõ.
+
+### Common collocations
+
+- **dwindling resources**: nguồn tài nguyên đang cạn dần
+- **dwindling supplies**: nguồn cung đang giảm dần
+- **dwindling population**: dân số ngày càng ít
+- **dwindle to almost nothing**: giảm dần đến mức gần như không còn gì
+
+### Synonyms
+
+- **decline** /dɪˈklaɪn/ _(verb)_: suy giảm; nghĩa rộng hơn
+- **shrink** /ʃrɪŋk/ _(verb)_: thu nhỏ, giảm quy mô
+- **diminish** /dɪˈmɪn.ɪʃ/ _(verb)_: giảm dần về số lượng/cường độ/tầm quan trọng
+
+### Word family
+
+- **dwindle** /ˈdwɪn.dəl/ _(verb)_: giảm dần  
+  _Example:_ Their savings dwindled during the long period of unemployment.  
+  → Tiền tiết kiệm của họ giảm dần trong thời gian thất nghiệp kéo dài.
+
+- **dwindling** /ˈdwɪn.dəl.ɪŋ/ _(adjective/verb form)_: đang ít dần, đang cạn dần  
+  _Example:_ Farmers are concerned about dwindling groundwater reserves.  
+  → Nông dân lo ngại về trữ lượng nước ngầm đang cạn dần.
+
+- **dwindled** /ˈdwɪn.dəld/ _(past participle/adjective-like form)_: đã giảm xuống  
+  _Example:_ Attendance had dwindled to twenty people.  
+  → Số người tham dự đã giảm xuống còn hai mươi người.
+
+### Notes
+
+`Dwindle` is generally **intransitive**: say `supplies dwindled`, not `the crisis dwindled supplies`. You can say `the crisis caused supplies to dwindle`. It implies a progressive decline; `plunge` implies a rapid drop. `Dwindling` often conveys concern because something valuable is disappearing.
+
+---
+
+## 722. Ethnic /ˈeθ.nɪk/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** thuộc về một nhóm dân tộc, cộng đồng có chung nguồn gốc, văn hóa, ngôn ngữ hoặc truyền thống _(90%)_; gắn với ẩm thực, trang phục hoặc phong tục của một cộng đồng văn hóa cụ thể _(10%)_
+
+### Usage
+
+`Ethnic` describes a group of people connected by shared cultural heritage, ancestry, language, history, or traditions, and things associated with that group. It is common in news, sociology, education, and public policy. It does not necessarily indicate a person's nationality or citizenship.
+
+Common structures:
+
+- `ethnic + group/community/minority`: nhóm/cộng đồng/dân tộc thiểu số
+- `ethnic diversity`: sự đa dạng dân tộc
+- `ethnic discrimination`: phân biệt đối xử dựa trên dân tộc
+- `people from different ethnic backgrounds`: người thuộc những nguồn gốc dân tộc khác nhau
+
+### Examples
+
+1. **The region is home to many ethnic groups with distinct languages and traditions.**  
+   → Khu vực này là nơi sinh sống của nhiều nhóm dân tộc với ngôn ngữ và truyền thống riêng biệt.
+
+2. **Schools should respect the cultural practices of students from different ethnic backgrounds.**  
+   → Trường học nên tôn trọng các tập quán văn hóa của học sinh đến từ những nguồn gốc dân tộc khác nhau.
+
+3. **The report examined ethnic disparities in access to education.**  
+   → Báo cáo xem xét sự chênh lệch giữa các nhóm dân tộc trong khả năng tiếp cận giáo dục.
+
+### Common collocations
+
+- **ethnic minority**: dân tộc thiểu số
+- **ethnic group**: nhóm dân tộc
+- **ethnic identity**: bản sắc dân tộc
+- **ethnic diversity**: sự đa dạng dân tộc
+
+### Synonyms
+
+- **cultural** /ˈkʌl.tʃər.əl/ _(adjective)_: thuộc về văn hóa; gần nghĩa trong một số ngữ cảnh
+- **ancestral** /ænˈses.trəl/ _(adjective)_: thuộc về tổ tiên, nguồn gốc dòng dõi
+- **ethnocultural** /ˌeθ.nəʊˈkʌl.tʃər.əl/ _(adjective)_: liên quan đến cả dân tộc và văn hóa; chuyên môn hơn
+
+### Word family
+
+- **ethnicity** /eθˈnɪs.ə.ti/ _(noun)_: nguồn gốc hoặc bản sắc dân tộc  
+  _Example:_ The survey asked participants about their ethnicity.  
+  → Cuộc khảo sát hỏi người tham gia về nguồn gốc dân tộc của họ.
+
+- **ethnic** /ˈeθ.nɪk/ _(adjective)_: thuộc về dân tộc  
+  _Example:_ The festival celebrates ethnic diversity.  
+  → Lễ hội tôn vinh sự đa dạng dân tộc.
+
+- **multiethnic** /ˌmʌl.tiˈeθ.nɪk/ _(adjective)_: đa dân tộc  
+  _Example:_ The city has a multiethnic population.  
+  → Thành phố có dân cư thuộc nhiều nhóm dân tộc.
+
+### Notes
+
+`Ethnic` is not synonymous with `foreign` or `national`: someone can share a nationality with others while belonging to a different ethnic group. `Ethnic minority` is a standard expression, but avoid treating one group as the default and others as inherently “exotic.” In careful writing, specify the **particular community** when that information is relevant.
+
+---
+
+## 723. Examine /ɪɡˈzæm.ɪn/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** xem xét, phân tích hoặc nghiên cứu kỹ để hiểu/đánh giá _(60%)_; kiểm tra người, vật hoặc hiện trường để tìm dấu hiệu, bằng chứng hay vấn đề _(30%)_; kiểm tra, đánh giá kiến thức hoặc năng lực _(10%)_
+
+### Usage
+
+`Examine` means to inspect or study something carefully. It appears in academic writing (`examine the evidence`), journalism (`examine a claim`), medicine (`examine a patient`), and investigations (`examine the scene`). It generally conveys more thorough attention than simply `look at`.
+
+Common structures:
+
+- `examine + evidence/data/issue`: xem xét bằng chứng/dữ liệu/vấn đề
+- `examine something closely/carefully`: kiểm tra kỹ một điều gì
+- `examine whether/how/why + clause`: xem xét liệu/bằng cách nào/tại sao…
+- `examine a patient`: khám bệnh cho bệnh nhân
+
+### Examples
+
+1. **The researchers examined how rising temperatures affect crop yields.**  
+   → Các nhà nghiên cứu xem xét cách nhiệt độ tăng ảnh hưởng đến năng suất cây trồng.
+
+2. **The doctor examined the patient's injured ankle.**  
+   → Bác sĩ khám mắt cá chân bị thương của bệnh nhân.
+
+3. **Investigators are examining the documents for signs of fraud.**  
+   → Các điều tra viên đang kiểm tra tài liệu để tìm dấu hiệu gian lận.
+
+### Common collocations
+
+- **examine the evidence**: xem xét bằng chứng
+- **examine the impact of**: xem xét tác động của
+- **closely examine**: kiểm tra/xem xét kỹ lưỡng
+- **examine a patient**: khám bệnh cho bệnh nhân
+
+### Synonyms
+
+- **inspect** /ɪnˈspekt/ _(verb)_: kiểm tra kỹ để phát hiện tình trạng hoặc lỗi
+- **investigate** /ɪnˈves.tɪ.ɡeɪt/ _(verb)_: điều tra, tìm hiểu nguyên nhân/bằng chứng
+- **analyze/analyse** /ˈæn.ə.laɪz/ _(verb)_: phân tích chi tiết để hiểu cấu trúc hoặc ý nghĩa
+
+### Word family
+
+- **examination** /ɪɡˌzæm.ɪˈneɪ.ʃən/ _(noun)_: sự kiểm tra; bài thi; khám bệnh  
+  _Example:_ A medical examination revealed no serious injuries.  
+  → Buổi khám y khoa không phát hiện chấn thương nghiêm trọng nào.
+
+- **examiner** /ɪɡˈzæm.ɪ.nər/ _(noun)_: giám khảo; người kiểm tra  
+  _Example:_ The examiner asked several follow-up questions.  
+  → Giám khảo đặt thêm một số câu hỏi.
+
+- **examinee** /ɪɡˌzæm.ɪˈniː/ _(noun)_: người dự thi  
+  _Example:_ Each examinee received a unique identification number.  
+  → Mỗi thí sinh nhận một mã định danh riêng.
+
+### Notes
+
+`Examine` directly takes an object: `examine the problem`, not `examine about the problem`. Use `examine whether...` when evaluating a question. `Examine` is usually **more deliberate and systematic** than `look at`, but it does not always imply a formal investigation.
+
+---
+
+## 724. Exotic UK /ɪɡˈzɒt.ɪk/ US /ɪɡˈzɑː.t̬ɪk/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** lạ, khác thường, có vẻ đến từ nơi xa hoặc nền văn hóa ít quen thuộc với người nói _(75%)_; thuộc về loài cây/động vật được đưa từ nơi khác đến _(25%)_
+
+### Usage
+
+`Exotic` describes something perceived as unusual, unfamiliar, or associated with a distant place. It is often used for plants, animals, destinations, ingredients, and designs. What seems exotic depends on the observer's familiarity, and the term can sound reductive when used about people or cultures.
+
+Common structures:
+
+- `exotic + plant/animal/species`: cây/động vật/loài ngoại lai hoặc lạ
+- `exotic + destination/location`: điểm đến có vẻ xa lạ, khác thường
+- `exotic + ingredients/flavors`: nguyên liệu/hương vị lạ
+- `exotic to + someone`: xa lạ hoặc khác thường đối với ai
+
+### Examples
+
+1. **The botanical garden grows exotic plants from tropical regions.**  
+   → Vườn thực vật trồng các loài cây ngoại lai từ những vùng nhiệt đới.
+
+2. **The chef experimented with exotic spices unfamiliar to local customers.**  
+   → Đầu bếp thử nghiệm những loại gia vị lạ mà khách hàng địa phương chưa quen.
+
+3. **Some exotic species can disrupt local ecosystems if released into the wild.**  
+   → Một số loài ngoại lai có thể làm xáo trộn hệ sinh thái địa phương nếu được thả ra tự nhiên.
+
+### Common collocations
+
+- **exotic species**: loài ngoại lai
+- **exotic plants**: cây ngoại lai/cây lạ
+- **exotic ingredients**: nguyên liệu lạ
+- **exotic destination**: điểm đến có vẻ xa lạ, độc đáo
+
+### Synonyms
+
+- **unusual** /ʌnˈjuː.ʒu.əl/ _(adjective)_: khác thường; trung tính hơn
+- **unfamiliar** /ˌʌn.fəˈmɪl.i.ər/ _(adjective)_: không quen thuộc
+- **foreign** /ˈfɒr.ən/ _(adjective)_: đến từ nước khác; không nhất thiết lạ hoặc hấp dẫn
+
+### Word family
+
+- **exotic** /ɪɡˈzɒt.ɪk/ _(adjective)_: lạ, ngoại lai  
+  _Example:_ The museum displayed exotic artifacts from distant regions.  
+  → Bảo tàng trưng bày những hiện vật lạ từ các vùng xa xôi.
+
+- **exotically** /ɪɡˈzɒt.ɪ.kəl.i/ _(adverb; uncommon)_: theo cách có vẻ khác lạ/ngoại lai  
+  _Example:_ The room was exotically decorated with unfamiliar motifs.  
+  → Căn phòng được trang trí theo phong cách lạ với những họa tiết không quen thuộc.
+
+- **exoticism** /ɪɡˈzɒt.ɪ.sɪ.zəm/ _(noun)_: xu hướng thể hiện hoặc nhấn mạnh vẻ “ngoại lai”  
+  _Example:_ The essay criticized the exoticism in some travel advertisements.  
+  → Bài luận phê phán việc tô đậm vẻ “ngoại lai” trong một số quảng cáo du lịch.
+
+### Notes
+
+`Exotic` is **relative to the observer**; a common plant in one region may seem exotic elsewhere. In biology, an `exotic species` usually means a species introduced outside its native range, not necessarily an `invasive species` (one that spreads and causes harm). For people or ethnic groups, specific descriptions are usually clearer and more respectful than `exotic`.
+
+---
+
+## 725. Foresight UK /ˈfɔː.saɪt/ US /ˈfɔːr.saɪt/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** tầm nhìn xa, khả năng dự đoán và chuẩn bị cho những điều có thể xảy ra _(90%)_; sự nhìn trước hoặc suy tính trước để tránh vấn đề trong tương lai _(10%)_
+
+### Usage
+
+`Foresight` is the ability to anticipate possible future events and plan wisely in advance. It is usually positive and often describes leadership, financial planning, risk management, and policy. It does not necessarily mean knowing the future accurately; it means considering possibilities early.
+
+Common structures:
+
+- `have the foresight to + verb`: có tầm nhìn xa để làm gì
+- `show/demonstrate foresight`: thể hiện tầm nhìn xa
+- `with great foresight`: với tầm nhìn xa đáng kể
+- `strategic foresight`: khả năng nhìn trước những thay đổi chiến lược
+
+### Examples
+
+1. **The company had the foresight to invest in renewable energy before demand surged.**  
+   → Công ty đã có tầm nhìn xa khi đầu tư vào năng lượng tái tạo trước khi nhu cầu tăng vọt.
+
+2. **Her foresight helped the team prepare for unexpected supply disruptions.**  
+   → Tầm nhìn xa của cô ấy giúp nhóm chuẩn bị trước các gián đoạn nguồn cung bất ngờ.
+
+3. **Good public policy requires foresight as well as immediate action.**  
+   → Chính sách công tốt cần có tầm nhìn xa bên cạnh hành động trước mắt.
+
+### Common collocations
+
+- **have the foresight to**: có tầm nhìn xa để
+- **strategic foresight**: tầm nhìn chiến lược
+- **demonstrate foresight**: thể hiện khả năng nhìn xa
+- **foresight and planning**: tầm nhìn xa và sự lập kế hoạch
+
+### Synonyms
+
+- **forward thinking** /ˌfɔː.wəd ˈθɪŋ.kɪŋ/ _(noun phrase)_: tư duy hướng tới tương lai
+- **anticipation** /ænˌtɪs.ɪˈpeɪ.ʃən/ _(noun)_: sự dự đoán, lường trước
+- **vision** /ˈvɪʒ.ən/ _(noun)_: tầm nhìn, hình dung về tương lai; nghĩa rộng hơn
+
+### Word family
+
+- **foresee** /fɔːˈsiː/ _(verb; foresaw–foreseen)_: thấy trước, dự đoán  
+  _Example:_ Analysts did not foresee the sudden downturn.  
+  → Các nhà phân tích đã không lường trước đợt suy giảm đột ngột.
+
+- **foreseeable** /fɔːˈsiː.ə.bəl/ _(adjective)_: có thể dự đoán trước  
+  _Example:_ The project is unlikely to finish in the foreseeable future.  
+  → Dự án khó có khả năng hoàn thành trong tương lai gần có thể dự tính được.
+
+- **foresight** /ˈfɔː.saɪt/ _(noun)_: tầm nhìn xa  
+  _Example:_ Financial foresight can prevent costly mistakes.  
+  → Khả năng nhìn xa về tài chính có thể ngăn những sai lầm tốn kém.
+
+### Notes
+
+`Foresight` looks **forward** from the present; `hindsight` looks **backward** after events have occurred. `Have the foresight to do something` is an especially useful phrase: `She had the foresight to save emergency funds`. `Foresight` is usually uncountable: say `show foresight`, not `show a foresight`.
+
+---
+
+## 726. Hindsight /ˈhaɪnd.saɪt/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** sự nhìn nhận lại, hiểu một sự việc rõ hơn sau khi nó đã xảy ra _(90%)_; nhận thức muộn màng về điều đáng lẽ nên làm khác _(10%)_
+
+### Usage
+
+`Hindsight` means understanding or judging a situation after it has happened, when the outcome is already known. It commonly appears in reflection, business decisions, historical analysis, and personal experience.
+
+Common structures:
+
+- `in hindsight`: nhìn lại thì, sau khi sự việc đã xảy ra
+- `with the benefit of hindsight`: nhờ có góc nhìn sau khi đã biết kết quả
+- `hindsight is 20/20`: nhìn lại thì mọi thứ có vẻ rõ ràng (idiom)
+- `hindsight bias`: thiên kiến nhìn lại, cho rằng kết quả vốn dễ dự đoán
+
+### Examples
+
+1. **In hindsight, we should have tested the software more thoroughly before launch.**  
+   → Nhìn lại, đáng lẽ chúng tôi nên kiểm thử phần mềm kỹ hơn trước khi ra mắt.
+
+2. **With the benefit of hindsight, the investment was far riskier than we realized.**  
+   → Khi nhìn lại với những điều đã biết, khoản đầu tư rủi ro hơn nhiều so với nhận định lúc đó.
+
+3. **The historian cautioned against judging past decisions only with hindsight.**  
+   → Nhà sử học cảnh báo không nên chỉ dùng góc nhìn hiện tại để phán xét những quyết định trong quá khứ.
+
+### Common collocations
+
+- **in hindsight**: nhìn lại thì
+- **benefit of hindsight**: lợi thế của việc biết kết quả sau đó
+- **hindsight bias**: thiên kiến nhìn lại
+- **hindsight is 20/20**: nhìn lại thì dễ thấy điều đáng lẽ nên làm
+
+### Synonyms
+
+- **retrospection** /ˌret.rəˈspek.ʃən/ _(noun)_: sự nhìn lại quá khứ
+- **reflection** /rɪˈflek.ʃən/ _(noun)_: sự suy ngẫm về trải nghiệm
+- **looking back** /ˌlʊk.ɪŋ ˈbæk/ _(phrase)_: nhìn lại
+
+### Word family
+
+- **hindsight** /ˈhaɪnd.saɪt/ _(noun)_: góc nhìn sau khi sự việc đã xảy ra  
+  _Example:_ Hindsight made the warning signs easier to recognize.  
+  → Khi nhìn lại, những dấu hiệu cảnh báo trở nên dễ nhận ra hơn.
+
+- **hindsight bias** /ˈhaɪnd.saɪt ˌbaɪ.əs/ _(noun phrase)_: thiên kiến nhìn lại  
+  _Example:_ Hindsight bias can distort how people remember earlier predictions.  
+  → Thiên kiến nhìn lại có thể làm sai lệch cách mọi người nhớ về những dự đoán trước đây.
+
+- **retrospective** /ˌret.rəˈspek.tɪv/ _(related adjective; not a direct derivative)_: mang tính nhìn lại, hồi cố  
+  _Example:_ The team held a retrospective meeting after the release.  
+  → Nhóm tổ chức một cuộc họp nhìn lại sau đợt phát hành.
+
+### Notes
+
+`In hindsight` is much more idiomatic than `by hindsight`. `Hindsight` is not the same as `foresight`: knowing what happened afterward does not prove someone could reasonably have predicted it beforehand. In academic discussion, **hindsight bias** is a tendency to overestimate how predictable past events were.
+
+---
+
+## 727. Historian /hɪˈstɔː.ri.ən/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** nhà sử học, người nghiên cứu và diễn giải lịch sử dựa trên tư liệu và bằng chứng _(95%)_; người chuyên ghi chép hoặc nghiên cứu lịch sử của một lĩnh vực cụ thể _(5%)_
+
+### Usage
+
+A `historian` is someone who studies, researches, writes about, or interprets the past. Historians examine sources such as letters, official records, objects, and accounts to explain what happened and why. They may disagree about interpretations while relying on evidence.
+
+Common structures:
+
+- `a historian of + period/region/topic`: nhà sử học chuyên về thời kỳ/khu vực/chủ đề
+- `according to historians`: theo các nhà sử học
+- `historians argue/believe that + clause`: các nhà sử học lập luận/cho rằng…
+- `an economic/social/military historian`: nhà sử học kinh tế/xã hội/quân sự
+
+### Examples
+
+1. **Historians examined newly discovered letters to better understand the period.**  
+   → Các nhà sử học nghiên cứu những bức thư mới được phát hiện để hiểu rõ hơn thời kỳ đó.
+
+2. **The historian argued that trade played a crucial role in the city's development.**  
+   → Nhà sử học lập luận rằng thương mại đóng vai trò then chốt trong sự phát triển của thành phố.
+
+3. **She is a historian of modern Southeast Asia.**  
+   → Bà là nhà sử học chuyên về Đông Nam Á hiện đại.
+
+### Common collocations
+
+- **leading historian**: nhà sử học hàng đầu
+- **economic historian**: nhà sử học kinh tế
+- **historians argue that**: các nhà sử học lập luận rằng
+- **historian of modern history**: nhà sử học nghiên cứu lịch sử hiện đại
+
+### Synonyms
+
+- **historical scholar** /hɪˈstɒr.ɪ.kəl ˈskɒl.ər/ _(noun phrase)_: học giả nghiên cứu lịch sử
+- **history researcher** /ˈhɪs.tər.i rɪˈsɜː.tʃər/ _(noun phrase)_: nhà nghiên cứu lịch sử
+- **chronicler** /ˈkrɒn.ɪ.klər/ _(noun)_: người biên niên sử; tập trung ghi chép diễn biến
+
+### Word family
+
+- **history** /ˈhɪs.tər.i/ _(noun)_: lịch sử  
+  _Example:_ The history of the port spans several centuries.  
+  → Lịch sử của cảng trải dài qua nhiều thế kỷ.
+
+- **historical** /hɪˈstɒr.ɪ.kəl/ _(adjective)_: thuộc về lịch sử hoặc các sự kiện quá khứ  
+  _Example:_ The article draws on historical documents.  
+  → Bài báo dựa vào các tài liệu lịch sử.
+
+- **historian** /hɪˈstɔː.ri.ən/ _(noun)_: nhà sử học  
+  _Example:_ The historian challenged a widely accepted account.  
+  → Nhà sử học đặt nghi vấn về một cách tường thuật được nhiều người chấp nhận.
+
+### Notes
+
+`Historian` is **a person**, `history` is **the subject or past events**, and `historical` means **related to history**. `Historic` often means historically important (`a historic decision`), whereas `historical` simply relates to the past (`historical data`). Historians do not necessarily agree on every interpretation of the same evidence.
+
+---
+## 728. Implication /ˌɪm.plɪˈkeɪ.ʃən/
+
+- **Part of speech:** countable noun; sometimes uncountable noun
+- **Vietnamese meaning:** hệ quả, tác động có thể phát sinh từ một quyết định hoặc sự kiện _(55%)_; hàm ý, ý nghĩa không được nói trực tiếp _(30%)_; sự liên quan hoặc dính líu đến một vụ việc, thường mang tính tiêu cực _(15%)_
+
+### Usage
+
+`Implication` has several important meanings. In news, business, science, and policy writing, `implications` often means possible **consequences or wider effects**. In language, an `implication` is a meaning that is suggested rather than stated directly. In legal or crime reporting, it may refer to someone's involvement in wrongdoing.
+
+Common structures:
+
+- `the implications of + decision/event`: các hệ quả của một quyết định/sự kiện
+- `have implications for + person/sector`: có tác động/hệ quả đối với ai/lĩnh vực nào
+- `far-reaching/serious implications`: những hệ quả sâu rộng/nghiêm trọng
+- `the implication that + clause`: hàm ý rằng…
+- `implication in + wrongdoing`: sự dính líu đến hành vi sai trái
+
+### Examples
+
+1. **The new trade policy could have significant implications for local manufacturers.**  
+   → Chính sách thương mại mới có thể gây ra những tác động đáng kể đối với các nhà sản xuất trong nước.
+
+2. **The implication of her remarks was that the company had ignored early warnings.**  
+   → Hàm ý trong lời nhận xét của bà là công ty đã phớt lờ những cảnh báo ban đầu.
+
+3. **Investigators found no evidence of the manager's implication in the fraud.**  
+   → Các điều tra viên không tìm thấy bằng chứng cho thấy người quản lý có liên quan đến vụ gian lận.
+
+### Common collocations
+
+- **significant implications**: hệ quả đáng kể
+- **far-reaching implications**: hệ quả sâu rộng
+- **policy implications**: hệ quả/ý nghĩa đối với chính sách
+- **implications for the economy**: tác động đối với nền kinh tế
+
+### Synonyms
+
+- **consequence** /ˈkɒn.sɪ.kwəns/ _(noun)_: hệ quả; gần nghĩa khi nói về tác động
+- **repercussion** /ˌriː.pəˈkʌʃ.ən/ _(noun)_: hậu quả gián tiếp, thường tiêu cực
+- **suggestion** /səˈdʒes.tʃən/ _(noun)_: sự ám chỉ/hàm ý; gần nghĩa khi nói về ý không nói thẳng
+
+### Word family
+
+- **imply** /ɪmˈplaɪ/ _(verb)_: hàm ý, ngụ ý; dẫn đến hệ quả  
+  _Example:_ The figures imply that demand is slowing.  
+  → Các số liệu cho thấy/hàm ý rằng nhu cầu đang chậm lại.
+
+- **implied** /ɪmˈplaɪd/ _(adjective)_: được ngụ ý, không nói trực tiếp  
+  _Example:_ The contract contained an implied obligation to protect customer data.  
+  → Hợp đồng chứa một nghĩa vụ ngầm định về bảo vệ dữ liệu khách hàng.
+
+- **implication** /ˌɪm.plɪˈkeɪ.ʃən/ _(noun)_: hệ quả, hàm ý, sự dính líu  
+  _Example:_ We need to examine the long-term implications of this decision.  
+  → Chúng ta cần xem xét các hệ quả dài hạn của quyết định này.
+
+### Notes
+
+In academic and business English, `implications` often means **what a finding or decision might mean for other things**, not necessarily a proven result. Distinguish `implication` (suggested consequence or meaning) from `application` (practical use). A statement's **implication** can be negative or positive, even though the word is often used in serious discussions.
+
+---
+
+## 729. Labour (US spelling: Labor) UK /ˈleɪ.bə/ US /ˈleɪ.bɚ/
+
+- **Part of speech:** uncountable noun; intransitive verb; sometimes countable noun in particular senses
+- **Vietnamese meaning:** lao động, công sức làm việc hoặc người lao động nói chung _(noun, 55%)_; quá trình chuyển dạ, sinh nở _(noun, 25%)_; làm việc vất vả hoặc cố gắng hết sức _(verb, 20%)_
+
+### Usage
+
+`Labour` refers to work, especially sustained physical or mental effort, and can also collectively mean workers as an economic group. In medicine, `labour` is the process of childbirth. As a verb, `labour` means to work hard, struggle with a difficult task, or proceed slowly with effort.
+
+Common structures:
+
+- `manual/skilled labour`: lao động chân tay/lao động có kỹ năng
+- `labour costs/shortage`: chi phí lao động/tình trạng thiếu lao động
+- `go into labour`: bắt đầu chuyển dạ
+- `labour over/at + task`: miệt mài làm một việc khó
+- `labour under + misconception`: mắc kẹt trong một quan niệm sai (formal)
+
+### Examples
+
+1. **The factory faces rising labour costs and a shortage of skilled workers.**  
+   → Nhà máy đang đối mặt với chi phí lao động tăng và tình trạng thiếu lao động có kỹ năng.
+
+2. **She went into labour early and was taken to the hospital.**  
+   → Cô ấy chuyển dạ sớm và được đưa đến bệnh viện.
+
+3. **The team laboured for weeks to finish the complex report.**  
+   → Nhóm đã làm việc vất vả suốt nhiều tuần để hoàn thành báo cáo phức tạp.
+
+### Common collocations
+
+- **labour costs**: chi phí lao động
+- **labour shortage**: thiếu lao động
+- **manual labour**: lao động chân tay
+- **go into labour**: bắt đầu chuyển dạ
+
+### Synonyms
+
+- **work** /wɜːk/ _(noun/verb)_: công việc, làm việc; nghĩa rộng hơn
+- **workforce** /ˈwɜːk.fɔːs/ _(noun)_: tập thể người lao động; gần nghĩa khi nói về lực lượng lao động
+- **toil** /tɔɪl/ _(noun/verb)_: lao động cực nhọc
+
+### Word family
+
+- **labourer** /ˈleɪ.bər.ər/ _(countable noun)_: người lao động, đặc biệt lao động chân tay  
+  _Example:_ Construction labourers worked in difficult conditions.  
+  → Công nhân xây dựng làm việc trong điều kiện khó khăn.
+
+- **labour-intensive** /ˌleɪ.bər.ɪnˈten.sɪv/ _(adjective)_: thâm dụng lao động  
+  _Example:_ Fruit harvesting is often labour-intensive.  
+  → Việc thu hoạch trái cây thường cần nhiều lao động.
+
+- **labour** /ˈleɪ.bə/ _(noun/verb)_: lao động; chuyển dạ; làm việc vất vả  
+  _Example:_ The government published new data on labour productivity.  
+  → Chính phủ công bố dữ liệu mới về năng suất lao động.
+
+### Notes
+
+`Labour` is the British spelling; `labor` is the American spelling. `Labour` can mean **work or workers collectively**, but `labour force` is a more specific statistical term. Do not confuse `labour` (work/childbirth) with `laboratory` (phòng thí nghiệm), even though both may be shortened to `lab` in other contexts.
+
+---
+
+## 730. Labour force (US: Labor force) UK /ˈleɪ.bə ˌfɔːs/ US /ˈleɪ.bɚ ˌfɔːrs/
+
+- **Part of speech:** countable collective noun phrase
+- **Vietnamese meaning:** lực lượng lao động: những người đang có việc làm cộng với những người thất nghiệp đang tìm việc và đáp ứng điều kiện thống kê _(100%)_
+
+### Usage
+
+In economics, the `labour force` generally includes **employed people and unemployed people who are actively seeking work and are available for work**, subject to the statistical agency's definitions. It does **not** automatically include every person of working age. Students who are not employed or looking for work, many retirees, and other economically inactive people may fall outside it.
+
+Common structures:
+
+- `enter/join the labour force`: gia nhập lực lượng lao động
+- `leave/exit the labour force`: rời khỏi lực lượng lao động
+- `labour force participation rate`: tỷ lệ tham gia lực lượng lao động
+- `the size/composition of the labour force`: quy mô/cơ cấu lực lượng lao động
+
+### Examples
+
+1. **Aging populations can reduce the size of a country's labour force.**  
+   → Dân số già hóa có thể làm giảm quy mô lực lượng lao động của một quốc gia.
+
+2. **The labour force participation rate rose as more people began looking for jobs.**  
+   → Tỷ lệ tham gia lực lượng lao động tăng khi có thêm nhiều người bắt đầu tìm việc.
+
+3. **Training programs aim to help young adults enter the labour force.**  
+   → Các chương trình đào tạo nhằm giúp người trẻ gia nhập lực lượng lao động.
+
+### Common collocations
+
+- **labour force participation**: sự tham gia lực lượng lao động
+- **labour force participation rate**: tỷ lệ tham gia lực lượng lao động
+- **skilled labour force**: lực lượng lao động có kỹ năng
+- **shrinking labour force**: lực lượng lao động đang thu hẹp
+
+### Synonyms
+
+- **workforce** /ˈwɜːk.fɔːs/ _(noun)_: lực lượng người làm việc; trong nhiều ngữ cảnh gần nghĩa nhưng có thể chỉ người đang có việc làm
+- **economically active population** /ˌiː.kəˈnɒm.ɪ.kəl.i ˈæk.tɪv ˌpɒp.jəˈleɪ.ʃən/ _(noun phrase)_: dân số hoạt động kinh tế; gần tương đương trong thống kê
+- **labor pool** /ˈleɪ.bɚ puːl/ _(noun phrase; US)_: nguồn lao động tiềm năng; không hoàn toàn đồng nhất với định nghĩa thống kê
+
+### Word family
+
+- **labour** /ˈleɪ.bə/ _(noun)_: lao động  
+  _Example:_ Demand for skilled labour increased in the technology sector.  
+  → Nhu cầu lao động có kỹ năng tăng trong ngành công nghệ.
+
+- **labour-force participation** /ˈleɪ.bə fɔːs pɑːˌtɪs.ɪˈpeɪ.ʃən/ _(noun phrase)_: sự tham gia lực lượng lao động  
+  _Example:_ Higher labour-force participation may support economic growth.  
+  → Tỷ lệ tham gia lực lượng lao động cao hơn có thể hỗ trợ tăng trưởng kinh tế.
+
+- **workforce** /ˈwɜːk.fɔːs/ _(related noun)_: đội ngũ nhân lực  
+  _Example:_ The company expanded its workforce by hiring more engineers.  
+  → Công ty mở rộng đội ngũ nhân lực bằng cách tuyển thêm kỹ sư.
+
+### Notes
+
+The usual distinction in official statistics is: **labour force = employed + unemployed (as officially defined)**. People classified as `not in the labour force` are excluded even if they are of working age. A country's `labour force` is not exactly the same as an individual company's `workforce`. Specific definitions, age thresholds, and job-search criteria can vary by statistical agency.
+
+---
+
+## 731. Meddle /ˈmed.əl/
+
+- **Part of speech:** intransitive verb
+- **Vietnamese meaning:** can thiệp, xen vào việc của người khác khi không được yêu cầu hoặc không có thẩm quyền _(90%)_; tự ý động chạm, thay đổi thứ gì không nên đụng đến _(10%)_
+
+### Usage
+
+`Meddle` means to interfere in someone else's affairs or a process, usually in an unwelcome or inappropriate way. It has a **negative tone** and often suggests a lack of respect for boundaries. It is used in personal relationships, politics, international affairs, and discussions of unauthorized interference.
+
+Common structures:
+
+- `meddle in + someone's affairs/business`: xen vào chuyện của ai
+- `meddle in + politics/elections`: can thiệp vào chính trị/bầu cử
+- `meddle with + equipment/settings`: tự ý nghịch hoặc thay đổi thiết bị/cài đặt
+- `stop meddling`: ngừng xen vào việc của người khác
+
+### Examples
+
+1. **She told her relatives not to meddle in her personal decisions.**  
+   → Cô ấy bảo người thân đừng xen vào các quyết định cá nhân của mình.
+
+2. **The government accused foreign actors of meddling in the election.**  
+   → Chính phủ cáo buộc các bên nước ngoài can thiệp vào cuộc bầu cử.
+
+3. **Please don't meddle with the machine's settings without permission.**  
+   → Vui lòng đừng tự ý thay đổi cài đặt của máy nếu chưa được phép.
+
+### Common collocations
+
+- **meddle in someone's affairs**: xen vào chuyện riêng của ai
+- **meddle in politics**: can thiệp vào chính trị
+- **meddle in an election**: can thiệp vào bầu cử
+- **meddle with equipment**: tự ý động vào thiết bị
+
+### Synonyms
+
+- **interfere** /ˌɪn.təˈfɪər/ _(verb)_: can thiệp; có thể trung tính hoặc tiêu cực tùy ngữ cảnh
+- **intrude** /ɪnˈtruːd/ _(verb)_: xâm phạm, tự ý xen vào không gian riêng
+- **pry** /praɪ/ _(verb)_: tò mò, xoi mói chuyện riêng của người khác
+
+### Word family
+
+- **meddle** /ˈmed.əl/ _(verb)_: xen vào, can thiệp không đúng chỗ  
+  _Example:_ He promised not to meddle in the team's decisions.  
+  → Anh ấy hứa sẽ không xen vào các quyết định của nhóm.
+
+- **meddling** /ˈmed.əl.ɪŋ/ _(noun/adjective)_: sự can thiệp không phù hợp; hay xen vào  
+  _Example:_ The organization condemned outside meddling.  
+  → Tổ chức lên án sự can thiệp từ bên ngoài.
+
+- **meddler** /ˈmed.lər/ _(countable noun)_: người hay xen vào chuyện người khác  
+  _Example:_ Nobody wanted a meddler interfering with the project.  
+  → Không ai muốn một người thích xen vào can thiệp vào dự án.
+
+### Notes
+
+Say `meddle in an election`, not `meddle an election`. `Meddle in` emphasizes **interfering in an activity or affair**, while `meddle with` often means **tampering with an object or setup**. `Intervene` can be positive (e.g., a doctor intervenes to save a life), whereas `meddle` is usually disapproving.
+
+---
+
+## 732. Monopoly UK /məˈnɒp.əl.i/ US /məˈnɑː.pəl.i/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** tình trạng độc quyền: một người/doanh nghiệp là nhà cung cấp duy nhất trên một thị trường _(70%)_; quyền kiểm soát hoặc chi phối gần như hoàn toàn đối với một hoạt động/tài nguyên _(30%)_
+
+### Usage
+
+A `monopoly` is a market situation in which one firm is the only supplier of a product or service that has no close substitute, or an exclusive right to provide something. More broadly, it can mean exclusive control of a resource or activity. In everyday journalism, the word is sometimes used loosely for very strong market power even when competitors exist.
+
+Common structures:
+
+- `have/hold a monopoly on/over + market/product`: có quyền độc quyền đối với thị trường/sản phẩm
+- `a state/government monopoly`: độc quyền nhà nước
+- `break up a monopoly`: chia tách một doanh nghiệp độc quyền
+- `monopoly power`: quyền lực thị trường của nhà độc quyền
+
+### Examples
+
+1. **The company was accused of using its monopoly power to keep prices high.**  
+   → Công ty bị cáo buộc sử dụng quyền lực độc quyền để duy trì giá cao.
+
+2. **The government once held a monopoly over the national postal service.**  
+   → Chính phủ từng nắm độc quyền đối với dịch vụ bưu chính quốc gia.
+
+3. **Economists examined how a monopoly might affect prices and consumer choice.**  
+   → Các nhà kinh tế xem xét cách tình trạng độc quyền có thể ảnh hưởng đến giá và sự lựa chọn của người tiêu dùng.
+
+### Common collocations
+
+- **monopoly power**: sức mạnh độc quyền trên thị trường
+- **state monopoly**: độc quyền nhà nước
+- **natural monopoly**: độc quyền tự nhiên
+- **break up a monopoly**: chia tách doanh nghiệp độc quyền
+
+### Synonyms
+
+- **exclusive control** /ɪkˈskluː.sɪv kənˈtrəʊl/ _(noun phrase)_: quyền kiểm soát độc quyền
+- **market dominance** /ˈmɑː.kɪt ˈdɒm.ɪ.nəns/ _(noun phrase)_: sự thống trị thị trường; **không nhất thiết là độc quyền**
+- **sole supplier** /səʊl səˈplaɪ.ər/ _(noun phrase)_: nhà cung cấp duy nhất; gần nghĩa trong mô hình thị trường
+
+### Word family
+
+- **monopoly** /məˈnɒp.əl.i/ _(noun)_: sự độc quyền  
+  _Example:_ The regulator investigated a possible monopoly in the sector.  
+  → Cơ quan quản lý điều tra khả năng có độc quyền trong ngành.
+
+- **monopolize/monopolise** /məˈnɒp.ə.laɪz/ _(verb)_: độc chiếm, chiếm độc quyền  
+  _Example:_ A few firms were accused of trying to monopolize the market.  
+  → Một số doanh nghiệp bị cáo buộc cố độc chiếm thị trường.
+
+- **monopolistic** /məˌnɒp.əlˈɪs.tɪk/ _(adjective)_: mang tính độc quyền  
+  _Example:_ Regulators monitor potentially monopolistic practices.  
+  → Các cơ quan quản lý giám sát những hành vi có thể mang tính độc quyền.
+
+### Notes
+
+A true `monopoly` generally has **one supplier** in the relevant market. An `oligopoly` has a **small number of significant suppliers**. A firm with a high market share is not necessarily a monopoly. `Natural monopoly` describes markets where high fixed costs and scale economies may make a single supplier the least-cost arrangement; it does **not** mean that every monopoly is lawful or desirable.
+
+---
+
+## 733. Outlet /ˈaʊt.let/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** cửa hàng/điểm bán hàng, đặc biệt cửa hàng thuộc chuỗi hoặc cửa hàng giảm giá _(35%)_; cơ quan/kênh truyền thông _(25%)_; ổ cắm điện hoặc đầu ra/đường thoát _(20%)_; cách giải tỏa cảm xúc, năng lượng hoặc sáng tạo _(20%)_
+
+### Usage
+
+`Outlet` has several unrelated common meanings. In retail, it is a shop or sales location; an `outlet store` often sells discounted merchandise. A `news outlet` is a media organization or channel. In American English, an `electrical outlet` is a wall socket. An `outlet for` emotion or creativity is an activity through which people express or release it.
+
+Common structures:
+
+- `a retail/brand/factory outlet`: cửa hàng bán lẻ/điểm bán thương hiệu/cửa hàng outlet
+- `a news/media outlet`: cơ quan hoặc kênh truyền thông
+- `an electrical outlet`: ổ cắm điện (especially US)
+- `an outlet for + creativity/stress`: cách để thể hiện sáng tạo/giải tỏa căng thẳng
+
+### Examples
+
+1. **The clothing brand opened three new retail outlets in the city.**  
+   → Thương hiệu thời trang mở thêm ba điểm bán lẻ mới trong thành phố.
+
+2. **Several major news outlets reported the announcement.**  
+   → Một số cơ quan truyền thông lớn đã đưa tin về thông báo đó.
+
+3. **Painting became an important outlet for her creativity.**  
+   → Hội họa trở thành một cách quan trọng để cô ấy thể hiện sự sáng tạo.
+
+4. **The technician checked the electrical outlet before replacing the appliance.**  
+   → Kỹ thuật viên kiểm tra ổ cắm điện trước khi thay thiết bị.
+
+### Common collocations
+
+- **retail outlet**: điểm bán lẻ
+- **factory outlet**: cửa hàng outlet của nhà sản xuất
+- **news outlet**: cơ quan/kênh tin tức
+- **outlet for creativity**: nơi/cách thể hiện sự sáng tạo
+
+### Synonyms
+
+- **store/shop** /stɔːr/; /ʃɒp/ _(noun)_: cửa hàng; gần nghĩa trong bán lẻ
+- **media organization** /ˈmiː.di.ə ˌɔː.ɡən.aɪˈzeɪ.ʃən/ _(noun phrase)_: tổ chức truyền thông
+- **socket** /ˈsɒk.ɪt/ _(noun)_: ổ cắm; thường dùng trong British English
+
+### Word family
+
+- **outlet** /ˈaʊt.let/ _(noun)_: cửa hàng; kênh truyền thông; đầu ra; cách giải tỏa  
+  _Example:_ The company distributes its products through hundreds of outlets.  
+  → Công ty phân phối sản phẩm qua hàng trăm điểm bán.
+
+- **outlet store** /ˈaʊt.let stɔːr/ _(related noun phrase)_: cửa hàng outlet, thường bán hàng giảm giá  
+  _Example:_ We bought last season's jackets at an outlet store.  
+  → Chúng tôi mua áo khoác mùa trước ở một cửa hàng outlet.
+
+- **outflow** /ˈaʊt.fləʊ/ _(related noun; not a direct derivative)_: dòng chảy ra, lượng thoát ra  
+  _Example:_ Engineers monitored the outflow of water from the reservoir.  
+  → Các kỹ sư theo dõi lượng nước chảy ra khỏi hồ chứa.
+
+### Notes
+
+An `outlet` is **not always** a discount shop: `retail outlet` can simply mean a place where goods are sold. `News outlet` refers to a media source, not an electrical socket. In US English, `outlet` commonly means a **power socket**; British English commonly uses `socket` or `power point`.
+
+---
+
+## 734. Profound /prəˈfaʊnd/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** sâu sắc, có ảnh hưởng hoặc ý nghĩa rất lớn _(65%)_; sâu sắc về kiến thức, suy nghĩ, cảm xúc hoặc hiểu biết _(30%)_; rất sâu (nghĩa vật lý, ít gặp hơn) _(5%)_
+
+### Usage
+
+`Profound` describes something very deep, intense, meaningful, or far-reaching. It is common in academic writing and journalism for major changes, effects, insights, differences, and emotions. It is more formal and stronger than `important` or `deep` in many abstract contexts.
+
+Common structures:
+
+- `a profound impact/effect on + noun`: tác động sâu sắc đến…
+- `a profound change/shift`: sự thay đổi sâu rộng
+- `a profound understanding of + topic`: sự hiểu biết sâu sắc về…
+- `profoundly + affected/influenced`: bị ảnh hưởng sâu sắc
+
+### Examples
+
+1. **The invention of the internet had a profound impact on communication.**  
+   → Sự ra đời của Internet đã tác động sâu sắc đến giao tiếp.
+
+2. **The historian offered a profound insight into the causes of the conflict.**  
+   → Nhà sử học đưa ra một nhận định sâu sắc về nguyên nhân của cuộc xung đột.
+
+3. **Losing her mentor left her with a profound sense of sadness.**  
+   → Việc mất đi người cố vấn khiến cô ấy cảm thấy buồn sâu sắc.
+
+### Common collocations
+
+- **profound impact**: tác động sâu sắc
+- **profound change**: sự thay đổi sâu rộng
+- **profound insight**: sự thấu hiểu/nhận định sâu sắc
+- **profound sadness**: nỗi buồn sâu sắc
+
+### Synonyms
+
+- **deep** /diːp/ _(adjective)_: sâu; rộng hơn và thường ít trang trọng hơn
+- **far-reaching** /ˌfɑːˈriː.tʃɪŋ/ _(adjective)_: có tác động sâu rộng
+- **significant** /sɪɡˈnɪf.ɪ.kənt/ _(adjective)_: đáng kể, quan trọng; không nhất thiết sâu sắc
+
+### Word family
+
+- **profound** /prəˈfaʊnd/ _(adjective)_: sâu sắc, sâu rộng  
+  _Example:_ The discovery changed our understanding in a profound way.  
+  → Phát hiện đó đã thay đổi sâu sắc hiểu biết của chúng ta.
+
+- **profoundly** /prəˈfaʊnd.li/ _(adverb)_: một cách sâu sắc  
+  _Example:_ The crisis profoundly affected small businesses.  
+  → Cuộc khủng hoảng ảnh hưởng sâu sắc đến các doanh nghiệp nhỏ.
+
+- **profundity** /prəˈfʌn.də.ti/ _(noun)_: sự sâu sắc, chiều sâu tư tưởng  
+  _Example:_ Readers admired the profundity of her observations.  
+  → Độc giả ngưỡng mộ chiều sâu trong những quan sát của bà.
+
+### Notes
+
+`Profound` usually signals **depth or far-reaching importance**, not merely a large quantity. `Profound impact` is often more natural than `big profound impact`, since `profound` is already strong. Distinguish `profound` (deep and substantial) from `prolonged` (lasting a long time).
+
+---
+
+## 735. Projection /prəˈdʒek.ʃən/
+
+- **Part of speech:** countable noun; uncountable noun in some senses
+- **Vietnamese meaning:** dự báo/ước tính về diễn biến tương lai dựa trên dữ liệu, giả định hoặc mô hình _(55%)_; việc chiếu hình ảnh/ánh sáng lên một bề mặt _(20%)_; sự phóng ra, phần nhô ra hoặc phép chiếu kỹ thuật/toán học _(15%)_; sự gán cảm xúc hoặc suy nghĩ của mình cho người khác _(10%)_
+
+### Usage
+
+In economics, finance, science, and population studies, a `projection` is an estimate of future values based on assumptions or trends. In technology and entertainment, it can mean displaying images on a screen or surface. In psychology, `projection` describes attributing one's own feelings or traits to someone else.
+
+Common structures:
+
+- `economic/sales/population projections`: dự báo kinh tế/doanh số/dân số
+- `projected growth/revenue`: mức tăng trưởng/doanh thu được dự báo
+- `a projection of + figure/amount`: dự báo về con số/lượng nào đó
+- `based on current projections`: dựa trên các dự báo hiện tại
+- `image/video projection`: sự chiếu hình ảnh/video
+
+### Examples
+
+1. **The government's projections suggest slower population growth over the next decade.**  
+   → Các dự báo của chính phủ cho thấy tăng trưởng dân số sẽ chậm lại trong thập kỷ tới.
+
+2. **The company's revenue projection assumes that demand will remain strong.**  
+   → Dự báo doanh thu của công ty dựa trên giả định nhu cầu sẽ tiếp tục cao.
+
+3. **The exhibition used large-scale projections to display historical photographs.**  
+   → Triển lãm sử dụng công nghệ chiếu hình quy mô lớn để trưng bày ảnh tư liệu lịch sử.
+
+4. **The therapist discussed projection as a possible explanation for his reaction.**  
+   → Nhà trị liệu thảo luận về cơ chế phóng chiếu tâm lý như một cách giải thích có thể có cho phản ứng của anh ấy.
+
+### Common collocations
+
+- **economic projection**: dự báo kinh tế
+- **revenue/sales projections**: dự báo doanh thu/doanh số
+- **population projection**: dự báo dân số
+- **growth projection**: dự báo tăng trưởng
+
+### Synonyms
+
+- **forecast** /ˈfɔː.kɑːst/ _(noun)_: dự báo; gần nghĩa trong kinh tế/thời tiết
+- **estimate** /ˈes.tɪ.mət/ _(noun)_: ước tính; không nhất thiết nói về tương lai
+- **prediction** /prɪˈdɪk.ʃən/ _(noun)_: lời dự đoán; có thể không dựa trên mô hình/giả định rõ ràng
+
+### Word family
+
+- **project** /prəˈdʒekt/ _(verb)_: dự báo; chiếu hình; phóng ra  
+  _Example:_ Analysts project a modest rise in exports.  
+  → Các nhà phân tích dự báo xuất khẩu sẽ tăng nhẹ.
+
+- **projected** /prəˈdʒek.tɪd/ _(adjective)_: được dự báo, được ước tính  
+  _Example:_ Projected demand exceeded the factory's planned capacity.  
+  → Nhu cầu dự báo vượt công suất dự kiến của nhà máy.
+
+- **projection** /prəˈdʒek.ʃən/ _(noun)_: dự báo; phép chiếu; phóng chiếu tâm lý  
+  _Example:_ The projection was revised after new data became available.  
+  → Dự báo được điều chỉnh sau khi có dữ liệu mới.
+
+### Notes
+
+A `projection` is **not a guarantee**: it often depends on explicitly stated assumptions and may change when new evidence appears. `Forecast` and `projection` frequently overlap, but `projection` particularly emphasizes **a scenario derived from assumptions**. The noun `project` /ˈprɒdʒ.ekt/ (dự án) is pronounced differently from the verb `project` /prəˈdʒekt/ (dự báo/chiếu).
+
+---
+
+## 736. Prolong UK /prəˈlɒŋ/ US /prəˈlɑːŋ/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** kéo dài thời gian tồn tại của một tình huống, hoạt động hoặc quá trình _(90%)_; làm cho điều gì tiếp tục lâu hơn mức dự kiến hoặc mong muốn _(10%)_
+
+### Usage
+
+`Prolong` means to make something last longer in time. It is commonly used with conflicts, negotiations, uncertainty, suffering, illness, life, and processes. It describes **duration**, not necessarily improvement: prolonging suffering is harmful, while prolonging a useful product's life may be beneficial.
+
+Common structures:
+
+- `prolong + debate/conflict/negotiations`: kéo dài tranh luận/xung đột/đàm phán
+- `prolong + suffering/uncertainty`: kéo dài đau khổ/tình trạng bất định
+- `prolong the life/lifespan of + something`: kéo dài tuổi thọ của…
+- `prolong something by + period`: kéo dài điều gì thêm một khoảng thời gian
+
+### Examples
+
+1. **The disagreement prolonged the negotiations by several weeks.**  
+   → Sự bất đồng khiến quá trình đàm phán kéo dài thêm vài tuần.
+
+2. **Regular maintenance can prolong the lifespan of industrial machinery.**  
+   → Bảo trì thường xuyên có thể kéo dài tuổi thọ của máy móc công nghiệp.
+
+3. **Delaying a decision may only prolong uncertainty for affected workers.**  
+   → Trì hoãn quyết định có thể chỉ kéo dài tình trạng bất định đối với những người lao động bị ảnh hưởng.
+
+### Common collocations
+
+- **prolong a conflict**: kéo dài xung đột
+- **prolong negotiations**: kéo dài đàm phán
+- **prolong suffering**: kéo dài đau khổ
+- **prolong the lifespan**: kéo dài tuổi thọ
+
+### Synonyms
+
+- **extend** /ɪkˈstend/ _(verb)_: kéo dài hoặc mở rộng; nghĩa rộng hơn
+- **lengthen** /ˈleŋ.θən/ _(verb)_: làm dài hơn về thời gian hoặc không gian
+- **drag out** /dræɡ aʊt/ _(phrasal verb)_: kéo dài quá mức, thường gây khó chịu
+
+### Word family
+
+- **prolong** /prəˈlɒŋ/ _(verb)_: kéo dài  
+  _Example:_ The new treatment may prolong patients' lives.  
+  → Phương pháp điều trị mới có thể giúp kéo dài tuổi thọ của bệnh nhân.
+
+- **prolonged** /prəˈlɒŋd/ _(adjective)_: kéo dài, dai dẳng  
+  _Example:_ Prolonged drought damaged crops across the region.  
+  → Hạn hán kéo dài gây thiệt hại cho cây trồng khắp khu vực.
+
+- **prolongation** /ˌprəʊ.lɒŋˈɡeɪ.ʃən/ _(noun; formal)_: sự kéo dài  
+  _Example:_ The prolongation of the dispute increased legal costs.  
+  → Việc kéo dài tranh chấp làm tăng chi phí pháp lý.
+
+### Notes
+
+`Prolong` requires a direct object: `prolong the meeting`, not `prolong for the meeting`. It often implies that the situation lasts **longer than expected, needed, or desirable**, but context determines whether that is positive or negative. Distinguish `prolong` (make longer in time) from `postpone` (move the start to a later time).
+
+---
+
+> **Duplicate check:** `Skeptical` (US) / `Sceptical` (UK) already has a complete entry at **#633** in the original document. It is not repeated here. These 18 new entries continue after #718 (*Frugal*), using the numbering **#719–736**. The original vocabulary file was not modified.
