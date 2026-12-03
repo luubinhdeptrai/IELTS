@@ -42243,4 +42243,72 @@ Common structures:
 
 ---
 
-> **Duplicate check:** `Skeptical` (US) / `Sceptical` (UK) already has a complete entry at **#633** in the original document. It is not repeated here. These 18 new entries continue after #718 (*Frugal*), using the numbering **#719–736**. The original vocabulary file was not modified.
+## 737. Guise /ɡaɪz/
+
+- **Part of speech:** countable noun (usually singular in `in/under the guise of`; plural `guises`)
+- **Vietnamese meaning:** vẻ ngoài hoặc hình thức mà một người/sự việc thể hiện ra, đôi khi che giấu bản chất thật _(40%)_; vỏ bọc/danh nghĩa được dùng để che giấu mục đích thực sự _(45%)_; hình thái hoặc cách thể hiện khác nhau của một điều _(15%)_
+
+### Usage
+
+`Guise` refers to **an appearance, form, or way of presenting someone or something**. It is especially common when that outward presentation is different from the underlying reality. The word is often used in formal writing, journalism, and discussions of politics or business.
+
+Common structures:
+
+- `under the guise of + noun / -ing`: dưới vỏ bọc/danh nghĩa của một điều gì, thường để che giấu mục đích thật
+- `in the guise of + person/role/thing`: trong hình dạng, vai trò hoặc dáng vẻ của ai/cái gì
+- `in a different/new/various guise(s)`: dưới (những) hình thức khác nhau hoặc mới
+- `adopt/assume the guise of + noun`: khoác lên vẻ ngoài hoặc vai trò của ai/cái gì
+
+**Key distinction:** `Under the guise of` very often suggests a **pretext or deception**, whereas `in the guise of` can simply describe **an appearance or role** without necessarily implying dishonesty.
+
+### Examples
+
+1. **The company collected personal information under the guise of improving customer service.**  
+   → Công ty thu thập thông tin cá nhân dưới danh nghĩa cải thiện dịch vụ khách hàng.
+
+2. **The journalist entered the event in the guise of a regular visitor.**  
+   → Nhà báo vào sự kiện dưới vẻ ngoài của một khách tham quan bình thường.
+
+3. **The same problem has returned in a different guise.**  
+   → Vấn đề tương tự đã xuất hiện trở lại dưới một hình thức khác.
+
+4. **Some scams operate under the guise of legitimate investment opportunities.**  
+   → Một số vụ lừa đảo hoạt động dưới vỏ bọc các cơ hội đầu tư hợp pháp.
+
+### Common collocations
+
+- **under the guise of friendship**: dưới vỏ bọc tình bạn
+- **under the guise of reform**: dưới danh nghĩa cải cách
+- **under the guise of helping others**: lấy cớ giúp đỡ người khác
+- **in the guise of a tourist**: trong vai/vẻ ngoài của một du khách
+- **in various guises**: dưới nhiều hình thức khác nhau
+- **a new guise**: một hình thức/diện mạo mới
+
+### Synonyms
+
+- **appearance** /əˈpɪə.rəns/ _(noun)_: vẻ ngoài, diện mạo; thường trung tính hơn `guise`
+- **facade** /fəˈsɑːd/ _(noun)_: vẻ bề ngoài che giấu thực chất; thường có hàm ý giả tạo
+- **pretext** /ˈpriː.tekst/ _(noun)_: cái cớ được đưa ra để che giấu lý do thật; gần với `under the guise of`
+- **disguise** /dɪsˈɡaɪz/ _(noun/verb)_: sự cải trang, che giấu; cải trang, ngụy trang
+
+### Word family
+
+- **guise** /ɡaɪz/ _(countable noun)_: vẻ ngoài, hình thức; vỏ bọc  
+  _Example:_ The proposal appeared in a new guise after being rejected.  
+  → Đề xuất xuất hiện trở lại dưới một hình thức mới sau khi bị bác bỏ.
+
+- **disguise** /dɪsˈɡaɪz/ _(noun/verb)_: sự cải trang; che giấu, ngụy trang  
+  _Example:_ He disguised his intentions by offering to help.  
+  → Anh ta che giấu ý định thật bằng cách đề nghị giúp đỡ.
+
+- **disguised** /dɪsˈɡaɪzd/ _(adjective/verb form)_: được che giấu, được ngụy trang  
+  _Example:_ The message was a disguised advertisement.  
+  → Thông điệp đó là một quảng cáo trá hình.
+
+### Notes
+
+`Guise` is pronounced **/ɡaɪz/**, rhyming with `eyes`. It is a **noun**, not a verb: say `under the guise of`, not `guise as` when you mean “pretend to be.” Use the verb `disguise` for the action of concealing something.
+
+Do not confuse **`guise`** with **`guys`**. They sound the same, but `guys` is the plural of `guy` (những người/anh chàng), while `guise` means an appearance, form, or pretext.
+
+`Under the guise of` is especially useful for reading news about fraud, misleading policies, and hidden motives; however, the expression itself does not prove that a claim of deception is true. The surrounding evidence and context matter.
