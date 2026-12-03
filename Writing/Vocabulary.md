@@ -40276,3 +40276,882 @@ Common structures:
 Distinguish `shipment` (**a batch of goods being sent**) from `delivery` (**the action/event of bringing goods to the destination**) and `shipping` (**the transport process or service**). A shipment may contain many individual customer orders or packages. `Ship` as a verb does **not** require a ship as the transport vehicle.
 
 ---
+## 704. Legendary /ˈledʒ.ən.der.i/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** huyền thoại, nổi tiếng và được ngưỡng mộ trong thời gian dài _(65%)_; phi thường, nổi danh vì thành tích hoặc câu chuyện đặc biệt _(25%)_; thuộc về truyền thuyết, mang tính huyền thoại _(10%)_
+
+### Usage
+
+`Legendary` describes a person, achievement, place, or event that is extremely famous and admired, sometimes over generations. It can also refer to something known mainly from old stories rather than confirmed history. In news and biographies, it often praises someone's extraordinary reputation.
+
+Common structures:
+
+- `a legendary + person/artist/athlete`: một nhân vật/nghệ sĩ/vận động viên huyền thoại
+- `legendary for + achievement/quality`: nổi tiếng vì thành tích/phẩm chất nào đó
+- `achieve legendary status`: đạt đến vị thế huyền thoại
+
+### Examples
+
+1. **The legendary singer inspired generations of young musicians.**  
+   → Ca sĩ huyền thoại đã truyền cảm hứng cho nhiều thế hệ nhạc sĩ trẻ.
+
+2. **The team's comeback became a legendary moment in sporting history.**  
+   → Màn lội ngược dòng của đội đã trở thành một khoảnh khắc huyền thoại trong lịch sử thể thao.
+
+3. **The island is associated with a legendary treasure that no one has found.**  
+   → Hòn đảo gắn liền với một kho báu trong truyền thuyết mà chưa ai tìm thấy.
+
+### Common collocations
+
+- **legendary figure**: nhân vật huyền thoại
+- **legendary career**: sự nghiệp lẫy lừng
+- **legendary status**: vị thế huyền thoại
+- **legendary performance**: màn trình diễn đi vào huyền thoại
+
+### Synonyms
+
+- **iconic** /aɪˈkɒn.ɪk/ _(adjective)_: mang tính biểu tượng; nhấn mạnh mức độ dễ nhận biết và đại diện
+- **famous** /ˈfeɪ.məs/ _(adjective)_: nổi tiếng; rộng hơn và ít mạnh hơn
+- **mythical** /ˈmɪθ.ɪ.kəl/ _(adjective)_: thuộc về thần thoại/truyền thuyết, không nhất thiết có thật
+
+### Word family
+
+- **legend** /ˈledʒ.ənd/ _(countable noun)_: huyền thoại; truyền thuyết  
+  _Example:_ She is a legend in the world of classical music.  
+  → Bà là một huyền thoại trong giới âm nhạc cổ điển.
+
+- **legendary** /ˈledʒ.ən.der.i/ _(adjective)_: huyền thoại, lẫy lừng  
+  _Example:_ His legendary generosity was remembered for decades.  
+  → Lòng hào phóng nổi tiếng của ông được nhớ đến suốt nhiều thập kỷ.
+
+- **legendarily** /ˈledʒ.ən.der.əl.i/ _(adverb; uncommon)_: một cách nổi tiếng đến mức thành huyền thoại  
+  _Example:_ The restaurant is legendarily difficult to book.  
+  → Nhà hàng này nổi tiếng là cực kỳ khó đặt chỗ.
+
+### Notes
+
+`Legendary` is stronger than `famous`: many people are famous, but relatively few acquire a lasting legendary reputation. In informal English, people also use `legendary` enthusiastically for something exceptionally good. Distinguish a `legendary athlete` (very famous and admired) from a `legendary creature` (known through traditional stories).
+
+---
+
+## 705. Pass something on to somebody UK /pɑːs ɒn/ US /pæs ɑːn/
+
+- **Part of speech:** separable phrasal verb (transitive)
+- **Vietnamese meaning:** truyền lại tài sản, kiến thức hoặc truyền thống cho người khác _(55%)_; chuyển tiếp thông tin, lời nhắn hoặc vật gì cho người khác _(45%)_
+
+### Usage
+
+`Pass something on to somebody` means to transfer something to another person. That something may be physical (`a book`), informational (`a message`), or intangible (`experience`, `values`, `a family tradition`). It is especially useful in stories about inheritance, charity, and knowledge passed between generations.
+
+Common structures:
+
+- `pass + something + on to + somebody`: truyền/chuyển thứ gì cho ai
+- `pass on + something + to + somebody`: chuyển thứ gì cho ai (also possible)
+- `pass it/them on to + somebody`: chuyển nó/chúng cho ai (pronoun must come before `on`)
+
+### Examples
+
+1. **She wanted to pass her savings on to her children.**  
+   → Bà muốn để lại khoản tiền tiết kiệm cho các con.
+
+2. **Please pass this message on to everyone in the department.**  
+   → Vui lòng chuyển lời nhắn này đến tất cả mọi người trong phòng ban.
+
+3. **Traditional skills are passed on from one generation to the next.**  
+   → Những kỹ năng truyền thống được truyền từ thế hệ này sang thế hệ khác.
+
+### Common collocations
+
+- **pass on knowledge**: truyền đạt kiến thức
+- **pass on a message**: chuyển tiếp lời nhắn
+- **pass on wealth**: truyền lại tài sản
+- **pass traditions on to children**: truyền lại truyền thống cho con cái
+
+### Synonyms
+
+- **hand down** /hænd daʊn/ _(phrasal verb)_: truyền lại qua các thế hệ
+- **transfer** /trænsˈfɜːr/ _(verb)_: chuyển giao tài sản, quyền hoặc vật
+- **relay** /rɪˈleɪ/ _(verb)_: chuyển tiếp thông tin hoặc tin nhắn
+
+### Word family
+
+- **pass** /pɑːs/ _(verb)_: đưa, chuyển, trao  
+  _Example:_ Can you pass me the folder?  
+  → Bạn đưa giúp tôi tập hồ sơ được không?
+
+- **pass on** /pɑːs ɒn/ _(phrasal verb)_: truyền/chuyển lại  
+  _Example:_ The teacher passed on practical advice to the class.  
+  → Giáo viên truyền đạt những lời khuyên thực tế cho cả lớp.
+
+- **pass down** /pɑːs daʊn/ _(phrasal verb)_: truyền lại cho thế hệ sau  
+  _Example:_ The family passed the recipe down for centuries.  
+  → Gia đình đã truyền lại công thức nấu ăn qua nhiều thế kỷ.
+
+### Notes
+
+`Pass it on to her` is correct; `pass on it to her` is incorrect. The longer form `pass something on to someone` often conveys **transmission to another person**, whereas `pass on an opportunity` may mean **decline** an opportunity. In some contexts, `pass on` by itself is also a euphemism for **die**; these are separate meanings.
+
+---
+
+## 706. Dedicate something to something /ˈded.ɪ.keɪt/
+
+- **Part of speech:** transitive verb pattern
+- **Vietnamese meaning:** dành thời gian, công sức, tiền bạc hoặc nguồn lực cho mục đích nào đó _(60%)_; đề tặng một tác phẩm/công trình cho ai hoặc để tưởng nhớ ai _(40%)_
+
+### Usage
+
+`Dedicate` means to devote resources or effort to a purpose, cause, or activity. You can also dedicate a book, song, building, or achievement **to someone**. After `to`, use a **noun** or an **-ing verb**, not a bare infinitive.
+
+Common structures:
+
+- `dedicate + time/effort/resources + to + noun`: dành thời gian/công sức/nguồn lực cho điều gì
+- `dedicate + time/effort + to + V-ing`: dành công sức để làm điều gì
+- `dedicate + a book/song/building + to + somebody`: đề tặng ai một tác phẩm/công trình
+- `be dedicated to + noun/V-ing`: tận tâm với điều gì/việc gì
+
+### Examples
+
+1. **She dedicated much of her wealth to charitable causes.**  
+   → Bà dành phần lớn tài sản của mình cho các mục đích từ thiện.
+
+2. **The researchers dedicated years to developing a safer treatment.**  
+   → Các nhà nghiên cứu dành nhiều năm để phát triển một phương pháp điều trị an toàn hơn.
+
+3. **The library was dedicated to the founder's mother.**  
+   → Thư viện được đặt làm công trình tưởng niệm mẹ của người sáng lập.
+
+### Common collocations
+
+- **dedicate time to**: dành thời gian cho
+- **dedicate resources to**: dành nguồn lực cho
+- **dedicate one's life to**: cống hiến cả cuộc đời cho
+- **dedicate a book to somebody**: đề tặng sách cho ai
+
+### Synonyms
+
+- **devote** /dɪˈvəʊt/ _(verb)_: cống hiến, dành trọn cho mục tiêu
+- **commit** /kəˈmɪt/ _(verb)_: cam kết dành nguồn lực hoặc công sức
+- **assign** /əˈsaɪn/ _(verb)_: phân bổ nguồn lực; thường ít sắc thái cống hiến hơn
+
+### Word family
+
+- **dedicate** /ˈded.ɪ.keɪt/ _(verb)_: cống hiến, dành cho, đề tặng  
+  _Example:_ They dedicated the exhibition to local artists.  
+  → Họ dành tặng triển lãm cho các nghệ sĩ địa phương.
+
+- **dedication** /ˌded.ɪˈkeɪ.ʃən/ _(noun)_: sự tận tâm, cống hiến; lời đề tặng  
+  _Example:_ Her dedication to education earned widespread respect.  
+  → Sự tận tâm của bà đối với giáo dục đã nhận được sự kính trọng rộng rãi.
+
+- **dedicated** /ˈded.ɪ.keɪ.tɪd/ _(adjective)_: tận tâm; dành riêng cho  
+  _Example:_ The foundation has a dedicated team of volunteers.  
+  → Quỹ có một nhóm tình nguyện viên tận tâm.
+
+### Notes
+
+Use `dedicate years to **improving** education`, not `dedicate years to improve education` when `to` is the preposition after `dedicate`. Distinguish `dedicate` (often strong personal commitment or formal tribute) from `allocate` (administrative distribution of resources). For a building formally opened with a dedication ceremony, `dedicated to` may mean **in honour of** rather than simply **given to** someone.
+
+---
+
+## 707. Charitable cause UK /ˈtʃær.ə.tə.bəl kɔːz/ US /ˈtʃer.ə.t̬ə.bəl kɑːz/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** mục đích từ thiện, hoạt động hoặc vấn đề xã hội đáng được hỗ trợ bằng quyên góp và giúp đỡ
+
+### Usage
+
+A `charitable cause` is a goal or area of public benefit that people support through donations, volunteering, or fundraising. Typical causes include education, poverty relief, disaster support, and healthcare. `Cause` here means a **social aim**, not the reason something happened.
+
+Common structures:
+
+- `support + a charitable cause`: ủng hộ một mục đích từ thiện
+- `donate money to + a charitable cause`: quyên góp tiền cho mục đích từ thiện
+- `raise funds for + a charitable cause`: gây quỹ cho mục đích từ thiện
+
+### Examples
+
+1. **The family donated part of its inheritance to several charitable causes.**  
+   → Gia đình quyên góp một phần tài sản thừa kế cho một số mục đích từ thiện.
+
+2. **The concert raised money for a charitable cause supporting children with disabilities.**  
+   → Buổi hòa nhạc đã gây quỹ cho một hoạt động từ thiện hỗ trợ trẻ em khuyết tật.
+
+### Common collocations
+
+- **support a charitable cause**: ủng hộ một mục đích từ thiện
+- **give to charitable causes**: đóng góp cho các mục đích từ thiện
+- **raise money for a charitable cause**: gây quỹ cho mục đích từ thiện
+
+### Synonyms
+
+- **good cause** /ɡʊd kɔːz/ _(noun phrase)_: mục đích tốt đẹp đáng hỗ trợ
+- **philanthropic cause** /ˌfɪl.ənˈθrɒp.ɪk kɔːz/ _(noun phrase)_: mục tiêu thiện nguyện, thường mang sắc thái trang trọng
+- **charity initiative** /ˈtʃær.ə.ti ɪˈnɪʃ.ə.tɪv/ _(noun phrase)_: sáng kiến hoặc hoạt động từ thiện cụ thể
+
+### Word family
+
+- **charity** /ˈtʃær.ə.ti/ _(noun)_: hoạt động từ thiện; tổ chức từ thiện  
+  _Example:_ The event collected donations for a local charity.  
+  → Sự kiện đã tiếp nhận các khoản quyên góp cho một tổ chức từ thiện địa phương.
+
+- **charitable** /ˈtʃær.ə.tə.bəl/ _(adjective)_: thuộc về từ thiện; rộng lượng  
+  _Example:_ She regularly supports charitable projects.  
+  → Bà thường xuyên hỗ trợ các dự án từ thiện.
+
+- **charitably** /ˈtʃær.ə.tə.bli/ _(adverb)_: một cách nhân ái, rộng lượng  
+  _Example:_ He interpreted her comments charitably.  
+  → Anh ấy diễn giải những lời nhận xét của cô theo hướng thiện chí.
+
+### Notes
+
+A `charitable cause` is **the purpose being supported**, not necessarily an organization. A `charity` or `charitable foundation` is an **organization** that may support one or many causes. `For a good cause` is often the more conversational equivalent.
+
+---
+
+## 708. Charitable foundation /ˈtʃær.ə.tə.bəl faʊnˈdeɪ.ʃən/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** quỹ từ thiện, tổ chức/quỹ được lập để tài trợ hoặc thực hiện các hoạt động vì lợi ích cộng đồng
+
+### Usage
+
+A `charitable foundation` is an organization or fund established to support public-benefit objectives, often by managing donations or endowments and providing grants. Foundations may fund education, medical research, social services, or other charitable work. Their precise legal structure varies by country.
+
+Common structures:
+
+- `establish/set up a charitable foundation`: thành lập một quỹ từ thiện
+- `a foundation dedicated to + cause`: quỹ chuyên hỗ trợ một mục tiêu
+- `donate to a charitable foundation`: quyên góp cho quỹ từ thiện
+- `provide grants through a foundation`: cấp tài trợ thông qua quỹ
+
+### Examples
+
+1. **The entrepreneur established a charitable foundation to fund scholarships.**  
+   → Doanh nhân đã thành lập một quỹ từ thiện để cấp học bổng.
+
+2. **The foundation supports reproductive health programmes in rural communities.**  
+   → Quỹ hỗ trợ các chương trình chăm sóc sức khỏe sinh sản tại các cộng đồng nông thôn.
+
+### Common collocations
+
+- **establish a charitable foundation**: thành lập quỹ từ thiện
+- **family charitable foundation**: quỹ từ thiện của gia đình
+- **foundation grants**: khoản tài trợ từ quỹ
+- **foundation's mission**: sứ mệnh của quỹ
+
+### Synonyms
+
+- **philanthropic foundation** /ˌfɪl.ənˈθrɒp.ɪk faʊnˈdeɪ.ʃən/ _(noun phrase)_: quỹ thiện nguyện
+- **charitable organization** /ˈtʃær.ə.tə.bəl ˌɔː.ɡən.aɪˈzeɪ.ʃən/ _(noun phrase)_: tổ chức từ thiện; rộng hơn `foundation`
+- **nonprofit foundation** /ˌnɒnˈprɒf.ɪt faʊnˈdeɪ.ʃən/ _(noun phrase)_: quỹ phi lợi nhuận
+
+### Word family
+
+- **foundation** /faʊnˈdeɪ.ʃən/ _(noun)_: quỹ; nền tảng; móng công trình  
+  _Example:_ The foundation awarded grants to ten schools.  
+  → Quỹ đã cấp tài trợ cho mười trường học.
+
+- **found** /faʊnd/ _(verb)_: thành lập  
+  _Example:_ She founded the organization in 2010.  
+  → Bà thành lập tổ chức vào năm 2010.
+
+- **founder** /ˈfaʊn.dər/ _(noun)_: người sáng lập  
+  _Example:_ The founder wanted the charity to serve disadvantaged families.  
+  → Người sáng lập muốn tổ chức từ thiện phục vụ các gia đình thiệt thòi.
+
+### Notes
+
+`Foundation` has several meanings, including **a grantmaking organization**, **a building's base**, and **the basis of an idea**. In this phrase it means the organizational/funding sense. Not every nonprofit is a foundation, and the terms `foundation`, `charity`, and `NGO` are not legally interchangeable in every country.
+
+---
+
+## 709. Entrust somebody with something /ɪnˈtrʌst/
+
+- **Part of speech:** transitive verb pattern
+- **Vietnamese meaning:** giao phó cho ai trách nhiệm, nhiệm vụ, tài sản hoặc thông tin quan trọng vì tin tưởng người đó
+
+### Usage
+
+`Entrust somebody with something` means to give someone responsibility for something important because you trust them. The thing entrusted may be money, documents, a secret, a project, or another person's care. A common alternative structure is `entrust something to somebody`.
+
+Common structures:
+
+- `entrust + somebody + with + something`: giao phó cho ai điều gì
+- `entrust + something + to + somebody`: giao thứ gì cho ai trông nom/quản lý
+- `be entrusted with + responsibility/task`: được giao phó trách nhiệm/nhiệm vụ
+
+### Examples
+
+1. **The founder entrusted her eldest daughter with managing the family foundation.**  
+   → Người sáng lập giao phó việc quản lý quỹ gia đình cho con gái cả.
+
+2. **The lawyer was entrusted with sensitive financial documents.**  
+   → Luật sư được giao trông coi các tài liệu tài chính nhạy cảm.
+
+3. **He entrusted the family business to an experienced manager.**  
+   → Ông giao việc quản lý doanh nghiệp gia đình cho một người quản lý giàu kinh nghiệm.
+
+### Common collocations
+
+- **entrust someone with a task**: giao phó nhiệm vụ cho ai
+- **entrust someone with responsibility**: giao trách nhiệm cho ai
+- **entrust funds to someone**: giao tiền/quỹ cho ai quản lý
+- **be entrusted with confidential information**: được tin tưởng giao thông tin mật
+
+### Synonyms
+
+- **trust somebody with something** /trʌst/ _(verb phrase)_: tin tưởng giao thứ gì cho ai
+- **assign** /əˈsaɪn/ _(verb)_: giao công việc, không nhất thiết nhấn mạnh sự tin tưởng
+- **delegate** /ˈdel.ɪ.ɡeɪt/ _(verb)_: ủy quyền công việc hoặc trách nhiệm
+
+### Word family
+
+- **entrust** /ɪnˈtrʌst/ _(verb)_: giao phó, ủy thác  
+  _Example:_ The board entrusted her with leading the project.  
+  → Hội đồng giao phó cho bà việc lãnh đạo dự án.
+
+- **trust** /trʌst/ _(noun/verb)_: lòng tin; tin tưởng  
+  _Example:_ The decision reflected the board's trust in her judgement.  
+  → Quyết định thể hiện sự tin tưởng của hội đồng vào khả năng phán đoán của bà.
+
+- **trustworthy** /ˈtrʌstˌwɜː.ði/ _(adjective)_: đáng tin cậy  
+  _Example:_ Sensitive records should be handled by trustworthy staff.  
+  → Hồ sơ nhạy cảm nên được nhân viên đáng tin cậy xử lý.
+
+### Notes
+
+The prepositions change with word order: **entrust someone with something** ↔ **entrust something to someone**. Do not mix them into `entrust someone to something` when you mean assigning responsibility. `Entrust` is more formal and places greater emphasis on **confidence and responsibility** than simply `give` or `assign`.
+
+---
+
+## 710. Be named after somebody UK /neɪmd ˈɑːf.tə/ US /neɪmd ˈæf.tɚ/
+
+- **Part of speech:** passive verb expression
+- **Vietnamese meaning:** được đặt tên theo ai, thường để tưởng nhớ hoặc vinh danh người đó
+
+### Usage
+
+When a child, street, building, institution, or organization `is named after somebody`, it receives that person's name. The construction emphasizes the **source of the name**, not necessarily who personally selected it. In American English, `named for somebody` is also used.
+
+Common structures:
+
+- `somebody/something + be named after + somebody`: ai/cái gì được đặt tên theo ai
+- `name + person/place + after + somebody`: đặt tên người/nơi theo ai
+- `be named in honour of + somebody`: được đặt tên để vinh danh ai
+
+### Examples
+
+1. **The school was named after a teacher who devoted her life to education.**  
+   → Ngôi trường được đặt tên theo một giáo viên đã cống hiến cả đời cho giáo dục.
+
+2. **Her daughter was named after her grandmother.**  
+   → Con gái của cô ấy được đặt tên theo bà ngoại/bà nội của mình.
+
+3. **The foundation is named after its founder's late mother.**  
+   → Quỹ được đặt tên theo người mẹ quá cố của người sáng lập.
+
+### Common collocations
+
+- **named after a founder**: đặt tên theo người sáng lập
+- **named after a family member**: đặt tên theo thành viên gia đình
+- **a street named after somebody**: con đường mang tên ai
+
+### Synonyms
+
+- **named in honour of** /neɪmd ɪn ˈɒn.ər əv/ _(expression)_: được đặt tên để tôn vinh ai
+- **named for** /neɪmd fɔːr/ _(expression)_: được đặt tên theo ai; thường gặp trong tiếng Anh-Mỹ
+- **bear somebody's name** /beər/ _(verb phrase)_: mang tên ai
+
+### Word family
+
+- **name** /neɪm/ _(noun/verb)_: tên; đặt tên  
+  _Example:_ They named the library after the town's first doctor.  
+  → Họ đặt tên thư viện theo vị bác sĩ đầu tiên của thị trấn.
+
+- **namesake** /ˈneɪm.seɪk/ _(noun)_: người/vật có cùng tên, hoặc người được lấy tên để đặt cho ai/cái gì  
+  _Example:_ The boy and his grandfather are namesakes.  
+  → Cậu bé và ông của mình có cùng tên.
+
+- **naming** /ˈneɪ.mɪŋ/ _(noun)_: việc đặt tên  
+  _Example:_ The naming ceremony took place on Saturday.  
+  → Lễ đặt tên diễn ra vào thứ Bảy.
+
+### Notes
+
+`Named after` does **not** mean physically located behind a person or occurring later than someone. It is an established naming expression. Compare `named after her grandmother` (the person's name is the inspiration) with `named by her grandmother` (the grandmother was the one who chose the name).
+
+---
+
+## 711. Disadvantaged background /ˌdɪs.ədˈvɑːn.tɪdʒd ˈbæk.ɡraʊnd/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** hoàn cảnh xuất thân khó khăn, thiếu điều kiện hoặc cơ hội do yếu tố kinh tế/xã hội/gia đình
+
+### Usage
+
+A person `from a disadvantaged background` grew up with social, economic, educational, or other barriers that may limit access to opportunities. The phrase is common in discussions of scholarships, social mobility, schooling, and equal opportunity. It describes **circumstances**, not a person's intelligence or worth.
+
+Common structures:
+
+- `come from a disadvantaged background`: xuất thân từ hoàn cảnh khó khăn
+- `children/students from disadvantaged backgrounds`: trẻ em/sinh viên có hoàn cảnh khó khăn
+- `support people from disadvantaged backgrounds`: hỗ trợ người có hoàn cảnh khó khăn
+
+### Examples
+
+1. **The scholarship programme prioritizes students from disadvantaged backgrounds.**  
+   → Chương trình học bổng ưu tiên những sinh viên có hoàn cảnh khó khăn.
+
+2. **Coming from a disadvantaged background should not prevent someone from attending university.**  
+   → Việc xuất thân từ hoàn cảnh khó khăn không nên ngăn cản một người học đại học.
+
+### Common collocations
+
+- **students from disadvantaged backgrounds**: sinh viên có hoàn cảnh khó khăn
+- **children from disadvantaged backgrounds**: trẻ em có hoàn cảnh khó khăn
+- **support disadvantaged communities**: hỗ trợ cộng đồng chịu thiệt thòi
+
+### Synonyms
+
+- **underprivileged background** /ˌʌn.dəˈprɪv.əl.ɪdʒd ˈbæk.ɡraʊnd/ _(noun phrase)_: xuất thân thiếu đặc quyền/cơ hội
+- **low-income background** /ˌləʊ ˈɪn.kʌm ˈbæk.ɡraʊnd/ _(noun phrase)_: hoàn cảnh gia đình thu nhập thấp; nghĩa hẹp hơn
+- **socioeconomically disadvantaged** /ˌsəʊ.si.əʊˌek.əˈnɒm.ɪ.kli ˌdɪs.ədˈvɑːn.tɪdʒd/ _(adjective phrase)_: chịu bất lợi về mặt kinh tế-xã hội
+
+### Word family
+
+- **disadvantage** /ˌdɪs.ədˈvɑːn.tɪdʒ/ _(noun/verb)_: bất lợi; khiến ở thế bất lợi  
+  _Example:_ A lack of internet access puts rural learners at a disadvantage.  
+  → Việc thiếu kết nối Internet khiến người học ở nông thôn gặp bất lợi.
+
+- **disadvantaged** /ˌdɪs.ədˈvɑːn.tɪdʒd/ _(adjective)_: chịu thiệt thòi, thiếu điều kiện  
+  _Example:_ The charity provides free lessons to disadvantaged children.  
+  → Tổ chức từ thiện cung cấp các lớp học miễn phí cho trẻ em có hoàn cảnh khó khăn.
+
+- **advantage** /ədˈvɑːn.tɪdʒ/ _(noun)_: lợi thế  
+  _Example:_ Access to good schools can give children a major advantage.  
+  → Việc được học ở trường tốt có thể đem lại cho trẻ em một lợi thế lớn.
+
+### Notes
+
+Use `**a** disadvantaged background` for one person and `disadvantaged background**s**` for a group. `Disadvantaged` does not automatically mean `poor`: lack of schooling, disability-related barriers, discrimination, and geographic isolation may also create disadvantage. In respectful writing, emphasize unequal access to opportunities rather than making assumptions about individuals.
+
+---
+## 712. Reproductive health /ˌriː.prəˈdʌk.tɪv helθ/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** sức khỏe sinh sản, bao gồm sức khỏe và chăm sóc y tế liên quan đến hệ sinh sản, khả năng sinh sản và các quyết định sinh sản
+
+### Usage
+
+`Reproductive health` refers to physical, mental, and social well-being in matters relating to the reproductive system and reproductive processes. In public-health writing, it covers topics such as reproductive healthcare, pregnancy, fertility, contraception, and access to reliable information. It is relevant to people of different ages and genders.
+
+Common structures:
+
+- `access to reproductive health services`: khả năng tiếp cận dịch vụ sức khỏe sinh sản
+- `improve reproductive health`: cải thiện sức khỏe sinh sản
+- `reproductive health education`: giáo dục sức khỏe sinh sản
+- `reproductive health rights`: quyền liên quan đến sức khỏe sinh sản
+
+### Examples
+
+1. **The foundation funds reproductive health services in underserved areas.**  
+   → Quỹ tài trợ các dịch vụ chăm sóc sức khỏe sinh sản tại những khu vực chưa được phục vụ đầy đủ.
+
+2. **Accurate reproductive health education helps young people make informed decisions.**  
+   → Giáo dục sức khỏe sinh sản chính xác giúp người trẻ đưa ra quyết định có đầy đủ thông tin.
+
+3. **Rural clinics often need more resources to provide reproductive healthcare.**  
+   → Các phòng khám nông thôn thường cần thêm nguồn lực để cung cấp dịch vụ chăm sóc sức khỏe sinh sản.
+
+### Common collocations
+
+- **reproductive health services**: dịch vụ sức khỏe sinh sản
+- **reproductive health education**: giáo dục sức khỏe sinh sản
+- **access to reproductive healthcare**: khả năng tiếp cận chăm sóc sức khỏe sinh sản
+- **maternal and reproductive health**: sức khỏe bà mẹ và sức khỏe sinh sản
+
+### Synonyms
+
+- **reproductive healthcare** /ˌriː.prəˈdʌk.tɪv ˈhelθ.keər/ _(noun phrase)_: hoạt động/dịch vụ chăm sóc sức khỏe sinh sản; nhấn vào việc chăm sóc
+- **sexual and reproductive health** /ˈsek.ʃu.əl ənd ˌriː.prəˈdʌk.tɪv helθ/ _(noun phrase)_: sức khỏe tình dục và sinh sản; khái niệm rộng hơn
+- **maternal health** /məˈtɜː.nəl helθ/ _(noun phrase)_: sức khỏe bà mẹ; chỉ một phần liên quan, không đồng nghĩa hoàn toàn
+
+### Word family
+
+- **reproduce** /ˌriː.prəˈdjuːs/ _(verb)_: sinh sản; tái tạo/sao chép  
+  _Example:_ Some animals reproduce only once a year.  
+  → Một số loài động vật chỉ sinh sản mỗi năm một lần.
+
+- **reproduction** /ˌriː.prəˈdʌk.ʃən/ _(noun)_: sự sinh sản; sự sao chép  
+  _Example:_ The biology class studied human reproduction.  
+  → Lớp sinh học nghiên cứu quá trình sinh sản ở người.
+
+- **reproductive** /ˌriː.prəˈdʌk.tɪv/ _(adjective)_: thuộc về sinh sản  
+  _Example:_ The programme provides information about reproductive rights.  
+  → Chương trình cung cấp thông tin về quyền sinh sản.
+
+### Notes
+
+`Reproductive health` is broader than `fertility` (khả năng sinh sản) and broader than `maternal health` (sức khỏe bà mẹ). `Health` is usually uncountable in this expression, so avoid `reproductive healths`. In formal writing, distinguish **health** (the state of well-being) from **healthcare** (services or treatment provided).
+
+---
+
+## 713. Eldest daughter UK /ˈel.dɪst ˈdɔː.tə/ US /ˈel.dɪst ˈdɑː.t̬ɚ/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** con gái lớn nhất, con gái cả trong một gia đình
+
+### Usage
+
+`Eldest daughter` identifies the oldest **daughter** among a person's daughters. She is not necessarily the oldest **child** if the family also has an older son. `Eldest` is especially common when describing family relationships, although `oldest daughter` is also correct and natural.
+
+Common structures:
+
+- `somebody's eldest daughter`: con gái cả của ai
+- `the eldest daughter of + person/couple`: con gái cả của ai
+- `as the eldest daughter`: với tư cách con gái cả
+
+### Examples
+
+1. **The founder entrusted her eldest daughter with overseeing the foundation.**  
+   → Người sáng lập giao phó cho con gái cả việc giám sát quỹ.
+
+2. **As the eldest daughter, she often helped care for her younger siblings.**  
+   → Là con gái cả, cô thường giúp chăm sóc các em của mình.
+
+3. **Their eldest daughter is younger than their only son.**  
+   → Con gái lớn nhất của họ nhỏ tuổi hơn người con trai duy nhất.
+
+### Common collocations
+
+- **the family's eldest daughter**: con gái cả của gia đình
+- **eldest daughter and heir**: con gái cả và người thừa kế
+- **the eldest daughter of the founder**: con gái cả của người sáng lập
+
+### Synonyms
+
+- **oldest daughter** /ˈəʊl.dɪst ˈdɔː.tə/ _(noun phrase)_: con gái lớn nhất; thường dùng tự nhiên trong cả UK và US
+- **firstborn daughter** /ˈfɜːst.bɔːn ˈdɔː.tə/ _(noun phrase)_: con gái đầu tiên được sinh ra
+- **elder daughter** /ˈel.də ˈdɔː.tə/ _(noun phrase)_: người con gái lớn hơn khi so sánh hai người con gái
+
+### Word family
+
+- **elder** /ˈel.dər/ _(adjective/noun)_: lớn tuổi hơn (đặc biệt trong quan hệ gia đình); người lớn tuổi  
+  _Example:_ Her elder sister lives abroad.  
+  → Chị gái cô ấy sống ở nước ngoài.
+
+- **eldest** /ˈel.dɪst/ _(adjective)_: lớn tuổi nhất trong một nhóm anh chị em hoặc thành viên gia đình  
+  _Example:_ He is the eldest of four children.  
+  → Anh ấy là người lớn nhất trong bốn anh chị em.
+
+- **daughter** /ˈdɔː.tər/ _(noun)_: con gái  
+  _Example:_ Their daughter works for a nonprofit organization.  
+  → Con gái họ làm việc cho một tổ chức phi lợi nhuận.
+
+### Notes
+
+`Eldest daughter` does not necessarily mean `eldest child`. In traditional usage, `elder` compares two people (`my elder sister`); `eldest` identifies the oldest in a group (`my eldest sister`). `Older` and `oldest` are also widely accepted in family contexts. When a family has just one daughter, `their daughter` is usually clearer than `their eldest daughter`.
+
+---
+
+## 714. Social equity UK /ˈsəʊ.ʃəl ˈek.wɪ.ti/ US /ˈsoʊ.ʃəl ˈek.wə.t̬i/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** công bằng xã hội, đặc biệt là sự công bằng về cơ hội, khả năng tiếp cận nguồn lực và đối xử, có tính đến những hoàn cảnh/bất lợi khác nhau
+
+### Usage
+
+`Social equity` is the principle of fairness in how opportunities, resources, services, and rights are distributed across society. It often involves recognizing that people start from different circumstances and may need different forms of support to enjoy fair opportunities. The phrase appears frequently in public policy, education, healthcare, and social development.
+
+Common structures:
+
+- `promote/advance social equity`: thúc đẩy công bằng xã hội
+- `improve social equity in + area`: cải thiện công bằng xã hội trong lĩnh vực nào
+- `a commitment to social equity`: cam kết hướng tới công bằng xã hội
+
+### Examples
+
+1. **The scholarship programme aims to promote social equity in higher education.**  
+   → Chương trình học bổng nhằm thúc đẩy công bằng xã hội trong giáo dục đại học.
+
+2. **Improving access to healthcare is an important part of social equity.**  
+   → Cải thiện khả năng tiếp cận dịch vụ y tế là một phần quan trọng của công bằng xã hội.
+
+3. **The city adjusted its policies to address long-standing inequalities.**  
+   → Thành phố điều chỉnh chính sách để giải quyết những bất bình đẳng kéo dài.
+
+### Common collocations
+
+- **promote social equity**: thúc đẩy công bằng xã hội
+- **social equity initiatives**: các sáng kiến về công bằng xã hội
+- **social equity in education**: công bằng xã hội trong giáo dục
+- **equity and inclusion**: công bằng và hòa nhập
+
+### Synonyms
+
+- **social justice** /ˈsəʊ.ʃəl ˈdʒʌs.tɪs/ _(noun phrase)_: công lý xã hội; thường mang phạm vi rộng hơn về quyền và cấu trúc xã hội
+- **fairness** /ˈfeə.nəs/ _(noun)_: sự công bằng nói chung
+- **equal opportunity** /ˌiː.kwəl ˌɒp.əˈtjuː.nɪ.ti/ _(noun phrase)_: cơ hội bình đẳng; một khía cạnh của social equity
+
+### Word family
+
+- **equity** /ˈek.wɪ.ti/ _(noun)_: sự công bằng; vốn chủ sở hữu (trong tài chính)  
+  _Example:_ The policy focuses on equity in access to education.  
+  → Chính sách tập trung vào công bằng trong khả năng tiếp cận giáo dục.
+
+- **equitable** /ˈek.wɪ.tə.bəl/ _(adjective)_: công bằng, hợp lý  
+  _Example:_ The organization seeks an equitable distribution of resources.  
+  → Tổ chức hướng tới việc phân bổ nguồn lực công bằng.
+
+- **equitably** /ˈek.wɪ.tə.bli/ _(adverb)_: một cách công bằng  
+  _Example:_ Funding should be distributed equitably among schools.  
+  → Nguồn tài trợ nên được phân bổ công bằng giữa các trường.
+
+### Notes
+
+`Equity` and `equality` are related but not identical. **Equality** often focuses on equal rights, status, or treatment; **equity** focuses on fairness and may consider differing needs or starting points. However, their meanings overlap, and exact interpretations vary across policy contexts. Also, `equity` in finance means **ownership interest**, not social fairness.
+
+---
+
+## 715. Combat something UK /ˈkɒm.bæt/ US /ˈkɑːm.bæt/
+
+- **Part of speech:** transitive verb; also a noun (`combat`)
+- **Vietnamese meaning:** chống lại, đấu tranh nhằm ngăn chặn hoặc giảm một vấn đề nghiêm trọng _(verb, 70%)_; chiến đấu hoặc giao tranh _(verb/noun, 30%)_
+
+### Usage
+
+As a verb, `combat` means to take deliberate action against a problem, threat, disease, or enemy. It is especially common in news and policy writing with nouns such as `poverty`, `corruption`, `inequality`, `crime`, and `climate change`. As a noun, `combat` refers to fighting, especially in war.
+
+Common structures:
+
+- `combat + poverty/corruption/inequality`: chống nghèo đói/tham nhũng/bất bình đẳng
+- `measures to combat + problem`: các biện pháp nhằm chống lại vấn đề
+- `combat the spread of + disease`: ngăn chặn sự lây lan của bệnh
+- `in combat`: trong lúc chiến đấu
+
+### Examples
+
+1. **The foundation launched an initiative to combat educational inequality.**  
+   → Quỹ khởi động một sáng kiến nhằm chống lại bất bình đẳng trong giáo dục.
+
+2. **Governments need coordinated strategies to combat human trafficking.**  
+   → Các chính phủ cần những chiến lược phối hợp để chống nạn buôn người.
+
+3. **The two soldiers were injured in combat.**  
+   → Hai người lính bị thương trong chiến đấu.
+
+### Common collocations
+
+- **combat poverty**: chống nghèo đói
+- **combat corruption**: chống tham nhũng
+- **combat discrimination**: chống phân biệt đối xử
+- **combat the spread of disease**: chống sự lây lan của bệnh
+
+### Synonyms
+
+- **fight** /faɪt/ _(verb)_: đấu tranh chống lại; thông dụng hơn
+- **tackle** /ˈtæk.əl/ _(verb)_: giải quyết, trực tiếp đối phó một vấn đề
+- **counter** /ˈkaʊn.tər/ _(verb)_: chống lại, làm giảm tác dụng của điều gì
+
+### Word family
+
+- **combat** /ˈkɒm.bæt/ _(noun/verb)_: giao tranh; chống lại  
+  _Example:_ New laws aim to combat online fraud.  
+  → Các luật mới nhằm chống gian lận trực tuyến.
+
+- **combatant** /ˈkɒm.bə.tənt/ _(noun)_: người tham chiến  
+  _Example:_ Both combatants agreed to a temporary ceasefire.  
+  → Cả hai bên tham chiến đồng ý ngừng bắn tạm thời.
+
+- **combative** /ˈkɒm.bə.tɪv/ _(adjective)_: có tính đối đầu, hiếu chiến  
+  _Example:_ The debate became increasingly combative.  
+  → Cuộc tranh luận ngày càng mang tính đối đầu.
+
+### Notes
+
+`Combat` is normally followed directly by the problem: `combat poverty`, not `combat against poverty`. The expression `fight against poverty` **does** use `against`. Unlike `mitigate`, which emphasizes **reducing harmful effects**, `combat` emphasizes **actively opposing the problem itself**.
+
+---
+
+## 716. Pressing /ˈpres.ɪŋ/
+
+- **Part of speech:** adjective; also noun/verb form of `press`
+- **Vietnamese meaning:** cấp bách, khẩn thiết, cần được giải quyết ngay _(adjective, 85%)_; việc ép/ấn/ủi hoặc hành động đang ấn _(noun/verb form, 15%)_
+
+### Usage
+
+`Pressing` most often describes a need, issue, concern, or problem that requires urgent attention. It conveys a stronger sense of urgency than `important`. It is common in policy, social affairs, and formal reports.
+
+Common structures:
+
+- `a pressing issue/problem`: vấn đề cấp bách
+- `a pressing need for + noun`: nhu cầu cấp thiết về điều gì
+- `one of the most pressing challenges`: một trong những thách thức cấp bách nhất
+- `more pressing matters`: những việc cấp thiết hơn
+
+### Examples
+
+1. **Affordable housing is a pressing issue in many major cities.**  
+   → Nhà ở có giá phải chăng là một vấn đề cấp bách ở nhiều thành phố lớn.
+
+2. **There is a pressing need to improve healthcare in rural areas.**  
+   → Có nhu cầu cấp thiết phải cải thiện dịch vụ y tế tại các vùng nông thôn.
+
+3. **The board postponed the ceremony to deal with more pressing matters.**  
+   → Hội đồng hoãn buổi lễ để giải quyết những vấn đề cấp thiết hơn.
+
+### Common collocations
+
+- **pressing issue**: vấn đề cấp bách
+- **pressing concern**: mối quan ngại cấp thiết
+- **pressing need**: nhu cầu cấp thiết
+- **pressing challenge**: thách thức cấp bách
+
+### Synonyms
+
+- **urgent** /ˈɜː.dʒənt/ _(adjective)_: khẩn cấp
+- **immediate** /ɪˈmiː.di.ət/ _(adjective)_: cần được xử lý ngay lập tức
+- **critical** /ˈkrɪt.ɪ.kəl/ _(adjective)_: cực kỳ quan trọng, có thể mang tính sống còn
+
+### Word family
+
+- **press** /pres/ _(verb)_: ấn; thúc giục; gây sức ép  
+  _Example:_ Journalists pressed officials for an explanation.  
+  → Các nhà báo thúc giục giới chức đưa ra lời giải thích.
+
+- **pressure** /ˈpreʃ.ər/ _(noun/verb)_: áp lực; gây áp lực  
+  _Example:_ Rising prices put pressure on household budgets.  
+  → Giá cả tăng gây áp lực lên ngân sách hộ gia đình.
+
+- **pressing** /ˈpres.ɪŋ/ _(adjective)_: cấp bách  
+  _Example:_ The shortage of teachers is a pressing concern.  
+  → Tình trạng thiếu giáo viên là mối quan ngại cấp bách.
+
+### Notes
+
+`Pressing` is **not** a synonym of `depressing` (gây buồn bã, chán nản). It usually modifies `need`, `issue`, `problem`, `concern`, or `matter`. As a physical activity, `pressing` can also mean **the act of pressing** something or **ironing** clothes, but the adjective sense is more relevant to news reporting.
+
+---
+
+## 717. Inheritance /ɪnˈher.ɪ.təns/
+
+- **Part of speech:** countable and uncountable noun
+- **Vietnamese meaning:** tài sản thừa kế, khoản được nhận từ người đã qua đời _(55%)_; sự thừa hưởng đặc điểm, truyền thống hoặc gen _(25%)_; cơ chế kế thừa trong lập trình hướng đối tượng _(20%)_
+
+### Usage
+
+`Inheritance` is the process of receiving money, property, traits, or other characteristics from earlier generations, and it can also mean the property received. In biology it refers to genetic transmission; in software development it describes a mechanism where one class derives properties or behavior from another class. Context determines the meaning.
+
+Common structures:
+
+- `receive an inheritance`: nhận tài sản thừa kế
+- `leave somebody an inheritance`: để lại tài sản thừa kế cho ai
+- `an inheritance from + person`: phần thừa kế từ ai
+- `inheritance tax`: thuế thừa kế
+- `inheritance in object-oriented programming`: sự kế thừa trong lập trình hướng đối tượng
+
+### Examples
+
+1. **She used part of her inheritance to establish a charitable foundation.**  
+   → Bà dùng một phần tài sản thừa kế để thành lập quỹ từ thiện.
+
+2. **The siblings disagreed about how to divide their inheritance.**  
+   → Các anh chị em bất đồng về cách chia tài sản thừa kế.
+
+3. **In Java, inheritance allows a subclass to inherit accessible members of a superclass.**  
+   → Trong Java, kế thừa cho phép một lớp con thừa hưởng các thành viên có thể truy cập được từ lớp cha.
+
+### Common collocations
+
+- **receive an inheritance**: nhận tài sản thừa kế
+- **family inheritance**: tài sản/gia sản được truyền lại trong gia đình
+- **inheritance tax**: thuế thừa kế
+- **genetic inheritance**: sự di truyền gen
+- **class inheritance**: kế thừa lớp trong lập trình
+
+### Synonyms
+
+- **legacy** /ˈleɡ.ə.si/ _(noun)_: di sản để lại, có thể là tài sản hoặc ảnh hưởng phi vật chất
+- **bequest** /bɪˈkwest/ _(noun)_: tài sản được để lại cho ai theo di chúc
+- **heredity** /həˈred.ɪ.ti/ _(noun)_: sự di truyền; gần nghĩa trong sinh học, không phải tài sản
+
+### Word family
+
+- **inherit** /ɪnˈher.ɪt/ _(verb)_: thừa kế, thừa hưởng  
+  _Example:_ He inherited the house from his aunt.  
+  → Anh ấy thừa kế căn nhà từ dì/cô của mình.
+
+- **inherited** /ɪnˈher.ɪ.tɪd/ _(adjective)_: được thừa kế; được di truyền  
+  _Example:_ The doctor asked about inherited medical conditions.  
+  → Bác sĩ hỏi về các bệnh lý di truyền.
+
+- **inheritance** /ɪnˈher.ɪ.təns/ _(noun)_: tài sản thừa kế; sự thừa hưởng; kế thừa trong lập trình  
+  _Example:_ Inheritance is one of the concepts taught in object-oriented programming.  
+  → Kế thừa là một trong những khái niệm được dạy trong lập trình hướng đối tượng.
+
+### Notes
+
+A **will** is a legal document that specifies wishes about property after death; an **inheritance** is what someone receives or the process of inheriting. `Inheritance` is not restricted to money: it can include land, shares, jewelry, or other assets. In programming, inheritance does **not** imply copying all superclass code into a subclass; it expresses a class relationship and language-defined member inheritance rules.
+
+---
+
+## 718. Frugal /ˈfruː.ɡəl/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** tiết kiệm, chi tiêu có cân nhắc và tránh lãng phí _(85%)_; giản dị, không xa hoa trong lối sống _(15%)_
+
+### Usage
+
+`Frugal` describes someone who uses money, food, or other resources carefully and avoids unnecessary spending. It can also describe an inexpensive, modest lifestyle or meal. It usually has a **positive or neutral** sense of sensible economy, unlike `stingy`, which criticizes an unwillingness to spend or share.
+
+Common structures:
+
+- `be frugal with + money/resources`: tiết kiệm trong việc dùng tiền/nguồn lực
+- `live a frugal life`: sống tiết kiệm, giản dị
+- `a frugal lifestyle`: lối sống tiết kiệm
+- `frugal spending habits`: thói quen chi tiêu tiết kiệm
+
+### Examples
+
+1. **Despite her wealth, she remained frugal and avoided unnecessary luxuries.**  
+   → Dù giàu có, bà vẫn sống tiết kiệm và tránh những thứ xa xỉ không cần thiết.
+
+2. **His frugal habits helped him save enough money to start a small business.**  
+   → Thói quen tiết kiệm giúp anh ấy dành dụm đủ tiền để khởi nghiệp kinh doanh nhỏ.
+
+3. **They prepared a frugal meal using vegetables from their garden.**  
+   → Họ chuẩn bị một bữa ăn giản dị, tiết kiệm với rau trồng trong vườn.
+
+### Common collocations
+
+- **frugal lifestyle**: lối sống tiết kiệm
+- **frugal habits**: thói quen tiết kiệm
+- **frugal with money**: tiết kiệm tiền bạc
+- **live frugally**: sống tiết kiệm
+
+### Synonyms
+
+- **thrifty** /ˈθrɪf.ti/ _(adjective)_: biết tiết kiệm, chi tiêu khôn ngoan
+- **economical** /ˌiː.kəˈnɒm.ɪ.kəl/ _(adjective)_: tiết kiệm, ít tốn kém hoặc hiệu quả về chi phí
+- **sparing** /ˈspeə.rɪŋ/ _(adjective)_: dùng ít, dè sẻn về lượng sử dụng; tùy ngữ cảnh
+
+### Word family
+
+- **frugal** /ˈfruː.ɡəl/ _(adjective)_: tiết kiệm, giản dị  
+  _Example:_ My grandparents have always been frugal with money.  
+  → Ông bà tôi luôn chi tiêu tiết kiệm.
+
+- **frugality** /fruːˈɡæl.ə.ti/ _(uncountable noun)_: tính tiết kiệm, lối sống thanh đạm  
+  _Example:_ Her frugality allowed her to support several charities.  
+  → Sự tiết kiệm giúp bà có thể hỗ trợ nhiều tổ chức từ thiện.
+
+- **frugally** /ˈfruː.ɡəl.i/ _(adverb)_: một cách tiết kiệm  
+  _Example:_ The family lived frugally while saving for a home.  
+  → Gia đình sống tiết kiệm trong khi dành dụm mua nhà.
+
+### Notes
+
+`Frugal` is not the same as `poor`: someone may be wealthy and still live frugally. Compare `frugal` (careful spending), `thrifty` (skillful saving), `cheap` (inexpensive; sometimes negatively unwilling to pay), and `stingy` (unwilling to be generous). `Frugal` usually praises **avoiding waste**, not simply spending as little as possible.
+
+---
