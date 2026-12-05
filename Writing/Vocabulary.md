@@ -42312,3 +42312,1628 @@ Common structures:
 Do not confuse **`guise`** with **`guys`**. They sound the same, but `guys` is the plural of `guy` (những người/anh chàng), while `guise` means an appearance, form, or pretext.
 
 `Under the guise of` is especially useful for reading news about fraud, misleading policies, and hidden motives; however, the expression itself does not prove that a claim of deception is true. The surrounding evidence and context matter.
+
+---
+
+## 738. Beforehand /bɪˈfɔː.hænd/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** từ trước; trước khi một việc/sự kiện diễn ra
+
+### Usage
+
+`Beforehand` means before a particular event or time, especially when describing preparation or planning. The reference event is usually already clear from the context.
+
+Common structures:
+
+- `prepare/check something beforehand`: chuẩn bị/kiểm tra trước
+- `let someone know beforehand`: báo trước cho ai
+- `plan beforehand`: lên kế hoạch từ trước
+
+### Examples
+
+1. **Please read the instructions beforehand.**  
+   → Vui lòng đọc hướng dẫn trước.
+
+2. **We booked the tickets beforehand to avoid long queues.**  
+   → Chúng tôi đặt vé trước để tránh phải xếp hàng dài.
+
+3. **If you have any questions, let me know beforehand.**  
+   → Nếu bạn có câu hỏi, hãy báo tôi trước.
+
+### Common collocations
+
+- **prepare beforehand**: chuẩn bị trước
+- **book beforehand**: đặt trước
+- **notify someone beforehand**: thông báo trước cho ai
+
+### Synonyms
+
+- **in advance /ɪn ədˈvɑːns/ _(phrase)_**: trước; nhấn mạnh việc làm sớm để chuẩn bị
+- **ahead of time /əˌhed əv ˈtaɪm/ _(phrase)_**: sớm hơn thời điểm cần thiết
+
+### Word family
+
+- **beforehand** _(adverb: từ trước)_  
+  _Example:_ We checked the route beforehand.  
+  → Chúng tôi kiểm tra tuyến đường từ trước.
+
+- **before** _(preposition/conjunction/adverb: trước)_  
+  _Example:_ Call me before the meeting.  
+  → Gọi tôi trước cuộc họp.
+
+- **advance** _(noun/verb: sự tiến triển; tiến lên; chuẩn bị trước trong một số cụm)_  
+  _Example:_ They paid in advance.  
+  → Họ thanh toán trước.
+
+### Notes
+
+`Beforehand` normally stands alone as an adverb, so do not say `beforehand the meeting`. Say `before the meeting`, or `prepare beforehand`. Compare: `before` can directly introduce a noun or clause, but `beforehand` cannot.
+---
+
+## 739. Previously /ˈpriː.vi.əs.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** trước đây; trước đó (so với một thời điểm/sự kiện đang nói đến)
+
+### Usage
+
+`Previously` refers to a time earlier than the current point in a story or discussion. It is common in academic writing, news, work experience, and descriptions of changes.
+
+Common structures:
+
+- `previously + past-tense verb`: trước đó đã làm gì
+- `previously known as + name`: trước đây có tên là
+- `as previously mentioned`: như đã đề cập trước đó
+
+### Examples
+
+1. **She previously worked as a financial analyst.**  
+   → Trước đây cô ấy làm chuyên viên phân tích tài chính.
+
+2. **The building had previously served as a library.**  
+   → Trước đó tòa nhà từng được dùng làm thư viện.
+
+3. **As previously mentioned, the deadline is Friday.**  
+   → Như đã đề cập trước đó, hạn chót là thứ Sáu.
+
+### Common collocations
+
+- **previously reported**: đã được đưa tin trước đó
+- **previously known as**: trước đây được biết đến với tên
+- **previously mentioned**: đã được nhắc đến trước đó
+
+### Synonyms
+
+- **earlier /ˈɜː.li.ər/ _(adverb)_**: sớm hơn; trước đó
+- **formerly /ˈfɔː.mə.li/ _(adverb)_**: trước đây, đặc biệt là chức năng/tên gọi cũ
+
+### Word family
+
+- **previous** _(adjective: trước đó)_  
+  _Example:_ The previous version contained a bug.  
+  → Phiên bản trước có một lỗi.
+
+- **previously** _(adverb: trước đây)_  
+  _Example:_ The service was previously free.  
+  → Trước đây dịch vụ này miễn phí.
+
+- **prior** _(adjective: trước; có trước)_  
+  _Example:_ Prior experience is helpful.  
+  → Kinh nghiệm trước đây rất hữu ích.
+
+### Notes
+
+`Previously` means "earlier than the reference time" and does not necessarily mean the old situation has ended. `Formerly` often highlights a status or identity that is no longer true. `Formerly` is already entry #224 of this vocabulary.
+---
+
+## 740. Afterward(s) UK /ˈɑːf.tə.wəd(z)/; US /ˈæf.tɚ.wɚd(z)/
+
+- **Part of speech:** adverb (variant spellings: afterward, afterwards)
+- **Vietnamese meaning:** sau đó; sau một sự kiện vừa được đề cập
+
+### Usage
+
+`Afterward` and `afterwards` mean at a later time following an event. Both spellings are correct: `afterward` is more common in American English; `afterwards` is especially common in British English.
+
+Common structures:
+
+- `sentence. Afterward(s), + sentence`: một việc xảy ra; sau đó xảy ra việc khác
+- `soon afterward(s)`: ngay sau đó
+- `shortly afterward(s)`: không lâu sau đó
+
+### Examples
+
+1. **We had dinner, and afterward we went for a walk.**  
+   → Chúng tôi ăn tối rồi sau đó đi dạo.
+
+2. **The presentation ended at noon. Shortly afterwards, the audience left.**  
+   → Bài thuyết trình kết thúc lúc trưa. Không lâu sau đó, khán giả ra về.
+
+3. **He apologized afterward for his mistake.**  
+   → Sau đó anh ấy xin lỗi vì sai lầm của mình.
+
+### Common collocations
+
+- **soon afterward(s)**: ngay sau đó
+- **shortly afterward(s)**: ít lâu sau
+- **immediately afterward(s)**: ngay lập tức sau đó
+
+### Synonyms
+
+- **later /ˈleɪ.tər/ _(adverb)_**: sau đó, về sau
+- **subsequently /ˈsʌb.sɪ.kwənt.li/ _(adverb)_**: sau đó; trang trọng hơn
+
+### Word family
+
+- **afterward** _(adverb: sau đó (US thường dùng))_  
+  _Example:_ The team met afterward.  
+  → Nhóm họp sau đó.
+
+- **afterwards** _(adverb: sau đó (UK thường dùng))_  
+  _Example:_ We talked afterwards.  
+  → Chúng tôi nói chuyện sau đó.
+
+- **after** _(preposition/conjunction/adverb: sau)_  
+  _Example:_ We left after lunch.  
+  → Chúng tôi rời đi sau bữa trưa.
+
+### Notes
+
+Do not say `afterward the meeting`. Use `after the meeting` or `the meeting ended; afterward, ...`. `Afterward(s)` describes a later event, not an ongoing period; compare `onward(s)` for continuation from a point.
+---
+
+## 741. Subsequently /ˈsʌb.sɪ.kwənt.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** sau đó; tiếp theo (theo trình tự, thường văn phong trang trọng)
+
+### Usage
+
+`Subsequently` indicates that one event happened after another. It is particularly common in reports, biographies, academic texts, and descriptions of processes.
+
+Common structures:
+
+- `sentence. Subsequently, + sentence`: sau đó, một sự việc khác diễn ra
+- `subsequently + verb`: về sau làm gì
+- `subsequently found/reported/revised`: sau đó được phát hiện/báo cáo/sửa đổi
+
+### Examples
+
+1. **The researchers collected the data and subsequently analyzed it.**  
+   → Các nhà nghiên cứu thu thập dữ liệu và sau đó phân tích dữ liệu đó.
+
+2. **The company launched its first product. Subsequently, it expanded overseas.**  
+   → Công ty ra mắt sản phẩm đầu tiên. Sau đó, công ty mở rộng ra nước ngoài.
+
+3. **The initial estimate was subsequently revised.**  
+   → Ước tính ban đầu sau đó đã được điều chỉnh.
+
+### Common collocations
+
+- **subsequently discovered**: được phát hiện sau đó
+- **subsequently revised**: được sửa đổi sau đó
+- **subsequently acquired**: được mua lại sau đó
+
+### Synonyms
+
+- **afterward(s) _(adverb)_**: sau đó; tự nhiên hơn trong hội thoại
+- **later /ˈleɪ.tər/ _(adverb)_**: sau đó, về sau
+
+### Word family
+
+- **subsequent** _(adjective: tiếp sau)_  
+  _Example:_ Subsequent tests confirmed the result.  
+  → Các thử nghiệm tiếp theo xác nhận kết quả.
+
+- **subsequently** _(adverb: sau đó)_  
+  _Example:_ The policy was subsequently changed.  
+  → Chính sách sau đó đã được thay đổi.
+
+- **sequence** _(noun: chuỗi, trình tự)_  
+  _Example:_ The events occurred in a clear sequence.  
+  → Các sự kiện diễn ra theo một trình tự rõ ràng.
+
+### Notes
+
+`Subsequently` does not necessarily mean "immediately afterward". It simply locates an event later in the sequence. Use it to sound formal, but prefer `then` or `afterwards` in casual conversation.
+---
+
+## 742. Thereafter /ˌðeərˈɑːf.tər/
+
+- **Part of speech:** adverb (formal)
+- **Vietnamese meaning:** kể từ đó trở đi; sau thời điểm/sự kiện ấy
+
+### Usage
+
+`Thereafter` points to what happened after a specified event or date. Depending on context, it can mean one later event or a situation continuing after that point. It is common in historical, legal, and formal writing.
+
+Common structures:
+
+- `sentence; thereafter, + sentence`: sau mốc đó, một sự việc diễn ra
+- `for years thereafter`: trong nhiều năm sau đó
+- `shortly thereafter`: không lâu sau đó
+
+### Examples
+
+1. **She moved abroad in 2018 and lived there for several years thereafter.**  
+   → Cô ấy chuyển ra nước ngoài năm 2018 và sống ở đó nhiều năm sau đó.
+
+2. **The agreement was signed in June. Shortly thereafter, construction began.**  
+   → Thỏa thuận được ký vào tháng Sáu. Không lâu sau đó, công việc xây dựng bắt đầu.
+
+3. **The rules were updated and remained unchanged thereafter.**  
+   → Các quy định được cập nhật và kể từ đó không thay đổi.
+
+### Common collocations
+
+- **shortly thereafter**: không lâu sau đó
+- **immediately thereafter**: ngay sau đó
+- **for many years thereafter**: trong nhiều năm sau đó
+
+### Synonyms
+
+- **after that _(phrase)_**: sau đó
+- **from then on _(phrase)_**: kể từ lúc đó trở đi; nhấn mạnh tính tiếp diễn
+
+### Word family
+
+- **thereafter** _(adverb: sau đó, kể từ đó)_  
+  _Example:_ The price remained stable thereafter.  
+  → Giá vẫn ổn định kể từ đó.
+
+- **after** _(preposition/conjunction: sau)_  
+  _Example:_ They met after the conference.  
+  → Họ gặp nhau sau hội nghị.
+
+- **henceforth** _(adverb: từ nay trở đi (văn bản trang trọng))_  
+  _Example:_ Henceforth, the rule will apply to everyone.  
+  → Từ nay quy tắc sẽ áp dụng cho mọi người.
+
+### Notes
+
+`Thereafter` is formal and refers back to a known point. For ordinary conversation, `after that` is usually more natural. Unlike `from now on`, it does not necessarily use the present moment as its starting point.
+---
+
+## 743. Eventually /ɪˈven.tʃu.ə.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** cuối cùng; rốt cuộc (sau một thời gian, nỗ lực hoặc sự chậm trễ)
+
+### Usage
+
+`Eventually` means something happens in the end, often after waiting, difficulty, many steps, or a long process. It focuses on the eventual result, not merely the next event.
+
+Common structures:
+
+- `eventually + verb`: cuối cùng làm được/đã xảy ra
+- `will eventually + verb`: rồi cuối cùng sẽ xảy ra
+- `eventually succeed/agree/realize`: cuối cùng thành công/đồng ý/nhận ra
+
+### Examples
+
+1. **After months of practice, she eventually passed the driving test.**  
+   → Sau nhiều tháng luyện tập, cuối cùng cô ấy đã vượt qua kỳ thi lái xe.
+
+2. **The server was slow at first but eventually recovered.**  
+   → Máy chủ ban đầu hoạt động chậm nhưng cuối cùng đã phục hồi.
+
+3. **If we keep improving the design, we will eventually find a solution.**  
+   → Nếu liên tục cải thiện thiết kế, cuối cùng chúng ta sẽ tìm ra giải pháp.
+
+### Common collocations
+
+- **eventually succeed**: cuối cùng thành công
+- **eventually become**: cuối cùng trở thành
+- **eventually realize**: cuối cùng nhận ra
+
+### Synonyms
+
+- **in the end _(phrase)_**: cuối cùng, sau cùng
+- **ultimately /ˈʌl.tɪ.mət.li/ _(adverb)_**: rốt cuộc; nhấn mạnh kết quả hoặc yếu tố quyết định
+
+### Word family
+
+- **eventual** _(adjective: cuối cùng, sau cùng)_  
+  _Example:_ The eventual outcome surprised everyone.  
+  → Kết quả cuối cùng khiến mọi người ngạc nhiên.
+
+- **eventually** _(adverb: cuối cùng)_  
+  _Example:_ They eventually reached an agreement.  
+  → Cuối cùng họ đã đạt được thỏa thuận.
+
+- **eventuality** _(noun: tình huống có thể xảy ra)_  
+  _Example:_ We must plan for every eventuality.  
+  → Chúng ta phải lập kế hoạch cho mọi tình huống có thể xảy ra.
+
+### Notes
+
+`Eventually` does not simply mean the last item in a list of instructions. Use `finally` for the final step of a procedure. For example, `Finally, click Save`; do not use `Eventually, click Save`.
+---
+
+## 744. Immediately /ɪˈmiː.di.ət.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** ngay lập tức; không chậm trễ; ngay sát trước/sau (một mốc)
+
+### Usage
+
+`Immediately` means without any delay. When used with `before` or `after`, it means directly adjacent in time, with essentially no intervening event.
+
+Common structures:
+
+- `immediately + verb`: ngay lập tức làm gì
+- `immediately before/after + noun/clause`: ngay trước/sau một sự kiện
+- `respond/act/leave immediately`: phản hồi/hành động/rời đi ngay
+
+### Examples
+
+1. **Please contact the support team immediately.**  
+   → Hãy liên hệ với nhóm hỗ trợ ngay lập tức.
+
+2. **The alarm sounded immediately after the power failure.**  
+   → Chuông báo vang lên ngay sau khi mất điện.
+
+3. **She recognized him immediately.**  
+   → Cô ấy nhận ra anh ấy ngay lập tức.
+
+### Common collocations
+
+- **immediately after**: ngay sau
+- **immediately before**: ngay trước
+- **take action immediately**: hành động ngay lập tức
+
+### Synonyms
+
+- **instantly /ˈɪn.stənt.li/ _(adverb)_**: ngay lập tức
+- **without delay _(phrase)_**: không trì hoãn
+
+### Word family
+
+- **immediate** _(adjective: ngay lập tức; sát cạnh)_  
+  _Example:_ The issue requires immediate attention.  
+  → Vấn đề cần được chú ý ngay.
+
+- **immediately** _(adverb: ngay lập tức)_  
+  _Example:_ We replied immediately.  
+  → Chúng tôi trả lời ngay lập tức.
+
+- **immediacy** _(noun: tính cấp bách/tức thời)_  
+  _Example:_ The message conveyed a sense of immediacy.  
+  → Thông điệp thể hiện cảm giác cấp bách.
+
+### Notes
+
+`Immediately` emphasizes no delay. `Soon` means after a short but not necessarily zero-length delay. Compare `immediately afterward` (ngay lập tức sau đó) with `eventually` (cuối cùng, sau một quá trình).
+---
+
+## 745. Onward(s) UK /ˈɒn.wəd(z)/; US /ˈɑːn.wɚd(z)/
+
+- **Part of speech:** adverb (also adjective `onward`)
+- **Vietnamese meaning:** trở đi; tiếp tục tiến về phía trước (trong thời gian hoặc không gian)
+
+### Usage
+
+`Onward` or `onwards` describes movement or continuation forward. In time expressions, it usually follows a starting date, period, or moment: `from January onward(s)`. Both variants are correct; `onwards` is more common in British English.
+
+Common structures:
+
+- `from + time + onward(s)`: từ mốc thời gian đó trở đi
+- `onward journey/flight`: chặng hành trình/chuyến bay tiếp theo (adjective)
+- `move/continue onward(s)`: tiếp tục tiến về phía trước
+
+### Examples
+
+1. **From next Monday onward, the library will open earlier.**  
+   → Từ thứ Hai tuần sau trở đi, thư viện sẽ mở cửa sớm hơn.
+
+2. **The course is suitable for learners from age sixteen onward.**  
+   → Khóa học phù hợp với người học từ 16 tuổi trở lên.
+
+3. **The hikers continued onward despite the rain.**  
+   → Những người đi bộ đường dài tiếp tục tiến về phía trước dù trời mưa.
+
+### Common collocations
+
+- **from 2027 onward(s)**: từ năm 2027 trở đi
+- **from this point onward(s)**: kể từ thời điểm này trở đi
+- **onward journey**: hành trình tiếp theo
+
+### Synonyms
+
+- **from then on _(phrase)_**: kể từ đó trở đi
+- **forward /ˈfɔː.wəd/ _(adverb)_**: về phía trước; cũng có thể mang nghĩa tiến tới tương lai
+
+### Word family
+
+- **onward** _(adverb/adjective: tiến tiếp, trở đi)_  
+  _Example:_ We moved onward after a short break.  
+  → Chúng tôi đi tiếp sau giờ nghỉ ngắn.
+
+- **onwards** _(adverb: trở đi, tiến tiếp)_  
+  _Example:_ From April onwards, prices will change.  
+  → Từ tháng Tư trở đi, giá sẽ thay đổi.
+
+- **onward journey** _(noun phrase: chặng hành trình tiếp theo)_  
+  _Example:_ Our onward journey began at dawn.  
+  → Chặng hành trình tiếp theo của chúng tôi bắt đầu lúc bình minh.
+
+### Notes
+
+Time-related `onward(s)` signals continuation from a point, whereas `afterward(s)` marks something happening after a preceding event. For time, `from July onward(s)` is more natural than using `onward(s)` alone.
+---
+
+## 746. From now on /frəm ˈnaʊ ˈɒn/
+
+- **Part of speech:** adverbial phrase
+- **Vietnamese meaning:** từ bây giờ trở đi; kể từ giờ
+
+### Usage
+
+`From now on` introduces a new rule, habit, intention, or situation beginning at the present moment and continuing into the future.
+
+Common structures:
+
+- `from now on, + clause`: từ bây giờ trở đi...
+- `will + verb + from now on`: từ giờ sẽ làm gì
+- `from now on, always/never + verb`: từ giờ luôn/không bao giờ làm gì
+
+### Examples
+
+1. **From now on, I will review English vocabulary every evening.**  
+   → Từ bây giờ trở đi, tôi sẽ ôn từ vựng tiếng Anh mỗi tối.
+
+2. **All changes must be approved from now on.**  
+   → Từ giờ trở đi, mọi thay đổi đều phải được phê duyệt.
+
+3. **We should communicate more clearly from now on.**  
+   → Từ nay chúng ta nên giao tiếp rõ ràng hơn.
+
+### Common collocations
+
+- **from now on, I will...**: từ giờ tôi sẽ...
+- **starting from now**: bắt đầu từ bây giờ
+- **from this moment on**: kể từ khoảnh khắc này
+
+### Synonyms
+
+- **henceforth /ˌhensˈfɔːθ/ _(adverb)_**: từ nay trở đi; trang trọng
+- **going forward _(phrase)_**: trong thời gian tới; thường trong công việc
+
+### Word family
+
+- **from now on** _(fixed phrase: từ nay trở đi)_  
+  _Example:_ From now on, I will be more careful.  
+  → Từ giờ tôi sẽ cẩn thận hơn.
+
+- **from then on** _(related fixed phrase: kể từ lúc đó trở đi)_  
+  _Example:_ From then on, he worked remotely.  
+  → Từ lúc đó trở đi, anh ấy làm việc từ xa.
+
+- **henceforth** _(related adverb: từ nay trở đi)_  
+  _Example:_ Henceforth, ID cards are required.  
+  → Từ nay, thẻ căn cước là bắt buộc.
+
+### Notes
+
+`From now on` starts at the present moment. For a past turning point, use `from then on`. For a specified future date, use `from next month onward(s)` rather than `from now on` if the change has not begun yet.
+---
+
+## 747. From then on /frəm ˈðen ˈɒn/
+
+- **Part of speech:** adverbial phrase
+- **Vietnamese meaning:** kể từ lúc đó trở đi (mốc thường nằm trong quá khứ)
+
+### Usage
+
+`From then on` means starting at a time already mentioned in a story and continuing after that point. It is particularly useful in narratives about turning points and long-term changes.
+
+Common structures:
+
+- `past event. From then on, + clause`: sự kiện quá khứ; từ đó về sau...
+- `from then on, + past simple`: kể từ đó, một thói quen/trạng thái mới hình thành
+- `from then on, never/always + verb`: từ đó về sau không bao giờ/luôn làm gì
+
+### Examples
+
+1. **I failed the interview in 2022. From then on, I practiced speaking every day.**  
+   → Tôi trượt phỏng vấn năm 2022. Kể từ đó, tôi luyện nói mỗi ngày.
+
+2. **They moved to a new city, and from then on their lives changed.**  
+   → Họ chuyển đến thành phố mới, và từ đó cuộc sống của họ thay đổi.
+
+3. **The team fixed the error; from then on, the system ran smoothly.**  
+   → Nhóm đã sửa lỗi; kể từ đó hệ thống chạy trơn tru.
+
+### Common collocations
+
+- **from that day on**: kể từ ngày đó
+- **from that moment on**: kể từ khoảnh khắc đó
+- **from then on**: kể từ lúc đó trở đi
+
+### Synonyms
+
+- **thereafter /ˌðeərˈɑːf.tər/ _(adverb)_**: kể từ đó/sau đó; trang trọng hơn
+- **ever since _(phrase)_**: kể từ đó đến nay; nhấn mạnh liên hệ với hiện tại
+
+### Word family
+
+- **from then on** _(fixed phrase: từ đó về sau)_  
+  _Example:_ From then on, they kept in touch.  
+  → Từ đó về sau, họ giữ liên lạc.
+
+- **from now on** _(related fixed phrase: từ giờ trở đi)_  
+  _Example:_ From now on, meetings start at nine.  
+  → Từ giờ các cuộc họp bắt đầu lúc chín giờ.
+
+- **since then** _(related phrase: từ đó đến nay)_  
+  _Example:_ She has lived there since then.  
+  → Cô ấy đã sống ở đó kể từ thời điểm đó.
+
+### Notes
+
+`From then on` is anchored to an earlier point in a narrative; `from now on` is anchored to the present. `Ever since` commonly links that past point to the present, often with the present perfect tense.
+---
+
+## 748. Henceforth /ˌhensˈfɔːθ/
+
+- **Part of speech:** adverb (formal)
+- **Vietnamese meaning:** từ nay trở đi; kể từ thời điểm này (thường trong quy định hoặc tuyên bố)
+
+### Usage
+
+`Henceforth` is a formal way to say `from now on`. It is often used in legal documents, official notices, instructions, and declarations.
+
+Common structures:
+
+- `henceforth, + clause`: từ nay trở đi...
+- `shall henceforth + verb`: từ nay sẽ phải... (văn phong pháp lý)
+- `will henceforth be known as`: từ nay sẽ được biết đến với tên
+
+### Examples
+
+1. **Henceforth, visitors must register at reception.**  
+   → Từ nay, khách đến thăm phải đăng ký tại quầy lễ tân.
+
+2. **The department shall henceforth be known as the Research Office.**  
+   → Từ nay bộ phận sẽ được gọi là Văn phòng Nghiên cứu.
+
+3. **The policy will henceforth apply to all employees.**  
+   → Kể từ nay chính sách sẽ áp dụng cho tất cả nhân viên.
+
+### Common collocations
+
+- **shall henceforth**: từ nay sẽ (cách diễn đạt chính thức)
+- **henceforth be known as**: từ nay được gọi là
+- **henceforth apply**: từ nay áp dụng
+
+### Synonyms
+
+- **from now on _(phrase)_**: từ bây giờ trở đi; thông dụng hơn
+- **hereafter /ˌhɪərˈɑːf.tər/ _(adverb)_**: từ nay về sau; thường trang trọng/pháp lý
+
+### Word family
+
+- **henceforth** _(adverb: từ nay trở đi)_  
+  _Example:_ Henceforth, payments must be electronic.  
+  → Từ nay phải thanh toán điện tử.
+
+- **hence** _(adverb: vì thế, do đó (khác nghĩa thời gian))_  
+  _Example:_ The road was flooded; hence, we turned back.  
+  → Đường bị ngập nên chúng tôi quay lại.
+
+- **from now on** _(related phrase: từ giờ trở đi)_  
+  _Example:_ From now on, be punctual.  
+  → Từ nay hãy đúng giờ.
+
+### Notes
+
+`Henceforth` is not suitable for most everyday conversations because it sounds formal or ceremonial. Despite containing `hence`, it means `from now on`, not simply `therefore`.
+---
+
+## 749. Going forward /ˌɡəʊ.ɪŋ ˈfɔː.wəd/
+
+- **Part of speech:** adverbial phrase (common in business)
+- **Vietnamese meaning:** trong thời gian tới; từ nay trở đi; hướng về tương lai
+
+### Usage
+
+`Going forward` introduces plans, expectations, or policies for the future. It is especially common in business meetings, reports, and professional communication.
+
+Common structures:
+
+- `going forward, + clause`: trong thời gian tới...
+- `going forward, we will/should + verb`: từ nay chúng ta sẽ/nên làm gì
+- `strategy/plans going forward`: chiến lược/kế hoạch cho thời gian tới
+
+### Examples
+
+1. **Going forward, we will release updates every two weeks.**  
+   → Trong thời gian tới, chúng tôi sẽ phát hành bản cập nhật hai tuần một lần.
+
+2. **The company needs to reduce costs going forward.**  
+   → Công ty cần cắt giảm chi phí trong thời gian tới.
+
+3. **Our priority going forward is customer satisfaction.**  
+   → Ưu tiên của chúng tôi trong thời gian tới là sự hài lòng của khách hàng.
+
+### Common collocations
+
+- **moving forward**: tiến về phía trước; trong thời gian tới
+- **plans going forward**: các kế hoạch sắp tới
+- **priorities going forward**: những ưu tiên trong tương lai
+
+### Synonyms
+
+- **in future /ɪn ˈfjuː.tʃər/ _(phrase)_**: trong tương lai; từ nay về sau
+- **from now on _(phrase)_**: từ bây giờ trở đi; thường là quy tắc rõ ràng
+
+### Word family
+
+- **go** _(verb: đi, tiến)_  
+  _Example:_ We need to go ahead with the plan.  
+  → Chúng ta cần tiếp tục kế hoạch.
+
+- **forward** _(adverb/adjective: về phía trước)_  
+  _Example:_ The project is moving forward.  
+  → Dự án đang tiến triển.
+
+- **going forward** _(fixed phrase: trong thời gian tới)_  
+  _Example:_ Going forward, reports will be shorter.  
+  → Trong thời gian tới, báo cáo sẽ ngắn hơn.
+
+### Notes
+
+`Going forward` does not specify an exact start date, and may sound like corporate jargon if overused. Use `from January onward` when you need a precise starting point, or `in the future` for simpler general writing.
+---
+
+## 750. Ever since /ˌev.ə ˈsɪns/
+
+- **Part of speech:** adverbial phrase; also conjunction (`ever since + clause`)
+- **Vietnamese meaning:** kể từ đó cho đến nay; suốt từ thời điểm ấy
+
+### Usage
+
+`Ever since` emphasizes that a situation or repeated event began at a past point and has continued up to the present. Present perfect is common, though other tenses are possible when the context refers to a past narrative.
+
+Common structures:
+
+- `ever since + past event/clause`: kể từ khi một việc trong quá khứ xảy ra
+- `have/has + past participle + ever since`: đã... suốt từ đó đến nay
+- `ever since then`: kể từ lúc đó đến nay
+
+### Examples
+
+1. **I met her in 2020, and we have been friends ever since.**  
+   → Tôi gặp cô ấy vào năm 2020 và chúng tôi là bạn kể từ đó đến nay.
+
+2. **Ever since he moved abroad, he has called his family every weekend.**  
+   → Từ khi chuyển ra nước ngoài, cuối tuần nào anh ấy cũng gọi điện cho gia đình.
+
+3. **The software has performed better ever since the update.**  
+   → Phần mềm hoạt động tốt hơn kể từ khi cập nhật.
+
+### Common collocations
+
+- **ever since then**: kể từ lúc đó đến nay
+- **ever since childhood**: từ thời thơ ấu đến nay
+- **ever since the incident**: kể từ sự việc đó đến nay
+
+### Synonyms
+
+- **since /sɪns/ _(preposition/conjunction/adverb)_**: kể từ; trung tính hơn
+- **from that time until now _(phrase)_**: từ thời điểm đó cho đến hiện tại
+
+### Word family
+
+- **ever since** _(phrase: kể từ đó đến nay)_  
+  _Example:_ He has loved music ever since.  
+  → Anh ấy yêu âm nhạc kể từ đó.
+
+- **since** _(preposition/conjunction/adverb: kể từ)_  
+  _Example:_ We have worked together since 2021.  
+  → Chúng tôi làm việc cùng nhau từ năm 2021.
+
+- **since then** _(related phrase: từ đó đến nay)_  
+  _Example:_ She has improved since then.  
+  → Cô ấy đã tiến bộ kể từ đó.
+
+### Notes
+
+Use `since 2020` for a starting date and `for six years` for a duration. Do not use present perfect with a closed time expression such as `yesterday` as the duration start without a `since` structure. `Ever since` strongly emphasizes continuity.
+---
+
+## 751. As of /ˈæz əv/
+
+- **Part of speech:** prepositional phrase
+- **Vietnamese meaning:** kể từ (ngày chính thức có hiệu lực); tính đến (mốc thời gian được lấy làm chuẩn)
+
+### Usage
+
+`As of` has two important uses: stating when a rule or status takes effect, and stating the position or facts known at a reference date. It is common in policies, contracts, business updates, and statistics.
+
+Common structures:
+
+- `as of + date/time`: kể từ hoặc tính đến mốc thời gian
+- `effective as of + date`: có hiệu lực kể từ ngày
+- `as of today/now`: tính đến hôm nay/bây giờ
+
+### Examples
+
+1. **As of January 1, the new pricing policy will take effect.**  
+   → Kể từ ngày 1 tháng 1, chính sách giá mới sẽ có hiệu lực.
+
+2. **As of today, we have received 120 applications.**  
+   → Tính đến hôm nay, chúng tôi đã nhận được 120 hồ sơ.
+
+3. **The database contained 40,000 records as of the end of June.**  
+   → Cơ sở dữ liệu có 40.000 bản ghi tính đến cuối tháng Sáu.
+
+### Common collocations
+
+- **as of today**: tính đến hôm nay
+- **as of the end of the year**: tính đến cuối năm
+- **effective as of**: có hiệu lực kể từ
+
+### Synonyms
+
+- **effective from _(phrase)_**: có hiệu lực từ; nhấn mạnh ngày bắt đầu
+- **as at _(phrase, chiefly UK business)_**: tính tại một thời điểm; dùng trong báo cáo tài chính
+
+### Word family
+
+- **as of** _(fixed prepositional phrase: tính đến/kể từ)_  
+  _Example:_ As of Monday, registration is open.  
+  → Kể từ thứ Hai, việc đăng ký được mở.
+
+- **as at** _(related financial phrase: tính tại một mốc)_  
+  _Example:_ The balance as at March 31 was positive.  
+  → Số dư tại ngày 31 tháng 3 là dương.
+
+- **effective** _(adjective: có hiệu lực)_  
+  _Example:_ The change is effective immediately.  
+  → Thay đổi có hiệu lực ngay lập tức.
+
+### Notes
+
+`As of June 1` can mean either "effective from June 1" or "the situation on June 1"; the rest of the sentence decides. `As of` is followed by a date, time, or noun phrase, not ordinarily a full finite clause.
+---
+
+## 752. Meanwhile /ˈmiːn.waɪl/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** trong lúc đó; đồng thời (hai tình huống xảy ra ở cùng giai đoạn)
+
+### Usage
+
+`Meanwhile` connects simultaneous or overlapping events. It can also contrast what different people or groups are doing at about the same time.
+
+Common structures:
+
+- `sentence. Meanwhile, + sentence`: trong khi đó, một việc khác đang diễn ra
+- `meanwhile, back at + place`: trong lúc đó, trở lại địa điểm...
+- `meanwhile + subject + verb`: trong khi đó ai làm gì
+
+### Examples
+
+1. **I was writing the report. Meanwhile, my colleague was reviewing the data.**  
+   → Tôi đang viết báo cáo. Trong lúc đó, đồng nghiệp của tôi đang rà soát dữ liệu.
+
+2. **Sales increased in Asia. Meanwhile, demand in Europe declined.**  
+   → Doanh số tăng ở châu Á. Trong khi đó, nhu cầu ở châu Âu giảm.
+
+3. **The food was cooking. Meanwhile, we set the table.**  
+   → Thức ăn đang được nấu. Trong lúc đó, chúng tôi dọn bàn.
+
+### Common collocations
+
+- **meanwhile, back at the office**: trong lúc đó, tại văn phòng
+- **meanwhile, elsewhere**: trong lúc đó, ở nơi khác
+- **meanwhile, demand increased**: trong khi đó, nhu cầu tăng
+
+### Synonyms
+
+- **at the same time _(phrase)_**: đồng thời
+- **in the meantime _(phrase)_**: trong thời gian chờ đợi; nhấn mạnh khoảng chờ
+
+### Word family
+
+- **meanwhile** _(adverb: trong lúc đó)_  
+  _Example:_ She studied; meanwhile, he cooked.  
+  → Cô ấy học; trong lúc đó anh ấy nấu ăn.
+
+- **in the meantime** _(related phrase: trong lúc chờ)_  
+  _Example:_ In the meantime, you can read the guide.  
+  → Trong lúc chờ, bạn có thể đọc hướng dẫn.
+
+- **simultaneous** _(related adjective: đồng thời)_  
+  _Example:_ The two events were simultaneous.  
+  → Hai sự kiện diễn ra đồng thời.
+
+### Notes
+
+`Meanwhile` is an adverb, not a conjunction joining two clauses directly like `while`. Natural: `I cooked while he cleaned`; or `I cooked. Meanwhile, he cleaned.` Not: `I cooked meanwhile he cleaned.`
+---
+
+## 753. In the meantime /ɪn ðə ˈmiːn.taɪm/
+
+- **Part of speech:** adverbial phrase
+- **Vietnamese meaning:** trong lúc chờ đợi; trong khoảng thời gian giữa hai sự kiện
+
+### Usage
+
+`In the meantime` means during the period before something expected happens. It often suggests a practical activity while people wait.
+
+Common structures:
+
+- `in the meantime, + clause`: trong lúc chờ đợi...
+- `until + event; in the meantime...`: trước khi sự kiện đến, trong lúc đó...
+- `what to do in the meantime`: cần làm gì trong lúc chờ
+
+### Examples
+
+1. **The interview starts in an hour. In the meantime, please complete this form.**  
+   → Buổi phỏng vấn bắt đầu trong một giờ nữa. Trong lúc chờ, vui lòng hoàn thành biểu mẫu này.
+
+2. **Your order will arrive on Friday. In the meantime, you can track it online.**  
+   → Đơn hàng sẽ đến vào thứ Sáu. Trong lúc chờ, bạn có thể theo dõi trực tuyến.
+
+3. **The team is investigating the issue. In the meantime, use the backup system.**  
+   → Nhóm đang điều tra vấn đề. Trong lúc đó, hãy dùng hệ thống dự phòng.
+
+### Common collocations
+
+- **in the meantime, please...**: trong lúc chờ, vui lòng...
+- **what can I do in the meantime?**: trong lúc chờ tôi có thể làm gì?
+- **in the meantime, we can...**: trong lúc chờ, chúng ta có thể...
+
+### Synonyms
+
+- **meanwhile /ˈmiːn.waɪl/ _(adverb)_**: trong lúc đó; không nhất thiết nói về chờ đợi
+- **while waiting _(phrase)_**: trong khi chờ
+
+### Word family
+
+- **in the meantime** _(fixed phrase: trong lúc chờ)_  
+  _Example:_ In the meantime, prepare the documents.  
+  → Trong lúc chờ, hãy chuẩn bị tài liệu.
+
+- **meantime** _(noun: khoảng thời gian xen giữa)_  
+  _Example:_ We can rest in the meantime.  
+  → Chúng ta có thể nghỉ trong lúc chờ.
+
+- **meanwhile** _(related adverb: trong khi đó)_  
+  _Example:_ Meanwhile, another team was testing.  
+  → Trong khi đó, nhóm khác đang kiểm thử.
+
+### Notes
+
+`Meanwhile` works for any two overlapping events. `In the meantime` is especially useful when waiting for a future event. Both can begin a sentence and take a comma in that position.
+---
+
+## 754. Simultaneously /ˌsɪm.əlˈteɪ.ni.əs.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** đồng thời; cùng một lúc
+
+### Usage
+
+`Simultaneously` means at exactly or essentially the same time. It is more precise and formal than `meanwhile`, and common in technology, science, media, and processes.
+
+Common structures:
+
+- `two events occur simultaneously`: hai sự kiện diễn ra đồng thời
+- `simultaneously + verb`: đồng thời làm gì
+- `run/process/operate simultaneously`: chạy/xử lý/hoạt động cùng lúc
+
+### Examples
+
+1. **The application can process multiple requests simultaneously.**  
+   → Ứng dụng có thể xử lý nhiều yêu cầu đồng thời.
+
+2. **Two alarms sounded simultaneously.**  
+   → Hai chuông báo kêu cùng một lúc.
+
+3. **The company launched the service in three countries simultaneously.**  
+   → Công ty ra mắt dịch vụ tại ba quốc gia cùng lúc.
+
+### Common collocations
+
+- **run simultaneously**: chạy đồng thời
+- **occur simultaneously**: xảy ra đồng thời
+- **simultaneously monitor**: giám sát đồng thời
+
+### Synonyms
+
+- **at the same time _(phrase)_**: cùng lúc
+- **concurrently /kənˈkʌr.ənt.li/ _(adverb)_**: đồng thời, nhất là các tiến trình; không luôn đúng từng khoảnh khắc
+
+### Word family
+
+- **simultaneous** _(adjective: đồng thời)_  
+  _Example:_ There were two simultaneous meetings.  
+  → Có hai cuộc họp diễn ra đồng thời.
+
+- **simultaneously** _(adverb: cùng lúc)_  
+  _Example:_ Both systems restarted simultaneously.  
+  → Cả hai hệ thống khởi động lại cùng lúc.
+
+- **simultaneity** _(noun: tính đồng thời)_  
+  _Example:_ The experiment examined simultaneity.  
+  → Thí nghiệm nghiên cứu tính đồng thời.
+
+### Notes
+
+`Simultaneously` suggests actual overlap in time, often at the same instant. In software, `concurrently` can mean tasks make progress in overlapping time windows without literally executing at the same instant; these are not always exact synonyms.
+---
+
+## 755. Throughout /θruːˈaʊt/
+
+- **Part of speech:** preposition; adverb
+- **Vietnamese meaning:** trong suốt toàn bộ thời gian; khắp toàn bộ phạm vi
+
+### Usage
+
+`Throughout` means during the whole period, not just at one point within it. It can also mean everywhere in a place, but time is the focus here.
+
+Common structures:
+
+- `throughout + period`: trong suốt giai đoạn
+- `throughout the day/night/year`: suốt ngày/đêm/năm
+- `remain/continue + state + throughout`: duy trì trạng thái xuyên suốt
+
+### Examples
+
+1. **It rained throughout the night.**  
+   → Trời mưa suốt đêm.
+
+2. **She remained focused throughout the examination.**  
+   → Cô ấy giữ tập trung suốt kỳ thi.
+
+3. **The service was available throughout the weekend.**  
+   → Dịch vụ hoạt động suốt cuối tuần.
+
+### Common collocations
+
+- **throughout the year**: suốt cả năm
+- **throughout the process**: xuyên suốt quá trình
+- **throughout the day**: suốt cả ngày
+
+### Synonyms
+
+- **all through _(phrase)_**: suốt, xuyên suốt
+- **for the entire duration of _(phrase)_**: trong toàn bộ thời lượng của
+
+### Word family
+
+- **throughout** _(preposition/adverb: trong suốt)_  
+  _Example:_ The connection stayed stable throughout.  
+  → Kết nối duy trì ổn định xuyên suốt.
+
+- **through** _(preposition/adverb: xuyên qua; suốt)_  
+  _Example:_ We worked through the night.  
+  → Chúng tôi làm việc xuyên đêm.
+
+- **during** _(related preposition: trong khi, trong khoảng thời gian)_  
+  _Example:_ She spoke during the seminar.  
+  → Cô ấy phát biểu trong hội thảo.
+
+### Notes
+
+`Throughout` generally indicates the whole period, whereas `during` only means at some time within the period. `During the meeting, my phone rang` does not imply that it rang for the entire meeting.
+---
+
+## 756. During UK /ˈdjʊə.rɪŋ/; US /ˈdʊr.ɪŋ/
+
+- **Part of speech:** preposition
+- **Vietnamese meaning:** trong, trong lúc, trong khoảng thời gian (một sự kiện/giai đoạn)
+
+### Usage
+
+`During` introduces a noun phrase naming the period or event in which something happens. It does not by itself say that the action lasted for the whole period.
+
+Common structures:
+
+- `during + noun/noun phrase`: trong thời gian của một sự kiện
+- `during the meeting/holiday`: trong cuộc họp/kỳ nghỉ
+- `during + time period`: trong một giai đoạn
+
+### Examples
+
+1. **My phone rang during the meeting.**  
+   → Điện thoại của tôi reo trong cuộc họp.
+
+2. **Many people travel during the summer.**  
+   → Nhiều người đi du lịch vào mùa hè.
+
+3. **The server stopped responding during the deployment.**  
+   → Máy chủ ngừng phản hồi trong quá trình triển khai.
+
+### Common collocations
+
+- **during the meeting**: trong cuộc họp
+- **during the day**: vào ban ngày
+- **during the pandemic**: trong thời kỳ đại dịch
+
+### Synonyms
+
+- **in /ɪn/ _(preposition)_**: trong một khoảng thời gian/hoàn cảnh; nghĩa rộng hơn
+- **throughout /θruːˈaʊt/ _(preposition)_**: trong suốt toàn bộ khoảng thời gian
+
+### Word family
+
+- **during** _(preposition: trong khi)_  
+  _Example:_ He took notes during the lecture.  
+  → Anh ấy ghi chép trong bài giảng.
+
+- **while** _(related conjunction: trong khi + mệnh đề)_  
+  _Example:_ He took notes while she spoke.  
+  → Anh ấy ghi chép trong khi cô ấy nói.
+
+- **duration** _(related noun: khoảng thời gian kéo dài)_  
+  _Example:_ The duration of the call was ten minutes.  
+  → Cuộc gọi kéo dài mười phút.
+
+### Notes
+
+`During` must be followed by a noun phrase: `during the meeting`, not `during I was working`. For a full clause use `while I was working`. Use `for two hours` to state a duration, not `during two hours` in ordinary English.
+---
+
+## 757. While /waɪl/
+
+- **Part of speech:** conjunction; also noun in `a while`
+- **Vietnamese meaning:** trong khi; đồng thời; mặc dù (nghĩa tương phản)
+
+### Usage
+
+`While` commonly connects two clauses describing actions that overlap in time. It can also express contrast, similar to `although`; context determines the meaning.
+
+Common structures:
+
+- `while + subject + verb`: trong khi ai đó làm gì
+- `do A while doing B`: làm A trong lúc làm B
+- `while + clause, + main clause`: trong khi một việc xảy ra, việc khác diễn ra
+
+### Examples
+
+1. **I listened to music while I was cooking.**  
+   → Tôi nghe nhạc trong khi nấu ăn.
+
+2. **While the files were uploading, we checked the documentation.**  
+   → Trong lúc các tệp đang được tải lên, chúng tôi kiểm tra tài liệu.
+
+3. **While the first solution is faster, the second is easier to maintain.**  
+   → Mặc dù giải pháp đầu tiên nhanh hơn, giải pháp thứ hai dễ bảo trì hơn.
+
+### Common collocations
+
+- **while waiting**: trong khi chờ
+- **while working**: trong khi làm việc
+- **while I was...**: trong khi tôi đang...
+
+### Synonyms
+
+- **as /æz/ _(conjunction)_**: khi, trong lúc; nhiều cách dùng khác
+- **whilst /waɪlst/ _(conjunction, chiefly British)_**: trong khi; trang trọng hơn hoặc mang sắc thái Anh-Anh
+
+### Word family
+
+- **while** _(conjunction: trong khi)_  
+  _Example:_ Call me while you are there.  
+  → Gọi tôi khi bạn đang ở đó.
+
+- **a while** _(noun phrase: một lúc)_  
+  _Example:_ Please wait a while.  
+  → Vui lòng đợi một lúc.
+
+- **meanwhile** _(related adverb: trong khi đó)_  
+  _Example:_ Meanwhile, the other team worked.  
+  → Trong khi đó, nhóm còn lại làm việc.
+
+### Notes
+
+`While` is followed by a clause (`while I was sleeping`), whereas `during` is followed by a noun phrase (`during my sleep`). `While` can mean `although`, so do not assume every use refers to time.
+---
+
+## 758. Until / Till /ənˈtɪl/; /tɪl/
+
+- **Part of speech:** preposition; conjunction
+- **Vietnamese meaning:** cho đến (một mốc); đến khi; tiếp tục tới một thời điểm
+
+### Usage
+
+`Until` and `till` indicate that an action or situation continues up to a specified time. Both are correct; `till` is less formal in many contexts. `Until` can introduce a noun phrase or a clause.
+
+Common structures:
+
+- `until/till + time`: cho đến một thời điểm
+- `until/till + subject + verb`: cho đến khi một sự kiện xảy ra
+- `not ... until + time/clause`: mãi đến lúc nào mới...
+
+### Examples
+
+1. **I will stay here until Friday.**  
+   → Tôi sẽ ở đây cho đến thứ Sáu.
+
+2. **Wait until the download finishes.**  
+   → Hãy đợi đến khi quá trình tải xuống hoàn tất.
+
+3. **He did not leave until midnight.**  
+   → Mãi đến nửa đêm anh ấy mới rời đi.
+
+### Common collocations
+
+- **until tomorrow**: cho đến ngày mai
+- **until further notice**: cho đến khi có thông báo mới
+- **not until midnight**: mãi đến nửa đêm
+
+### Synonyms
+
+- **up to /ˌʌp ˈtuː/ _(phrase)_**: đến mức/đến mốc; tùy ngữ cảnh
+- **through /θruː/ _(preposition, chiefly US temporal usage)_**: đến hết một mốc thời gian, gồm cả mốc đó
+
+### Word family
+
+- **until** _(preposition/conjunction: cho đến)_  
+  _Example:_ Stay until the end.  
+  → Hãy ở lại đến khi kết thúc.
+
+- **till** _(preposition/conjunction: cho đến (ít trang trọng hơn))_  
+  _Example:_ Wait till Friday.  
+  → Đợi đến thứ Sáu.
+
+- **up until** _(related phrase: mãi cho đến)_  
+  _Example:_ The store was open up until midnight.  
+  → Cửa hàng mở tới tận nửa đêm.
+
+### Notes
+
+`Until` focuses on an activity lasting up to a point; `by` indicates a deadline. `I will work until Friday` means work continues up to Friday. `Finish by Friday` means completion no later than Friday. `Till` is a complete word, not an abbreviation of `until`; avoid the misspelling `untill`.
+---
+
+## 759. By /baɪ/
+
+- **Part of speech:** preposition (time/deadline sense)
+- **Vietnamese meaning:** chậm nhất vào; trước hoặc tại một thời điểm nhất định
+
+### Usage
+
+`By` introduces a deadline: an action must be finished no later than that point. It does not mean the action continues for the whole period.
+
+Common structures:
+
+- `by + day/date/time`: chậm nhất vào ngày/giờ nào
+- `finish/submit + task + by + deadline`: hoàn thành/nộp chậm nhất vào hạn
+- `by the time + clause`: đến lúc một sự kiện xảy ra thì...
+
+### Examples
+
+1. **Please submit your report by Friday.**  
+   → Vui lòng nộp báo cáo chậm nhất vào thứ Sáu.
+
+2. **The team should finish testing by 5 p.m.**  
+   → Nhóm nên hoàn thành kiểm thử chậm nhất lúc 5 giờ chiều.
+
+3. **By the time we arrived, the meeting had ended.**  
+   → Khi chúng tôi đến thì cuộc họp đã kết thúc.
+
+### Common collocations
+
+- **by tomorrow**: chậm nhất ngày mai
+- **by the end of the week**: chậm nhất vào cuối tuần
+- **by the time**: đến lúc... thì
+
+### Synonyms
+
+- **no later than _(phrase)_**: không muộn hơn; nhấn mạnh hạn chót
+- **before /bɪˈfɔːr/ _(preposition)_**: trước một mốc; thường không gồm chính mốc đó
+
+### Word family
+
+- **by** _(preposition: chậm nhất vào)_  
+  _Example:_ Send the form by Monday.  
+  → Gửi biểu mẫu chậm nhất vào thứ Hai.
+
+- **by the time** _(phrase: đến lúc...)_  
+  _Example:_ By the time she called, I had left.  
+  → Đến lúc cô ấy gọi thì tôi đã rời đi.
+
+- **deadline** _(related noun: hạn chót)_  
+  _Example:_ The deadline is Monday.  
+  → Hạn chót là thứ Hai.
+
+### Notes
+
+`By Friday` normally permits completion on Friday; `before Friday` means earlier than Friday. Do not confuse deadline `by` with `until`, which expresses continuation. `By` also has non-temporal meanings (e.g., by bus, by the author), but this entry focuses on time.
+---
+
+## 760. Within /wɪˈðɪn/
+
+- **Part of speech:** preposition; adverb
+- **Vietnamese meaning:** trong vòng; không quá một khoảng thời gian; bên trong (nghĩa không gian)
+
+### Usage
+
+`Within` sets a limit measured from a reference point. `Within three days` means at some time before the three-day period ends. It does not imply the action continues for all three days.
+
+Common structures:
+
+- `within + number + time unit`: trong vòng bao nhiêu đơn vị thời gian
+- `respond/complete + within + period`: phản hồi/hoàn thành trong vòng
+- `within the deadline/time limit`: trong thời hạn cho phép
+
+### Examples
+
+1. **We will reply within three working days.**  
+   → Chúng tôi sẽ phản hồi trong vòng ba ngày làm việc.
+
+2. **The package arrived within two hours.**  
+   → Kiện hàng đến trong vòng hai giờ.
+
+3. **You must reset your password within 24 hours.**  
+   → Bạn phải đặt lại mật khẩu trong vòng 24 giờ.
+
+### Common collocations
+
+- **within 24 hours**: trong vòng 24 giờ
+- **within a week**: trong vòng một tuần
+- **within the time limit**: trong thời gian giới hạn
+
+### Synonyms
+
+- **in less than _(phrase)_**: trong thời gian ngắn hơn; thường loại trừ bằng đúng mức
+- **before the end of _(phrase)_**: trước khi khoảng thời gian kết thúc
+
+### Word family
+
+- **within** _(preposition/adverb: trong vòng; bên trong)_  
+  _Example:_ The issue was resolved within a day.  
+  → Vấn đề được giải quyết trong vòng một ngày.
+
+- **without** _(related preposition, not a time synonym: không có)_  
+  _Example:_ The system worked without errors.  
+  → Hệ thống hoạt động không có lỗi.
+
+- **time limit** _(related noun phrase: giới hạn thời gian)_  
+  _Example:_ The test has a strict time limit.  
+  → Bài kiểm tra có giới hạn thời gian nghiêm ngặt.
+
+### Notes
+
+`Within an hour` means no later than one hour after the relevant starting point. `For an hour` means an activity lasts one hour. `During the hour` means at some point in that hour. These three expressions are not interchangeable.
+---
+
+## 761. No later than /nəʊ ˈleɪ.tə ðæn/
+
+- **Part of speech:** fixed comparative phrase
+- **Vietnamese meaning:** không muộn hơn; chậm nhất là (một hạn chót)
+
+### Usage
+
+`No later than` explicitly states the latest acceptable time. It is common in contracts, assignments, application requirements, and official instructions.
+
+Common structures:
+
+- `no later than + date/time`: không muộn hơn một mốc
+- `must + verb + no later than + deadline`: phải hoàn thành chậm nhất vào
+- `submit/arrive/pay no later than`: nộp/đến/thanh toán không muộn hơn
+
+### Examples
+
+1. **Applications must be submitted no later than December 15.**  
+   → Đơn đăng ký phải được nộp chậm nhất ngày 15 tháng 12.
+
+2. **Please arrive no later than 8:30 a.m.**  
+   → Vui lòng có mặt không muộn hơn 8 giờ 30 sáng.
+
+3. **The invoice must be paid no later than the final working day of the month.**  
+   → Hóa đơn phải được thanh toán chậm nhất vào ngày làm việc cuối cùng của tháng.
+
+### Common collocations
+
+- **no later than Friday**: chậm nhất thứ Sáu
+- **submit no later than**: nộp không muộn hơn
+- **arrive no later than**: đến chậm nhất là
+
+### Synonyms
+
+- **by /baɪ/ _(preposition)_**: chậm nhất vào; ngắn gọn hơn
+- **at the latest /ət ðə ˈleɪ.tɪst/ _(phrase)_**: muộn nhất là
+
+### Word family
+
+- **no later than** _(fixed phrase: không muộn hơn)_  
+  _Example:_ Apply no later than Monday.  
+  → Nộp đơn chậm nhất thứ Hai.
+
+- **late** _(adjective/adverb: muộn)_  
+  _Example:_ The train was late.  
+  → Tàu đến muộn.
+
+- **latest** _(adjective: muộn nhất; mới nhất)_  
+  _Example:_ Friday is the latest possible date.  
+  → Thứ Sáu là ngày muộn nhất có thể.
+
+### Notes
+
+`No later than 5 p.m.` allows an action at exactly 5 p.m. unless a specific rule says otherwise. It is semantically close to deadline `by 5 p.m.`, but sounds more explicit or formal. Do not confuse it with `not later` used in other sentence patterns.
+---
+
+## 762. After UK /ˈɑːf.tə/; US /ˈæf.tɚ/
+
+- **Part of speech:** preposition; conjunction; adverb
+- **Vietnamese meaning:** sau; sau khi (một thời điểm/sự kiện); sau đó
+
+### Usage
+
+`After` places an event later than another event or point. As a preposition, it takes a noun or -ing phrase; as a conjunction, it can introduce a full clause.
+
+Common structures:
+
+- `after + noun / -ing`: sau một việc; sau khi làm gì
+- `after + subject + verb`: sau khi ai làm gì
+- `after that`: sau đó
+
+### Examples
+
+1. **We went home after the meeting.**  
+   → Chúng tôi về nhà sau cuộc họp.
+
+2. **After finishing my homework, I went for a walk.**  
+   → Sau khi làm xong bài tập, tôi đi dạo.
+
+3. **After she arrived, we started dinner.**  
+   → Sau khi cô ấy đến, chúng tôi bắt đầu bữa tối.
+
+### Common collocations
+
+- **after lunch**: sau bữa trưa
+- **after completing a task**: sau khi hoàn thành công việc
+- **shortly after**: không lâu sau
+
+### Synonyms
+
+- **following /ˈfɒl.əʊ.ɪŋ/ _(preposition)_**: sau; thường trang trọng
+- **subsequent to /ˈsʌb.sɪ.kwənt tuː/ _(phrase)_**: sau; rất trang trọng
+
+### Word family
+
+- **after** _(preposition/conjunction/adverb: sau)_  
+  _Example:_ Come back after lunch.  
+  → Hãy quay lại sau bữa trưa.
+
+- **afterward(s)** _(related adverb: sau đó)_  
+  _Example:_ We met afterward.  
+  → Chúng tôi gặp nhau sau đó.
+
+- **afterlife** _(noun: thế giới bên kia (không mang nghĩa thời gian đơn thuần))_  
+  _Example:_ The novel explores beliefs about the afterlife.  
+  → Cuốn tiểu thuyết khai thác niềm tin về thế giới bên kia.
+
+### Notes
+
+`After` can take a noun (`after the meeting`) or clause (`after the meeting ended`), while `afterward(s)` is an adverb standing alone. `After` itself does not imply that a long time has passed.
+---
+
+## 763. Finally /ˈfaɪ.nəl.i/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** cuối cùng; sau cùng (bước cuối trong trình tự hoặc sau khi chờ đợi)
+
+### Usage
+
+`Finally` has two common uses: marking the last step in a list or process, and expressing relief that a long-awaited result has occurred.
+
+Common structures:
+
+- `finally, + instruction/step`: cuối cùng, bước cuối cùng là...
+- `finally + verb`: cuối cùng cũng làm gì
+- `finally, after + period`: cuối cùng, sau một khoảng thời gian
+
+### Examples
+
+1. **Finally, click Save to finish the setup.**  
+   → Cuối cùng, nhấp Save để hoàn tất thiết lập.
+
+2. **The bus finally arrived after a long delay.**  
+   → Cuối cùng xe buýt cũng đến sau khi bị trễ lâu.
+
+3. **First, install the software; next, configure it; finally, restart your computer.**  
+   → Đầu tiên cài phần mềm, tiếp theo cấu hình, cuối cùng khởi động lại máy tính.
+
+### Common collocations
+
+- **finally succeed**: cuối cùng thành công
+- **finally arrive**: cuối cùng đến nơi
+- **and finally**: và cuối cùng
+
+### Synonyms
+
+- **lastly /ˈlɑːst.li/ _(adverb)_**: cuối cùng trong danh sách
+- **eventually /ɪˈven.tʃu.ə.li/ _(adverb)_**: cuối cùng sau một quá trình
+
+### Word family
+
+- **final** _(adjective: cuối cùng)_  
+  _Example:_ This is the final step.  
+  → Đây là bước cuối cùng.
+
+- **finally** _(adverb: cuối cùng)_  
+  _Example:_ We finally solved the issue.  
+  → Cuối cùng chúng tôi cũng giải quyết được vấn đề.
+
+- **finalize** _(verb: hoàn tất, chốt)_  
+  _Example:_ They finalized the contract.  
+  → Họ hoàn tất hợp đồng.
+
+### Notes
+
+`Finally` is ideal for the last procedural step; `eventually` emphasizes that a result took time. `Ultimately` focuses more on an overall conclusion or deciding factor. The three words are not freely interchangeable.
+---
+
+## 764. Ultimately /ˈʌl.tɪ.mət.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** rốt cuộc, xét cho cùng, sau cùng (kết luận hoặc yếu tố quyết định)
+
+### Usage
+
+`Ultimately` emphasizes the final outcome, essential conclusion, or factor that matters most after considering everything. It often signals reasoning rather than a simple chronological sequence.
+
+Common structures:
+
+- `ultimately, + conclusion`: xét cho cùng, kết luận là...
+- `ultimately depend on + noun`: rốt cuộc phụ thuộc vào
+- `ultimately lead to/result in + noun`: cuối cùng dẫn đến
+
+### Examples
+
+1. **Ultimately, the project's success depends on its users.**  
+   → Xét cho cùng, thành công của dự án phụ thuộc vào người dùng.
+
+2. **Several options were considered, but the team ultimately chose the simpler design.**  
+   → Nhiều phương án được cân nhắc nhưng cuối cùng nhóm chọn thiết kế đơn giản hơn.
+
+3. **The decision is ultimately yours.**  
+   → Sau cùng, quyết định là của bạn.
+
+### Common collocations
+
+- **ultimately depend on**: xét cho cùng phụ thuộc vào
+- **ultimately responsible**: chịu trách nhiệm cao nhất
+- **ultimately decide**: cuối cùng quyết định
+
+### Synonyms
+
+- **in the end _(phrase)_**: rốt cuộc
+- **at the end of the day _(idiom)_**: xét cho cùng; thân mật hơn
+
+### Word family
+
+- **ultimate** _(adjective: cuối cùng; quan trọng nhất)_  
+  _Example:_ Our ultimate goal is reliability.  
+  → Mục tiêu quan trọng nhất của chúng tôi là độ tin cậy.
+
+- **ultimately** _(adverb: xét cho cùng, rốt cuộc)_  
+  _Example:_ Ultimately, quality matters most.  
+  → Xét cho cùng, chất lượng là quan trọng nhất.
+
+- **final** _(related adjective: cuối cùng)_  
+  _Example:_ The final decision came on Friday.  
+  → Quyết định cuối cùng được đưa ra vào thứ Sáu.
+
+### Notes
+
+`Ultimately` can refer to a decision made later, but it often means "when everything is considered." Do not use it automatically in place of `finally` for the last step of an instruction list.
+---
+
+## 765. Since /sɪns/
+
+- **Part of speech:** preposition; conjunction; adverb
+- **Vietnamese meaning:** kể từ; từ khi (mốc bắt đầu); vì/bởi vì (nghĩa nguyên nhân)
+
+### Usage
+
+`Since` marks the point at which a continuing situation began. In this time sense, it is especially common with the present perfect or present perfect continuous. `Since` can also mean `because`, so the context matters.
+
+Common structures:
+
+- `since + year/date/event`: kể từ một mốc
+- `since + subject + past verb`: kể từ khi một việc xảy ra
+- `have/has + past participle + since + time`: đã... kể từ thời điểm nào
+
+### Examples
+
+1. **I have worked here since 2021.**  
+   → Tôi đã làm việc ở đây từ năm 2021 đến nay.
+
+2. **She has been happier since she changed jobs.**  
+   → Cô ấy vui vẻ hơn kể từ khi đổi việc.
+
+3. **Since the weather is bad, we will stay indoors.**  
+   → Vì thời tiết xấu nên chúng tôi sẽ ở trong nhà. (Nghĩa nguyên nhân)
+
+### Common collocations
+
+- **since last year**: kể từ năm ngoái
+- **ever since**: kể từ đó đến nay
+- **since then**: từ đó đến nay
+
+### Synonyms
+
+- **from /frɒm/ _(preposition)_**: từ; không tự nó hàm ý kéo dài tới hiện tại
+- **ever since _(phrase)_**: kể từ đó đến nay; nhấn mạnh hơn
+
+### Word family
+
+- **since** _(preposition/conjunction/adverb: kể từ; vì)_  
+  _Example:_ We have known each other since school.  
+  → Chúng tôi quen nhau từ thời đi học.
+
+- **ever since** _(related phrase: kể từ đó tới nay)_  
+  _Example:_ She has lived here ever since.  
+  → Cô ấy sống ở đây từ đó đến nay.
+
+- **since then** _(related phrase: từ lúc đó tới nay)_  
+  _Example:_ The company has grown since then.  
+  → Công ty đã phát triển kể từ đó.
+
+### Notes
+
+Use `since 2020` for a starting point, but `for six years` for a duration. `I have studied English since 2020` is natural; `I have studied English since six years` is incorrect. `Since` may mean "because" and is not always temporal.
+---
+
+## 766. For UK /fɔː/; US /fɔːr/
+
+- **Part of speech:** preposition (duration sense)
+- **Vietnamese meaning:** trong suốt; trong vòng (một khoảng thời gian kéo dài)
+
+### Usage
+
+`For` introduces the length of time an action or state lasts. Unlike `since`, which gives a starting point, `for` answers "how long?". It can appear with many tenses depending on whether the period is completed or continuing.
+
+Common structures:
+
+- `for + duration`: trong một khoảng thời gian
+- `have/has + past participle + for + duration`: đã... suốt bao lâu tới hiện tại
+- `past simple + for + duration`: đã... trong bao lâu ở quá khứ
+
+### Examples
+
+1. **I have lived in this city for six years.**  
+   → Tôi đã sống tại thành phố này được sáu năm.
+
+2. **We waited for two hours yesterday.**  
+   → Hôm qua chúng tôi chờ hai giờ.
+
+3. **The app was unavailable for ten minutes.**  
+   → Ứng dụng không thể truy cập trong mười phút.
+
+### Common collocations
+
+- **for three days**: trong ba ngày
+- **for a long time**: trong thời gian dài
+- **for several hours**: trong nhiều giờ
+
+### Synonyms
+
+- **over a period of _(phrase)_**: trải qua khoảng thời gian...
+- **throughout /θruːˈaʊt/ _(preposition)_**: trong suốt toàn bộ một giai đoạn; không chỉ độ dài
+
+### Word family
+
+- **for** _(preposition: trong khoảng; vì/cho (nghĩa khác))_  
+  _Example:_ She studied for three hours.  
+  → Cô ấy học trong ba giờ.
+
+- **since** _(related preposition/conjunction: kể từ)_  
+  _Example:_ She has studied since morning.  
+  → Cô ấy học từ sáng đến giờ.
+
+- **duration** _(related noun: khoảng thời gian kéo dài)_  
+  _Example:_ The duration was ten minutes.  
+  → Thời lượng là mười phút.
+
+### Notes
+
+`For six years` describes a duration; `since 2020` describes a starting point. `For` does not by itself mean a period reaches the present: `I worked there for two years` can describe a finished period, while `I have worked there for two years` often continues to the present.
