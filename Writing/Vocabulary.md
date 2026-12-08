@@ -43937,3 +43937,1328 @@ Common structures:
 ### Notes
 
 `For six years` describes a duration; `since 2020` describes a starting point. `For` does not by itself mean a period reaches the present: `I worked there for two years` can describe a finished period, while `I have worked there for two years` often continues to the present.
+
+---
+
+## 767. Run afoul of the law /rʌn əˈfaʊl əv ðə lɔː/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** vi phạm pháp luật; gặp rắc rối với cơ quan thực thi pháp luật
+
+### Usage
+
+To `run afoul of the law` is to violate a law or get into legal trouble, sometimes unintentionally. It is common in journalism and discussions of business regulation. The verb `run` changes tense: `ran afoul of the law`.
+
+Common structures:
+
+- run afoul of + the law/regulations/rules: vi phạm luật/quy định
+- risk running afoul of the law: có nguy cơ vi phạm pháp luật
+- ran afoul of the law: đã vi phạm hoặc gặp rắc rối pháp lý
+
+### Examples
+
+1. **The company ran afoul of the law when it sold products without the required licence.**  
+   → Công ty đã vi phạm pháp luật khi bán hàng mà không có giấy phép bắt buộc.
+
+2. **Small businesses should check local regulations to avoid running afoul of the law.**  
+   → Doanh nghiệp nhỏ nên kiểm tra quy định địa phương để tránh vi phạm pháp luật.
+
+### Common collocations
+
+- **run afoul of regulations**: vi phạm quy định
+- **run afoul of the authorities**: gặp rắc rối với nhà chức trách
+- **avoid running afoul of the law**: tránh vi phạm pháp luật
+
+### Synonyms
+
+- **violate the law** (verb phrase): vi phạm pháp luật
+- **break the law** (verb phrase): phạm luật
+- **fall foul of the law** (British variant): vi phạm pháp luật
+
+### Word family
+
+- **run afoul of** _(verb phrase)_  
+  _Example:_ The campaign ran afoul of advertising rules.  
+  → Chiến dịch đã vi phạm các quy tắc quảng cáo.
+
+- **violation** _(noun)_  
+  _Example:_ The agency investigated several violations.  
+  → Cơ quan đã điều tra một số hành vi vi phạm.
+
+- **lawful** _(adjective)_  
+  _Example:_ The company must operate in a lawful manner.  
+  → Công ty phải hoạt động đúng pháp luật.
+
+### Notes
+
+In British English, `fall foul of the law` is also natural. This idiom does not automatically mean that a person has been convicted of a crime; it may refer to regulatory problems or alleged violations.
+
+---
+
+## 768. Deprive sb of sth /dɪˈpraɪv/
+
+- **Part of speech:** transitive verb pattern
+- **Vietnamese meaning:** tước đi, không cho ai có hoặc hưởng điều gì đó
+
+### Usage
+
+`Deprive someone of something` means to prevent someone from having something important or to take it away. It is often used with `rights`, `opportunities`, `sleep`, `freedom`, and `resources`. The passive form is very common.
+
+Common structures:
+
+- deprive + person + of + thing: tước đi điều gì của ai
+- be deprived of + something: bị tước đi/thiếu điều gì
+- deprive someone of their rights: tước quyền của ai
+
+### Examples
+
+1. **No child should be deprived of access to basic education.**  
+   → Không đứa trẻ nào nên bị tước mất cơ hội tiếp cận giáo dục cơ bản.
+
+2. **The noise deprived the residents of a good night’s sleep.**  
+   → Tiếng ồn khiến cư dân không có được một đêm ngủ ngon.
+
+### Common collocations
+
+- **deprive someone of freedom**: tước quyền tự do
+- **be deprived of opportunities**: bị mất cơ hội
+- **sleep deprivation**: tình trạng thiếu ngủ
+
+### Synonyms
+
+- **deny someone something** (verb phrase): không cho ai điều gì
+- **strip someone of something** (verb phrase): tước bỏ
+- **withhold something from someone** (verb phrase): giữ lại, không cung cấp
+
+### Word family
+
+- **deprive** _(verb)_  
+  _Example:_ The policy deprived workers of essential benefits.  
+  → Chính sách đã tước đi các quyền lợi thiết yếu của người lao động.
+
+- **deprivation** _(noun)_  
+  _Example:_ Sleep deprivation affects concentration.  
+  → Thiếu ngủ ảnh hưởng đến sự tập trung.
+
+- **deprived** _(adjective)_  
+  _Example:_ The programme supports deprived communities.  
+  → Chương trình hỗ trợ các cộng đồng thiếu thốn.
+
+### Notes
+
+Say `deprive someone of something`, NOT `deprive someone from something`. `Deprived` may describe people or areas lacking basic resources: `a deprived neighbourhood`.
+
+---
+
+## 769. Property rights /ˈprɒp.ə.ti raɪts/
+
+- **Part of speech:** plural noun phrase
+- **Vietnamese meaning:** quyền tài sản; các quyền liên quan đến sở hữu, sử dụng, kiểm soát hoặc chuyển nhượng tài sản
+
+### Usage
+
+`Property rights` are legally recognised rights concerning property, including land, buildings, and sometimes intangible assets. The exact scope varies by legal system. The expression frequently appears in economics, law, land disputes, and development policy.
+
+Common structures:
+
+- protect property rights: bảo vệ quyền tài sản
+- respect someone’s property rights: tôn trọng quyền tài sản của ai
+- a dispute over property rights: tranh chấp về quyền tài sản
+
+### Examples
+
+1. **Clear property rights can encourage people to invest in their homes and businesses.**  
+   → Quyền tài sản rõ ràng có thể khuyến khích mọi người đầu tư vào nhà ở và doanh nghiệp.
+
+2. **The neighbours had a dispute over property rights to the land.**  
+   → Hai người hàng xóm đã tranh chấp về quyền tài sản đối với mảnh đất.
+
+### Common collocations
+
+- **private property rights**: quyền tài sản tư nhân
+- **property rights protection**: việc bảo vệ quyền tài sản
+- **property rights dispute**: tranh chấp quyền tài sản
+
+### Synonyms
+
+- **ownership rights** (noun phrase): quyền sở hữu; nghĩa hẹp hơn trong một số ngữ cảnh
+- **rights in property** (legal phrase): quyền đối với tài sản
+- **title** (noun): quyền sở hữu hợp pháp, tùy ngữ cảnh
+
+### Word family
+
+- **property** _(noun)_  
+  _Example:_ The family owns a small property outside the city.  
+  → Gia đình sở hữu một bất động sản nhỏ ngoài thành phố.
+
+- **proprietor** _(noun)_  
+  _Example:_ The proprietor is responsible for the shop.  
+  → Chủ sở hữu chịu trách nhiệm đối với cửa hàng.
+
+- **ownership** _(noun)_  
+  _Example:_ Proof of ownership may be required.  
+  → Có thể cần giấy tờ chứng minh quyền sở hữu.
+
+### Notes
+
+`Property rights` is broader than simply possessing an object. Different legal systems distinguish ownership, possession, usage rights, and other rights, so avoid assuming that every right belongs to one person.
+
+---
+
+## 770. Law on sth /lɔː ɒn/
+
+- **Part of speech:** noun phrase pattern
+- **Vietnamese meaning:** luật về, quy định pháp luật liên quan đến một lĩnh vực
+
+### Usage
+
+`A law on something` is a law concerning a particular topic. `The law on something` can refer more broadly to the rules governing that subject. It is common in policy reporting and legal English.
+
+Common structures:
+
+- a law on + topic: một đạo luật về lĩnh vực nào đó
+- the law on + topic: pháp luật về lĩnh vực đó
+- introduce/pass/amend a law on + topic: ban hành/thông qua/sửa luật về...
+
+### Examples
+
+1. **The government proposed a new law on consumer protection.**  
+   → Chính phủ đề xuất một đạo luật mới về bảo vệ người tiêu dùng.
+
+2. **The law on data privacy differs from country to country.**  
+   → Pháp luật về quyền riêng tư dữ liệu khác nhau giữa các quốc gia.
+
+### Common collocations
+
+- **law on intellectual property**: luật về sở hữu trí tuệ
+- **law on taxation**: luật về thuế
+- **law on land use**: luật về sử dụng đất
+
+### Synonyms
+
+- **legislation on something** (noun phrase): hệ thống văn bản luật về một lĩnh vực
+- **regulations governing something** (noun phrase): các quy định điều chỉnh một lĩnh vực
+- **legal framework for something** (noun phrase): khung pháp lý cho một lĩnh vực
+
+### Word family
+
+- **law** _(noun)_  
+  _Example:_ The new law came into effect in June.  
+  → Luật mới có hiệu lực vào tháng Sáu.
+
+- **legal** _(adjective)_  
+  _Example:_ They sought legal advice before signing.  
+  → Họ tìm tư vấn pháp lý trước khi ký.
+
+- **legislation** _(noun)_  
+  _Example:_ The legislation aims to protect consumers.  
+  → Đạo luật này nhằm bảo vệ người tiêu dùng.
+
+### Notes
+
+`A law on environmental protection` often means one particular statute, whereas `the law on environmental protection` may mean the body of applicable law. `The law of contracts` is another established pattern; `law on` is not universal for all law names.
+
+---
+
+## 771. Be entitled to do sth /ɪnˈtaɪ.təld/
+
+- **Part of speech:** adjective/passive verb pattern
+- **Vietnamese meaning:** có quyền hoặc đủ điều kiện hợp pháp để làm hay nhận điều gì
+
+### Usage
+
+`Be entitled to` means to have a right, permission, or legitimate claim under rules, law, an agreement, or a benefit programme. It takes either an infinitive (`to do`) or a noun (`to compensation`).
+
+Common structures:
+
+- be entitled to + verb: có quyền làm việc gì
+- be entitled to + noun: có quyền được nhận điều gì
+- be legally entitled to: có quyền theo pháp luật
+
+### Examples
+
+1. **Employees are entitled to take annual leave under their contracts.**  
+   → Người lao động có quyền nghỉ phép hằng năm theo hợp đồng của họ.
+
+2. **Customers may be entitled to a refund if the product is faulty.**  
+   → Khách hàng có thể có quyền được hoàn tiền nếu sản phẩm bị lỗi.
+
+### Common collocations
+
+- **be entitled to compensation**: có quyền nhận bồi thường
+- **be entitled to a refund**: có quyền hoàn tiền
+- **be entitled to vote**: có quyền bỏ phiếu
+
+### Synonyms
+
+- **have the right to** (verb phrase): có quyền
+- **be eligible for** (verb phrase): đủ điều kiện, không luôn là quyền pháp lý
+- **be authorised to** (verb phrase): được cho phép
+
+### Word family
+
+- **entitle** _(verb)_  
+  _Example:_ The policy entitles staff to paid leave.  
+  → Chính sách trao cho nhân viên quyền nghỉ phép có lương.
+
+- **entitlement** _(noun)_  
+  _Example:_ The benefit is a statutory entitlement.  
+  → Phúc lợi này là quyền lợi được luật quy định.
+
+- **entitled** _(adjective)_  
+  _Example:_ She is entitled to an explanation.  
+  → Cô ấy có quyền được giải thích.
+
+### Notes
+
+Do not confuse `be entitled to do something` (có quyền làm) with `be entitled` used negatively about someone who believes they deserve special treatment. `Entitled to` is followed by a noun or the base form of a verb.
+
+---
+
+## 772. Be registered as /ˈredʒ.ɪ.stəd æz/
+
+- **Part of speech:** passive verb phrase
+- **Vietnamese meaning:** được đăng ký hoặc ghi nhận chính thức với tư cách, loại hình hay trạng thái nào đó
+
+### Usage
+
+`Be registered as` means to be officially entered in a register under a particular category, role, or legal status. It frequently appears in business, licensing, charity, and professional contexts.
+
+Common structures:
+
+- be registered as + role/category: được đăng ký với tư cách...
+- register as + role/category: đăng ký làm/với tư cách...
+- be officially registered as: được ghi nhận chính thức là...
+
+### Examples
+
+1. **The organisation is registered as a charity.**  
+   → Tổ chức được đăng ký là một tổ chức từ thiện.
+
+2. **She is registered as the owner of the vehicle.**  
+   → Cô ấy được ghi nhận là chủ sở hữu của chiếc xe.
+
+### Common collocations
+
+- **registered as a company**: được đăng ký là công ty
+- **registered as a charity**: được đăng ký là tổ chức từ thiện
+- **registered as the owner**: được đăng ký là chủ sở hữu
+
+### Synonyms
+
+- **be listed as** (verb phrase): được liệt kê với tư cách
+- **be recorded as** (verb phrase): được ghi nhận là
+- **be officially recognised as** (verb phrase): được công nhận chính thức là
+
+### Word family
+
+- **register** _(verb)_  
+  _Example:_ You must register the business before trading.  
+  → Bạn phải đăng ký doanh nghiệp trước khi kinh doanh.
+
+- **registration** _(noun)_  
+  _Example:_ Registration takes several working days.  
+  → Việc đăng ký mất vài ngày làm việc.
+
+- **registered** _(adjective)_  
+  _Example:_ Only registered members may enter.  
+  → Chỉ các thành viên đã đăng ký mới được vào.
+
+### Notes
+
+`Register as` identifies a category or status; `register for` identifies an event, course, or service (`register for a workshop`). Registration does not necessarily grant every licence required to operate.
+
+---
+
+## 773. As /æz/ (weak /əz/)
+
+- **Part of speech:** conjunction; preposition; adverb
+- **Vietnamese meaning:** với tư cách là; như; trong khi; vì; khi; bằng (mức độ)
+
+### Usage
+
+`As` has several core uses: role (`work as a lawyer`), manner (`do as instructed`), reason (`as it was raining`), time (`as I was leaving`), and comparison (`as good as`). Its meaning depends on the grammatical structure.
+
+Common structures:
+
+- as + role/noun: với tư cách là
+- as + clause: khi/vì/theo cách mà...
+- as + adjective/adverb + as: ... bằng ...
+
+### Examples
+
+1. **She works as a legal representative for several small firms.**  
+   → Cô ấy làm người đại diện pháp lý cho một số doanh nghiệp nhỏ.
+
+2. **As the deadline approached, everyone worked harder.**  
+   → Khi thời hạn đến gần, mọi người làm việc chăm chỉ hơn.
+
+3. **This solution is as reliable as the previous one.**  
+   → Giải pháp này đáng tin cậy ngang với giải pháp trước đó.
+
+### Common collocations
+
+- **as a result**: kết quả là
+- **as long as**: miễn là; chừng nào
+- **as soon as**: ngay khi
+
+### Synonyms
+
+- **in the role of** (phrase): trong vai trò
+- **because** (conjunction): bởi vì, chỉ một nghĩa của `as`
+- **while** (conjunction): khi/trong khi, chỉ nghĩa thời gian
+
+### Word family
+
+- **as** _(conjunction/preposition)_  
+  _Example:_ As a student, he received a discount.  
+  → Với tư cách là sinh viên, anh ấy được giảm giá.
+
+- **as if** _(conjunction)_  
+  _Example:_ He talks as if he owns the place.  
+  → Anh ấy nói cứ như thể nơi này là của mình.
+
+- **as well as** _(phrase)_  
+  _Example:_ The policy covers workers as well as managers.  
+  → Chính sách áp dụng cho người lao động cũng như quản lý.
+
+### Notes
+
+Do not assume `as` always means `because`. Compare `as a teacher` (với tư cách là giáo viên), `as I opened the door` (khi tôi mở cửa), and `as it was late` (vì đã muộn).
+
+---
+
+## 774. Legal representative /ˈliː.ɡəl ˌrep.rɪˈzen.tə.tɪv/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** người đại diện theo pháp luật; người đại diện được pháp luật cho phép trong một tình huống nhất định
+
+### Usage
+
+A `legal representative` is a person authorised to act for another person or an organisation in legal or formal matters. In some legal systems the term has a specific corporate meaning; elsewhere it may refer to a lawyer or another authorised representative.
+
+Common structures:
+
+- act as a legal representative: làm người đại diện pháp lý
+- appoint a legal representative: bổ nhiệm người đại diện
+- the company’s legal representative: người đại diện theo pháp luật của công ty
+
+### Examples
+
+1. **The company’s legal representative signed the contract.**  
+   → Người đại diện theo pháp luật của công ty đã ký hợp đồng.
+
+2. **A parent may act as the legal representative of a minor in certain matters.**  
+   → Cha hoặc mẹ có thể làm người đại diện hợp pháp cho người chưa thành niên trong một số vấn đề.
+
+### Common collocations
+
+- **authorised legal representative**: người đại diện pháp lý được ủy quyền
+- **company legal representative**: người đại diện theo pháp luật của công ty
+- **appoint a legal representative**: chỉ định người đại diện
+
+### Synonyms
+
+- **authorised representative** (noun phrase): người đại diện được ủy quyền
+- **agent** (legal noun): người đại diện theo ủy quyền, tùy ngữ cảnh
+- **counsel** (legal noun): luật sư đại diện, không đồng nhất trong mọi trường hợp
+
+### Word family
+
+- **represent** _(verb)_  
+  _Example:_ A lawyer will represent the client.  
+  → Luật sư sẽ đại diện cho khách hàng.
+
+- **representation** _(noun)_  
+  _Example:_ The patient requested legal representation.  
+  → Bệnh nhân yêu cầu có đại diện pháp lý.
+
+- **representative** _(noun)_  
+  _Example:_ A representative attended the meeting.  
+  → Một người đại diện đã tham dự cuộc họp.
+
+### Notes
+
+`Legal representative` does not always mean `lawyer`. The authority and duties of a corporate legal representative depend on the relevant jurisdiction and company documents.
+
+---
+
+## 775. Contribute capital /kənˈtrɪb.juːt ˈkæp.ɪ.təl/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** góp vốn; đóng góp tiền hoặc tài sản làm vốn cho doanh nghiệp hay dự án
+
+### Usage
+
+`Contribute capital` means to provide money or qualifying assets as an investment or contribution to a business or venture. A capital contribution may affect ownership interests, but the specific legal consequences depend on the arrangement.
+
+Common structures:
+
+- contribute capital to + company/project: góp vốn vào...
+- make a capital contribution: thực hiện khoản góp vốn
+- capital contributed by + investor: vốn do nhà đầu tư góp
+
+### Examples
+
+1. **Three partners agreed to contribute capital to the new company.**  
+   → Ba đối tác đồng ý góp vốn vào công ty mới.
+
+2. **She contributed equipment rather than cash as part of her capital contribution.**  
+   → Cô ấy góp thiết bị thay vì tiền mặt như một phần vốn góp của mình.
+
+### Common collocations
+
+- **contribute capital to a business**: góp vốn vào doanh nghiệp
+- **capital contribution agreement**: thỏa thuận góp vốn
+- **contributed capital**: vốn đã góp
+
+### Synonyms
+
+- **invest capital** (verb phrase): đầu tư vốn
+- **inject capital** (verb phrase): bơm vốn
+- **provide funding** (verb phrase): cung cấp vốn tài trợ; rộng hơn
+
+### Word family
+
+- **contribute** _(verb)_  
+  _Example:_ Each member contributed a small amount.  
+  → Mỗi thành viên đóng góp một khoản nhỏ.
+
+- **contribution** _(noun)_  
+  _Example:_ Her contribution helped launch the project.  
+  → Khoản đóng góp của cô ấy giúp khởi động dự án.
+
+- **capital** _(noun)_  
+  _Example:_ The company needs more capital to expand.  
+  → Công ty cần thêm vốn để mở rộng.
+
+### Notes
+
+`Contribute capital to a company` is more natural than `contribute capital for a company` in most investment contexts. Contributing capital is not automatically the same as lending money.
+
+---
+
+## 776. Transfer ownership to sb /trænsˈfɜːr ˈəʊ.nə.ʃɪp tə/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** chuyển quyền sở hữu cho ai đó
+
+### Usage
+
+`Transfer ownership to someone` means to pass legal ownership of an asset, property, or business interest from one owner to another. The method may be sale, gift, inheritance, or another legally recognised transaction.
+
+Common structures:
+
+- transfer ownership of + asset + to + person: chuyển quyền sở hữu tài sản cho ai
+- ownership is transferred to + person: quyền sở hữu được chuyển cho ai
+- transfer ownership from A to B: chuyển quyền sở hữu từ A sang B
+
+### Examples
+
+1. **The seller agreed to transfer ownership of the vehicle to the buyer.**  
+   → Người bán đồng ý chuyển quyền sở hữu chiếc xe cho người mua.
+
+2. **The founder transferred ownership of her shares to a family trust.**  
+   → Người sáng lập chuyển quyền sở hữu cổ phần của mình cho một quỹ tín thác gia đình.
+
+### Common collocations
+
+- **transfer ownership of property**: chuyển quyền sở hữu tài sản
+- **legal transfer of ownership**: chuyển quyền sở hữu hợp pháp
+- **proof of ownership transfer**: bằng chứng chuyển giao quyền sở hữu
+
+### Synonyms
+
+- **convey title** (legal verb phrase): chuyển quyền sở hữu hợp pháp; dùng theo ngữ cảnh
+- **assign rights** (verb phrase): chuyển giao quyền, không luôn là quyền sở hữu
+- **hand over property** (verb phrase): bàn giao tài sản; không nhất thiết chuyển quyền sở hữu
+
+### Word family
+
+- **transfer** _(verb/noun)_  
+  _Example:_ They transferred the shares in March.  
+  → Họ chuyển nhượng cổ phần vào tháng Ba.
+
+- **ownership** _(noun)_  
+  _Example:_ Ownership remains with the original seller until payment.  
+  → Quyền sở hữu vẫn thuộc người bán ban đầu cho đến khi thanh toán.
+
+- **owner** _(noun)_  
+  _Example:_ The new owner renovated the shop.  
+  → Chủ sở hữu mới đã sửa sang cửa hàng.
+
+### Notes
+
+Use `transfer ownership of something to someone`, not `transfer ownership for someone`. Physical delivery does not necessarily establish a valid legal transfer; required formalities depend on the asset and jurisdiction.
+
+---
+
+## 777. Under (a law) /ˈʌn.dər/
+
+- **Part of speech:** preposition phrase
+- **Vietnamese meaning:** theo, căn cứ vào, trong phạm vi điều chỉnh của một luật hoặc quy định
+
+### Usage
+
+In legal English, `under` introduces the law, regulation, contract, or authority that gives someone a right, creates a duty, or governs a situation. It is not used literally to mean “below”.
+
+Common structures:
+
+- under + law/regulation: theo quy định của luật
+- rights under + a law/contract: quyền theo luật/hợp đồng
+- be prohibited under + law: bị cấm theo luật
+
+### Examples
+
+1. **Under the new law, employers must provide clear written contracts.**  
+   → Theo luật mới, người sử dụng lao động phải cung cấp hợp đồng bằng văn bản rõ ràng.
+
+2. **Workers may have additional rights under their employment contracts.**  
+   → Người lao động có thể có thêm quyền theo hợp đồng lao động.
+
+### Common collocations
+
+- **under current law**: theo luật hiện hành
+- **under the terms of a contract**: theo các điều khoản hợp đồng
+- **under applicable regulations**: theo quy định hiện hành áp dụng
+
+### Synonyms
+
+- **pursuant to** (formal phrase): căn cứ theo
+- **in accordance with** (phrase): phù hợp với
+- **as provided by** (phrase): như được quy định bởi
+
+### Word family
+
+- **under** _(preposition)_  
+  _Example:_ The firm operates under strict regulations.  
+  → Doanh nghiệp hoạt động theo các quy định nghiêm ngặt.
+
+- **underlying** _(adjective)_  
+  _Example:_ They discussed the underlying legal issue.  
+  → Họ thảo luận vấn đề pháp lý cốt lõi.
+
+- **under the terms of** _(related phrase)_  
+  _Example:_ Payment is due under the terms of the agreement.  
+  → Khoản thanh toán đến hạn theo điều khoản thỏa thuận.
+
+### Notes
+
+`Under the law` can indicate the source of a right or obligation. It does not imply that every specific legal system has the same rule. `According to the law` is more general and is not always interchangeable in formal drafting.
+
+---
+
+## 778. Criminal judgment UK /ˈkrɪm.ɪ.nəl ˈdʒʌdʒ.mənt/; US /ˈkrɪm.ə.nəl ˈdʒʌdʒ.mənt/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** bản án hoặc phán quyết trong vụ án hình sự
+
+### Usage
+
+A `criminal judgment` is a court’s formal judgment in a criminal matter. Depending on the jurisdiction and context, it may record the result of the case, a conviction or acquittal, and/or the sentence. The term is more formal than everyday `court decision`.
+
+Common structures:
+
+- issue a criminal judgment: tuyên/ban hành bản án hình sự
+- appeal a criminal judgment: kháng cáo bản án hình sự
+- a final criminal judgment: bản án hình sự có hiệu lực cuối cùng
+
+### Examples
+
+1. **The defendant appealed the criminal judgment.**  
+   → Bị cáo đã kháng cáo bản án hình sự.
+
+2. **The court published its criminal judgment after the hearing.**  
+   → Tòa án công bố bản án hình sự sau phiên xét xử.
+
+### Common collocations
+
+- **criminal court judgment**: bản án của tòa hình sự
+- **final criminal judgment**: bản án hình sự cuối cùng
+- **appeal against a judgment**: kháng cáo bản án
+
+### Synonyms
+
+- **court judgment** (noun phrase): bản án/phán quyết của tòa
+- **criminal court ruling** (noun phrase): quyết định/phán quyết của tòa hình sự
+- **verdict** (noun): kết luận có tội hay vô tội; khác với toàn bộ judgment
+
+### Word family
+
+- **crime** _(noun)_  
+  _Example:_ The police investigated the reported crime.  
+  → Cảnh sát điều tra vụ việc bị tố giác là tội phạm.
+
+- **criminal** _(adjective/noun)_  
+  _Example:_ The case involved a criminal investigation.  
+  → Vụ việc liên quan đến điều tra hình sự.
+
+- **judgment** _(noun)_  
+  _Example:_ The court issued a written judgment.  
+  → Tòa ban hành bản án bằng văn bản.
+
+### Notes
+
+Correct spelling: `criminal judgment` (commonly US; also common in legal English) or `criminal judgement` (general British spelling). The supplied `jugdement` is a typo. A `verdict`, `sentence`, `conviction`, and `judgment` are related but not synonymous.
+
+---
+
+## 779. Rehabilitative /ˌriː.həˈbɪl.ɪ.tə.tɪv/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** có mục đích phục hồi chức năng; giúp cải tạo, tái hòa nhập xã hội
+
+### Usage
+
+`Rehabilitative` describes treatment, training, or measures intended to restore abilities or help someone return to a productive life. In criminal justice it often refers to education, therapy, and reintegration rather than punishment alone.
+
+Common structures:
+
+- rehabilitative + programme/approach: chương trình/cách tiếp cận mang tính phục hồi
+- rehabilitative measures for + group: biện pháp giúp phục hồi/cải tạo
+- rehabilitative rather than punitive: chú trọng cải tạo thay vì trừng phạt
+
+### Examples
+
+1. **The prison introduced rehabilitative programmes to help inmates find work after release.**  
+   → Trại giam triển khai các chương trình cải tạo để giúp phạm nhân tìm việc sau khi được thả.
+
+2. **Rehabilitative therapy helped the patient regain mobility.**  
+   → Liệu pháp phục hồi chức năng giúp bệnh nhân lấy lại khả năng vận động.
+
+### Common collocations
+
+- **rehabilitative justice**: tư pháp chú trọng cải tạo
+- **rehabilitative treatment**: điều trị phục hồi
+- **rehabilitative programme**: chương trình cải tạo/phục hồi
+
+### Synonyms
+
+- **restorative** (adjective): mang tính phục hồi; trong tư pháp có nghĩa riêng
+- **therapeutic** (adjective): mang tính điều trị
+- **reintegrative** (adjective): giúp tái hòa nhập
+
+### Word family
+
+- **rehabilitate** _(verb)_  
+  _Example:_ The programme aims to rehabilitate offenders.  
+  → Chương trình nhằm cải tạo người phạm tội.
+
+- **rehabilitation** _(noun)_  
+  _Example:_ Rehabilitation can reduce the risk of reoffending.  
+  → Việc cải tạo có thể giảm nguy cơ tái phạm.
+
+- **rehabilitative** _(adjective)_  
+  _Example:_ The centre offers rehabilitative care.  
+  → Trung tâm cung cấp chăm sóc phục hồi chức năng.
+
+### Notes
+
+`Rehabilitative` is used both in medicine and in criminal justice. It does not mean the same thing as `disciplinary`: rehabilitative measures focus on improvement and reintegration; disciplinary measures respond to misconduct.
+
+---
+
+## 780. Disciplinary action /ˈdɪs.ɪ.plɪ.nər.i ˈæk.ʃən/
+
+- **Part of speech:** countable or uncountable noun phrase
+- **Vietnamese meaning:** biện pháp xử lý kỷ luật; hành động kỷ luật đối với vi phạm nội quy
+
+### Usage
+
+`Disciplinary action` means an official response to someone’s misconduct or breach of rules at work, at school, or within an organisation. It can include warnings, suspension, or dismissal depending on the rules and circumstances.
+
+Common structures:
+
+- take disciplinary action against + person: áp dụng kỷ luật đối với ai
+- face disciplinary action: đối mặt với xử lý kỷ luật
+- disciplinary action for + misconduct: xử lý kỷ luật vì hành vi sai phạm
+
+### Examples
+
+1. **The company took disciplinary action against the employee for repeated misconduct.**  
+   → Công ty áp dụng biện pháp kỷ luật với nhân viên vì nhiều lần vi phạm.
+
+2. **Students who cheat may face disciplinary action.**  
+   → Sinh viên gian lận có thể đối mặt với hình thức xử lý kỷ luật.
+
+### Common collocations
+
+- **formal disciplinary action**: xử lý kỷ luật chính thức
+- **disciplinary action against an employee**: kỷ luật nhân viên
+- **avoid disciplinary action**: tránh bị xử lý kỷ luật
+
+### Synonyms
+
+- **disciplinary measure** (noun phrase): biện pháp kỷ luật
+- **sanction** (noun): chế tài, hình thức xử phạt; tùy ngữ cảnh
+- **penalty** (noun): hình phạt; không nhất thiết là kỷ luật nội bộ
+
+### Word family
+
+- **discipline** _(noun/verb)_  
+  _Example:_ Schools need fair discipline policies.  
+  → Trường học cần chính sách kỷ luật công bằng.
+
+- **disciplinary** _(adjective)_  
+  _Example:_ A disciplinary hearing was scheduled.  
+  → Một phiên họp xem xét kỷ luật đã được lên lịch.
+
+- **misconduct** _(noun)_  
+  _Example:_ The manager investigated the misconduct.  
+  → Người quản lý điều tra hành vi sai phạm.
+
+### Notes
+
+`Disciplinary action` is not automatically a criminal penalty. An employer or institution may impose it under internal rules, though applicable law can limit the available sanctions.
+
+---
+
+## 781. Intellectual property rights /ˌɪn.təlˈek.tʃu.əl ˈprɒp.ə.ti raɪts/
+
+- **Part of speech:** plural noun phrase
+- **Vietnamese meaning:** quyền sở hữu trí tuệ; quyền đối với sáng tạo, nhãn hiệu, sáng chế, tác phẩm, v.v.
+
+### Usage
+
+`Intellectual property rights` (IP rights or IPR) are legal rights protecting certain creations and commercial identifiers. Common categories include copyrights, patents, trademarks, and registered designs. The coverage and duration vary by jurisdiction and type of protection.
+
+Common structures:
+
+- protect intellectual property rights: bảo vệ quyền sở hữu trí tuệ
+- infringe intellectual property rights: xâm phạm quyền sở hữu trí tuệ
+- enforce intellectual property rights: thực thi quyền sở hữu trí tuệ
+
+### Examples
+
+1. **Software companies must respect the intellectual property rights of other developers.**  
+   → Các công ty phần mềm phải tôn trọng quyền sở hữu trí tuệ của nhà phát triển khác.
+
+2. **The agreement explains who owns the intellectual property rights to the design.**  
+   → Hợp đồng giải thích ai sở hữu quyền sở hữu trí tuệ đối với thiết kế.
+
+### Common collocations
+
+- **intellectual property rights infringement**: hành vi xâm phạm quyền sở hữu trí tuệ
+- **intellectual property rights holder**: chủ thể quyền sở hữu trí tuệ
+- **intellectual property protection**: bảo hộ sở hữu trí tuệ
+
+### Synonyms
+
+- **IP rights** (abbreviation): quyền sở hữu trí tuệ
+- **copyright and patent rights** (noun phrase): quyền tác giả và quyền sáng chế; chỉ một phần IPR
+- **proprietary rights** (noun phrase): các quyền độc quyền/sở hữu; nghĩa rộng khác tùy ngữ cảnh
+
+### Word family
+
+- **intellectual property** _(noun phrase)_  
+  _Example:_ The startup protects its intellectual property.  
+  → Công ty khởi nghiệp bảo vệ tài sản trí tuệ của mình.
+
+- **copyright** _(noun)_  
+  _Example:_ Copyright may protect original source code.  
+  → Quyền tác giả có thể bảo hộ mã nguồn gốc.
+
+- **infringement** _(noun)_  
+  _Example:_ The owner reported trademark infringement.  
+  → Chủ sở hữu đã báo cáo hành vi xâm phạm nhãn hiệu.
+
+### Notes
+
+IP rights are not all identical: a patent is different from copyright or a trademark. Owning a physical item does not automatically grant its associated intellectual property rights.
+
+---
+
+## 782. Provided that /prəˈvaɪ.dɪd ðæt/
+
+- **Part of speech:** conjunction
+- **Vietnamese meaning:** miễn là; với điều kiện là
+
+### Usage
+
+`Provided that` introduces a necessary condition for something to be true, allowed, or possible. It is common in contracts, official documents, instructions, and formal communication. It usually functions like `as long as` or `on condition that`.
+
+Common structures:
+
+- main clause + provided that + condition: ... với điều kiện là...
+- provided that + clause, main clause: miễn là..., thì...
+- approval is granted provided that...: được phê duyệt với điều kiện...
+
+### Examples
+
+1. **You may use the photograph provided that you credit the original creator.**  
+   → Bạn có thể dùng bức ảnh miễn là ghi công tác giả gốc.
+
+2. **The business can expand provided that it complies with local regulations.**  
+   → Doanh nghiệp có thể mở rộng với điều kiện tuân thủ quy định địa phương.
+
+### Common collocations
+
+- **provided that the conditions are met**: với điều kiện đáp ứng yêu cầu
+- **provided that permission is obtained**: miễn là đã xin phép
+- **provided that you agree**: miễn là bạn đồng ý
+
+### Synonyms
+
+- **as long as** (conjunction): miễn là
+- **on condition that** (conjunction phrase): với điều kiện
+- **only if** (conjunction): chỉ khi; nhấn mạnh điều kiện bắt buộc
+
+### Word family
+
+- **provide** _(verb)_  
+  _Example:_ The organisation provides training to staff.  
+  → Tổ chức cung cấp đào tạo cho nhân viên.
+
+- **provided that** _(conjunction)_  
+  _Example:_ You can join provided that you register first.  
+  → Bạn có thể tham gia miễn là đăng ký trước.
+
+- **provision** _(noun)_  
+  _Example:_ The contract includes a confidentiality provision.  
+  → Hợp đồng có một điều khoản bảo mật.
+
+### Notes
+
+`Provided that` expresses a condition, unlike `provided by`, which identifies who supplied something. In most contexts `provided` alone can also mean `provided that` (formal).
+
+---
+
+## 783. Comply with sth /kəmˈplaɪ wɪð/
+
+- **Part of speech:** intransitive verb + preposition pattern
+- **Vietnamese meaning:** tuân thủ điều gì, chẳng hạn luật, quy định, yêu cầu hoặc hướng dẫn
+
+### Usage
+
+`Comply with something` means to act according to a rule, order, law, standard, or request. It is especially common in legal, regulatory, and workplace English. `Comply` usually requires `with` before its object.
+
+Common structures:
+
+- comply with + law/regulation: tuân thủ luật/quy định
+- be required to comply with + rule: bắt buộc tuân thủ quy tắc
+- fully comply with + standard: hoàn toàn đáp ứng tiêu chuẩn
+
+### Examples
+
+1. **All businesses must comply with applicable safety regulations.**  
+   → Tất cả doanh nghiệp phải tuân thủ các quy định an toàn hiện hành áp dụng.
+
+2. **The supplier failed to comply with the terms of the agreement.**  
+   → Nhà cung cấp đã không tuân thủ các điều khoản của thỏa thuận.
+
+### Common collocations
+
+- **comply with the law**: tuân thủ pháp luật
+- **comply with regulations**: tuân thủ quy định
+- **comply with a request**: làm theo yêu cầu
+
+### Synonyms
+
+- **adhere to** (verb phrase): tuân thủ chặt chẽ
+- **abide by** (verb phrase): chấp hành
+- **conform to** (verb phrase): phù hợp với tiêu chuẩn/quy tắc
+
+### Word family
+
+- **comply** _(verb)_  
+  _Example:_ The company agreed to comply with the order.  
+  → Công ty đồng ý chấp hành mệnh lệnh.
+
+- **compliance** _(noun)_  
+  _Example:_ Regular audits help ensure compliance.  
+  → Kiểm toán định kỳ giúp bảo đảm sự tuân thủ.
+
+- **compliant** _(adjective)_  
+  _Example:_ The system is compliant with the standard.  
+  → Hệ thống phù hợp với tiêu chuẩn.
+
+### Notes
+
+Correct phrase: `comply with something`, NOT `comply of something`. `Compliance with` is the noun structure; `compliant with` is the adjective structure.
+
+---
+
+## 784. Handicraft UK /ˈhæn.di.krɑːft/; US /ˈhæn.di.kræft/
+
+- **Part of speech:** countable or uncountable noun
+- **Vietnamese meaning:** đồ thủ công mỹ nghệ; nghề làm đồ thủ công bằng tay
+
+### Usage
+
+`Handicraft` refers to objects made largely by hand with skill, often using traditional methods, or the activity of making such objects. It appears in topics about tourism, cultural heritage, local economies, and small businesses.
+
+Common structures:
+
+- make/sell handicrafts: làm/bán đồ thủ công
+- traditional handicrafts: đồ thủ công truyền thống
+- the handicraft industry: ngành thủ công mỹ nghệ
+
+### Examples
+
+1. **The village is famous for traditional bamboo handicrafts.**  
+   → Ngôi làng nổi tiếng với các sản phẩm thủ công bằng tre truyền thống.
+
+2. **Selling handicrafts online helped local artisans reach international customers.**  
+   → Bán đồ thủ công trên mạng giúp nghệ nhân địa phương tiếp cận khách hàng quốc tế.
+
+### Common collocations
+
+- **handicraft products**: sản phẩm thủ công
+- **handicraft market**: chợ đồ thủ công
+- **handicraft workshop**: xưởng/buổi học làm đồ thủ công
+
+### Synonyms
+
+- **craftwork** (noun): sản phẩm hoặc công việc thủ công
+- **handmade goods** (noun phrase): hàng hóa làm bằng tay
+- **artisan products** (noun phrase): sản phẩm của nghệ nhân
+
+### Word family
+
+- **handicraft** _(noun)_  
+  _Example:_ Handicraft is an important source of local income.  
+  → Nghề thủ công là nguồn thu nhập quan trọng tại địa phương.
+
+- **craft** _(noun/verb)_  
+  _Example:_ She learned the craft from her grandmother.  
+  → Cô ấy học nghề thủ công từ bà.
+
+- **craftsperson** _(noun)_  
+  _Example:_ A craftsperson made the wooden bowl.  
+  → Một nghệ nhân đã làm chiếc bát gỗ.
+
+### Notes
+
+`Handicraft` may refer to the craft activity (often uncountable) or an individual item (countable); the plural `handicrafts` is frequent when referring to goods. `Handmade` is an adjective, not a direct replacement for the noun.
+
+---
+
+## 785. Proceeds /ˈprəʊ.siːdz/
+
+- **Part of speech:** plural noun
+- **Vietnamese meaning:** tiền thu được từ việc bán hàng, bán tài sản, sự kiện hoặc giao dịch
+
+### Usage
+
+`Proceeds` means money received from a sale, business transaction, fundraising event, or other activity. It often appears in accounting, charity, legal reporting, and business news. The amount may be gross or net depending on context.
+
+Common structures:
+
+- proceeds from + sale/event: khoản tiền thu từ...
+- the proceeds of + sale: số tiền thu được từ việc bán...
+- donate the proceeds to + charity: quyên góp tiền thu được cho tổ chức từ thiện
+
+### Examples
+
+1. **All proceeds from the charity auction will support local schools.**  
+   → Toàn bộ số tiền thu được từ buổi đấu giá từ thiện sẽ hỗ trợ các trường học địa phương.
+
+2. **The company used the proceeds of the sale to repay its debts.**  
+   → Công ty dùng số tiền thu được từ thương vụ bán tài sản để trả nợ.
+
+### Common collocations
+
+- **sales proceeds**: tiền thu được từ bán hàng
+- **net proceeds**: khoản thu ròng sau chi phí
+- **proceeds from an auction**: tiền thu từ buổi đấu giá
+
+### Synonyms
+
+- **revenue** (noun): doanh thu; không hoàn toàn tương đương
+- **receipts** (plural noun): các khoản tiền thu
+- **income** (noun): thu nhập; nghĩa rộng hơn
+
+### Word family
+
+- **proceeds** _(plural noun)_  
+  _Example:_ The proceeds will fund a new library.  
+  → Số tiền thu được sẽ tài trợ thư viện mới.
+
+- **proceed** _(verb)_  
+  _Example:_ The meeting will proceed as planned.  
+  → Cuộc họp sẽ diễn ra theo kế hoạch.
+
+- **proceeding** _(noun)_  
+  _Example:_ The court proceedings continued all day.  
+  → Quá trình tố tụng tại tòa kéo dài cả ngày.
+
+### Notes
+
+`Proceeds` does NOT necessarily mean `profit`. If a painting sells for $1,000, the sale proceeds may be $1,000 before costs, while profit is what remains after relevant costs. Do not confuse plural noun `proceeds` with verb `proceeds` (`the train proceeds`).
+
+---
+
+## 786. Initial start-up capital /ɪˈnɪʃ.əl ˈstɑːt.ʌp ˈkæp.ɪ.təl/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** vốn ban đầu để thành lập và bắt đầu vận hành một doanh nghiệp
+
+### Usage
+
+`Initial start-up capital` refers to the money or other funding available at the beginning of a new business. It may cover registration, equipment, inventory, rent, marketing, and early operating expenses. `Initial capital` or `start-up capital` is usually more concise.
+
+Common structures:
+
+- raise initial start-up capital: huy động vốn khởi nghiệp ban đầu
+- need start-up capital to + verb: cần vốn khởi nghiệp để...
+- provide initial capital for + venture: cấp vốn ban đầu cho dự án kinh doanh
+
+### Examples
+
+1. **The founders used their savings as initial start-up capital for the bakery.**  
+   → Những người sáng lập dùng tiền tiết kiệm làm vốn ban đầu để mở tiệm bánh.
+
+2. **A small loan helped her raise the start-up capital needed to buy equipment.**  
+   → Một khoản vay nhỏ giúp cô ấy huy động vốn khởi nghiệp cần thiết để mua thiết bị.
+
+### Common collocations
+
+- **start-up capital requirements**: nhu cầu vốn khởi nghiệp
+- **initial investment**: khoản đầu tư ban đầu
+- **raise start-up capital**: huy động vốn khởi nghiệp
+
+### Synonyms
+
+- **seed capital** (noun phrase): vốn mồi/vốn giai đoạn rất sớm
+- **initial funding** (noun phrase): nguồn vốn ban đầu
+- **start-up funding** (noun phrase): vốn tài trợ cho doanh nghiệp khởi nghiệp
+
+### Word family
+
+- **initial** _(adjective)_  
+  _Example:_ The initial costs were higher than expected.  
+  → Chi phí ban đầu cao hơn dự kiến.
+
+- **start-up** _(noun/adjective)_  
+  _Example:_ The start-up launched its first product.  
+  → Công ty khởi nghiệp ra mắt sản phẩm đầu tiên.
+
+- **capital** _(noun)_  
+  _Example:_ The business needs capital to purchase machines.  
+  → Doanh nghiệp cần vốn để mua máy móc.
+
+### Notes
+
+`Initial start-up capital` is understandable but a little repetitive because `start-up` already refers to the beginning. In polished English, `initial capital`, `start-up capital`, or `seed capital` may be better, depending on the financing stage. Capital is not automatically profit.
+
+---
+
+## 787. Make use of sth /meɪk ˈjuːs əv/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** tận dụng, sử dụng thứ gì đó một cách có ích
+
+### Usage
+
+`Make use of something` means to use an available resource, opportunity, facility, skill, or piece of information. `Make good/full/better use of` emphasises using it effectively. It is versatile in academic writing and everyday English.
+
+Common structures:
+
+- make use of + resource/opportunity: tận dụng nguồn lực/cơ hội
+- make good use of + something: sử dụng hiệu quả
+- make full use of + something: khai thác tối đa
+
+### Examples
+
+1. **Students should make good use of the university library.**  
+   → Sinh viên nên tận dụng hiệu quả thư viện trường đại học.
+
+2. **The entrepreneur made use of free online tools to reduce early expenses.**  
+   → Doanh nhân tận dụng các công cụ trực tuyến miễn phí để giảm chi phí ban đầu.
+
+### Common collocations
+
+- **make use of available resources**: tận dụng nguồn lực sẵn có
+- **make better use of time**: sử dụng thời gian hiệu quả hơn
+- **make full use of an opportunity**: tận dụng tối đa cơ hội
+
+### Synonyms
+
+- **utilise** (verb): sử dụng, thường trang trọng hơn
+- **take advantage of** (phrase): tận dụng
+- **leverage** (verb): tận dụng để đạt lợi ích; thường dùng trong kinh doanh
+
+### Word family
+
+- **use** _(verb/noun)_  
+  _Example:_ Use the available space efficiently.  
+  → Hãy sử dụng diện tích hiện có một cách hiệu quả.
+
+- **useful** _(adjective)_  
+  _Example:_ The feedback was very useful.  
+  → Phản hồi rất hữu ích.
+
+- **usage** _(noun)_  
+  _Example:_ The report tracks internet usage.  
+  → Báo cáo theo dõi mức sử dụng Internet.
+
+### Notes
+
+Use `make use of`, not `make use from`. It is often slightly more deliberate than simply `use`. `Take advantage of` may be positive (tận dụng cơ hội) or negative (lợi dụng người khác).
+
+---
+
+## 788. Put sth into action /pʊt ˈɪn.tuː ˈæk.ʃən/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** đưa kế hoạch, ý tưởng hoặc quyết định vào thực tế; bắt đầu thực hiện
+
+### Usage
+
+`Put something into action` means to begin implementing an idea, plan, strategy, or decision rather than merely discussing it. It is common in project management, education, and business development.
+
+Common structures:
+
+- put + plan/idea + into action: đưa kế hoạch/ý tưởng vào thực hiện
+- put a strategy into action: triển khai chiến lược
+- be ready to put something into action: sẵn sàng triển khai
+
+### Examples
+
+1. **After months of planning, the team finally put its strategy into action.**  
+   → Sau nhiều tháng lập kế hoạch, nhóm cuối cùng đã triển khai chiến lược.
+
+2. **The students put their environmental ideas into action by organising a recycling campaign.**  
+   → Học sinh biến ý tưởng bảo vệ môi trường thành hành động bằng cách tổ chức chiến dịch tái chế.
+
+### Common collocations
+
+- **put a plan into action**: thực hiện kế hoạch
+- **put ideas into action**: biến ý tưởng thành hành động
+- **put a proposal into action**: triển khai đề xuất
+
+### Synonyms
+
+- **implement** (verb): triển khai
+- **carry out** (phrasal verb): thực hiện
+- **put into practice** (phrase): áp dụng vào thực tế
+
+### Word family
+
+- **act** _(verb)_  
+  _Example:_ We must act before the problem gets worse.  
+  → Chúng ta phải hành động trước khi vấn đề tệ hơn.
+
+- **action** _(noun)_  
+  _Example:_ The team took immediate action.  
+  → Nhóm đã hành động ngay lập tức.
+
+- **implementation** _(noun)_  
+  _Example:_ Implementation will begin next month.  
+  → Việc triển khai sẽ bắt đầu vào tháng tới.
+
+### Notes
+
+`Put something into action` focuses on implementation. `Put something into practice` often highlights applying knowledge or methods in real-life situations. The verb `put` has the same form in present, past, and past participle.
+
+---
+
+## 789. Entrepreneurship UK /ˌɒn.trə.prəˈnɜː.ʃɪp/; US /ˌɑːn.trə.prəˈnɝː.ʃɪp/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** tinh thần, hoạt động và quá trình khởi nghiệp, xây dựng doanh nghiệp
+
+### Usage
+
+`Entrepreneurship` is the activity of identifying opportunities, organising resources, and creating or developing a business while accepting uncertainty and risk. It often includes innovation, fundraising, and solving customer problems.
+
+Common structures:
+
+- promote entrepreneurship: thúc đẩy tinh thần khởi nghiệp
+- entrepreneurship education: giáo dục khởi nghiệp
+- encourage youth entrepreneurship: khuyến khích thanh niên khởi nghiệp
+
+### Examples
+
+1. **The university offers courses in entrepreneurship and small-business management.**  
+   → Trường đại học cung cấp các khóa học về khởi nghiệp và quản lý doanh nghiệp nhỏ.
+
+2. **Entrepreneurship can create jobs and introduce new products to the market.**  
+   → Hoạt động khởi nghiệp có thể tạo việc làm và đưa sản phẩm mới ra thị trường.
+
+### Common collocations
+
+- **social entrepreneurship**: khởi nghiệp xã hội
+- **entrepreneurship ecosystem**: hệ sinh thái khởi nghiệp
+- **entrepreneurial skills**: kỹ năng khởi nghiệp
+
+### Synonyms
+
+- **business creation** (noun phrase): hoạt động thành lập doanh nghiệp; nghĩa hẹp hơn
+- **enterprise development** (noun phrase): phát triển doanh nghiệp
+- **self-employment** (noun): tự kinh doanh; không đồng nghĩa hoàn toàn
+
+### Word family
+
+- **entrepreneur** _(noun)_  
+  _Example:_ The entrepreneur opened her first shop at 25.  
+  → Doanh nhân mở cửa hàng đầu tiên ở tuổi 25.
+
+- **entrepreneurial** _(adjective)_  
+  _Example:_ She has an entrepreneurial mindset.  
+  → Cô ấy có tư duy khởi nghiệp.
+
+- **enterprise** _(noun)_  
+  _Example:_ The enterprise employs local artisans.  
+  → Doanh nghiệp tuyển dụng nghệ nhân địa phương.
+
+### Notes
+
+`Entrepreneurship` is generally uncountable: say `study entrepreneurship`, not `study an entrepreneurship`. It is broader than simply registering a company; it includes recognising opportunities and building viable ventures.
+
+---
+
+## 790. Behind bars /bɪˈhaɪnd bɑːz/
+
+- **Part of speech:** idiomatic adverbial phrase
+- **Vietnamese meaning:** ở trong tù; đang bị giam giữ
+
+### Usage
+
+`Behind bars` is an informal, vivid idiom meaning in prison or jail. Journalists often use it in reporting on arrests, imprisonment, and sentencing. The `bars` are the bars traditionally associated with prison cells.
+
+Common structures:
+
+- be behind bars: đang ở trong tù
+- spend + time + behind bars: ở tù trong bao lâu
+- put someone behind bars: đưa ai vào tù
+
+### Examples
+
+1. **The former executive spent five years behind bars for fraud.**  
+   → Cựu giám đốc điều hành đã ngồi tù năm năm vì tội gian lận.
+
+2. **The suspect remained behind bars while awaiting trial.**  
+   → Nghi phạm vẫn bị giam giữ trong thời gian chờ xét xử.
+
+### Common collocations
+
+- **spend years behind bars**: ngồi tù nhiều năm
+- **remain behind bars**: tiếp tục bị giam
+- **end up behind bars**: cuối cùng phải vào tù
+
+### Synonyms
+
+- **in prison** (phrase): ở trong tù
+- **in jail** (phrase): bị giam trong nhà tù/trại giam
+- **in custody** (phrase): đang bị tạm giữ/tạm giam; không hoàn toàn tương đương
+
+### Word family
+
+- **imprison** _(verb)_  
+  _Example:_ The court imprisoned the offender.  
+  → Tòa án kết án tù người phạm tội.S
+
+- **imprisonment** _(noun)_  
+  _Example:_ The sentence included a period of imprisonment.  
+  → Bản án bao gồm một thời gian tù.
+
+- **prisoner** _(noun)_  
+  _Example:_ The prisoner received vocational training.  
+  → Phạm nhân được đào tạo nghề.
+
+### Notes
+
+`Behind bars` is figurative and comparatively informal. It does not necessarily establish that a person was convicted: someone held before trial might also be described this way. For formal legal writing, use the precise custody or imprisonment term.
+
+---
