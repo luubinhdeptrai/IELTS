@@ -39609,7 +39609,7 @@ Common structures:
 
 ---
 
-> **Duplicate check:** None of the 11 requested items has a standalone entry in the supplied vocabulary file. These entries continue after #692 (*Pivot*). **Shell** is explained as an ordinary English word and, separately, as a proper name for an energy company.
+> **Duplicate check:** None of the 11 requested items has a standalone entry in the supplied vocabulary file. These entries continue after #692 (_Pivot_). **Shell** is explained as an ordinary English word and, separately, as a proper name for an energy company.
 
 ## 693. Vast UK /vɑːst/ US /væst/
 
@@ -40276,6 +40276,7 @@ Common structures:
 Distinguish `shipment` (**a batch of goods being sent**) from `delivery` (**the action/event of bringing goods to the destination**) and `shipping` (**the transport process or service**). A shipment may contain many individual customer orders or packages. `Ship` as a verb does **not** require a ship as the transport vehicle.
 
 ---
+
 ## 704. Legendary /ˈledʒ.ən.der.i/
 
 - **Part of speech:** adjective
@@ -40737,6 +40738,7 @@ Common structures:
 Use `**a** disadvantaged background` for one person and `disadvantaged background**s**` for a group. `Disadvantaged` does not automatically mean `poor`: lack of schooling, disability-related barriers, discrimination, and geographic isolation may also create disadvantage. In respectful writing, emphasize unequal access to opportunities rather than making assumptions about individuals.
 
 ---
+
 ## 712. Reproductive health /ˌriː.prəˈdʌk.tɪv helθ/
 
 - **Part of speech:** uncountable noun phrase
@@ -41155,6 +41157,7 @@ Common structures:
 `Frugal` is not the same as `poor`: someone may be wealthy and still live frugally. Compare `frugal` (careful spending), `thrifty` (skillful saving), `cheap` (inexpensive; sometimes negatively unwilling to pay), and `stingy` (unwilling to be generous). `Frugal` usually praises **avoiding waste**, not simply spending as little as possible.
 
 ---
+
 ## 719. Astounding /əˈstaʊn.dɪŋ/
 
 - **Part of speech:** adjective
@@ -41694,6 +41697,7 @@ Common structures:
 `Historian` is **a person**, `history` is **the subject or past events**, and `historical` means **related to history**. `Historic` often means historically important (`a historic decision`), whereas `historical` simply relates to the past (`historical data`). Historians do not necessarily agree on every interpretation of the same evidence.
 
 ---
+
 ## 728. Implication /ˌɪm.plɪˈkeɪ.ʃən/
 
 - **Part of speech:** countable noun; sometimes uncountable noun
@@ -42368,8 +42372,7 @@ Common structures:
 
 ### Notes
 
-`Beforehand` normally stands alone as an adverb, so do not say `beforehand the meeting`. Say `before the meeting`, or `prepare beforehand`. Compare: `before` can directly introduce a noun or clause, but `beforehand` cannot.
----
+## `Beforehand` normally stands alone as an adverb, so do not say `beforehand the meeting`. Say `before the meeting`, or `prepare beforehand`. Compare: `before` can directly introduce a noun or clause, but `beforehand` cannot.
 
 ## 739. Previously /ˈpriː.vi.əs.li/
 
@@ -42424,8 +42427,7 @@ Common structures:
 
 ### Notes
 
-`Previously` means "earlier than the reference time" and does not necessarily mean the old situation has ended. `Formerly` often highlights a status or identity that is no longer true. `Formerly` is already entry #224 of this vocabulary.
----
+## `Previously` means "earlier than the reference time" and does not necessarily mean the old situation has ended. `Formerly` often highlights a status or identity that is no longer true. `Formerly` is already entry #224 of this vocabulary.
 
 ## 740. Afterward(s) UK /ˈɑːf.tə.wəd(z)/; US /ˈæf.tɚ.wɚd(z)/
 
@@ -42480,8 +42482,7 @@ Common structures:
 
 ### Notes
 
-Do not say `afterward the meeting`. Use `after the meeting` or `the meeting ended; afterward, ...`. `Afterward(s)` describes a later event, not an ongoing period; compare `onward(s)` for continuation from a point.
----
+## Do not say `afterward the meeting`. Use `after the meeting` or `the meeting ended; afterward, ...`. `Afterward(s)` describes a later event, not an ongoing period; compare `onward(s)` for continuation from a point.
 
 ## 741. Subsequently /ˈsʌb.sɪ.kwənt.li/
 
@@ -42536,8 +42537,7 @@ Common structures:
 
 ### Notes
 
-`Subsequently` does not necessarily mean "immediately afterward". It simply locates an event later in the sequence. Use it to sound formal, but prefer `then` or `afterwards` in casual conversation.
----
+## `Subsequently` does not necessarily mean "immediately afterward". It simply locates an event later in the sequence. Use it to sound formal, but prefer `then` or `afterwards` in casual conversation.
 
 ## 742. Thereafter /ˌðeərˈɑːf.tər/
 
@@ -42592,8 +42592,7 @@ Common structures:
 
 ### Notes
 
-`Thereafter` is formal and refers back to a known point. For ordinary conversation, `after that` is usually more natural. Unlike `from now on`, it does not necessarily use the present moment as its starting point.
----
+## `Thereafter` is formal and refers back to a known point. For ordinary conversation, `after that` is usually more natural. Unlike `from now on`, it does not necessarily use the present moment as its starting point.
 
 ## 743. Eventually /ɪˈven.tʃu.ə.li/
 
@@ -42648,8 +42647,7 @@ Common structures:
 
 ### Notes
 
-`Eventually` does not simply mean the last item in a list of instructions. Use `finally` for the final step of a procedure. For example, `Finally, click Save`; do not use `Eventually, click Save`.
----
+## `Eventually` does not simply mean the last item in a list of instructions. Use `finally` for the final step of a procedure. For example, `Finally, click Save`; do not use `Eventually, click Save`.
 
 ## 744. Immediately /ɪˈmiː.di.ət.li/
 
@@ -42704,8 +42702,7 @@ Common structures:
 
 ### Notes
 
-`Immediately` emphasizes no delay. `Soon` means after a short but not necessarily zero-length delay. Compare `immediately afterward` (ngay lập tức sau đó) with `eventually` (cuối cùng, sau một quá trình).
----
+## `Immediately` emphasizes no delay. `Soon` means after a short but not necessarily zero-length delay. Compare `immediately afterward` (ngay lập tức sau đó) with `eventually` (cuối cùng, sau một quá trình).
 
 ## 745. Onward(s) UK /ˈɒn.wəd(z)/; US /ˈɑːn.wɚd(z)/
 
@@ -42760,8 +42757,7 @@ Common structures:
 
 ### Notes
 
-Time-related `onward(s)` signals continuation from a point, whereas `afterward(s)` marks something happening after a preceding event. For time, `from July onward(s)` is more natural than using `onward(s)` alone.
----
+## Time-related `onward(s)` signals continuation from a point, whereas `afterward(s)` marks something happening after a preceding event. For time, `from July onward(s)` is more natural than using `onward(s)` alone.
 
 ## 746. From now on /frəm ˈnaʊ ˈɒn/
 
@@ -42816,8 +42812,7 @@ Common structures:
 
 ### Notes
 
-`From now on` starts at the present moment. For a past turning point, use `from then on`. For a specified future date, use `from next month onward(s)` rather than `from now on` if the change has not begun yet.
----
+## `From now on` starts at the present moment. For a past turning point, use `from then on`. For a specified future date, use `from next month onward(s)` rather than `from now on` if the change has not begun yet.
 
 ## 747. From then on /frəm ˈðen ˈɒn/
 
@@ -42872,8 +42867,7 @@ Common structures:
 
 ### Notes
 
-`From then on` is anchored to an earlier point in a narrative; `from now on` is anchored to the present. `Ever since` commonly links that past point to the present, often with the present perfect tense.
----
+## `From then on` is anchored to an earlier point in a narrative; `from now on` is anchored to the present. `Ever since` commonly links that past point to the present, often with the present perfect tense.
 
 ## 748. Henceforth /ˌhensˈfɔːθ/
 
@@ -42928,8 +42922,7 @@ Common structures:
 
 ### Notes
 
-`Henceforth` is not suitable for most everyday conversations because it sounds formal or ceremonial. Despite containing `hence`, it means `from now on`, not simply `therefore`.
----
+## `Henceforth` is not suitable for most everyday conversations because it sounds formal or ceremonial. Despite containing `hence`, it means `from now on`, not simply `therefore`.
 
 ## 749. Going forward /ˌɡəʊ.ɪŋ ˈfɔː.wəd/
 
@@ -42984,8 +42977,7 @@ Common structures:
 
 ### Notes
 
-`Going forward` does not specify an exact start date, and may sound like corporate jargon if overused. Use `from January onward` when you need a precise starting point, or `in the future` for simpler general writing.
----
+## `Going forward` does not specify an exact start date, and may sound like corporate jargon if overused. Use `from January onward` when you need a precise starting point, or `in the future` for simpler general writing.
 
 ## 750. Ever since /ˌev.ə ˈsɪns/
 
@@ -43040,8 +43032,7 @@ Common structures:
 
 ### Notes
 
-Use `since 2020` for a starting date and `for six years` for a duration. Do not use present perfect with a closed time expression such as `yesterday` as the duration start without a `since` structure. `Ever since` strongly emphasizes continuity.
----
+## Use `since 2020` for a starting date and `for six years` for a duration. Do not use present perfect with a closed time expression such as `yesterday` as the duration start without a `since` structure. `Ever since` strongly emphasizes continuity.
 
 ## 751. As of /ˈæz əv/
 
@@ -43096,8 +43087,7 @@ Common structures:
 
 ### Notes
 
-`As of June 1` can mean either "effective from June 1" or "the situation on June 1"; the rest of the sentence decides. `As of` is followed by a date, time, or noun phrase, not ordinarily a full finite clause.
----
+## `As of June 1` can mean either "effective from June 1" or "the situation on June 1"; the rest of the sentence decides. `As of` is followed by a date, time, or noun phrase, not ordinarily a full finite clause.
 
 ## 752. Meanwhile /ˈmiːn.waɪl/
 
@@ -43152,8 +43142,7 @@ Common structures:
 
 ### Notes
 
-`Meanwhile` is an adverb, not a conjunction joining two clauses directly like `while`. Natural: `I cooked while he cleaned`; or `I cooked. Meanwhile, he cleaned.` Not: `I cooked meanwhile he cleaned.`
----
+## `Meanwhile` is an adverb, not a conjunction joining two clauses directly like `while`. Natural: `I cooked while he cleaned`; or `I cooked. Meanwhile, he cleaned.` Not: `I cooked meanwhile he cleaned.`
 
 ## 753. In the meantime /ɪn ðə ˈmiːn.taɪm/
 
@@ -43208,8 +43197,7 @@ Common structures:
 
 ### Notes
 
-`Meanwhile` works for any two overlapping events. `In the meantime` is especially useful when waiting for a future event. Both can begin a sentence and take a comma in that position.
----
+## `Meanwhile` works for any two overlapping events. `In the meantime` is especially useful when waiting for a future event. Both can begin a sentence and take a comma in that position.
 
 ## 754. Simultaneously /ˌsɪm.əlˈteɪ.ni.əs.li/
 
@@ -43264,8 +43252,7 @@ Common structures:
 
 ### Notes
 
-`Simultaneously` suggests actual overlap in time, often at the same instant. In software, `concurrently` can mean tasks make progress in overlapping time windows without literally executing at the same instant; these are not always exact synonyms.
----
+## `Simultaneously` suggests actual overlap in time, often at the same instant. In software, `concurrently` can mean tasks make progress in overlapping time windows without literally executing at the same instant; these are not always exact synonyms.
 
 ## 755. Throughout /θruːˈaʊt/
 
@@ -43320,8 +43307,7 @@ Common structures:
 
 ### Notes
 
-`Throughout` generally indicates the whole period, whereas `during` only means at some time within the period. `During the meeting, my phone rang` does not imply that it rang for the entire meeting.
----
+## `Throughout` generally indicates the whole period, whereas `during` only means at some time within the period. `During the meeting, my phone rang` does not imply that it rang for the entire meeting.
 
 ## 756. During UK /ˈdjʊə.rɪŋ/; US /ˈdʊr.ɪŋ/
 
@@ -43376,8 +43362,7 @@ Common structures:
 
 ### Notes
 
-`During` must be followed by a noun phrase: `during the meeting`, not `during I was working`. For a full clause use `while I was working`. Use `for two hours` to state a duration, not `during two hours` in ordinary English.
----
+## `During` must be followed by a noun phrase: `during the meeting`, not `during I was working`. For a full clause use `while I was working`. Use `for two hours` to state a duration, not `during two hours` in ordinary English.
 
 ## 757. While /waɪl/
 
@@ -43432,8 +43417,7 @@ Common structures:
 
 ### Notes
 
-`While` is followed by a clause (`while I was sleeping`), whereas `during` is followed by a noun phrase (`during my sleep`). `While` can mean `although`, so do not assume every use refers to time.
----
+## `While` is followed by a clause (`while I was sleeping`), whereas `during` is followed by a noun phrase (`during my sleep`). `While` can mean `although`, so do not assume every use refers to time.
 
 ## 758. Until / Till /ənˈtɪl/; /tɪl/
 
@@ -43488,8 +43472,7 @@ Common structures:
 
 ### Notes
 
-`Until` focuses on an activity lasting up to a point; `by` indicates a deadline. `I will work until Friday` means work continues up to Friday. `Finish by Friday` means completion no later than Friday. `Till` is a complete word, not an abbreviation of `until`; avoid the misspelling `untill`.
----
+## `Until` focuses on an activity lasting up to a point; `by` indicates a deadline. `I will work until Friday` means work continues up to Friday. `Finish by Friday` means completion no later than Friday. `Till` is a complete word, not an abbreviation of `until`; avoid the misspelling `untill`.
 
 ## 759. By /baɪ/
 
@@ -43544,8 +43527,7 @@ Common structures:
 
 ### Notes
 
-`By Friday` normally permits completion on Friday; `before Friday` means earlier than Friday. Do not confuse deadline `by` with `until`, which expresses continuation. `By` also has non-temporal meanings (e.g., by bus, by the author), but this entry focuses on time.
----
+## `By Friday` normally permits completion on Friday; `before Friday` means earlier than Friday. Do not confuse deadline `by` with `until`, which expresses continuation. `By` also has non-temporal meanings (e.g., by bus, by the author), but this entry focuses on time.
 
 ## 760. Within /wɪˈðɪn/
 
@@ -43600,8 +43582,7 @@ Common structures:
 
 ### Notes
 
-`Within an hour` means no later than one hour after the relevant starting point. `For an hour` means an activity lasts one hour. `During the hour` means at some point in that hour. These three expressions are not interchangeable.
----
+## `Within an hour` means no later than one hour after the relevant starting point. `For an hour` means an activity lasts one hour. `During the hour` means at some point in that hour. These three expressions are not interchangeable.
 
 ## 761. No later than /nəʊ ˈleɪ.tə ðæn/
 
@@ -43656,8 +43637,7 @@ Common structures:
 
 ### Notes
 
-`No later than 5 p.m.` allows an action at exactly 5 p.m. unless a specific rule says otherwise. It is semantically close to deadline `by 5 p.m.`, but sounds more explicit or formal. Do not confuse it with `not later` used in other sentence patterns.
----
+## `No later than 5 p.m.` allows an action at exactly 5 p.m. unless a specific rule says otherwise. It is semantically close to deadline `by 5 p.m.`, but sounds more explicit or formal. Do not confuse it with `not later` used in other sentence patterns.
 
 ## 762. After UK /ˈɑːf.tə/; US /ˈæf.tɚ/
 
@@ -43712,8 +43692,7 @@ Common structures:
 
 ### Notes
 
-`After` can take a noun (`after the meeting`) or clause (`after the meeting ended`), while `afterward(s)` is an adverb standing alone. `After` itself does not imply that a long time has passed.
----
+## `After` can take a noun (`after the meeting`) or clause (`after the meeting ended`), while `afterward(s)` is an adverb standing alone. `After` itself does not imply that a long time has passed.
 
 ## 763. Finally /ˈfaɪ.nəl.i/
 
@@ -43768,8 +43747,7 @@ Common structures:
 
 ### Notes
 
-`Finally` is ideal for the last procedural step; `eventually` emphasizes that a result took time. `Ultimately` focuses more on an overall conclusion or deciding factor. The three words are not freely interchangeable.
----
+## `Finally` is ideal for the last procedural step; `eventually` emphasizes that a result took time. `Ultimately` focuses more on an overall conclusion or deciding factor. The three words are not freely interchangeable.
 
 ## 764. Ultimately /ˈʌl.tɪ.mət.li/
 
@@ -43824,8 +43802,7 @@ Common structures:
 
 ### Notes
 
-`Ultimately` can refer to a decision made later, but it often means "when everything is considered." Do not use it automatically in place of `finally` for the last step of an instruction list.
----
+## `Ultimately` can refer to a decision made later, but it often means "when everything is considered." Do not use it automatically in place of `finally` for the last step of an instruction list.
 
 ## 765. Since /sɪns/
 
@@ -43880,8 +43857,7 @@ Common structures:
 
 ### Notes
 
-Use `since 2020` for a starting point, but `for six years` for a duration. `I have studied English since 2020` is natural; `I have studied English since six years` is incorrect. `Since` may mean "because" and is not always temporal.
----
+## Use `since 2020` for a starting point, but `for six years` for a duration. `I have studied English since 2020` is natural; `I have studied English since six years` is incorrect. `Since` may mean "because" and is not always temporal.
 
 ## 766. For UK /fɔː/; US /fɔːr/
 
@@ -45260,5 +45236,448 @@ Common structures:
 ### Notes
 
 `Behind bars` is figurative and comparatively informal. It does not necessarily establish that a person was convicted: someone held before trial might also be described this way. For formal legal writing, use the precise custody or imprisonment term.
+
+---
+
+## 791. Nag /næɡ/
+
+- **Part of speech:** transitive and intransitive verb; countable noun (informal)
+- **Vietnamese meaning:** cằn nhằn, càm ràm hoặc nhắc đi nhắc lại khiến người khác khó chịu _(verb, 80%)_; người hay càm ràm _(noun, 10%)_; làm ai đó bận tâm dai dẳng _(verb, 10%)_
+
+### Usage
+
+`Nag` means to repeatedly complain to someone or remind them to do something, especially when the repetition is annoying. It can also describe a worry or feeling that persistently bothers someone. It is generally negative and common in everyday conversation.
+
+Common structures:
+
+- `nag somebody about + something`: cằn nhằn ai về chuyện gì
+- `nag somebody to + verb`: liên tục thúc giục ai làm gì
+- `a nagging doubt/feeling`: nỗi nghi ngờ/cảm giác dai dẳng
+
+### Examples
+
+1. **My mother keeps nagging me about cleaning my room.**  
+   → Mẹ tôi cứ liên tục cằn nhằn về việc dọn phòng của tôi.
+
+2. **He nagged his brother to return the borrowed money.**  
+   → Anh ấy liên tục thúc giục em trai trả lại số tiền đã mượn.
+
+3. **A nagging doubt made her check the figures again.**  
+   → Một nỗi nghi ngờ dai dẳng khiến cô ấy kiểm tra lại các con số.
+
+### Common collocations
+
+- **nag somebody about housework**: cằn nhằn ai về việc nhà
+- **constantly nag somebody**: liên tục cằn nhằn ai
+- **a nagging worry/doubt**: nỗi lo/sự nghi ngờ dai dẳng
+
+### Synonyms
+
+- **pester** /ˈpes.tər/ _(verb)_: làm phiền bằng cách hỏi hoặc yêu cầu liên tục
+- **badger** /ˈbædʒ.ər/ _(verb)_: liên tục gây sức ép hoặc đeo bám ai
+- **complain** /kəmˈpleɪn/ _(verb)_: phàn nàn; không nhất thiết lặp đi lặp lại như `nag`
+
+### Word family
+
+- **nag** /næɡ/ _(verb/noun)_: cằn nhằn; người hay cằn nhằn  
+  _Example:_ Please stop nagging me about my homework.  
+  → Làm ơn đừng cằn nhằn mãi về bài tập của tôi.
+
+- **nagging** /ˈnæɡ.ɪŋ/ _(adjective)_: dai dẳng, không dứt; hay cằn nhằn  
+  _Example:_ She had a nagging feeling that she had forgotten something.  
+  → Cô ấy có cảm giác dai dẳng rằng mình đã quên điều gì đó.
+
+- **nagger** /ˈnæɡ.ər/ _(countable noun, informal)_: người thường xuyên cằn nhằn  
+  _Example:_ He does not want to sound like a nagger.  
+  → Anh ấy không muốn nghe như một người suốt ngày cằn nhằn.
+
+### Notes
+
+`Nag` suggests _repetition_, not just one complaint. `Remind` can be neutral or helpful, whereas `nag` usually implies annoyance. Do not confuse `nag somebody to do something` with `nag somebody about something`: the first focuses on an action you want, and the second on a topic. As a noun, `nag` can also mean an old horse, but that meaning is unrelated to the common verb.
+
+---
+
+## 792. Come with a price /kʌm wɪð ə praɪs/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** đi kèm với cái giá phải trả, có mặt trái hoặc sự đánh đổi; mang lại lợi ích nhưng cũng gây ra tổn thất
+
+### Usage
+
+`Come with a price` means that something desirable has a cost, disadvantage, or sacrifice attached to it. The "price" is often figurative rather than an amount of money. It is understandable in everyday English, but **`come at a price`** is a more established idiom for this meaning. `Come with a price tag` commonly refers to a financial cost, though it can also be figurative.
+
+Common structures:
+
+- `success/fame/convenience comes with a price`: thành công/danh tiếng/sự tiện lợi có cái giá phải trả
+- `something comes at a price`: điều gì đó đạt được nhưng phải đánh đổi
+- `something comes with a high price tag`: điều gì đó có chi phí cao
+
+### Examples
+
+1. **Working from home offers flexibility, but that freedom can come with a price: less contact with colleagues.**  
+   → Làm việc tại nhà mang lại sự linh hoạt, nhưng sự tự do ấy có thể đi kèm cái giá phải trả: ít giao tiếp với đồng nghiệp hơn.
+
+2. **His success came at a price because he had little time for his family.**  
+   → Thành công của anh ấy phải đánh đổi bằng việc có rất ít thời gian cho gia đình.
+
+### Common collocations
+
+- **success comes at a price**: thành công có cái giá của nó
+- **convenience comes with a price**: sự tiện lợi đi kèm sự đánh đổi
+- **come with a hefty price tag**: đi kèm mức chi phí rất cao
+
+### Synonyms
+
+- **come at a cost** /kʌm æt ə kɒst/ _(phrase)_: phải đánh đổi bằng một chi phí hoặc thiệt hại
+- **involve a trade-off** /ɪnˈvɒlv ə ˈtreɪd.ɒf/ _(phrase)_: đòi hỏi sự đánh đổi giữa các lợi ích
+- **have a downside** /hæv ə ˈdaʊn.saɪd/ _(phrase)_: có mặt hạn chế/bất lợi
+
+### Word family
+
+- **price** /praɪs/ _(noun/verb)_: giá cả; định giá  
+  _Example:_ The price of the equipment has increased.  
+  → Giá thiết bị đã tăng.
+
+- **pricey** /ˈpraɪ.si/ _(adjective, informal)_: đắt tiền  
+  _Example:_ The new laptop is useful but pricey.  
+  → Chiếc laptop mới hữu ích nhưng đắt tiền.
+
+- **priceless** /ˈpraɪs.ləs/ _(adjective)_: vô giá, vô cùng quý giá  
+  _Example:_ Her advice was priceless to the team.  
+  → Lời khuyên của cô ấy vô cùng quý giá đối với cả nhóm.
+
+### Notes
+
+For the figurative idea "cái giá phải trả", **`come at a price`** is generally the safest choice in polished writing: `Success often comes at a price.` `Come with a price` is also understandable, especially when followed by an explanation of the disadvantage. `At any price` means "bằng mọi giá" and has a different meaning.
+
+---
+
+## 793. Scrutinize /ˈskruː.tɪ.naɪz/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** xem xét, kiểm tra hoặc soi xét rất kỹ từng chi tiết _(85%)_; xem xét một cách nghiêm ngặt để phát hiện lỗi/vấn đề _(15%)_
+
+### Usage
+
+`Scrutinize` means to examine someone or something extremely carefully, often to understand details, check accuracy, or find possible problems. It is common in academic, financial, legal, political, and workplace contexts. The British spelling is `scrutinise`.
+
+Common structures:
+
+- `scrutinize + document/data/report`: xem xét kỹ tài liệu/dữ liệu/báo cáo
+- `closely/carefully scrutinize + something`: kiểm tra rất kỹ điều gì
+- `be scrutinized by + somebody`: bị ai đó xem xét kỹ
+
+### Examples
+
+1. **The manager scrutinized the report before approving it.**  
+   → Người quản lý xem xét kỹ báo cáo trước khi phê duyệt.
+
+2. **The bank will scrutinize your application before making a decision.**  
+   → Ngân hàng sẽ kiểm tra kỹ hồ sơ của bạn trước khi đưa ra quyết định.
+
+### Common collocations
+
+- **scrutinize the evidence**: xem xét kỹ bằng chứng
+- **closely scrutinize financial records**: kiểm tra kỹ hồ sơ tài chính
+- **come under scrutiny**: bị đưa vào diện xem xét kỹ lưỡng
+
+### Synonyms
+
+- **examine** /ɪɡˈzæm.ɪn/ _(verb)_: kiểm tra/xem xét; nghĩa rộng hơn
+- **inspect** /ɪnˈspekt/ _(verb)_: kiểm tra trực tiếp để phát hiện vấn đề
+- **analyse** /ˈæn.əl.aɪz/ _(verb)_: phân tích để hiểu cấu trúc, nguyên nhân hoặc ý nghĩa
+
+### Word family
+
+- **scrutinize** /ˈskruː.tɪ.naɪz/ _(verb, US spelling)_: soi xét kỹ  
+  _Example:_ The auditor scrutinized the company's accounts.  
+  → Kiểm toán viên xem xét kỹ sổ sách của công ty.
+
+- **scrutiny** /ˈskruː.tɪ.ni/ _(uncountable noun)_: sự xem xét kỹ lưỡng  
+  _Example:_ The proposal is under close scrutiny.  
+  → Đề xuất đang bị xem xét rất kỹ.
+
+- **scrutinized** /ˈskruː.tɪ.naɪzd/ _(past participle/verb form)_: đã bị/được xem xét kỹ  
+  _Example:_ Every claim was scrutinized before publication.  
+  → Mọi tuyên bố đều được kiểm tra kỹ trước khi công bố.
+
+### Notes
+
+`Scrutinize` is stronger than `look at` or `check`: it implies careful attention to details. The verb is transitive, so say `scrutinize the report` rather than `scrutinize at the report`. The related noun is `scrutiny`, not `scrutinization` in normal usage.
+
+---
+
+## 794. Reunite with sb /ˌriː.juːˈnaɪt wɪð/
+
+- **Part of speech:** intransitive verb phrase; also transitive verb (`reunite somebody with somebody`)
+- **Vietnamese meaning:** đoàn tụ, gặp lại ai sau một thời gian xa cách; giúp những người bị chia cách được gặp lại nhau
+
+### Usage
+
+`Reunite with somebody` means to meet or be together with a person again after being separated for some time. It is often used for families, friends, partners, and people who have been apart because of travel, work, migration, or other circumstances. `Reunite A with B` means to bring the people together again.
+
+Common structures:
+
+- `reunite with + family/friends`: đoàn tụ với gia đình/bạn bè
+- `be reunited with + somebody`: được đoàn tụ với ai
+- `reunite somebody with + somebody`: giúp ai được đoàn tụ với người khác
+
+### Examples
+
+1. **After two years abroad, she finally reunited with her family.**  
+   → Sau hai năm ở nước ngoài, cuối cùng cô ấy cũng đoàn tụ với gia đình.
+
+2. **The charity helped reunite the child with his parents.**  
+   → Tổ chức từ thiện giúp đứa trẻ đoàn tụ với cha mẹ.
+
+### Common collocations
+
+- **reunite with loved ones**: đoàn tụ với những người thân yêu
+- **be reunited with one's family**: được đoàn tụ với gia đình
+- **reunite separated families**: giúp các gia đình bị chia cách đoàn tụ
+
+### Synonyms
+
+- **meet again** /miːt əˈɡen/ _(verb phrase)_: gặp lại; ít nhấn mạnh sự xa cách
+- **get back together** /ɡet bæk təˈɡeð.ər/ _(phrase)_: gặp lại/quay về bên nhau; đôi khi chỉ việc nối lại quan hệ tình cảm
+- **reconnect with** /ˌriː.kəˈnekt wɪð/ _(phrase)_: kết nối lại với ai sau thời gian mất liên lạc
+
+### Word family
+
+- **reunite** /ˌriː.juːˈnaɪt/ _(verb)_: đoàn tụ, hợp nhất trở lại  
+  _Example:_ The friends reunited after graduation.  
+  → Những người bạn gặp lại nhau sau khi tốt nghiệp.
+
+- **reunion** /ˌriːˈjuː.njən/ _(countable noun)_: cuộc đoàn tụ/buổi họp mặt  
+  _Example:_ We had a family reunion last weekend.  
+  → Chúng tôi có một buổi đoàn tụ gia đình vào cuối tuần trước.
+
+- **reunification** /ˌriː.juː.nɪ.fɪˈkeɪ.ʃən/ _(noun)_: sự thống nhất/đoàn tụ trở lại  
+  _Example:_ The programme supports family reunification.  
+  → Chương trình hỗ trợ việc đoàn tụ gia đình.
+
+### Notes
+
+Use `reunite with somebody` when the subject meets someone again: `She reunited with her parents.` Use `reunite somebody with somebody` when an agent brings two people together: `The organisation reunited her with her parents.` `Reunite` generally suggests a meaningful period of separation, not simply meeting someone for the second time that day.
+
+---
+
+## 795. Seemingly /ˈsiː.mɪŋ.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** có vẻ như, dường như _(70%)_; bề ngoài có vẻ vậy nhưng thực tế có thể khác _(30%)_
+
+### Usage
+
+`Seemingly` describes how something appears to be true based on what can be observed, even though the full situation may not be known. It can also suggest a contrast between appearance and reality. It often modifies an adjective or a whole statement.
+
+Common structures:
+
+- `seemingly + adjective`: có vẻ như mang đặc điểm nào đó
+- `a seemingly + adjective + noun`: một điều/người trông có vẻ như...
+- `seemingly unrelated + things`: những thứ tưởng chừng không liên quan
+
+### Examples
+
+1. **It was a seemingly simple question, but nobody knew the answer.**  
+   → Đó là một câu hỏi có vẻ đơn giản, nhưng không ai biết câu trả lời.
+
+2. **The two incidents were seemingly unrelated.**  
+   → Hai sự việc dường như không liên quan đến nhau.
+
+### Common collocations
+
+- **seemingly impossible**: tưởng chừng không thể
+- **seemingly harmless**: có vẻ vô hại
+- **seemingly unrelated**: có vẻ không liên quan
+
+### Synonyms
+
+- **apparently** /əˈpær.ənt.li/ _(adverb)_: có vẻ như; đôi khi cũng mang nghĩa "theo như thông tin nhận được"
+- **ostensibly** /ɒˈsten.sə.bli/ _(adverb)_: bề ngoài hoặc theo lời tuyên bố là vậy, có thể che giấu mục đích khác
+- **on the surface** /ɒn ðə ˈsɜː.fɪs/ _(phrase)_: nhìn bề ngoài
+
+### Word family
+
+- **seem** /siːm/ _(linking verb)_: có vẻ, dường như  
+  _Example:_ The instructions seem clear.  
+  → Hướng dẫn có vẻ rõ ràng.
+
+- **seeming** /ˈsiː.mɪŋ/ _(adjective)_: có vẻ là, bề ngoài (ít dùng hơn `seemingly`)  
+  _Example:_ His seeming confidence hid his nervousness.  
+  → Vẻ tự tin bên ngoài của anh ấy che giấu sự lo lắng.
+
+- **seemingly** /ˈsiː.mɪŋ.li/ _(adverb)_: dường như, có vẻ như  
+  _Example:_ She solved a seemingly impossible problem.  
+  → Cô ấy giải quyết được một vấn đề tưởng chừng không thể.
+
+### Notes
+
+`Seemingly` does not always mean something is false; it means the speaker is describing an appearance rather than stating complete certainty. It often sets up a surprise: `a seemingly easy task that proved difficult`. Compare `seemingly calm` (apparently calm) and `calmly` (in a calm manner): they are not interchangeable.
+
+---
+
+## 796. Touch on sth /tʌtʃ ɒn/
+
+- **Part of speech:** phrasal verb (transitive)
+- **Vietnamese meaning:** đề cập sơ qua, nhắc đến ngắn gọn một chủ đề mà không đi sâu vào chi tiết
+
+### Usage
+
+`Touch on something` means to mention or discuss a subject briefly as part of a wider conversation, report, lesson, or speech. It does not usually mean to examine the topic thoroughly. `Touch upon something` is a slightly more formal alternative.
+
+Common structures:
+
+- `touch on + topic/issue/subject`: đề cập sơ qua một chủ đề/vấn đề
+- `briefly touch on + something`: nhắc sơ qua đến điều gì
+- `touch on several points`: đề cập đến một vài điểm
+
+### Examples
+
+1. **The teacher touched on climate change during the lesson.**  
+   → Giáo viên đề cập sơ qua đến biến đổi khí hậu trong buổi học.
+
+2. **The report touches on the causes of unemployment but does not discuss them in detail.**  
+   → Báo cáo nhắc sơ qua đến các nguyên nhân gây thất nghiệp nhưng không phân tích chi tiết.
+
+### Common collocations
+
+- **touch on an important issue**: đề cập sơ qua một vấn đề quan trọng
+- **touch on a sensitive topic**: nhắc đến một chủ đề nhạy cảm
+- **briefly touch on the subject**: đề cập ngắn gọn đến chủ đề
+
+### Synonyms
+
+- **mention** /ˈmen.ʃən/ _(verb)_: nhắc đến, đề cập
+- **refer to** /rɪˈfɜː tuː/ _(verb phrase)_: nhắc tới hoặc dẫn chiếu đến
+- **bring up** /brɪŋ ʌp/ _(phrasal verb)_: nêu ra một chủ đề để thảo luận
+
+### Word family
+
+- **touch** /tʌtʃ/ _(verb/noun)_: chạm vào; sự chạm/tiếp xúc  
+  _Example:_ Do not touch the wet paint.  
+  → Đừng chạm vào lớp sơn còn ướt.
+
+- **touch on** /tʌtʃ ɒn/ _(phrasal verb)_: đề cập sơ qua  
+  _Example:_ We will touch on this question later.  
+  → Chúng ta sẽ đề cập sơ qua câu hỏi này sau.
+
+- **touch upon** /tʌtʃ əˈpɒn/ _(phrasal verb)_: nhắc sơ qua (trang trọng hơn)  
+  _Example:_ The speaker touched upon the issue of privacy.  
+  → Diễn giả đề cập sơ qua đến vấn đề quyền riêng tư.
+
+### Notes
+
+Use `touch on a topic`, not `touch about a topic`. `Discuss` may imply a fuller conversation, whereas `touch on` signals limited detail. The `on` is part of the expression, not an optional preposition. In formal writing, `touch upon` is also common.
+
+---
+
+## 797. Respondent /rɪˈspɒn.dənt/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** người trả lời khảo sát/bảng câu hỏi/phỏng vấn nghiên cứu _(75%)_; bên bị yêu cầu trả lời trong một vụ kiện hoặc thủ tục pháp lý _(25%)_
+
+### Usage
+
+A `respondent` is a person who provides answers in a survey, questionnaire, or research interview. In legal contexts, a respondent is the party formally responding to an application, appeal, or other legal proceeding. In academic writing, be clear about the size and characteristics of a respondent group.
+
+Common structures:
+
+- `survey respondents`: những người tham gia trả lời khảo sát
+- `respondents were asked to + verb`: người trả lời khảo sát được yêu cầu làm gì
+- `the respondent in a legal case`: bên trả lời trong một vụ việc pháp lý
+
+### Examples
+
+1. **Most respondents said they preferred studying at home.**  
+   → Phần lớn người trả lời khảo sát cho biết họ thích học ở nhà hơn.
+
+2. **The survey included 200 respondents from three universities.**  
+   → Cuộc khảo sát có 200 người trả lời đến từ ba trường đại học.
+
+### Common collocations
+
+- **survey respondents**: người trả lời khảo sát
+- **a sample of respondents**: mẫu người tham gia trả lời
+- **respondent demographics**: đặc điểm nhân khẩu học của người trả lời khảo sát
+
+### Synonyms
+
+- **survey participant** /ˈsɜː.veɪ pɑːˈtɪs.ɪ.pənt/ _(noun phrase)_: người tham gia khảo sát; có thể rộng hơn `respondent`
+- **interviewee** /ˌɪn.tə.vjuˈiː/ _(noun)_: người được phỏng vấn
+- **answerer** /ˈɑːn.sər.ər/ _(noun)_: người đưa ra câu trả lời; thường ít trang trọng hơn
+
+### Word family
+
+- **respond** /rɪˈspɒnd/ _(verb)_: trả lời, phản hồi  
+  _Example:_ Please respond to the survey by Friday.  
+  → Vui lòng trả lời khảo sát trước thứ Sáu.
+
+- **response** /rɪˈspɒns/ _(countable/uncountable noun)_: câu trả lời, phản hồi  
+  _Example:_ We received 120 responses.  
+  → Chúng tôi nhận được 120 câu trả lời.
+
+- **responsive** /rɪˈspɒn.sɪv/ _(adjective)_: phản hồi nhanh; đáp ứng tốt  
+  _Example:_ The support team was very responsive.  
+  → Nhóm hỗ trợ phản hồi rất nhanh.
+
+### Notes
+
+`Respondent` is usually the person **answering**, not the person **asking** the survey questions. In legal writing, its meaning depends on the kind of proceeding, so do not automatically translate it as `defendant` (bị cáo/bị đơn). Use `respond to a survey`, not `respond a survey`.
+
+---
+
+## 798. Get rid of sth /ɡet ˈrɪd əv/
+
+- **Part of speech:** informal verb phrase
+- **Vietnamese meaning:** loại bỏ, vứt bỏ hoặc khiến thứ không mong muốn biến mất _(80%)_; thoát khỏi vấn đề/thói quen/điều gây khó chịu _(20%)_
+
+### Usage
+
+`Get rid of something` means to remove or dispose of something that is unwanted, unnecessary, unpleasant, or harmful. It is common in everyday speech and can refer to physical objects, bad habits, problems, and unwanted situations. The form `get rid of` stays together as a fixed expression.
+
+Common structures:
+
+- `get rid of + unwanted object`: vứt bỏ vật không cần thiết
+- `get rid of + bad habit/problem`: loại bỏ thói quen xấu/vấn đề
+- `want/need/try to get rid of + something`: muốn/cần/cố loại bỏ điều gì
+
+### Examples
+
+1. **I need to get rid of these old clothes.**  
+   → Tôi cần bỏ những bộ quần áo cũ này đi.
+
+2. **She is trying to get rid of her habit of staying up late.**  
+   → Cô ấy đang cố bỏ thói quen thức khuya.
+
+### Common collocations
+
+- **get rid of clutter**: dọn bỏ đồ đạc bừa bộn
+- **get rid of a bad habit**: bỏ một thói quen xấu
+- **get rid of unwanted items**: loại bỏ những đồ không cần thiết
+
+### Synonyms
+
+- **remove** /rɪˈmuːv/ _(verb)_: loại bỏ; trung tính và thường trang trọng hơn
+- **dispose of** /dɪˈspəʊz əv/ _(phrasal verb)_: vứt bỏ/xử lý để loại bỏ
+- **eliminate** /ɪˈlɪm.ɪ.neɪt/ _(verb)_: loại trừ/loại bỏ hoàn toàn, thường dùng cho vấn đề hoặc nguy cơ
+
+### Word family
+
+- **rid** /rɪd/ _(verb, usually in fixed phrases)_: giải thoát/loại bỏ  
+  _Example:_ We need to rid the room of dust.  
+  → Chúng ta cần làm sạch bụi trong căn phòng.
+
+- **get rid of** /ɡet ˈrɪd əv/ _(verb phrase)_: loại bỏ, vứt đi  
+  _Example:_ Let's get rid of the broken chairs.  
+  → Hãy bỏ những chiếc ghế bị hỏng đi.
+
+- **rid oneself of** /rɪd wʌnˈself əv/ _(formal verb phrase)_: tự thoát khỏi điều gì  
+  _Example:_ He wants to rid himself of unnecessary worries.  
+  → Anh ấy muốn tự thoát khỏi những lo lắng không cần thiết.
+
+### Notes
+
+The phrase is **`get rid of`**, not `get ride of`. Past tense: `got rid of` (`I got rid of the old files yesterday`). In formal writing, `remove`, `dispose of`, or `eliminate` may fit better depending on context. Use `get rid of a problem`, but avoid using it casually about a person when it could sound hostile.
 
 ---
