@@ -45681,3 +45681,1327 @@ Common structures:
 The phrase is **`get rid of`**, not `get ride of`. Past tense: `got rid of` (`I got rid of the old files yesterday`). In formal writing, `remove`, `dispose of`, or `eliminate` may fit better depending on context. Use `get rid of a problem`, but avoid using it casually about a person when it could sound hostile.
 
 ---
+
+## 799. Authoritarian /ɔːˌθɒr.ɪˈteə.ri.ən/
+
+- **Part of speech:** adjective; countable noun
+- **Vietnamese meaning:** độc đoán, áp đặt và đòi hỏi sự phục tùng _(adjective, 85%)_; người có tư tưởng cai trị độc đoán _(noun, 15%)_
+
+### Usage
+
+`Authoritarian` describes a person, parenting style, or political system that demands obedience and permits little questioning or personal freedom. It is usually critical or negative. In parenting, it suggests strict control with relatively little warmth or discussion.
+
+Common structures:
+
+- `authoritarian + parent/leader/government: cha mẹ/nhà lãnh đạo/chính phủ độc đoán`
+- `an authoritarian approach to + noun: cách tiếp cận mang tính áp đặt`
+- `be authoritarian towards + someone: độc đoán đối với ai`
+
+### Examples
+
+1. **His father was authoritarian and rarely allowed him to explain himself.**  
+   → Cha anh ấy rất độc đoán và hiếm khi cho anh ấy cơ hội giải thích.
+
+2. **The country was ruled by an authoritarian government.**  
+   → Đất nước được cai trị bởi một chính phủ độc đoán.
+
+### Common collocations
+
+- **authoritarian parenting**: cách nuôi dạy con độc đoán
+- **authoritarian regime**: chế độ độc đoán
+- **authoritarian leadership**: phong cách lãnh đạo độc đoán
+
+### Synonyms
+
+- **dictatorial** /ˌdɪk.təˈtɔː.ri.əl/ _(adjective)_: độc tài, thường rất áp đặt
+- **controlling** /kənˈtrəʊ.lɪŋ/ _(adjective)_: thích kiểm soát người khác
+- **autocratic** /ˌɔː.təˈkræt.ɪk/ _(adjective)_: chuyên quyền, thường nói về lãnh đạo hoặc cai trị
+
+### Word family
+
+- **authority** /ɔːˈθɒr.ə.ti/ _(noun)_: quyền lực, thẩm quyền  
+  _Example:_ Parents have authority, but they should listen to their children.  
+  → Cha mẹ có quyền hạn nhưng cũng nên lắng nghe con cái.
+
+- **authoritarianism** /ɔːˌθɒr.ɪˈteə.ri.ə.nɪ.zəm/ _(noun)_: chủ nghĩa hoặc lối cai trị độc đoán  
+  _Example:_ The article examines the effects of authoritarianism.  
+  → Bài báo phân tích tác động của chủ nghĩa độc đoán.
+
+- **authoritative** /ɔːˈθɒr.ɪ.tə.tɪv/ _(adjective)_: có thẩm quyền; trong giáo dục con cái: nghiêm khắc nhưng biết lắng nghe  
+  _Example:_ She uses an authoritative rather than an authoritarian approach.  
+  → Cô ấy áp dụng cách tiếp cận có nguyên tắc và biết lắng nghe thay vì độc đoán.
+
+### Notes
+
+Do not confuse `authoritarian` with `authoritative`. In parenting research, `authoritarian` emphasizes obedience and control; `authoritative` combines clear boundaries with responsiveness. An `authoritarian` government and an `authoritative` source are not interchangeable.
+
+---
+
+## 800. Permissive /pəˈmɪs.ɪv/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** dễ dãi, cho phép nhiều điều và ít đặt giới hạn _(70%)_; ít nghiêm ngặt, thoáng trong quy định _(30%)_
+
+### Usage
+
+`Permissive` describes a person, rule, or environment that allows considerable freedom and imposes few restrictions. For parenting, it refers to a high degree of warmth or acceptance but relatively few firm boundaries. The word can be neutral or negative depending on context.
+
+Common structures:
+
+- `permissive + parent/parenting: cha mẹ/cách nuôi dạy dễ dãi`
+- `permissive attitude towards + noun: thái độ dễ dãi đối với điều gì`
+- `a permissive approach to + noun: cách tiếp cận ít hạn chế`
+
+### Examples
+
+1. **Her parents are permissive about screen time.**  
+   → Cha mẹ cô ấy khá dễ dãi về thời gian sử dụng màn hình.
+
+2. **The school introduced a more permissive dress code.**  
+   → Nhà trường áp dụng quy định trang phục thoáng hơn.
+
+### Common collocations
+
+- **permissive parenting**: cách nuôi dạy con dễ dãi
+- **permissive attitude**: thái độ dễ dãi
+- **permissive rules**: những quy định ít nghiêm ngặt
+
+### Synonyms
+
+- **lenient** /ˈliː.ni.ənt/ _(adjective)_: khoan dung, không quá nghiêm khắc
+- **tolerant** /ˈtɒl.ər.ənt/ _(adjective)_: khoan dung, chấp nhận sự khác biệt
+- **lax** /læks/ _(adjective)_: lỏng lẻo, thiếu nghiêm túc; thường tiêu cực
+
+### Word family
+
+- **permit** /pəˈmɪt/ _(verb)_: cho phép  
+  _Example:_ The teacher permits students to ask questions.  
+  → Giáo viên cho phép học sinh đặt câu hỏi.
+
+- **permission** /pəˈmɪʃ.ən/ _(noun)_: sự cho phép  
+  _Example:_ You need permission to enter this room.  
+  → Bạn cần được cho phép để vào phòng này.
+
+- **permissiveness** /pəˈmɪs.ɪv.nəs/ _(noun)_: tính dễ dãi  
+  _Example:_ Excessive permissiveness can make boundaries unclear.  
+  → Sự dễ dãi quá mức có thể khiến các giới hạn trở nên không rõ ràng.
+
+### Notes
+
+`Permissive` does not mean that someone is kind or supportive in every respect. In parenting discussions, it differs from `authoritative`: both may involve warmth, but authoritative parenting also involves clear limits.
+
+---
+
+## 801. Authoritative /ɔːˈθɒr.ɪ.tə.tɪv/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** có thẩm quyền, đáng tin cậy _(55%)_; tự tin và có sức thuyết phục _(20%)_; có nguyên tắc nhưng biết lắng nghe trong nuôi dạy con _(25%)_
+
+### Usage
+
+`Authoritative` can describe a reliable source or someone who speaks with knowledge and confidence. In parenting, `authoritative` means setting clear expectations while responding to children’s needs and explaining rules. It usually carries a more positive meaning than `authoritarian`.
+
+Common structures:
+
+- `authoritative source/guide: nguồn/hướng dẫn đáng tin cậy`
+- `speak in an authoritative manner: nói một cách tự tin, có thẩm quyền`
+- `authoritative parenting: nuôi dạy con có nguyên tắc và sự quan tâm`
+
+### Examples
+
+1. **The report is based on authoritative scientific sources.**  
+   → Báo cáo dựa trên các nguồn khoa học đáng tin cậy.
+
+2. **Authoritative parents set rules but also listen to their children.**  
+   → Cha mẹ theo phong cách có nguyên tắc đặt ra quy tắc nhưng cũng lắng nghe con cái.
+
+### Common collocations
+
+- **authoritative source**: nguồn đáng tin cậy
+- **authoritative voice**: giọng nói có uy lực, tự tin
+- **authoritative parenting style**: phong cách nuôi dạy con có nguyên tắc và biết lắng nghe
+
+### Synonyms
+
+- **reliable** /rɪˈlaɪ.ə.bəl/ _(adjective)_: đáng tin cậy; gần với nghĩa nguồn thông tin
+- **credible** /ˈkred.ə.bəl/ _(adjective)_: đáng tin, có sức thuyết phục
+- **well-informed** /ˌwel.ɪnˈfɔːmd/ _(adjective)_: có hiểu biết sâu về chủ đề
+
+### Word family
+
+- **authority** /ɔːˈθɒr.ə.ti/ _(noun)_: thẩm quyền, uy tín  
+  _Example:_ She is an authority on child development.  
+  → Cô ấy là một chuyên gia có uy tín về sự phát triển trẻ em.
+
+- **authoritatively** /ɔːˈθɒr.ɪ.tə.tɪv.li/ _(adverb)_: một cách có thẩm quyền hoặc tự tin  
+  _Example:_ The expert spoke authoritatively about the results.  
+  → Chuyên gia trình bày các kết quả một cách đầy hiểu biết.
+
+- **authoritarian** /ɔːˌθɒr.ɪˈteə.ri.ən/ _(adjective)_: độc đoán, đòi hỏi phục tùng  
+  _Example:_ The boss became increasingly authoritarian.  
+  → Người sếp ngày càng độc đoán.
+
+### Notes
+
+Important contrast: `authoritative` ≠ `authoritarian`. An authoritative source is trustworthy; an authoritarian leader is excessively controlling. The parenting terms have specific meanings in psychology.
+
+---
+
+## 802. Obedience – Obedient /əˈbiː.di.əns/ – /əˈbiː.di.ənt/
+
+- **Part of speech:** uncountable noun (`obedience`); adjective (`obedient`)
+- **Vietnamese meaning:** sự vâng lời, tuân phục _(obedience)_; biết nghe lời, phục tùng _(obedient)_
+
+### Usage
+
+`Obedience` is the act of following orders, rules, or authority. `Obedient` describes a person or animal that follows instructions. The related verb is `obey`. These words may be neutral or positive in some contexts but can suggest excessive submission when obedience is demanded unquestioningly.
+
+Common structures:
+
+- `obedience to + person/rules: sự phục tùng ai/quy định nào`
+- `be obedient to + someone: nghe lời ai`
+- `obey + rules/orders: tuân thủ quy định/mệnh lệnh`
+
+### Examples
+
+1. **The coach expected obedience to the team rules.**  
+   → Huấn luyện viên mong đợi mọi người tuân thủ nội quy của đội.
+
+2. **The child was obedient but afraid to ask questions.**  
+   → Đứa trẻ biết nghe lời nhưng sợ đặt câu hỏi.
+
+### Common collocations
+
+- **demand obedience**: đòi hỏi sự phục tùng
+- **blind obedience**: sự phục tùng mù quáng
+- **an obedient child**: một đứa trẻ biết nghe lời
+
+### Synonyms
+
+- **compliance** /kəmˈplaɪ.əns/ _(noun)_: sự tuân thủ yêu cầu hoặc quy tắc
+- **submission** /səbˈmɪʃ.ən/ _(noun)_: sự phục tùng; sắc thái mạnh hơn
+- **dutiful** /ˈdjuː.tɪ.fəl/ _(adjective)_: có trách nhiệm, chăm chỉ làm bổn phận
+
+### Word family
+
+- **obey** /əˈbeɪ/ _(verb)_: vâng lời, tuân theo  
+  _Example:_ Drivers must obey traffic laws.  
+  → Người lái xe phải tuân thủ luật giao thông.
+
+- **obedience** /əˈbiː.di.əns/ _(noun)_: sự tuân phục  
+  _Example:_ The teacher valued obedience.  
+  → Giáo viên coi trọng sự vâng lời.
+
+- **disobedient** /ˌdɪs.əˈbiː.di.ənt/ _(adjective)_: không nghe lời  
+  _Example:_ The disobedient dog ignored its owner.  
+  → Con chó không nghe lời đã phớt lờ chủ.
+
+### Notes
+
+Grammar: `obedience to someone/something`, `obedient to someone`, but `obey someone/something` without `to`. Do not write `obey to the rules`.
+
+---
+
+## 803. Exert /ɪɡˈzɜːt/
+
+- **Part of speech:** transitive verb; reflexive verb (`exert oneself`)
+- **Vietnamese meaning:** gây ra/tác động bằng sức mạnh hoặc ảnh hưởng _(65%)_; sử dụng sức lực hoặc nỗ lực _(35%)_
+
+### Usage
+
+`Exert` means to apply force, influence, pressure, authority, or effort. It is common in formal discussion of politics, psychology, physics, and work. The reflexive expression `exert oneself` means to make a significant physical or mental effort.
+
+Common structures:
+
+- `exert + influence/pressure/control: gây ảnh hưởng/áp lực/kiểm soát`
+- `exert force on + noun: tác dụng lực lên điều gì`
+- `exert oneself: cố gắng hết sức`
+
+### Examples
+
+1. **Parents can exert a strong influence on their children.**  
+   → Cha mẹ có thể có ảnh hưởng mạnh mẽ đến con cái.
+
+2. **She exerted herself to finish the task before sunset.**  
+   → Cô ấy đã nỗ lực hết sức để hoàn thành công việc trước khi mặt trời lặn.
+
+### Common collocations
+
+- **exert pressure on somebody**: gây áp lực lên ai
+- **exert influence over something**: tác động/ảnh hưởng đến điều gì
+- **exert considerable effort**: bỏ ra nỗ lực đáng kể
+
+### Synonyms
+
+- **apply** /əˈplaɪ/ _(verb)_: tác dụng lực/áp dụng
+- **exercise** /ˈek.sə.saɪz/ _(verb)_: thực thi quyền lực hoặc sự kiểm soát
+- **use** /juːz/ _(verb)_: sử dụng; từ chung hơn
+
+### Word family
+
+- **exert** /ɪɡˈzɜːt/ _(verb)_: tác động, vận dụng  
+  _Example:_ The company exerted pressure on its suppliers.  
+  → Công ty gây áp lực lên các nhà cung cấp.
+
+- **exertion** /ɪɡˈzɜː.ʃən/ _(noun)_: sự gắng sức  
+  _Example:_ The hike required considerable physical exertion.  
+  → Chuyến đi bộ đường dài đòi hỏi nỗ lực thể chất đáng kể.
+
+- **exert oneself** /ɪɡˈzɜːt wʌnˈself/ _(verb phrase)_: gắng sức  
+  _Example:_ He did not want to exert himself after work.  
+  → Anh ấy không muốn gắng sức sau giờ làm.
+
+### Notes
+
+Use `exert pressure on`, not `exert pressure to someone`. `Make an effort` is usually more natural than `exert effort` in everyday conversation. `Exert` is not the same as `assert` (khẳng định).
+
+---
+
+## 804. Uninvolved /ˌʌn.ɪnˈvɒlvd/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** không tham gia, không liên quan _(60%)_; thờ ơ, ít quan tâm đến việc hoặc người khác _(40%)_
+
+### Usage
+
+`Uninvolved` describes someone who does not participate in an activity or is emotionally detached from a situation. In parenting discussions, `uninvolved parenting` refers to low responsiveness and low demands or guidance. Context is important: being uninvolved can be a deliberate neutral choice or a sign of neglect.
+
+Common structures:
+
+- `be uninvolved in + activity: không tham gia hoạt động`
+- `remain uninvolved: giữ thái độ không can dự`
+- `uninvolved parenting: cách nuôi dạy ít quan tâm và ít hướng dẫn`
+
+### Examples
+
+1. **He remained uninvolved in the argument.**  
+   → Anh ấy không tham gia vào cuộc tranh cãi.
+
+2. **Uninvolved parents may provide little guidance to their children.**  
+   → Cha mẹ ít quan tâm có thể đưa ra rất ít sự hướng dẫn cho con cái.
+
+### Common collocations
+
+- **uninvolved parent**: cha mẹ ít tham gia chăm sóc con
+- **remain uninvolved**: không can dự
+- **emotionally uninvolved**: thiếu sự gắn kết về mặt cảm xúc
+
+### Synonyms
+
+- **detached** /dɪˈtætʃt/ _(adjective)_: tách biệt, ít gắn bó về cảm xúc
+- **uninformed** /ˌʌn.ɪnˈfɔːmd/ _(adjective)_: thiếu thông tin; không đồng nghĩa hoàn toàn
+- **disengaged** /ˌdɪs.ɪnˈɡeɪdʒd/ _(adjective)_: không còn hứng thú/tham gia
+
+### Word family
+
+- **involve** /ɪnˈvɒlv/ _(verb)_: liên quan, khiến ai tham gia  
+  _Example:_ The project involves five departments.  
+  → Dự án liên quan đến năm phòng ban.
+
+- **involved** /ɪnˈvɒlvd/ _(adjective)_: có tham gia, có liên quan  
+  _Example:_ She is involved in community work.  
+  → Cô ấy tham gia hoạt động cộng đồng.
+
+- **involvement** /ɪnˈvɒlv.mənt/ _(noun)_: sự tham gia, can dự  
+  _Example:_ Parental involvement can support learning.  
+  → Sự tham gia của cha mẹ có thể hỗ trợ việc học.
+
+### Notes
+
+Compare `uninvolved` (not participating) with `unresponsive` (not reacting/responding). `Uninvolved in` takes the preposition `in`, not `with`, when referring to participation in an activity.
+
+---
+
+## 805. Unresponsive /ˌʌn.rɪˈspɒn.sɪv/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** không phản hồi/không đáp lại _(55%)_; ít phản ứng với nhu cầu của người khác _(25%)_; không có phản ứng đối với điều trị hoặc kích thích _(20%)_
+
+### Usage
+
+`Unresponsive` means failing to respond to messages, requests, needs, or stimulation. It can describe people, organizations, devices, or medical conditions. When used about a person in a medical emergency, `unresponsive` may mean they are not reacting to speech or touch.
+
+Common structures:
+
+- `be unresponsive to + requests/needs: không phản hồi yêu cầu/nhu cầu`
+- `remain unresponsive: tiếp tục không phản hồi`
+- `unresponsive customer support: dịch vụ hỗ trợ khách hàng không phản hồi`
+
+### Examples
+
+1. **The company was unresponsive to customer complaints.**  
+   → Công ty không phản hồi các khiếu nại của khách hàng.
+
+2. **The teacher noticed that the child was unusually unresponsive.**  
+   → Giáo viên nhận thấy đứa trẻ phản ứng ít hơn bình thường.
+
+### Common collocations
+
+- **unresponsive to criticism**: không phản hồi lời chỉ trích
+- **unresponsive to treatment**: không đáp ứng với điều trị
+- **emotionally unresponsive**: ít đáp ứng về mặt cảm xúc
+
+### Synonyms
+
+- **indifferent** /ɪnˈdɪf.ər.ənt/ _(adjective)_: thờ ơ
+- **uncommunicative** /ˌʌn.kəˈmjuː.nɪ.kə.tɪv/ _(adjective)_: ít giao tiếp
+- **nonreactive** /ˌnɒn.riˈæk.tɪv/ _(adjective)_: không phản ứng; thường dùng trong ngữ cảnh kỹ thuật/y khoa
+
+### Word family
+
+- **respond** /rɪˈspɒnd/ _(verb)_: phản hồi  
+  _Example:_ Please respond to my email.  
+  → Vui lòng trả lời email của tôi.
+
+- **responsive** /rɪˈspɒn.sɪv/ _(adjective)_: phản hồi nhanh, biết đáp ứng  
+  _Example:_ The team is responsive to feedback.  
+  → Nhóm phản hồi nhanh với góp ý.
+
+- **responsiveness** /rɪˈspɒn.sɪv.nəs/ _(noun)_: mức độ phản hồi, khả năng đáp ứng  
+  _Example:_ Responsiveness matters in customer service.  
+  → Khả năng phản hồi rất quan trọng trong dịch vụ khách hàng.
+
+### Notes
+
+Use `unresponsive to`, not `unresponsive with`. In a medical context, an unresponsive person may need emergency attention; the adjective alone does not tell you the cause.
+
+---
+
+## 806. Receptive /rɪˈsep.tɪv/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** sẵn sàng lắng nghe, tiếp thu ý tưởng hoặc góp ý _(85%)_; dễ tiếp nhận/nhạy với tác động _(15%)_
+
+### Usage
+
+`Receptive` describes someone who is open to suggestions, new ideas, feedback, or change. It is generally positive and often used at work, in education, and in relationships. It does not necessarily mean agreeing; it means being willing to listen and consider.
+
+Common structures:
+
+- `be receptive to + feedback/ideas: cởi mở với góp ý/ý tưởng`
+- `a receptive audience: khán giả biết lắng nghe và hưởng ứng`
+- `remain receptive to change: tiếp tục sẵn sàng đón nhận thay đổi`
+
+### Examples
+
+1. **My manager was receptive to my suggestion.**  
+   → Quản lý của tôi sẵn sàng lắng nghe đề xuất của tôi.
+
+2. **Students learn more when they are receptive to feedback.**  
+   → Học sinh học hiệu quả hơn khi sẵn sàng tiếp thu góp ý.
+
+### Common collocations
+
+- **receptive to feedback**: sẵn sàng tiếp thu phản hồi
+- **receptive attitude**: thái độ cởi mở
+- **highly receptive audience**: khán giả rất dễ tiếp nhận thông điệp
+
+### Synonyms
+
+- **open-minded** /ˌəʊ.pənˈmaɪn.dɪd/ _(adjective)_: cởi mở với quan điểm khác
+- **willing** /ˈwɪl.ɪŋ/ _(adjective)_: sẵn lòng
+- **responsive** /rɪˈspɒn.sɪv/ _(adjective)_: biết đáp lại, phản hồi; không hoàn toàn đồng nghĩa
+
+### Word family
+
+- **receive** /rɪˈsiːv/ _(verb)_: nhận  
+  _Example:_ We received useful feedback.  
+  → Chúng tôi nhận được những góp ý hữu ích.
+
+- **reception** /rɪˈsep.ʃən/ _(noun)_: sự đón nhận; quầy tiếp tân  
+  _Example:_ The idea received a positive reception.  
+  → Ý tưởng nhận được sự đón nhận tích cực.
+
+- **receptiveness** /rɪˈsep.tɪv.nəs/ _(noun)_: sự cởi mở, khả năng tiếp thu  
+  _Example:_ Her receptiveness made discussion easier.  
+  → Sự cởi mở của cô ấy khiến việc thảo luận dễ dàng hơn.
+
+### Notes
+
+`Receptive to` is the correct pattern. Compare `receptive` (open to ideas) with `responsive` (reacts or replies) and `unresponsive` (does not respond).
+
+---
+
+## 807. Follow one's duties (more natural: perform one's duties) /ˈfɒl.əʊ wʌnz ˈdjuː.tiz/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** hiểu là làm theo/thực hiện bổn phận, trách nhiệm; cách nói tự nhiên hơn: `perform/carry out/fulfil one’s duties`
+
+### Usage
+
+`Follow one’s duties` is understandable but not a standard collocation for carrying out responsibilities. Prefer `perform one’s duties`, `carry out one’s duties`, or `fulfil one’s duties`. Use `follow` with rules, instructions, orders, and procedures.
+
+Common structures:
+
+- `perform/carry out one’s duties: thực hiện nhiệm vụ`
+- `fulfil one’s duties: làm tròn bổn phận`
+- `follow rules/instructions: làm theo quy tắc/hướng dẫn`
+
+### Examples
+
+1. **Every employee must perform their duties responsibly.**  
+   → Mỗi nhân viên phải thực hiện nhiệm vụ của mình một cách có trách nhiệm.
+
+2. **She always fulfils her duties as a team leader.**  
+   → Cô ấy luôn làm tròn trách nhiệm với tư cách trưởng nhóm.
+
+### Common collocations
+
+- **perform official duties**: thực hiện nhiệm vụ chính thức
+- **carry out assigned duties**: thực hiện các nhiệm vụ được giao
+- **fulfil parental duties**: làm tròn trách nhiệm của cha mẹ
+
+### Synonyms
+
+- **perform** /pəˈfɔːm/ _(verb)_: thực hiện nhiệm vụ/công việc
+- **carry out** /ˈkær.i aʊt/ _(phrasal verb)_: thực hiện, tiến hành
+- **fulfil** /fʊlˈfɪl/ _(verb)_: hoàn thành, làm tròn trách nhiệm
+
+### Word family
+
+- **duty** /ˈdjuː.ti/ _(noun)_: bổn phận, nhiệm vụ  
+  _Example:_ It is my duty to keep customers informed.  
+  → Nhiệm vụ của tôi là thông báo đầy đủ cho khách hàng.
+
+- **dutiful** /ˈdjuː.tɪ.fəl/ _(adjective)_: có trách nhiệm, tận tụy  
+  _Example:_ He is a dutiful son.  
+  → Anh ấy là một người con có trách nhiệm.
+
+- **fulfil one’s duties** /fʊlˈfɪl wʌnz ˈdjuː.tiz/ _(verb phrase)_: làm tròn trách nhiệm  
+  _Example:_ The nurse fulfilled her duties carefully.  
+  → Y tá đã thực hiện trách nhiệm rất cẩn thận.
+
+### Notes
+
+Important correction: say `follow the rules`, but `perform your duties`. British spelling `fulfil`; American spelling `fulfill`. The plural `duties` means responsibilities, not always scheduled shifts.
+
+---
+
+## 808. Get through the day /ɡet θruː ðə deɪ/
+
+- **Part of speech:** informal verb phrase
+- **Vietnamese meaning:** cố gắng vượt qua một ngày, nhất là ngày khó khăn _(85%)_; xoay xở để hoàn thành một ngày _(15%)_
+
+### Usage
+
+`Get through the day` means to manage to cope with or survive the day, especially when tired, stressed, upset, or under pressure. It is often used in personal conversations rather than formal writing.
+
+Common structures:
+
+- `get through the day: vượt qua một ngày`
+- `help somebody get through the day: giúp ai đó vượt qua một ngày`
+- `just trying to get through the day: chỉ đang cố vượt qua ngày hôm nay`
+
+### Examples
+
+1. **I was exhausted, but a short break helped me get through the day.**  
+   → Tôi kiệt sức, nhưng một giờ nghỉ ngắn đã giúp tôi vượt qua cả ngày.
+
+2. **After the bad news, she was just trying to get through the day.**  
+   → Sau khi nghe tin buồn, cô ấy chỉ đang cố gắng vượt qua ngày hôm đó.
+
+### Common collocations
+
+- **barely get through the day**: chật vật vượt qua cả ngày
+- **get through a difficult day**: vượt qua một ngày khó khăn
+- **help someone get through**: giúp ai đó vượt qua khó khăn
+
+### Synonyms
+
+- **cope with** /kəʊp wɪð/ _(phrasal verb)_: đối phó với khó khăn
+- **make it through** /meɪk ɪt θruː/ _(verb phrase)_: vượt qua được
+- **manage** /ˈmæn.ɪdʒ/ _(verb)_: xoay xở, làm được
+
+### Word family
+
+- **get through** /ɡet θruː/ _(phrasal verb)_: vượt qua; hoàn thành; liên lạc được  
+  _Example:_ We got through a very difficult week.  
+  → Chúng tôi đã vượt qua một tuần rất khó khăn.
+
+- **get by** /ɡet baɪ/ _(phrasal verb)_: xoay xở với những gì đang có  
+  _Example:_ They can get by on a small income.  
+  → Họ có thể xoay xở với thu nhập ít ỏi.
+
+- **breakthrough** /ˈbreɪk.θruː/ _(noun)_: bước đột phá  
+  _Example:_ The team made a breakthrough in its research.  
+  → Nhóm đã đạt được bước đột phá trong nghiên cứu.
+
+### Notes
+
+Do not confuse `get through the day` with `get through the door` (đi qua cửa). `Get through` can also mean finish a book or reach someone by telephone; context determines meaning.
+
+---
+
+## 809. Intrinsic /ɪnˈtrɪn.zɪk/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** vốn có, nội tại, thuộc bản chất của một điều gì _(100%)_
+
+### Usage
+
+`Intrinsic` describes a quality, value, characteristic, or motivation that belongs naturally to a person or thing rather than coming from an external reward or influence. This word is common in psychology, education, ethics, and academic writing.
+
+Common structures:
+
+- `be intrinsic to + something: vốn là một phần bản chất của điều gì`
+- `intrinsic value: giá trị nội tại`
+- `intrinsic motivation: động lực xuất phát từ bên trong`
+
+### Examples
+
+1. **Curiosity is intrinsic to the learning process.**  
+   → Sự tò mò là một phần vốn có của quá trình học tập.
+
+2. **She studies because of intrinsic motivation, not just grades.**  
+   → Cô ấy học vì động lực nội tại, chứ không chỉ vì điểm số.
+
+### Common collocations
+
+- **intrinsic motivation**: động lực nội tại
+- **intrinsic value**: giá trị vốn có
+- **intrinsic quality**: phẩm chất vốn có
+
+### Synonyms
+
+- **inherent** /ɪnˈhɪə.rənt/ _(adjective)_: vốn có, cố hữu
+- **innate** /ɪˈneɪt/ _(adjective)_: bẩm sinh; thường nói về khả năng/đặc điểm con người
+- **essential** /ɪˈsen.ʃəl/ _(adjective)_: thiết yếu, cốt lõi; không hoàn toàn đồng nghĩa
+
+### Word family
+
+- **intrinsic** /ɪnˈtrɪn.zɪk/ _(adjective)_: nội tại  
+  _Example:_ The work has intrinsic value.  
+  → Công việc có giá trị nội tại.
+
+- **intrinsically** /ɪnˈtrɪn.zɪ.kəl.i/ _(adverb)_: về bản chất, tự thân  
+  _Example:_ Learning can be intrinsically rewarding.  
+  → Việc học có thể tự thân mang lại cảm giác đáng giá.
+
+- **extrinsic** /ekˈstrɪn.zɪk/ _(adjective)_: bên ngoài, ngoại sinh (từ đối lập)  
+  _Example:_ Money is an extrinsic reward.  
+  → Tiền bạc là một phần thưởng từ bên ngoài.
+
+### Notes
+
+Use `intrinsic to`, not `intrinsic for`: `Trust is intrinsic to a healthy relationship`. `Intrinsic` contrasts with `extrinsic` (arising from outside).
+
+---
+
+## 810. Fulfill one's wish /fʊlˈfɪl wʌnz wɪʃ/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** thực hiện/biến điều ước hoặc mong muốn của ai đó thành hiện thực
+
+### Usage
+
+`Fulfill a wish` means to make a hoped-for event happen. `Fulfill one’s wish` is grammatical, but in everyday English people often say `make someone’s wish come true`. Both `fulfill` (US) and `fulfil` (UK) are correct spellings.
+
+Common structures:
+
+- `fulfill one’s wish: thực hiện điều ước của ai`
+- `fulfill a childhood dream: hiện thực hóa ước mơ thời thơ ấu`
+- `make someone’s wish come true: biến ước nguyện thành sự thật`
+
+### Examples
+
+1. **Her wish to visit Japan finally came true.**  
+   → Mong ước được đến Nhật Bản của cô ấy cuối cùng đã thành hiện thực.
+
+2. **The charity helped fulfil the child’s wish to meet his hero.**  
+   → Tổ chức từ thiện đã giúp thực hiện mong ước được gặp thần tượng của đứa trẻ.
+
+### Common collocations
+
+- **fulfill a wish**: thực hiện điều ước
+- **fulfill a dream**: hiện thực hóa ước mơ
+- **fulfill a lifelong ambition**: thực hiện hoài bão cả đời
+
+### Synonyms
+
+- **realize a dream** /ˈrɪə.laɪz ə driːm/ _(verb phrase)_: hiện thực hóa ước mơ
+- **make a wish come true** /meɪk ə wɪʃ kʌm truː/ _(verb phrase)_: biến điều ước thành sự thật
+- **achieve a goal** /əˈtʃiːv ə ɡəʊl/ _(verb phrase)_: đạt mục tiêu; không hoàn toàn giống điều ước
+
+### Word family
+
+- **fulfill** /fʊlˈfɪl/ _(verb)_: thực hiện, đáp ứng  
+  _Example:_ The new job fulfilled his expectations.  
+  → Công việc mới đáp ứng kỳ vọng của anh ấy.
+
+- **fulfillment** /fʊlˈfɪl.mənt/ _(noun)_: sự hoàn thành, cảm giác mãn nguyện  
+  _Example:_ Helping others gives her a sense of fulfillment.  
+  → Giúp đỡ người khác mang lại cho cô ấy cảm giác mãn nguyện.
+
+- **wish** /wɪʃ/ _(noun/verb)_: điều ước; mong ước  
+  _Example:_ I wish you good luck.  
+  → Tôi chúc bạn may mắn.
+
+### Notes
+
+`Fulfill a wish` often involves another person making the wish possible. `Wish` can be countable (`a wish`, `three wishes`). Do not confuse `fulfill a wish` with `fulfill a duty` (thực hiện bổn phận).
+
+---
+
+## 811. Loser /ˈluː.zər/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** người hoặc đội thua cuộc _(55%)_; kẻ thất bại, đồ vô dụng (cách gọi xúc phạm) _(45%)_
+
+### Usage
+
+`Loser` may neutrally mean someone who loses a contest or game. In informal speech, it is also an insult suggesting that someone is unsuccessful or unlikeable. The insulting sense can be hurtful and is best avoided when referring to people.
+
+Common structures:
+
+- `the winner and the loser: người thắng và người thua`
+- `a sore loser: người thua mà cay cú`
+- `call someone a loser: gọi ai là đồ thất bại`
+
+### Examples
+
+1. **The loser of the match shook hands with the winner.**  
+   → Người thua trận bắt tay với người thắng.
+
+2. **Calling someone a loser can seriously hurt their feelings.**  
+   → Gọi ai đó là kẻ thất bại có thể khiến họ rất tổn thương.
+
+### Common collocations
+
+- **a sore loser**: người thua cuộc không biết chấp nhận thất bại
+- **a good loser**: người biết chấp nhận thất bại
+- **call somebody a loser**: xúc phạm ai bằng cách gọi họ là đồ thất bại
+
+### Synonyms
+
+- **defeated contestant** /dɪˈfiː.tɪd kənˈtes.tənt/ _(noun phrase)_: thí sinh thua cuộc; trung tính
+- **runner-up** /ˌrʌn.ərˈʌp/ _(noun)_: người về nhì; không đồng nghĩa với mọi người thua
+- **failure** /ˈfeɪ.ljər/ _(noun)_: sự thất bại; gọi một người như vậy thường xúc phạm
+
+### Word family
+
+- **lose** /luːz/ _(verb)_: thua, mất  
+  _Example:_ Our team lost the final.  
+  → Đội chúng tôi thua trận chung kết.
+
+- **loss** /lɒs/ _(noun)_: sự thua, mất mát  
+  _Example:_ They learned a lesson from the loss.  
+  → Họ rút ra bài học từ trận thua.
+
+- **losing** /ˈluː.zɪŋ/ _(adjective)_: đang thua; không thắng  
+  _Example:_ The losing team still played well.  
+  → Đội thua vẫn thi đấu tốt.
+
+### Notes
+
+`Loser` is much more personal and potentially insulting than `someone who lost`. For neutral descriptions, prefer `the losing team` or `the person who lost`. `Looser` (lỏng hơn) is a different word.
+
+---
+
+## 812. Inconsiderate /ˌɪn.kənˈsɪd.ər.ət/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** thiếu suy nghĩ cho người khác, vô tâm, không biết ý _(100%)_
+
+### Usage
+
+`Inconsiderate` describes someone whose behaviour fails to take other people’s feelings, needs, or convenience into account. It is usually negative, but it criticizes behaviour rather than necessarily judging a person’s whole character.
+
+Common structures:
+
+- `be inconsiderate of + someone: thiếu quan tâm đến ai`
+- `inconsiderate behaviour: hành vi thiếu ý tứ`
+- `it is inconsiderate to + verb: thật thiếu tế nhị khi làm điều gì`
+
+### Examples
+
+1. **It was inconsiderate of him to play loud music at midnight.**  
+   → Anh ấy thật thiếu ý tứ khi mở nhạc lớn lúc nửa đêm.
+
+2. **Leaving rubbish on the bus is inconsiderate to other passengers.**  
+   → Để rác trên xe buýt là hành vi thiếu ý thức với những hành khách khác.
+
+### Common collocations
+
+- **inconsiderate behaviour**: hành vi thiếu ý tứ
+- **inconsiderate neighbour**: hàng xóm thiếu ý thức
+- **inconsiderate of others**: không nghĩ đến người khác
+
+### Synonyms
+
+- **thoughtless** /ˈθɔːt.ləs/ _(adjective)_: thiếu suy nghĩ
+- **selfish** /ˈsel.fɪʃ/ _(adjective)_: ích kỷ; chú trọng lợi ích bản thân
+- **insensitive** /ɪnˈsen.sɪ.tɪv/ _(adjective)_: thiếu nhạy cảm với cảm xúc người khác
+
+### Word family
+
+- **consider** /kənˈsɪd.ər/ _(verb)_: cân nhắc, nghĩ đến  
+  _Example:_ Please consider other people’s needs.  
+  → Vui lòng nghĩ đến nhu cầu của người khác.
+
+- **considerate** /kənˈsɪd.ər.ət/ _(adjective)_: chu đáo, biết ý  
+  _Example:_ It was considerate of her to call first.  
+  → Cô ấy thật chu đáo khi gọi điện trước.
+
+- **consideration** /kənˌsɪd.ərˈeɪ.ʃən/ _(noun)_: sự cân nhắc; sự quan tâm  
+  _Example:_ Show consideration for your neighbours.  
+  → Hãy quan tâm đến những người hàng xóm.
+
+### Notes
+
+Use `inconsiderate of someone` or `inconsiderate towards someone`; also `it was inconsiderate of him to...`. Contrast `considerate` (thoughtful) with `inconsiderate` (thoughtless).
+
+---
+
+## 813. Lay down (a rule / a regulation) /leɪ daʊn/
+
+- **Part of speech:** transitive phrasal verb
+- **Vietnamese meaning:** đặt ra, quy định chính thức nguyên tắc hoặc điều kiện _(85%)_; đặt vật xuống _(nghĩa khác, 15%)_
+
+### Usage
+
+`Lay down` can mean to establish a rule, standard, condition, or law authoritatively. It is more formal than `set a rule`. It also literally means to put something down on a surface; context distinguishes these senses.
+
+Common structures:
+
+- `lay down + rules/regulations: đặt ra quy tắc/quy định`
+- `lay down conditions: đưa ra các điều kiện`
+- `lay down the law: ra vẻ áp đặt luật lệ; thường mang sắc thái tiêu cực`
+
+### Examples
+
+1. **The school laid down clear rules for using phones in class.**  
+   → Nhà trường đặt ra các quy định rõ ràng về việc sử dụng điện thoại trong lớp.
+
+2. **The contract lays down the conditions for payment.**  
+   → Hợp đồng quy định các điều kiện thanh toán.
+
+### Common collocations
+
+- **lay down the rules**: đặt ra các quy tắc
+- **lay down strict conditions**: quy định điều kiện nghiêm ngặt
+- **regulations laid down by law**: các quy định được luật đặt ra
+
+### Synonyms
+
+- **establish** /ɪˈstæb.lɪʃ/ _(verb)_: thiết lập
+- **stipulate** /ˈstɪp.jə.leɪt/ _(verb)_: quy định cụ thể trong hợp đồng/luật
+- **set out** /set aʊt/ _(phrasal verb)_: trình bày, quy định rõ
+
+### Word family
+
+- **lay down** /leɪ daʊn/ _(phrasal verb)_: đặt ra; đặt xuống  
+  _Example:_ They laid down new safety rules.  
+  → Họ đặt ra các quy định an toàn mới.
+
+- **laid down** /leɪd daʊn/ _(past tense phrase)_: đã đặt ra  
+  _Example:_ The policy was laid down last year.  
+  → Chính sách được đặt ra vào năm ngoái.
+
+- **lay down the law** /leɪ daʊn ðə lɔː/ _(idiom)_: áp đặt mệnh lệnh một cách cứng rắn  
+  _Example:_ He tried to lay down the law at home.  
+  → Anh ấy cố áp đặt mệnh lệnh trong gia đình.
+
+### Notes
+
+Past tense of `lay` is `laid` (not `layed`), so `laid down the rules`. Do not confuse `lay` (put something down) with `lie` (recline). `Lay down the law` is an idiom and may sound critical.
+
+---
+
+## 814. Hardship /ˈhɑːd.ʃɪp/
+
+- **Part of speech:** countable and uncountable noun
+- **Vietnamese meaning:** sự gian khổ, khó khăn kéo dài về tài chính hoặc cuộc sống _(75%)_; một hoàn cảnh hoặc trải nghiệm gian khổ cụ thể _(25%)_
+
+### Usage
+
+`Hardship` means serious difficulty or suffering, often related to poverty, illness, displacement, or lack of resources. It may be uncountable for difficulty in general, or countable when referring to specific hardships.
+
+Common structures:
+
+- `face/endure hardship: đối mặt/chịu đựng gian khó`
+- `financial/economic hardship: khó khăn về tài chính/kinh tế`
+- `suffer hardships: trải qua những gian khổ`
+
+### Examples
+
+1. **The family faced financial hardship after the father lost his job.**  
+   → Gia đình gặp khó khăn tài chính sau khi người cha mất việc.
+
+2. **Many students overcome hardships to finish university.**  
+   → Nhiều sinh viên vượt qua gian khó để hoàn thành đại học.
+
+### Common collocations
+
+- **financial hardship**: khó khăn tài chính
+- **economic hardship**: khó khăn kinh tế
+- **endure great hardship**: chịu nhiều gian khổ
+
+### Synonyms
+
+- **difficulty** /ˈdɪf.ɪ.kəl.ti/ _(noun)_: khó khăn; rộng và nhẹ hơn
+- **adversity** /ədˈvɜː.sə.ti/ _(noun)_: nghịch cảnh, thử thách lớn
+- **suffering** /ˈsʌf.ər.ɪŋ/ _(noun)_: sự đau khổ
+
+### Word family
+
+- **hard** /hɑːd/ _(adjective)_: khó khăn; cứng  
+  _Example:_ She had a hard year.  
+  → Cô ấy đã có một năm khó khăn.
+
+- **hardship** /ˈhɑːd.ʃɪp/ _(noun)_: gian khổ  
+  _Example:_ The charity supports families facing hardship.  
+  → Tổ chức từ thiện hỗ trợ các gia đình đang gặp khó khăn.
+
+- **hardship allowance** /ˈhɑːd.ʃɪp əˌlaʊ.əns/ _(noun phrase)_: phụ cấp cho điều kiện khó khăn  
+  _Example:_ Some remote postings include a hardship allowance.  
+  → Một số vị trí công tác vùng xa có phụ cấp điều kiện khó khăn.
+
+### Notes
+
+`Hardship` suggests more serious and often prolonged problems than a minor `difficulty`. Both `hardship` (general) and `hardships` (specific instances) are correct.
+
+---
+
+## 815. In an appropriate manner /ɪn ən əˈprəʊ.pri.ət ˈmæn.ər/
+
+- **Part of speech:** formal adverbial phrase
+- **Vietnamese meaning:** một cách phù hợp, đúng mực, thích hợp với hoàn cảnh
+
+### Usage
+
+`In an appropriate manner` means behaving or acting in a way suitable for the situation, audience, or rules. It is common in formal instructions and policies. In everyday English, `appropriately` is shorter and usually more natural.
+
+Common structures:
+
+- `behave in an appropriate manner: cư xử đúng mực`
+- `respond in an appropriate manner: phản hồi một cách phù hợp`
+- `deal with something in an appropriate manner: xử lý một cách thích hợp`
+
+### Examples
+
+1. **Teachers should respond to students in an appropriate manner.**  
+   → Giáo viên nên phản hồi học sinh một cách phù hợp.
+
+2. **Please speak to customers in an appropriate manner.**  
+   → Vui lòng giao tiếp với khách hàng một cách đúng mực.
+
+### Common collocations
+
+- **behave appropriately**: cư xử phù hợp
+- **respond appropriately**: phản hồi phù hợp
+- **handle complaints appropriately**: xử lý khiếu nại đúng cách
+
+### Synonyms
+
+- **appropriately** /əˈprəʊ.pri.ət.li/ _(adverb)_: một cách thích hợp
+- **properly** /ˈprɒp.ə.li/ _(adverb)_: đúng cách
+- **suitably** /ˈsuː.tə.bli/ _(adverb)_: một cách phù hợp
+
+### Word family
+
+- **appropriate** /əˈprəʊ.pri.ət/ _(adjective)_: phù hợp, thích hợp  
+  _Example:_ Wear appropriate clothing for the interview.  
+  → Hãy mặc trang phục phù hợp cho buổi phỏng vấn.
+
+- **appropriately** /əˈprəʊ.pri.ət.li/ _(adverb)_: một cách phù hợp  
+  _Example:_ She responded appropriately.  
+  → Cô ấy đã phản hồi đúng mực.
+
+- **inappropriate** /ˌɪn.əˈprəʊ.pri.ət/ _(adjective)_: không phù hợp  
+  _Example:_ That joke was inappropriate at work.  
+  → Câu đùa đó không phù hợp tại nơi làm việc.
+
+### Notes
+
+`Appropriate` is an adjective; `appropriately` is an adverb. Compare `behave appropriately` with the more formal `behave in an appropriate manner`.
+
+---
+
+## 816. Insecurely attached /ˌɪn.sɪˈkjʊə.li əˈtætʃt/
+
+- **Part of speech:** adjective phrase (psychology)
+- **Vietnamese meaning:** có kiểu gắn bó thiếu an toàn, thường trong mối quan hệ thân thiết hoặc với người chăm sóc
+
+### Usage
+
+In attachment theory, `insecurely attached` describes an insecure pattern of emotional attachment rather than a secure one. It is a technical description of relationship patterns, not a label that can be established from one isolated behaviour. Use careful wording in psychological discussions.
+
+Common structures:
+
+- `be insecurely attached to + someone: gắn bó thiếu an toàn với ai`
+- `insecure attachment: kiểu gắn bó thiếu an toàn`
+- `securely vs. insecurely attached: gắn bó an toàn so với thiếu an toàn`
+
+### Examples
+
+1. **The article discusses children who are insecurely attached to their caregivers.**  
+   → Bài báo bàn về những đứa trẻ có kiểu gắn bó thiếu an toàn với người chăm sóc.
+
+2. **Researchers study how insecure attachment can influence relationships.**  
+   → Các nhà nghiên cứu tìm hiểu cách kiểu gắn bó thiếu an toàn có thể ảnh hưởng đến các mối quan hệ.
+
+### Common collocations
+
+- **insecure attachment style**: kiểu gắn bó thiếu an toàn
+- **insecurely attached child**: đứa trẻ có kiểu gắn bó thiếu an toàn
+- **securely attached to a caregiver**: gắn bó an toàn với người chăm sóc
+
+### Synonyms
+
+- **insecure attachment** /ˌɪn.sɪˈkjʊər əˈtætʃ.mənt/ _(noun phrase)_: kiểu gắn bó thiếu an toàn
+- **anxiously attached** /ˈæŋk.ʃəs.li əˈtætʃt/ _(adjective phrase)_: có kiểu gắn bó lo âu; một biểu hiện cụ thể
+- **avoidantly attached** /əˈvɔɪ.dənt.li əˈtætʃt/ _(adjective phrase)_: có kiểu gắn bó né tránh; không đồng nghĩa với mọi kiểu thiếu an toàn
+
+### Word family
+
+- **attach** /əˈtætʃ/ _(verb)_: gắn, kết nối; gắn bó  
+  _Example:_ Children can become attached to caregivers.  
+  → Trẻ có thể trở nên gắn bó với người chăm sóc.
+
+- **attachment** /əˈtætʃ.mənt/ _(noun)_: sự gắn bó  
+  _Example:_ Attachment plays a role in early relationships.  
+  → Sự gắn bó có vai trò trong các mối quan hệ đầu đời.
+
+- **securely attached** /sɪˈkjʊə.li əˈtætʃt/ _(adjective phrase)_: gắn bó an toàn  
+  _Example:_ The study compared securely and insecurely attached children.  
+  → Nghiên cứu so sánh trẻ có kiểu gắn bó an toàn và thiếu an toàn.
+
+### Notes
+
+`Insecurely attached` is a psychological term, not a synonym for `shy`, `needy`, or `unhappy`. Avoid making diagnoses about people from brief observations. With a person as the object, use `attached to`, not `attached with`.
+
+---
+
+## 817. Over-involved /ˌəʊ.vər.ɪnˈvɒlvd/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** can dự quá mức, tham gia hoặc kiểm soát quá nhiều (thường trong việc nuôi dạy con)
+
+### Usage
+
+`Over-involved` describes excessive participation in another person’s activities or decisions, potentially limiting their independence. It frequently appears in discussions of parents, managers, or relationships. The word suggests too much involvement, not simply strong interest or care.
+
+Common structures:
+
+- `over-involved parents: cha mẹ can dự quá mức`
+- `be over-involved in + something: can dự quá sâu vào điều gì`
+- `over-involved in a child’s life: can thiệp quá nhiều vào cuộc sống con`
+
+### Examples
+
+1. **His parents were over-involved in his schoolwork.**  
+   → Cha mẹ anh ấy can dự quá nhiều vào việc học của anh ấy.
+
+2. **An over-involved manager may prevent employees from making decisions.**  
+   → Một người quản lý can thiệp quá sâu có thể khiến nhân viên không thể tự đưa ra quyết định.
+
+### Common collocations
+
+- **over-involved parenting**: cách nuôi dạy con can thiệp quá mức
+- **over-involved in decisions**: can dự quá nhiều vào quyết định
+- **over-involved manager**: quản lý kiểm soát quá sát
+
+### Synonyms
+
+- **overprotective** /ˌəʊ.və.prəˈtek.tɪv/ _(adjective)_: bảo bọc quá mức
+- **intrusive** /ɪnˈtruː.sɪv/ _(adjective)_: hay xâm phạm, can thiệp không đúng chỗ
+- **controlling** /kənˈtrəʊ.lɪŋ/ _(adjective)_: thích kiểm soát người khác
+
+### Word family
+
+- **involve** /ɪnˈvɒlv/ _(verb)_: cho tham gia, liên quan  
+  _Example:_ The teacher involves parents in school activities.  
+  → Giáo viên khuyến khích cha mẹ tham gia các hoạt động ở trường.
+
+- **involvement** /ɪnˈvɒlv.mənt/ _(noun)_: sự tham gia, can dự  
+  _Example:_ Parental involvement can support children.  
+  → Sự tham gia của cha mẹ có thể hỗ trợ con cái.
+
+- **overinvolvement** /ˌəʊ.vər.ɪnˈvɒlv.mənt/ _(noun)_: sự can dự quá mức  
+  _Example:_ Overinvolvement may reduce a child’s independence.  
+  → Việc can dự quá mức có thể làm giảm tính tự lập của trẻ.
+
+### Notes
+
+`Over-involved` and `overinvolved` are both seen in writing; the hyphenated form is easy to read. Compare `involved` (có tham gia), `uninvolved` (ít tham gia), and `over-involved` (tham gia quá mức).
+
+---
+
+## 818. Snowplow parents (snowplough parents in UK English) /ˈsnəʊ.plaʊ ˈpeə.rənts/
+
+- **Part of speech:** plural noun phrase
+- **Vietnamese meaning:** cha mẹ luôn dọn sẵn mọi trở ngại cho con, can thiệp để con không gặp khó khăn
+
+### Usage
+
+`Snowplow parents` is a metaphor for parents who try to remove every obstacle from their children’s paths. The term is common in discussions about modern parenting and can sound critical. `Snowplow` is American spelling; British English usually writes `snowplough`.
+
+Common structures:
+
+- `snowplow parents: cha mẹ luôn dọn đường cho con`
+- `snowplow parenting: kiểu nuôi dạy con luôn giải quyết trở ngại thay con`
+- `remove obstacles for a child: loại bỏ mọi trở ngại cho con`
+
+### Examples
+
+1. **Some snowplow parents solve every problem for their children.**  
+   → Một số cha mẹ luôn dọn đường giải quyết mọi vấn đề thay con.
+
+2. **Critics say snowplow parenting can limit children’s independence.**  
+   → Những người chỉ trích cho rằng kiểu nuôi dạy dọn đường có thể hạn chế tính tự lập của trẻ.
+
+### Common collocations
+
+- **snowplow parenting**: kiểu nuôi dạy con dọn sẵn đường
+- **snowplow parent**: cha hoặc mẹ luôn dọn đường cho con
+- **remove obstacles**: loại bỏ trở ngại
+
+### Synonyms
+
+- **helicopter parents** /ˈhel.ɪ.kɒp.tər ˈpeə.rənts/ _(noun phrase)_: cha mẹ luôn giám sát sát sao; khác trọng tâm với việc dọn đường
+- **overprotective parents** /ˌəʊ.və.prəˈtek.tɪv ˈpeə.rənts/ _(noun phrase)_: cha mẹ bảo bọc quá mức
+- **over-involved parents** /ˌəʊ.vər.ɪnˈvɒlvd ˈpeə.rənts/ _(noun phrase)_: cha mẹ can dự quá sâu
+
+### Word family
+
+- **snowplow** /ˈsnəʊ.plaʊ/ _(noun)_: xe hoặc dụng cụ dọn tuyết  
+  _Example:_ A snowplow cleared the road.  
+  → Xe dọn tuyết đã làm sạch con đường.
+
+- **snowplow parenting** /ˈsnəʊ.plaʊ ˈpeə.rən.tɪŋ/ _(noun phrase)_: cách nuôi dạy luôn dọn chướng ngại cho con  
+  _Example:_ Snowplow parenting is widely discussed.  
+  → Cách nuôi dạy dọn đường cho con được bàn luận rộng rãi.
+
+- **snowplough** /ˈsnəʊ.plaʊ/ _(noun)_: cách viết Anh-Anh của snowplow  
+  _Example:_ A snowplough cleared the street.  
+  → Xe dọn tuyết đã dọn sạch đường phố.
+
+### Notes
+
+Write `snowplow parents` (one word, US) or `snowplough parents` (UK), not usually `snow plow parents` as three separate words. The label is descriptive and critical, not a clinical diagnosis.
+
+---
+
+## 819. Perseverance /ˌpɜː.sɪˈvɪə.rəns/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** sự kiên trì, bền bỉ tiếp tục cố gắng dù gặp khó khăn
+
+### Usage
+
+`Perseverance` means continuing to work towards a goal despite setbacks, failure, or difficulty. It is usually a positive quality and often appears in education, sports, careers, and personal development.
+
+Common structures:
+
+- `show/demonstrate perseverance: thể hiện sự kiên trì`
+- `perseverance in the face of adversity: kiên trì trước nghịch cảnh`
+- `hard work and perseverance: chăm chỉ và kiên trì`
+
+### Examples
+
+1. **Her perseverance helped her pass the difficult exam.**  
+   → Sự kiên trì đã giúp cô ấy vượt qua kỳ thi khó.
+
+2. **Learning a language takes time and perseverance.**  
+   → Học một ngôn ngữ cần thời gian và sự kiên trì.
+
+### Common collocations
+
+- **great perseverance**: sự kiên trì đáng kể
+- **perseverance and determination**: kiên trì và quyết tâm
+- **perseverance pays off**: sự kiên trì mang lại kết quả
+
+### Synonyms
+
+- **persistence** /pəˈsɪs.təns/ _(noun)_: sự bền bỉ, tiếp tục cố gắng
+- **determination** /dɪˌtɜː.mɪˈneɪ.ʃən/ _(noun)_: sự quyết tâm
+- **tenacity** /təˈnæs.ə.ti/ _(noun)_: sự bám trụ, kiên cường
+
+### Word family
+
+- **persevere** /ˌpɜː.sɪˈvɪər/ _(verb)_: kiên trì  
+  _Example:_ She persevered despite repeated failures.  
+  → Cô ấy kiên trì bất chấp nhiều lần thất bại.
+
+- **perseverance** /ˌpɜː.sɪˈvɪə.rəns/ _(noun)_: sự kiên trì  
+  _Example:_ Perseverance matters more than quick success.  
+  → Sự kiên trì quan trọng hơn thành công nhanh chóng.
+
+- **persevering** /ˌpɜː.sɪˈvɪə.rɪŋ/ _(adjective)_: kiên trì, bền bỉ  
+  _Example:_ He is a persevering student.  
+  → Anh ấy là một học sinh kiên trì.
+
+### Notes
+
+`Perseverance` is uncountable, so do not normally write `a perseverance`. Verb pattern: `persevere in/with something` or `persevere despite difficulties`.
+
+---
+
+## 820. In protest (against sth) /ɪn ˈprəʊ.test/
+
+- **Part of speech:** adverbial phrase
+- **Vietnamese meaning:** để phản đối hoặc nhằm bày tỏ sự phản đối đối với điều gì
+
+### Usage
+
+`In protest` explains that someone acts to show opposition to a decision, policy, or situation. Add `against + noun` to say what is being opposed. It can also appear with `at` or `over` in some contexts, but `against` is a clear default when naming the target.
+
+Common structures:
+
+- `in protest against + noun: để phản đối điều gì`
+- `walk out in protest: bỏ ra ngoài để phản đối`
+- `resign in protest: từ chức để phản đối`
+
+### Examples
+
+1. **The students marched in protest against the new rule.**  
+   → Các học sinh tuần hành để phản đối quy định mới.
+
+2. **She resigned in protest when the policy was announced.**  
+   → Cô ấy từ chức để phản đối khi chính sách được công bố.
+
+### Common collocations
+
+- **in protest against the decision**: để phản đối quyết định
+- **take to the streets in protest**: xuống đường biểu tình phản đối
+- **resign in protest**: từ chức để bày tỏ sự phản đối
+
+### Synonyms
+
+- **in opposition to** /ɪn ˌɒp.əˈzɪʃ.ən tuː/ _(phrase)_: nhằm phản đối
+- **as an objection to** /æz ən əbˈdʒek.ʃən tuː/ _(phrase)_: để phản đối
+- **to demonstrate against** /tə ˈdem.ən.streɪt əˈɡenst/ _(verb phrase)_: biểu tình phản đối
+
+### Word family
+
+- **protest** /ˈprəʊ.test/ (noun); /prəˈtest/ (verb) _(noun/verb)_: sự phản đối; phản đối  
+  _Example:_ They protested against the cuts.  
+  → Họ phản đối việc cắt giảm.
+
+- **protester** /prəˈtes.tər/ _(noun)_: người biểu tình  
+  _Example:_ Protesters gathered outside the building.  
+  → Người biểu tình tập trung bên ngoài tòa nhà.
+
+- **protest movement** /ˈprəʊ.test ˈmuːv.mənt/ _(noun phrase)_: phong trào phản đối  
+  _Example:_ The protest movement grew rapidly.  
+  → Phong trào phản đối phát triển nhanh chóng.
+
+### Notes
+
+`In protest against something` names the target of the protest. Contrast the noun `PRO-test` with the verb `pro-TEST` in many varieties of English. `Protest against` is more common than `protest of` for general use.
+
+---
+
+## 821. Hold up /həʊld ʌp/
+
+- **Part of speech:** phrasal verb (transitive/intransitive, depending on meaning)
+- **Vietnamese meaning:** giữ lên/giơ lên _(30%)_; làm chậm, trì hoãn _(30%)_; trụ vững, vẫn ổn _(20%)_; cướp bằng đe dọa _(20%)_
+
+### Usage
+
+`Hold up` has several common meanings. It can mean to lift something, delay progress, remain strong or acceptable under pressure, or rob a person/business (often with a weapon). The object position and context help determine the meaning.
+
+Common structures:
+
+- `hold up + object: giơ/giữ vật lên`
+- `hold up + traffic/project: làm chậm giao thông/dự án`
+- `hold up under pressure: trụ vững khi chịu áp lực`
+- `hold up a bank: cướp ngân hàng`
+
+### Examples
+
+1. **The traffic was held up by an accident.**  
+   → Giao thông bị ùn lại vì một vụ tai nạn.
+
+2. **She held up her phone so everyone could see the photo.**  
+   → Cô ấy giơ điện thoại lên để mọi người nhìn thấy bức ảnh.
+
+3. **How are you holding up after the long week?**  
+   → Bạn vẫn ổn chứ sau một tuần dài?
+
+### Common collocations
+
+- **hold up traffic**: làm ùn tắc giao thông
+- **hold up a sign**: giơ một tấm biển
+- **hold up well**: trụ vững, vẫn trong tình trạng tốt
+
+### Synonyms
+
+- **delay** /dɪˈleɪ/ _(verb)_: trì hoãn; nghĩa 1
+- **raise** /reɪz/ _(verb)_: nâng lên; nghĩa 2
+- **withstand** /wɪðˈstænd/ _(verb)_: chịu đựng, trụ vững; nghĩa 3
+
+### Word family
+
+- **hold** /həʊld/ _(verb)_: cầm, giữ  
+  _Example:_ Please hold the door open.  
+  → Vui lòng giữ cửa mở.
+
+- **hold-up** /ˈhəʊld.ʌp/ _(noun)_: sự chậm trễ; vụ cướp có vũ trang  
+  _Example:_ There was a hold-up on the motorway.  
+  → Đã có sự chậm trễ trên đường cao tốc.
+
+- **held up** /held ʌp/ _(past tense phrase)_: đã bị chặn/trì hoãn; đã giơ lên  
+  _Example:_ The flight was held up by bad weather.  
+  → Chuyến bay bị hoãn do thời tiết xấu.
+
+### Notes
+
+Past forms: `hold – held – held`. For separable uses: `hold up the sign` = `hold the sign up`; with a pronoun say `hold it up` (not `hold up it`). `Hold up!` can also mean `Wait!` in informal speech.
+
+---
+
+## 822. Resort to sth /rɪˈzɔːt tuː/
+
+- **Part of speech:** phrasal verb / verb-preposition construction
+- **Vietnamese meaning:** đành phải dùng đến hoặc viện đến cách cuối cùng, thường là cách không mong muốn
+
+### Usage
+
+`Resort to` means using an action or method because better options have failed or seem unavailable. It often introduces something undesirable, such as violence, threats, borrowing money, or drastic measures. The `to` is a preposition, so it can be followed by a noun or an `-ing` form.
+
+Common structures:
+
+- `resort to + noun: phải dùng đến biện pháp nào`
+- `resort to + verb-ing: đành phải làm việc gì`
+- `as a last resort: như biện pháp cuối cùng`
+
+### Examples
+
+1. **They resorted to borrowing money when their savings ran out.**  
+   → Họ đành phải vay tiền khi khoản tiết kiệm cạn kiệt.
+
+2. **The manager refused to resort to threats.**  
+   → Người quản lý từ chối sử dụng biện pháp đe dọa.
+
+### Common collocations
+
+- **resort to violence**: dùng đến bạo lực
+- **resort to desperate measures**: phải dùng biện pháp tuyệt vọng
+- **resort to borrowing money**: đành phải vay tiền
+
+### Synonyms
+
+- **turn to** /tɜːn tuː/ _(phrasal verb)_: tìm đến/dùng đến một biện pháp; ít tiêu cực hơn
+- **fall back on** /fɔːl bæk ɒn/ _(phrasal verb)_: quay về dùng phương án dự phòng
+- **have recourse to** /hæv rɪˈkɔːs tuː/ _(formal phrase)_: phải tìm đến biện pháp
+
+### Word family
+
+- **resort** /rɪˈzɔːt/ _(verb)_: phải viện đến  
+  _Example:_ Do not resort to cheating.  
+  → Đừng dùng đến gian lận.
+
+- **resort** /rɪˈzɔːt/ _(noun)_: khu nghỉ dưỡng; biện pháp cuối cùng trong cụm `last resort`  
+  _Example:_ They stayed at a beach resort.  
+  → Họ ở tại khu nghỉ dưỡng ven biển.
+
+- **last resort** /lɑːst rɪˈzɔːt/ _(noun phrase)_: giải pháp cuối cùng  
+  _Example:_ Surgery was considered a last resort.  
+  → Phẫu thuật được xem là giải pháp cuối cùng.
+
+### Notes
+
+Grammar: `resort to doing something`, not `resort to do something` in this meaning. `To` is a preposition. Distinguish the verb `resort to` from the noun `resort` meaning a holiday destination.
+
+---
