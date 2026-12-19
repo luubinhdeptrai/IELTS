@@ -47005,3 +47005,1882 @@ Common structures:
 Grammar: `resort to doing something`, not `resort to do something` in this meaning. `To` is a preposition. Distinguish the verb `resort to` from the noun `resort` meaning a holiday destination.
 
 ---
+
+## 823. Tiptoe /ˈtɪp.təʊ/
+
+- **Part of speech:** intransitive verb; countable noun
+- **Vietnamese meaning:** đi nhón chân, rón rén để không gây tiếng động (động từ); dáng đi nhón chân hoặc đầu ngón chân (danh từ)
+
+### Usage
+
+`Tiptoe` means walking on the front part of your feet, usually very quietly or carefully. It can also mean avoiding a sensitive topic by speaking very cautiously (`tiptoe around an issue`).
+
+Common structures:
+
+- `tiptoe into/out of + place`: rón rén bước vào/ra khỏi nơi nào
+- `tiptoe past + person`: rón rén đi ngang qua ai
+- `tiptoe around + issue`: tránh đề cập trực tiếp vấn đề nhạy cảm
+
+### Examples
+
+1. **She tiptoed out of the room so she would not wake the baby.**  
+   → Cô ấy rón rén bước ra khỏi phòng để không đánh thức em bé.
+
+2. **The children stood on tiptoe to see over the fence.**  
+   → Bọn trẻ nhón chân để nhìn qua hàng rào.
+
+### Common collocations
+
+- **tiptoe quietly**: đi thật khẽ bằng mũi chân
+- **stand on tiptoe**: đứng nhón chân
+- **tiptoe around a problem**: né tránh một vấn đề nhạy cảm
+
+### Synonyms
+
+- **creep** /kriːp/ _(verb)_: đi rón rén, lén lút; nhấn mạnh sự chậm và kín đáo
+- **sneak** /sniːk/ _(verb)_: lén đi mà không để ai phát hiện
+- **tread lightly** /tred ˈlaɪt.li/ _(phrase)_: bước nhẹ; xử lý cẩn trọng
+
+### Word family
+
+- **tiptoe** /ˈtɪp.təʊ/ _(verb/noun)_: đi nhón chân; bước đi nhón chân  
+  _Example:_ Please tiptoe past the bedroom.  
+  → Hãy rón rén đi ngang qua phòng ngủ.
+
+- **on tiptoe** /ɒn ˈtɪp.təʊ/ _(adverbial phrase)_: ở tư thế nhón chân  
+  _Example:_ He stood on tiptoe to reach the shelf.  
+  → Anh ấy nhón chân để với tới kệ.
+
+- **tiptoeing** /ˈtɪp.təʊ.ɪŋ/ _(verb form)_: đang rón rén bước đi  
+  _Example:_ She was tiptoeing across the floor.  
+  → Cô ấy đang rón rén bước qua sàn nhà.
+
+### Notes
+
+`Tiptoe` describes the way someone walks, not simply walking slowly. In British English, `on tiptoe` or `on tiptoes` is common. The figurative `tiptoe around` means avoiding a direct discussion.
+
+---
+
+## 824. Limp /lɪmp/
+
+- **Part of speech:** intransitive verb; countable noun; adjective
+- **Vietnamese meaning:** đi khập khiễng, đi cà nhắc vì đau hoặc khó cử động chân (động từ); dáng đi khập khiễng (danh từ); mềm oặt, rũ xuống, thiếu sức sống (tính từ)
+
+### Usage
+
+As a verb, `limp` describes walking unevenly because a leg or foot hurts or is weak. As an adjective, it describes something hanging loosely or lacking firmness; figuratively, a `limp response` is weak.
+
+Common structures:
+
+- `limp along/away/home`: đi khập khiễng dọc đường/đi xa/về nhà
+- `walk with a limp`: đi với dáng khập khiễng
+- `a limp + noun`: vật mềm rũ hoặc phản ứng yếu ớt
+
+### Examples
+
+1. **After twisting his ankle, he limped to the bus stop.**  
+   → Sau khi bị trẹo mắt cá chân, anh ấy đi khập khiễng đến trạm xe buýt.
+
+2. **The flowers went limp without water.**  
+   → Những bông hoa rũ xuống vì thiếu nước.
+
+### Common collocations
+
+- **limp badly**: đi khập khiễng rõ rệt
+- **walk with a limp**: đi cà nhắc
+- **limp hair**: tóc mềm xẹp, thiếu độ phồng
+
+### Synonyms
+
+- **hobble** /ˈhɒb.əl/ _(verb)_: đi tập tễnh, khó nhọc, thường vì đau chân
+- **walk unevenly** /wɔːk ʌnˈiː.vən.li/ _(phrase)_: bước đi không đều
+- **floppy** /ˈflɒp.i/ _(adjective)_: mềm nhũn, rũ xuống; gần nghĩa với `limp` tính từ
+
+### Word family
+
+- **limp** /lɪmp/ _(verb)_: đi cà nhắc  
+  _Example:_ He limped after the match.  
+  → Anh ấy đi cà nhắc sau trận đấu.
+
+- **a limp** /ə lɪmp/ _(noun)_: dáng đi khập khiễng  
+  _Example:_ She walks with a slight limp.  
+  → Cô ấy đi hơi khập khiễng.
+
+- **limpness** /ˈlɪmp.nəs/ _(noun)_: tình trạng mềm rũ, thiếu độ cứng  
+  _Example:_ The limpness of the leaves showed that the plant needed water.  
+  → Lá rũ xuống cho thấy cây cần được tưới nước.
+
+### Notes
+
+`Limp` can describe movement caused by injury, but it does not itself name an illness. As an adjective, it usually does not mean “đi cà nhắc”: `a limp arm` means “cánh tay buông thõng, mềm rũ”.
+
+---
+
+## 825. Stomp /stɒmp/
+
+- **Part of speech:** intransitive and transitive verb; countable noun
+- **Vietnamese meaning:** giậm chân mạnh, bước thình thịch (thường vì tức giận); giẫm mạnh lên thứ gì
+
+### Usage
+
+`Stomp` means putting your foot down heavily and noisily. People may stomp in anger, to make a loud sound, or to crush something with their feet. American and British English both use `stomp`; `stamp` overlaps in some uses.
+
+Common structures:
+
+- `stomp on + something`: giẫm/giậm mạnh lên vật gì
+- `stomp out of + place`: hậm hực bước ra khỏi nơi nào
+- `stomp one’s feet`: giậm chân thình thịch
+
+### Examples
+
+1. **He stomped out of the room after the argument.**  
+   → Anh ấy hậm hực bước ra khỏi phòng sau cuộc cãi vã.
+
+2. **The child stomped his feet because he was angry.**  
+   → Đứa trẻ giậm chân thình thịch vì tức giận.
+
+### Common collocations
+
+- **stomp angrily**: giậm chân/bước thình thịch vì tức giận
+- **stomp on the ground**: giậm mạnh xuống đất
+- **stomp out of the room**: hậm hực bỏ ra khỏi phòng
+
+### Synonyms
+
+- **stamp** /stæmp/ _(verb)_: giậm chân mạnh xuống
+- **trample** /ˈtræm.pəl/ _(verb)_: giẫm đạp lên, nhất là nhiều lần
+- **march** /mɑːtʃ/ _(verb)_: bước mạnh, dứt khoát; không nhất thiết tức giận
+
+### Word family
+
+- **stomp** /stɒmp/ _(verb)_: giậm chân, bước thình thịch  
+  _Example:_ Please do not stomp on the floor.  
+  → Làm ơn đừng giậm chân thình thịch trên sàn.
+
+- **stomping** /ˈstɒm.pɪŋ/ _(noun/verb form)_: tiếng giậm chân; đang giậm chân  
+  _Example:_ I heard stomping upstairs.  
+  → Tôi nghe tiếng giậm chân thình thịch ở tầng trên.
+
+- **stomped** /stɒmpt/ _(past tense)_: đã giậm chân, bước mạnh  
+  _Example:_ She stomped down the stairs.  
+  → Cô ấy bước thình thịch xuống cầu thang.
+
+### Notes
+
+Unlike `tiptoe` (rón rén), `stomp` emphasizes loud, forceful steps. `Stomp on something` can mean literally stepping hard on it, not necessarily destroying it.
+
+---
+
+## 826. Sight /saɪt/
+
+- **Part of speech:** uncountable noun; countable noun; transitive verb (less common)
+- **Vietnamese meaning:** thị giác, khả năng nhìn thấy; cảnh tượng/quang cảnh nhìn thấy; tầm nhìn hoặc sự hiện diện trong tầm mắt
+
+### Usage
+
+`Sight` most often means the ability to see (`lose your sight`) or something you see (`a beautiful sight`). In the plural, `sights` often means places or attractions worth visiting. The verb `sight` is comparatively rare and means to see or locate something.
+
+Common structures:
+
+- `at first sight`: ngay từ cái nhìn đầu tiên
+- `catch sight of + somebody/something`: thoáng nhìn thấy ai/cái gì
+- `lose sight of + noun`: không còn nhìn thấy; quên mất mục tiêu
+
+### Examples
+
+1. **The view from the hill was a beautiful sight.**  
+   → Khung cảnh nhìn từ ngọn đồi thật đẹp.
+
+2. **I caught sight of my friend across the street.**  
+   → Tôi thoáng nhìn thấy bạn mình ở bên kia đường.
+
+3. **The accident affected his sight.**  
+   → Vụ tai nạn đã ảnh hưởng đến thị lực của anh ấy.
+
+### Common collocations
+
+- **poor eyesight / poor sight**: thị lực kém
+- **within sight**: trong tầm mắt
+- **see the sights**: tham quan các thắng cảnh
+
+### Synonyms
+
+- **vision** /ˈvɪʒ.ən/ _(noun)_: thị lực, khả năng nhìn; cũng chỉ tầm nhìn, viễn cảnh
+- **view** /vjuː/ _(noun)_: quang cảnh nhìn từ một vị trí
+- **glimpse** /ɡlɪmps/ _(noun)_: cái nhìn thoáng qua
+
+### Word family
+
+- **sight** /saɪt/ _(noun)_: thị giác; cảnh tượng  
+  _Example:_ The waterfall was an amazing sight.  
+  → Thác nước là một cảnh tượng tuyệt đẹp.
+
+- **sighted** /ˈsaɪ.tɪd/ _(adjective)_: có thị lực; được nhìn thấy (tùy ngữ cảnh)  
+  _Example:_ The missing boat was sighted near the coast.  
+  → Chiếc thuyền mất tích đã được nhìn thấy gần bờ biển.
+
+- **sightseeing** /ˈsaɪtˌsiː.ɪŋ/ _(noun)_: việc đi tham quan, ngắm cảnh  
+  _Example:_ We spent the afternoon sightseeing.  
+  → Chúng tôi dành buổi chiều đi tham quan.
+
+### Notes
+
+Do not confuse `sight` (thị giác/cảnh tượng) with `site` (địa điểm, trang web) or `cite` (trích dẫn). `A sight` is countable, but `sight` meaning eyesight is usually uncountable.
+
+---
+
+## 827. Glued to sth /ɡluːd tuː/
+
+- **Part of speech:** adjective phrase; informal, figurative
+- **Vietnamese meaning:** dán mắt vào, chăm chú không rời mắt khỏi cái gì (đặc biệt là màn hình); mải mê đến mức khó rời ra
+
+### Usage
+
+If someone is `glued to` a screen, programme, or book, they are so interested in it that they keep watching or reading. It is usually figurative rather than physically attached with glue.
+
+Common structures:
+
+- `be glued to + screen/TV/phone`: dán mắt vào màn hình/tivi/điện thoại
+- `eyes are glued to + something`: mắt dán chặt vào thứ gì
+- `stay glued to + something`: cứ chăm chú theo dõi thứ gì
+
+### Examples
+
+1. **The children were glued to the television during the football match.**  
+   → Bọn trẻ dán mắt vào tivi suốt trận bóng đá.
+
+2. **He was so glued to his phone that he did not hear me call.**  
+   → Anh ấy mải nhìn điện thoại đến nỗi không nghe thấy tôi gọi.
+
+### Common collocations
+
+- **glued to the screen**: dán mắt vào màn hình
+- **glued to a book**: mải mê đọc sách
+- **eyes glued to the phone**: mắt không rời điện thoại
+
+### Synonyms
+
+- **absorbed in** /əbˈzɔːbd ɪn/ _(phrase)_: mải mê, chú tâm vào
+- **engrossed in** /ɪnˈɡrəʊst ɪn/ _(phrase)_: say mê, bị cuốn vào
+- **riveted by** /ˈrɪv.ɪ.tɪd baɪ/ _(phrase)_: bị thu hút đến mức không thể rời mắt
+
+### Word family
+
+- **glue** /ɡluː/ _(noun/verb)_: keo dán; dán bằng keo  
+  _Example:_ She glued the paper to the wall.  
+  → Cô ấy dán tờ giấy lên tường.
+
+- **glued** /ɡluːd/ _(adjective/verb form)_: được dán; dính chặt; mải mê  
+  _Example:_ He stayed glued to the game.  
+  → Anh ấy cứ mải mê theo dõi trận đấu.
+
+- **gluey** /ˈɡluː.i/ _(adjective)_: dính, sệt như keo  
+  _Example:_ The mixture became gluey.  
+  → Hỗn hợp trở nên dính sệt như keo.
+
+### Notes
+
+For this figurative meaning, use `be glued to`, not `glued on`: `She is glued to her phone`. It often hints at excessive screen attention, though it can simply mean intense interest.
+
+---
+
+## 828. A spoonful of sth /ə ˈspuːn.fʊl əv/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** một thìa/một muỗng đầy thứ gì (lượng đựng được trong một chiếc thìa)
+
+### Usage
+
+A `spoonful` is the amount a spoon holds. Use the expression with food, liquid or medicine, and remember that a spoonful is not automatically a standardized teaspoon or tablespoon measure.
+
+Common structures:
+
+- `a spoonful of + noun`: một thìa đầy thứ gì
+- `two spoonfuls of + noun`: hai thìa đầy thứ gì
+- `add/stir in a spoonful of + noun`: thêm/khuấy vào một thìa đầy thứ gì
+
+### Examples
+
+1. **She added a spoonful of honey to her tea.**  
+   → Cô ấy cho một thìa mật ong vào trà.
+
+2. **He took a spoonful of soup to taste it.**  
+   → Anh ấy múc một thìa súp để nếm thử.
+
+### Common collocations
+
+- **a spoonful of sugar**: một thìa đường
+- **a spoonful of soup**: một thìa súp
+- **a heaped spoonful**: một thìa đầy vun
+
+### Synonyms
+
+- **spoonful** /ˈspuːn.fʊl/ _(noun)_: lượng đầy một thìa
+- **teaspoonful** /ˈtiː.spuːn.fʊl/ _(noun)_: lượng đầy một thìa cà phê
+- **tablespoonful** /ˈteɪ.bəl.spuːn.fʊl/ _(noun)_: lượng đầy một thìa canh
+
+### Word family
+
+- **spoon** /spuːn/ _(noun)_: cái thìa, cái muỗng  
+  _Example:_ I need a clean spoon.  
+  → Tôi cần một cái thìa sạch.
+
+- **spoonful** /ˈspuːn.fʊl/ _(noun)_: một thìa đầy  
+  _Example:_ Add one spoonful of rice.  
+  → Cho thêm một thìa cơm.
+
+- **spoonfuls** /ˈspuːn.fʊlz/ _(plural noun)_: nhiều thìa đầy  
+  _Example:_ She added two spoonfuls of sugar.  
+  → Cô ấy thêm hai thìa đường.
+
+### Notes
+
+The plural is `spoonfuls`, not `spoonsful`. In medical dosing or recipes requiring precision, use `teaspoon (tsp)` or `tablespoon (tbsp)` only when the intended measured unit is clear.
+
+---
+
+## 829. And sb/sth alike /ənd əˈlaɪk/
+
+- **Part of speech:** adverbial expression
+- **Vietnamese meaning:** cả ... lẫn ...; ... đều như nhau, không phân biệt đối tượng
+
+### Usage
+
+`Alike` after a paired or plural subject emphasizes that the statement applies equally to everyone or everything mentioned. It is especially useful in general statements and formal writing.
+
+Common structures:
+
+- `A and B alike`: cả A lẫn B đều ...
+- `young and old alike`: cả người trẻ lẫn người già
+- `teachers and students alike`: cả giáo viên lẫn học sinh
+
+### Examples
+
+1. **The festival attracts locals and tourists alike.**  
+   → Lễ hội thu hút cả người dân địa phương lẫn khách du lịch.
+
+2. **The new rules apply to teachers and students alike.**  
+   → Các quy định mới áp dụng cho cả giáo viên lẫn học sinh.
+
+### Common collocations
+
+- **young and old alike**: già trẻ đều ...
+- **adults and children alike**: cả người lớn lẫn trẻ em
+- **professionals and beginners alike**: cả chuyên gia lẫn người mới bắt đầu
+
+### Synonyms
+
+- **both ... and ...** /bəʊθ ... ənd/ _(correlative conjunction)_: cả ... và ...
+- **equally** /ˈiː.kwə.li/ _(adverb)_: như nhau, ngang nhau
+- **without distinction** /wɪˈðaʊt dɪˈstɪŋk.ʃən/ _(phrase)_: không phân biệt
+
+### Word family
+
+- **alike** /əˈlaɪk/ _(adverb)_: như nhau, đều như nhau  
+  _Example:_ The news surprised parents and children alike.  
+  → Tin đó khiến cả cha mẹ lẫn con cái đều bất ngờ.
+
+- **alike** /əˈlaɪk/ _(adjective)_: giống nhau  
+  _Example:_ The two sisters look alike.  
+  → Hai chị em trông giống nhau.
+
+- **likeness** /ˈlaɪk.nəs/ _(noun)_: sự giống nhau; hình ảnh giống ai đó  
+  _Example:_ I noticed a likeness between the twins.  
+  → Tôi nhận thấy sự giống nhau giữa hai anh em sinh đôi.
+
+### Notes
+
+Position matters: `students and teachers alike` is natural; `alike students and teachers` is not the usual form. As an adjective, `alike` means “giống nhau” and normally follows the verb (`They look alike`).
+
+---
+
+## 830. Fussy /ˈfʌs.i/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** kén chọn, khó tính (đặc biệt về ăn uống); hay đòi hỏi, hay càm ràm vì chuyện nhỏ; quá cầu kỳ, rườm rà
+
+### Usage
+
+A `fussy` person is very particular, complains about small details or is difficult to please. A `fussy baby` is restless and hard to settle; `fussy design` means overly complicated or decorated.
+
+Common structures:
+
+- `be fussy about + noun`: kén chọn/khó tính về thứ gì
+- `a fussy eater`: người kén ăn
+- `a fussy baby`: em bé quấy khóc, khó dỗ
+
+### Examples
+
+1. **My little brother is a fussy eater and refuses most vegetables.**  
+   → Em trai tôi rất kén ăn và không chịu ăn phần lớn các loại rau.
+
+2. **The baby was fussy all evening and would not settle down.**  
+   → Em bé quấy khóc suốt buổi tối và mãi không chịu yên.
+
+### Common collocations
+
+- **fussy eater**: người kén ăn
+- **fussy about details**: quá kỹ tính với tiểu tiết
+- **fussy design**: thiết kế quá cầu kỳ
+
+### Synonyms
+
+- **picky** /ˈpɪk.i/ _(adjective)_: kén chọn; thông dụng trong hội thoại
+- **hard to please** /hɑːd tə pliːz/ _(phrase)_: khó làm hài lòng
+- **overly elaborate** /ˈəʊ.və.li ɪˈlæb.ər.ət/ _(phrase)_: quá cầu kỳ; phù hợp với thiết kế
+
+### Word family
+
+- **fussy** /ˈfʌs.i/ _(adjective)_: kén chọn, khó chiều  
+  _Example:_ He is fussy about what he eats.  
+  → Anh ấy rất kén chọn thức ăn.
+
+- **fuss** /fʌs/ _(noun/verb)_: sự làm ầm lên vì chuyện nhỏ; làm quá lên  
+  _Example:_ Do not make a fuss about it.  
+  → Đừng làm ầm chuyện đó lên.
+
+- **fussiness** /ˈfʌs.i.nəs/ _(noun)_: tính kén chọn, khó chiều; sự cầu kỳ  
+  _Example:_ Her fussiness about food surprised us.  
+  → Sự kén ăn của cô ấy khiến chúng tôi ngạc nhiên.
+
+### Notes
+
+`Fussy` is often mildly negative but can be neutral when describing a baby. Compare `fussy` (kén chọn/hay đòi hỏi) with `careful` (cẩn thận), which is usually positive.
+
+---
+
+## 831. Sit still /sɪt stɪl/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** ngồi yên, không nhúc nhích hoặc không cựa quậy
+
+### Usage
+
+`Sit still` means remaining seated without moving or fidgeting. Adults often ask children to `sit still` during a lesson or medical examination. `Still` here describes lack of movement, not the word meaning “vẫn”.
+
+Common structures:
+
+- `sit still for + duration`: ngồi yên trong bao lâu
+- `cannot sit still`: không thể ngồi yên
+- `tell/ask somebody to sit still`: bảo/yêu cầu ai ngồi yên
+
+### Examples
+
+1. **Please sit still while I take your photo.**  
+   → Hãy ngồi yên để tôi chụp ảnh cho bạn.
+
+2. **The child could not sit still during the long lesson.**  
+   → Đứa trẻ không thể ngồi yên suốt tiết học dài.
+
+### Common collocations
+
+- **sit still for five minutes**: ngồi yên năm phút
+- **find it hard to sit still**: thấy khó ngồi yên
+- **sit perfectly still**: ngồi hoàn toàn bất động
+
+### Synonyms
+
+- **stay still** /steɪ stɪl/ _(phrase)_: giữ yên, không cử động (có thể ở tư thế khác ngồi)
+- **remain motionless** /rɪˈmeɪn ˈməʊ.ʃən.ləs/ _(phrase)_: giữ nguyên, không động đậy
+- **keep still** /kiːp stɪl/ _(phrase)_: giữ yên, đừng cử động
+
+### Word family
+
+- **sit** /sɪt/ _(verb)_: ngồi  
+  _Example:_ Please sit on this chair.  
+  → Mời bạn ngồi lên chiếc ghế này.
+
+- **still** /stɪl/ _(adjective/adverb)_: yên, không chuyển động  
+  _Example:_ The water was completely still.  
+  → Mặt nước hoàn toàn phẳng lặng.
+
+- **restless** /ˈrest.ləs/ _(adjective)_: bồn chồn, không yên (từ trái nghĩa theo ngữ cảnh)  
+  _Example:_ The restless child kept moving.  
+  → Đứa trẻ bồn chồn cứ cựa quậy mãi.
+
+### Notes
+
+Say `sit still`, not `sit stilly`. `Sit still` does not necessarily mean “sit silently”: someone can remain physically still while talking.
+
+---
+
+## 832. Neural connection /ˈnjʊə.rəl kəˈnek.ʃən/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** mối liên kết giữa các tế bào thần kinh hoặc giữa các phần của mạng lưới thần kinh trong não và hệ thần kinh
+
+### Usage
+
+`Neural connection` describes a connection in a network of nerve cells. In learning discussions, it often refers broadly to how neurons connect and communicate; a `synapse` is a more specific junction through which nerve cells communicate.
+
+Common structures:
+
+- `form/strengthen neural connections`: hình thành/củng cố các liên kết thần kinh
+- `neural connections between + areas/cells`: các liên kết thần kinh giữa ...
+- `develop new neural connections`: phát triển các liên kết thần kinh mới
+
+### Examples
+
+1. **Repeated practice can help strengthen neural connections involved in a skill.**  
+   → Việc luyện tập lặp đi lặp lại có thể giúp củng cố các liên kết thần kinh tham gia vào một kỹ năng.
+
+2. **The brain contains many neural connections.**  
+   → Não có rất nhiều mối liên kết thần kinh.
+
+### Common collocations
+
+- **strengthen neural connections**: củng cố liên kết thần kinh
+- **neural network**: mạng lưới thần kinh
+- **connections between neurons**: các mối liên kết giữa tế bào thần kinh
+
+### Synonyms
+
+- **neuronal connection** /njʊəˈrəʊ.nəl kəˈnek.ʃən/ _(noun phrase)_: liên kết giữa các nơ-ron
+- **synaptic connection** /sɪˈnæp.tɪk kəˈnek.ʃən/ _(noun phrase)_: liên kết ở khớp thần kinh; nghĩa hẹp hơn
+- **neural pathway** /ˈnjʊə.rəl ˈpɑːθ.weɪ/ _(noun phrase)_: đường dẫn truyền thần kinh
+
+### Word family
+
+- **neuron** /ˈnjʊə.rɒn/ _(noun)_: tế bào thần kinh (nơ-ron)  
+  _Example:_ Neurons carry signals in the nervous system.  
+  → Các nơ-ron truyền tín hiệu trong hệ thần kinh.
+
+- **neural** /ˈnjʊə.rəl/ _(adjective)_: thuộc hệ thần kinh  
+  _Example:_ Neural activity changes during sleep.  
+  → Hoạt động thần kinh thay đổi trong lúc ngủ.
+
+- **connection** /kəˈnek.ʃən/ _(noun)_: sự kết nối, mối liên kết  
+  _Example:_ A connection forms between the two parts.  
+  → Một mối liên kết hình thành giữa hai phần.
+
+### Notes
+
+`Neural connection` is a broad term. Avoid automatically equating every neural connection with a single `synapse` (khớp thần kinh). In IELTS or general reading, it often has a broad learning-and-brain meaning.
+
+---
+
+## 833. Regulate sth /ˈreɡ.jə.leɪt/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** điều chỉnh, kiểm soát để giữ ở mức hoặc trạng thái phù hợp; quản lý, điều tiết bằng quy định
+
+### Usage
+
+`Regulate` can mean controlling a process so it works properly (body temperature, emotions, blood sugar) or governing an activity through rules (markets, traffic, industries). It suggests maintaining appropriate control, not stopping the process completely.
+
+Common structures:
+
+- `regulate + noun`: điều chỉnh/điều tiết thứ gì
+- `be regulated by + body/rules`: được cơ quan/quy định quản lý
+- `regulate the level of + something`: điều chỉnh mức độ của ...
+
+### Examples
+
+1. **The body helps regulate its temperature.**  
+   → Cơ thể có cơ chế giúp điều hòa thân nhiệt.
+
+2. **The government regulates the sale of certain medicines.**  
+   → Chính phủ quản lý hoạt động bán một số loại thuốc bằng các quy định.
+
+### Common collocations
+
+- **regulate body temperature**: điều hòa thân nhiệt
+- **regulate emotions**: điều tiết cảm xúc
+- **strictly regulated industry**: ngành được quản lý chặt chẽ
+
+### Synonyms
+
+- **control** /kənˈtrəʊl/ _(verb)_: kiểm soát (rộng hơn)
+- **adjust** /əˈdʒʌst/ _(verb)_: điều chỉnh cho phù hợp
+- **govern** /ˈɡʌv.ən/ _(verb)_: quản lý, chi phối bằng quy tắc hoặc pháp luật
+
+### Word family
+
+- **regulate** /ˈreɡ.jə.leɪt/ _(verb)_: điều tiết, điều chỉnh, quản lý  
+  _Example:_ The body regulates many internal processes.  
+  → Cơ thể điều hòa nhiều quá trình bên trong.
+
+- **regulation** /ˌreɡ.jəˈleɪ.ʃən/ _(noun)_: sự điều tiết; quy định  
+  _Example:_ Food safety regulations protect consumers.  
+  → Các quy định về an toàn thực phẩm bảo vệ người tiêu dùng.
+
+- **regulatory** /ˈreɡ.jə.lə.tər.i/ _(adjective)_: thuộc công tác quản lý/quy định  
+  _Example:_ The agency has regulatory powers.  
+  → Cơ quan này có quyền quản lý theo quy định.
+
+### Notes
+
+`Regulate emotions` means managing emotional responses appropriately, not eliminating feelings. A `regulation` can be the process of control or a specific official rule.
+
+---
+
+## 834. Emotional regulation /ɪˈməʊ.ʃən.əl ˌreɡ.jəˈleɪ.ʃən/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** khả năng/quá trình điều tiết cảm xúc, tức nhận biết và điều chỉnh cách mình phản ứng với cảm xúc cho phù hợp
+
+### Usage
+
+`Emotional regulation` is the process of noticing, managing and adjusting emotional responses to suit a situation. It is common in parenting and psychology. `Emotion regulation` is another widely used technical form.
+
+Common structures:
+
+- `develop emotional regulation`: phát triển khả năng điều tiết cảm xúc
+- `emotional regulation skills`: kỹ năng điều tiết cảm xúc
+- `difficulty with emotional regulation`: khó điều tiết cảm xúc
+
+### Examples
+
+1. **Young children often need help developing emotional regulation skills.**  
+   → Trẻ nhỏ thường cần được hỗ trợ để phát triển kỹ năng điều tiết cảm xúc.
+
+2. **Taking a short break can support emotional regulation during an argument.**  
+   → Tạm dừng một lát có thể giúp điều tiết cảm xúc trong lúc tranh cãi.
+
+### Common collocations
+
+- **emotional regulation skills**: kỹ năng điều tiết cảm xúc
+- **healthy emotional regulation**: khả năng điều tiết cảm xúc lành mạnh
+- **emotional self-regulation**: khả năng tự điều tiết cảm xúc
+
+### Synonyms
+
+- **emotion regulation** /ɪˈməʊ.ʃən ˌreɡ.jəˈleɪ.ʃən/ _(noun phrase)_: sự điều tiết cảm xúc; cách gọi chuyên môn thường dùng
+- **emotional self-control** /ɪˈməʊ.ʃən.əl ˌself kənˈtrəʊl/ _(noun phrase)_: khả năng tự kiểm soát cảm xúc
+- **coping skills** /ˈkəʊ.pɪŋ skɪlz/ _(plural noun)_: kỹ năng ứng phó với căng thẳng, cảm xúc khó chịu
+
+### Word family
+
+- **emotion** /ɪˈməʊ.ʃən/ _(noun)_: cảm xúc  
+  _Example:_ Fear is a natural emotion.  
+  → Sợ hãi là một cảm xúc tự nhiên.
+
+- **emotional** /ɪˈməʊ.ʃən.əl/ _(adjective)_: thuộc cảm xúc; dễ xúc động (tùy ngữ cảnh)  
+  _Example:_ The child needs emotional support.  
+  → Đứa trẻ cần được hỗ trợ về mặt tinh thần.
+
+- **regulation** /ˌreɡ.jəˈleɪ.ʃən/ _(noun)_: sự điều chỉnh, điều tiết  
+  _Example:_ Emotion regulation develops over time.  
+  → Khả năng điều tiết cảm xúc phát triển dần theo thời gian.
+
+### Notes
+
+Emotional regulation does not mean suppressing all feelings. It is about responding appropriately and recovering from strong emotions; it develops gradually and varies by age and context.
+
+---
+
+## 835. Vibrant /ˈvaɪ.brənt/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** sôi động, tràn đầy sức sống; rực rỡ, tươi sáng (về màu sắc)
+
+### Usage
+
+`Vibrant` describes a person, place or atmosphere full of life and energy; it also describes bright, strong colours. It is generally positive in descriptions of cities, art, communities and personalities.
+
+Common structures:
+
+- `a vibrant + city/community/culture`: thành phố/cộng đồng/nền văn hóa sôi động
+- `vibrant colours`: màu sắc rực rỡ
+- `vibrant with + activity/life`: đầy ắp hoạt động/sức sống
+
+### Examples
+
+1. **The market is vibrant in the early morning.**  
+   → Khu chợ rất nhộn nhịp vào sáng sớm.
+
+2. **The artist uses vibrant colours in her paintings.**  
+   → Họa sĩ sử dụng những gam màu rực rỡ trong tranh.
+
+### Common collocations
+
+- **vibrant city life**: nhịp sống đô thị sôi động
+- **vibrant colours**: màu sắc tươi rực rỡ
+- **vibrant atmosphere**: bầu không khí náo nhiệt, đầy sức sống
+
+### Synonyms
+
+- **lively** /ˈlaɪv.li/ _(adjective)_: sinh động, náo nhiệt
+- **energetic** /ˌen.əˈdʒet.ɪk/ _(adjective)_: đầy năng lượng, hoạt bát
+- **vivid** /ˈvɪv.ɪd/ _(adjective)_: rực rỡ, rõ nét; gần nghĩa khi nói màu sắc
+
+### Word family
+
+- **vibrant** /ˈvaɪ.brənt/ _(adjective)_: đầy sức sống; rực rỡ  
+  _Example:_ The town has a vibrant cultural scene.  
+  → Thị trấn có đời sống văn hóa rất sôi động.
+
+- **vibrancy** /ˈvaɪ.brən.si/ _(noun)_: sự sôi động, sức sống; độ rực rỡ  
+  _Example:_ Visitors love the vibrancy of the city.  
+  → Du khách yêu thích sự sôi động của thành phố.
+
+- **vibrate** /vaɪˈbreɪt/ _(verb)_: rung, dao động  
+  _Example:_ The phone began to vibrate.  
+  → Điện thoại bắt đầu rung.
+
+### Notes
+
+The correct spelling is `vibrant`, not `vibran`. Do not translate it as “rung” in ordinary uses: `vibrant` refers to lively energy or strong colour, whereas `vibrate` means physically vibrating.
+
+---
+
+## 836. Sustain sth /səˈsteɪn/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** duy trì, giữ cho điều gì tiếp tục tồn tại hoặc diễn ra; nuôi sống, hỗ trợ duy trì sự sống; chịu/bị (tổn thương, thiệt hại — cách dùng trang trọng)
+
+### Usage
+
+`Sustain` most often means keeping an activity, system or level going over time. It can also mean providing what is needed for life (`food sustains life`) or experiencing damage or injury (`sustain an injury`).
+
+Common structures:
+
+- `sustain + growth/effort/interest`: duy trì tăng trưởng/nỗ lực/sự quan tâm
+- `sustain life`: duy trì sự sống
+- `sustain an injury/loss`: bị thương/chịu thiệt hại
+
+### Examples
+
+1. **It is difficult to sustain motivation without enough rest.**  
+   → Rất khó duy trì động lực nếu không nghỉ ngơi đầy đủ.
+
+2. **The athlete sustained a knee injury during the match.**  
+   → Vận động viên bị chấn thương đầu gối trong trận đấu.
+
+### Common collocations
+
+- **sustain economic growth**: duy trì tăng trưởng kinh tế
+- **sustain attention**: duy trì sự chú ý
+- **sustain serious injuries**: bị thương nặng
+
+### Synonyms
+
+- **maintain** /meɪnˈteɪn/ _(verb)_: duy trì
+- **support** /səˈpɔːt/ _(verb)_: hỗ trợ, chống đỡ, nuôi sống
+- **keep up** /kiːp ʌp/ _(phrasal verb)_: giữ được mức độ/tốc độ nào đó
+
+### Word family
+
+- **sustain** /səˈsteɪn/ _(verb)_: duy trì; hỗ trợ; chịu tổn hại  
+  _Example:_ A healthy diet helps sustain energy.  
+  → Chế độ ăn lành mạnh giúp duy trì năng lượng.
+
+- **sustainable** /səˈsteɪ.nə.bəl/ _(adjective)_: có thể duy trì lâu dài; bền vững  
+  _Example:_ We need a sustainable solution.  
+  → Chúng ta cần một giải pháp bền vững.
+
+- **sustained** /səˈsteɪnd/ _(adjective)_: kéo dài, được duy trì liên tục  
+  _Example:_ Learning requires sustained effort.  
+  → Việc học đòi hỏi nỗ lực liên tục.
+
+### Notes
+
+`Sustain an injury` means “bị thương/chịu chấn thương”, not “duy trì chấn thương”. `Sustainable` means capable of lasting without exhausting needed resources, while `sustained` simply means continued.
+
+---
+
+## 837. Facial expression /ˈfeɪ.ʃəl ɪkˈspreʃ.ən/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** nét mặt, biểu cảm trên khuôn mặt thể hiện cảm xúc hoặc phản ứng
+
+### Usage
+
+A `facial expression` is a look created by movements of the face that may show feelings such as happiness, surprise, sadness or anger. Its meaning depends on context and is not always a reliable sign of a person’s feelings.
+
+Common structures:
+
+- `read/notice a facial expression`: nhận ra/đọc nét mặt
+- `a facial expression of + emotion`: biểu cảm thể hiện cảm xúc
+- `change one’s facial expression`: thay đổi nét mặt
+
+### Examples
+
+1. **Her facial expression showed that she was surprised.**  
+   → Nét mặt cô ấy cho thấy cô ấy đang ngạc nhiên.
+
+2. **The baby began to copy his father’s facial expressions.**  
+   → Em bé bắt đầu bắt chước những biểu cảm trên khuôn mặt của bố.
+
+### Common collocations
+
+- **facial expressions and gestures**: nét mặt và cử chỉ
+- **a serious facial expression**: nét mặt nghiêm nghị
+- **recognize facial expressions**: nhận biết biểu cảm khuôn mặt
+
+### Synonyms
+
+- **expression** /ɪkˈspreʃ.ən/ _(noun)_: vẻ mặt, biểu cảm; cũng là cách diễn đạt
+- **look** /lʊk/ _(noun)_: vẻ mặt, ánh nhìn
+- **facial cue** /ˈfeɪ.ʃəl kjuː/ _(noun phrase)_: tín hiệu biểu lộ qua nét mặt
+
+### Word family
+
+- **face** /feɪs/ _(noun)_: khuôn mặt  
+  _Example:_ She covered her face with her hands.  
+  → Cô ấy lấy hai tay che mặt.
+
+- **facial** /ˈfeɪ.ʃəl/ _(adjective)_: thuộc khuôn mặt  
+  _Example:_ Facial muscles help us smile.  
+  → Các cơ mặt giúp chúng ta mỉm cười.
+
+- **express** /ɪkˈspres/ _(verb)_: bộc lộ, thể hiện  
+  _Example:_ He expressed his feelings clearly.  
+  → Anh ấy bộc lộ cảm xúc rõ ràng.
+
+### Notes
+
+`Facial expression` means “nét mặt/biểu cảm khuôn mặt”, not “cách diễn đạt bằng lời”. A person’s expression can be ambiguous; avoid assuming one look proves a specific feeling.
+
+---
+
+## 838. Overly absorbed in sth /ˈəʊ.və.li əbˈzɔːbd ɪn/
+
+- **Part of speech:** adjective phrase
+- **Vietnamese meaning:** quá mải mê, quá chìm đắm vào việc gì đến mức ít chú ý tới những việc hoặc người xung quanh
+
+### Usage
+
+`Absorbed in` means deeply focused on an activity. Adding `overly` makes the phrase critical: the attention is considered excessive, possibly at the expense of other responsibilities or relationships.
+
+Common structures:
+
+- `be overly absorbed in + noun/verb-ing`: quá mải mê vào việc gì
+- `become overly absorbed in + activity`: trở nên quá chìm đắm vào hoạt động nào
+- `so absorbed in ... that ...`: mải mê ... đến nỗi ...
+
+### Examples
+
+1. **He was overly absorbed in his game and forgot to eat dinner.**  
+   → Anh ấy quá mải mê chơi game đến mức quên ăn tối.
+
+2. **She became so absorbed in the book that she missed her stop.**  
+   → Cô ấy mải mê đọc sách đến nỗi đi quá trạm.
+
+### Common collocations
+
+- **overly absorbed in social media**: quá mải mê dùng mạng xã hội
+- **deeply absorbed in a book**: say mê đọc sách
+- **absorbed in thought**: chìm đắm trong suy nghĩ
+
+### Synonyms
+
+- **preoccupied with** /priˈɒk.jə.paɪd wɪð/ _(phrase)_: quá bận tâm về
+- **engrossed in** /ɪnˈɡrəʊst ɪn/ _(phrase)_: mải mê, bị cuốn hút vào
+- **fixated on** /fɪkˈseɪ.tɪd ɒn/ _(phrase)_: chú tâm quá mức vào một thứ
+
+### Word family
+
+- **absorb** /əbˈzɔːb/ _(verb)_: hấp thụ; thu hút toàn bộ sự chú ý  
+  _Example:_ The story absorbed her attention.  
+  → Câu chuyện thu hút toàn bộ sự chú ý của cô ấy.
+
+- **absorbed** /əbˈzɔːbd/ _(adjective)_: mải mê, chăm chú  
+  _Example:_ He was absorbed in his work.  
+  → Anh ấy đang mải mê làm việc.
+
+- **absorption** /əbˈzɔːp.ʃən/ _(noun)_: sự hấp thụ; trạng thái mải mê  
+  _Example:_ Her absorption in the game surprised us.  
+  → Việc cô ấy quá mải mê với trò chơi khiến chúng tôi ngạc nhiên.
+
+### Notes
+
+`Absorbed in something` is often neutral or positive. `Overly absorbed in` adds a negative judgment that the focus is excessive. Use `in`, not `to`: `absorbed in a book`.
+
+---
+
+## 839. At risk of sth /æt rɪsk əv/
+
+- **Part of speech:** prepositional phrase
+- **Vietnamese meaning:** có nguy cơ gặp phải điều gì không mong muốn; có khả năng bị ảnh hưởng bởi rủi ro nào đó
+
+### Usage
+
+`At risk of` means exposed to a possibility of something harmful or unwanted. It commonly introduces an illness, loss, injury or other negative event. Follow `of` with a noun or an `-ing` form.
+
+Common structures:
+
+- `be at risk of + noun`: có nguy cơ bị/gặp điều gì
+- `be at risk of + verb-ing`: có nguy cơ xảy ra việc gì
+- `put somebody at risk of + noun`: khiến ai có nguy cơ gặp điều gì
+
+### Examples
+
+1. **People who do not wear helmets are at risk of head injuries.**  
+   → Người không đội mũ bảo hiểm có nguy cơ bị chấn thương đầu.
+
+2. **The old house is at risk of collapsing during a storm.**  
+   → Ngôi nhà cũ có nguy cơ sập trong cơn bão.
+
+### Common collocations
+
+- **at risk of injury**: có nguy cơ bị thương
+- **at risk of losing a job**: có nguy cơ mất việc
+- **put children at risk**: khiến trẻ em gặp nguy hiểm
+
+### Synonyms
+
+- **vulnerable to** /ˈvʌl.nər.ə.bəl tuː/ _(phrase)_: dễ bị ảnh hưởng bởi
+- **in danger of** /ɪn ˈdeɪn.dʒər əv/ _(phrase)_: có nguy cơ gặp chuyện xấu
+- **exposed to** /ɪkˈspəʊzd tuː/ _(phrase)_: phải tiếp xúc/chịu tác động của
+
+### Word family
+
+- **risk** /rɪsk/ _(noun/verb)_: nguy cơ, rủi ro; mạo hiểm  
+  _Example:_ There is a risk of flooding.  
+  → Có nguy cơ xảy ra lũ lụt.
+
+- **risky** /ˈrɪs.ki/ _(adjective)_: có nhiều rủi ro  
+  _Example:_ Driving too fast is risky.  
+  → Lái xe quá nhanh rất nguy hiểm.
+
+- **at-risk** /ˌæt ˈrɪsk/ _(adjective)_: thuộc nhóm có nguy cơ cao  
+  _Example:_ The school supports at-risk children.  
+  → Nhà trường hỗ trợ những trẻ có nguy cơ gặp khó khăn.
+
+### Notes
+
+`At risk of + noun/-ing` is a reliable pattern. `At risk for` is also used, especially in some medical contexts. Being at risk does not mean the negative event will definitely happen.
+
+---
+
+## 840. Two-way communication /ˌtuː.weɪ kəˌmjuː.nɪˈkeɪ.ʃən/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** sự giao tiếp hai chiều, trong đó cả hai bên đều có thể trao đổi, phản hồi và lắng nghe nhau
+
+### Usage
+
+`Two-way communication` describes an exchange in which information flows in both directions. Unlike one-way communication, it includes opportunities to reply, ask questions and give feedback.
+
+Common structures:
+
+- `encourage two-way communication`: khuyến khích giao tiếp hai chiều
+- `two-way communication between A and B`: giao tiếp hai chiều giữa A và B
+- `establish two-way communication`: thiết lập cơ chế trao đổi hai chiều
+
+### Examples
+
+1. **Good teaching depends on two-way communication between teachers and students.**  
+   → Việc dạy học hiệu quả cần có sự trao đổi hai chiều giữa giáo viên và học sinh.
+
+2. **The manager encouraged two-way communication during meetings.**  
+   → Người quản lý khuyến khích trao đổi hai chiều trong các cuộc họp.
+
+### Common collocations
+
+- **open two-way communication**: giao tiếp hai chiều cởi mở
+- **effective two-way communication**: giao tiếp hai chiều hiệu quả
+- **two-way communication with parents**: trao đổi hai chiều với phụ huynh
+
+### Synonyms
+
+- **dialogue** /ˈdaɪ.ə.lɒɡ/ _(noun)_: đối thoại, trao đổi qua lại
+- **mutual exchange** /ˈmjuː.tʃu.əl ɪksˈtʃeɪndʒ/ _(noun phrase)_: sự trao đổi qua lại giữa các bên
+- **interactive communication** /ˌɪn.tərˈæk.tɪv kəˌmjuː.nɪˈkeɪ.ʃən/ _(noun phrase)_: giao tiếp có tương tác
+
+### Word family
+
+- **communicate** /kəˈmjuː.nɪ.keɪt/ _(verb)_: giao tiếp; truyền đạt  
+  _Example:_ We communicate by email.  
+  → Chúng tôi trao đổi qua email.
+
+- **communication** /kəˌmjuː.nɪˈkeɪ.ʃən/ _(noun)_: sự giao tiếp, trao đổi thông tin  
+  _Example:_ Communication improves teamwork.  
+  → Giao tiếp giúp cải thiện tinh thần làm việc nhóm.
+
+- **communicative** /kəˈmjuː.nɪ.kə.tɪv/ _(adjective)_: cởi mở khi giao tiếp; thuộc giao tiếp  
+  _Example:_ She is friendly and communicative.  
+  → Cô ấy thân thiện và cởi mở trong giao tiếp.
+
+### Notes
+
+`Two-way` must be hyphenated when used before `communication`. It refers to the direction of the exchange, not necessarily exactly two people; a teacher can have two-way communication with an entire class.
+
+---
+
+## 841. Digestive system /daɪˈdʒes.tɪv ˈsɪs.təm/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** hệ tiêu hóa — hệ cơ quan tiêu hóa thức ăn, hấp thu chất dinh dưỡng và thải phần cặn bã
+
+### Usage
+
+`Digestive system` refers to organs involved in breaking down food, absorbing nutrients and removing undigested waste. It includes the mouth, stomach and intestines, among other organs. `Digestive tract` is narrower and refers to the passage food travels through.
+
+Common structures:
+
+- `the human digestive system`: hệ tiêu hóa của con người
+- `support a healthy digestive system`: hỗ trợ hệ tiêu hóa khỏe mạnh
+- `problems with the digestive system`: vấn đề ở hệ tiêu hóa
+
+### Examples
+
+1. **The digestive system breaks down food and absorbs nutrients.**  
+   → Hệ tiêu hóa phân giải thức ăn và hấp thu chất dinh dưỡng.
+
+2. **Water and fibre help the digestive system work normally.**  
+   → Nước và chất xơ giúp hệ tiêu hóa hoạt động bình thường.
+
+### Common collocations
+
+- **healthy digestive system**: hệ tiêu hóa khỏe mạnh
+- **digestive system disorders**: rối loạn hệ tiêu hóa
+- **digestive system function**: chức năng của hệ tiêu hóa
+
+### Synonyms
+
+- **digestive tract** /daɪˈdʒes.tɪv trækt/ _(noun phrase)_: ống tiêu hóa, đường thức ăn đi qua
+- **gastrointestinal system** /ˌɡæs.trəʊ.ɪnˈtes.tɪ.nəl ˈsɪs.təm/ _(noun phrase)_: hệ tiêu hóa/dạ dày–ruột, cách nói chuyên môn tùy ngữ cảnh
+- **gut** /ɡʌt/ _(noun)_: ruột, đường ruột; thường hẹp nghĩa hơn `digestive system`
+
+### Word family
+
+- **digest** /daɪˈdʒest/ _(verb)_: tiêu hóa; tiếp thu thông tin  
+  _Example:_ The stomach helps digest food.  
+  → Dạ dày giúp tiêu hóa thức ăn.
+
+- **digestion** /daɪˈdʒes.tʃən/ _(noun)_: quá trình tiêu hóa  
+  _Example:_ Digestion begins in the mouth.  
+  → Quá trình tiêu hóa bắt đầu từ miệng.
+
+- **digestive** /daɪˈdʒes.tɪv/ _(adjective)_: thuộc về tiêu hóa  
+  _Example:_ He has a digestive problem.  
+  → Anh ấy gặp vấn đề về tiêu hóa.
+
+### Notes
+
+`Digestive system` is the whole system; `stomach` is only the stomach (dạ dày), not the entire digestive system. `Digestion` is the process, not the group of organs.
+
+---
+
+## 842. Hunger /ˈhʌŋ.ɡər/
+
+- **Part of speech:** uncountable noun; intransitive verb (literary/formal)
+- **Vietnamese meaning:** cảm giác đói, nhu cầu ăn; tình trạng thiếu lương thực/đói ăn; sự khao khát mạnh mẽ (nghĩa bóng)
+
+### Usage
+
+`Hunger` can refer to the physical feeling that makes you want to eat, or to a serious lack of food. Figuratively, `a hunger for success` is a strong desire to achieve something.
+
+Common structures:
+
+- `feel hunger`: cảm thấy đói
+- `suffer from hunger`: chịu cảnh đói thiếu ăn
+- `a hunger for + achievement`: khát khao một điều gì
+
+### Examples
+
+1. **Hunger made it hard to focus after I skipped breakfast.**  
+   → Cơn đói khiến tôi khó tập trung sau khi bỏ bữa sáng.
+
+2. **The charity works to reduce hunger in poor communities.**  
+   → Tổ chức từ thiện hoạt động nhằm giảm tình trạng thiếu ăn ở các cộng đồng nghèo.
+
+3. **She has a strong hunger for knowledge.**  
+   → Cô ấy có niềm khao khát học hỏi rất lớn.
+
+### Common collocations
+
+- **hunger signals**: tín hiệu đói của cơ thể
+- **fight hunger**: chống nạn đói
+- **a hunger for success**: khát khao thành công
+
+### Synonyms
+
+- **appetite** /ˈæp.ɪ.taɪt/ _(noun)_: cảm giác thèm ăn, muốn ăn; không hoàn toàn là đói
+- **starvation** /stɑːˈveɪ.ʃən/ _(noun)_: tình trạng đói nghiêm trọng, thiếu ăn đến mức nguy hiểm
+- **craving** /ˈkreɪ.vɪŋ/ _(noun)_: cơn thèm mãnh liệt một món hay thứ cụ thể
+
+### Word family
+
+- **hunger** /ˈhʌŋ.ɡər/ _(noun)_: cơn đói; sự thiếu ăn; khát khao  
+  _Example:_ Hunger made it hard to focus.  
+  → Cơn đói khiến tôi khó tập trung.
+
+- **hungry** /ˈhʌŋ.ɡri/ _(adjective)_: đói; khao khát  
+  _Example:_ The children were hungry after playing.  
+  → Bọn trẻ thấy đói sau khi chơi.
+
+- **hunger-driven** /ˈhʌŋ.ɡə ˌdrɪv.ən/ _(adjective)_: do cơn đói thúc đẩy  
+  _Example:_ Hunger-driven decisions can be impulsive.  
+  → Những quyết định bị cơn đói chi phối có thể khá bốc đồng.
+
+### Notes
+
+`Hunger` is a noun; `hungry` is an adjective (`I am hungry`). `Hunger` is not identical to `appetite`: you may want to eat because food looks appealing even when not physically hungry.
+
+---
+
+## 843. Fullness /ˈfʊl.nəs/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** cảm giác no, bụng đã đủ sau khi ăn; trạng thái đầy/đầy đặn; sự trọn vẹn (nghĩa rộng)
+
+### Usage
+
+In nutrition, `fullness` is the sensation of having eaten enough or feeling food in the stomach. More generally, it means being full or complete (e.g., the fullness of a sound). The closely related technical term `satiety` refers to satisfaction that reduces the desire to eat after a meal.
+
+Common structures:
+
+- `a feeling/sense of fullness`: cảm giác no, đầy bụng
+- `hunger and fullness cues`: tín hiệu đói và no
+- `fullness after eating`: cảm giác no sau khi ăn
+
+### Examples
+
+1. **I noticed a comfortable feeling of fullness after lunch.**  
+   → Sau bữa trưa, tôi nhận thấy mình đã no vừa đủ.
+
+2. **Some foods help people feel a sense of fullness for longer.**  
+   → Một số thực phẩm giúp người ta duy trì cảm giác no lâu hơn.
+
+### Common collocations
+
+- **hunger and fullness**: cảm giác đói và no
+- **a feeling of fullness**: cảm giác no/đầy bụng
+- **comfortable fullness**: cảm giác no dễ chịu, không quá căng
+
+### Synonyms
+
+- **satiety** /səˈtaɪ.ə.ti/ _(noun)_: trạng thái no, hết muốn ăn sau bữa ăn
+- **feeling full** /ˈfiː.lɪŋ fʊl/ _(phrase)_: cảm thấy no
+- **completeness** /kəmˈpliːt.nəs/ _(noun)_: sự đầy đủ, trọn vẹn (nghĩa khác)
+
+### Word family
+
+- **full** /fʊl/ _(adjective)_: đầy; no  
+  _Example:_ I feel full after lunch.  
+  → Tôi cảm thấy no sau bữa trưa.
+
+- **fullness** /ˈfʊl.nəs/ _(noun)_: cảm giác no; sự đầy đặn  
+  _Example:_ She noticed a feeling of fullness.  
+  → Cô ấy nhận thấy mình đã có cảm giác no.
+
+- **fill** /fɪl/ _(verb)_: làm đầy; đổ đầy  
+  _Example:_ Fill the glass with water.  
+  → Đổ nước đầy ly.
+
+### Notes
+
+In food-related texts, translate `fullness` as “cảm giác no” rather than always “sự đầy đủ”. A feeling of fullness may be pleasant or uncomfortable; `bloating` means chướng bụng and is not the same thing.
+
+---
+
+## 844. Take advantage of sth /teɪk ədˈvɑːn.tɪdʒ əv/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** tận dụng cơ hội, điều kiện có lợi; lợi dụng ai/cái gì để trục lợi (nghĩa tiêu cực)
+
+### Usage
+
+`Take advantage of` has two important meanings. Positively, it means using an opportunity or resource well. Negatively, it means exploiting another person or an unfair situation for selfish gain. Context decides the translation.
+
+Common structures:
+
+- `take advantage of + opportunity/offer`: tận dụng cơ hội/ưu đãi
+- `take advantage of + resources/time`: tận dụng nguồn lực/thời gian
+- `take advantage of + someone`: lợi dụng ai, thường mang nghĩa tiêu cực
+
+### Examples
+
+1. **Students should take advantage of the free library.**  
+   → Sinh viên nên tận dụng thư viện miễn phí.
+
+2. **The dishonest seller took advantage of elderly customers.**  
+   → Người bán hàng thiếu trung thực đã lợi dụng những khách hàng cao tuổi.
+
+### Common collocations
+
+- **take advantage of an opportunity**: tận dụng cơ hội
+- **take advantage of free time**: tận dụng thời gian rảnh
+- **take unfair advantage of somebody**: lợi dụng ai một cách không công bằng
+
+### Synonyms
+
+- **make use of** /meɪk juːs əv/ _(phrase)_: tận dụng, sử dụng có ích; trung tính/tích cực
+- **capitalize on** /ˈkæp.ɪ.təl.aɪz ɒn/ _(phrase)_: tranh thủ cơ hội để đạt lợi ích
+- **exploit** /ɪkˈsplɔɪt/ _(verb)_: khai thác/lợi dụng; có thể mang nghĩa xấu
+
+### Word family
+
+- **advantage** /ədˈvɑːn.tɪdʒ/ _(noun)_: lợi thế, lợi ích  
+  _Example:_ Knowing English is an advantage.  
+  → Biết tiếng Anh là một lợi thế.
+
+- **advantageous** /ˌæd.vənˈteɪ.dʒəs/ _(adjective)_: có lợi, mang lại lợi thế  
+  _Example:_ The new location is advantageous.  
+  → Vị trí mới có lợi thế.
+
+- **disadvantage** /ˌdɪs.ədˈvɑːn.tɪdʒ/ _(noun)_: bất lợi, điểm yếu  
+  _Example:_ The main disadvantage is the cost.  
+  → Bất lợi chính là chi phí.
+
+### Notes
+
+Always check who or what follows `of`: `take advantage of the chance` = “tận dụng cơ hội”; `take advantage of a vulnerable person` = “lợi dụng người dễ bị tổn thương”.
+
+---
+
+## 845. Undermine sth /ˌʌn.dəˈmaɪn/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** làm suy yếu dần, làm giảm hiệu quả/uy tín/niềm tin vào điều gì; phá hoại ngầm hoặc làm lung lay
+
+### Usage
+
+`Undermine` means weakening something, often gradually or indirectly, such as confidence, authority, trust, a relationship or an effort. It does not always mean completely destroying it.
+
+Common structures:
+
+- `undermine + confidence/trust`: làm lung lay sự tự tin/niềm tin
+- `undermine + authority`: làm suy yếu uy tín hoặc thẩm quyền
+- `undermine efforts to + verb`: cản trở/làm giảm hiệu quả những nỗ lực nhằm ...
+
+### Examples
+
+1. **Constant criticism can undermine a child’s confidence.**  
+   → Việc chỉ trích liên tục có thể làm trẻ mất dần sự tự tin.
+
+2. **False information can undermine public trust.**  
+   → Thông tin sai lệch có thể làm suy giảm lòng tin của công chúng.
+
+### Common collocations
+
+- **undermine confidence**: làm suy giảm sự tự tin
+- **undermine public trust**: làm lung lay niềm tin của công chúng
+- **undermine efforts**: làm giảm hiệu quả các nỗ lực
+
+### Synonyms
+
+- **weaken** /ˈwiː.kən/ _(verb)_: làm yếu đi
+- **erode** /ɪˈrəʊd/ _(verb)_: bào mòn, làm suy giảm dần
+- **damage** /ˈdæm.ɪdʒ/ _(verb)_: làm tổn hại, gây hại
+
+### Word family
+
+- **undermine** /ˌʌn.dəˈmaɪn/ _(verb)_: làm suy yếu, làm lung lay  
+  _Example:_ Rumours may undermine morale.  
+  → Tin đồn có thể làm tinh thần sa sút.
+
+- **undermining** /ˌʌn.dəˈmaɪ.nɪŋ/ _(adjective/verb form)_: có tính làm suy yếu; đang làm suy yếu  
+  _Example:_ His undermining comments upset the team.  
+  → Những lời bình luận làm mất tinh thần của anh ấy khiến cả nhóm buồn bực.
+
+- **undermined** /ˌʌn.dəˈmaɪnd/ _(past participle)_: bị suy giảm, lung lay  
+  _Example:_ Her confidence was undermined by criticism.  
+  → Sự tự tin của cô ấy bị lung lay vì những lời chỉ trích.
+
+### Notes
+
+`Undermine` is stronger and more specific than `affect` (“ảnh hưởng”): it usually means causing a negative weakening, often gradually. `Undermine someone` can mean secretly damaging that person’s position or authority.
+
+---
+
+## 846. Secretion /sɪˈkriː.ʃən/
+
+- **Part of speech:** countable and uncountable noun
+- **Vietnamese meaning:** sự tiết/chế tiết một chất do tế bào hoặc tuyến tạo ra; chất dịch/chất được tiết ra
+
+### Usage
+
+`Secretion` may mean the process by which cells or glands produce and release substances, or the substance released. Examples include saliva, mucus and hormones. It differs from `excretion`, which primarily refers to removal of waste products.
+
+Common structures:
+
+- `hormone/insulin secretion`: sự tiết hormone/insulin
+- `secretion of + substance`: sự tiết ra chất gì
+- `excessive secretion`: sự tiết ra quá mức
+
+### Examples
+
+1. **Saliva is a secretion produced by glands in the mouth.**  
+   → Nước bọt là dịch tiết do các tuyến trong miệng tạo ra.
+
+2. **The pancreas regulates insulin secretion in response to blood glucose.**  
+   → Tuyến tụy điều chỉnh việc tiết insulin theo lượng đường trong máu.
+
+### Common collocations
+
+- **insulin secretion**: sự tiết insulin
+- **hormone secretion**: sự tiết hormone
+- **mucus secretion**: sự tiết chất nhầy
+
+### Synonyms
+
+- **release** /rɪˈliːs/ _(noun)_: sự giải phóng/tiết ra; rộng nghĩa hơn
+- **production** /prəˈdʌk.ʃən/ _(noun)_: sự tạo ra chất nào đó
+- **excretion** /ɪkˈskriː.ʃən/ _(noun)_: sự bài tiết chất thải; không đồng nghĩa hoàn toàn
+
+### Word family
+
+- **secrete** /sɪˈkriːt/ _(verb)_: tiết ra (chất do tuyến/tế bào sản xuất)  
+  _Example:_ Glands secrete hormones.  
+  → Các tuyến tiết ra hormone.
+
+- **secretion** /sɪˈkriː.ʃən/ _(noun)_: sự tiết; chất tiết  
+  _Example:_ Tear secretion helps keep the eyes moist.  
+  → Sự tiết nước mắt giúp giữ ẩm cho mắt.
+
+- **secretory** /sɪˈkriː.tər.i/ _(adjective)_: có chức năng tiết; thuộc sự tiết  
+  _Example:_ Secretory cells release specific substances.  
+  → Các tế bào tiết giải phóng những chất đặc thù.
+
+### Notes
+
+`Secretion` (sự tiết/chất tiết) is not the same as `excretion` (sự bài tiết chất thải). Also do not confuse `secrete` /sɪˈkriːt/ (tiết ra) with `secret` /ˈsiː.krət/ (bí mật).
+
+---
+
+## 847. Sleep deprivation /sliːp ˌdep.rɪˈveɪ.ʃən/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** tình trạng thiếu ngủ, không ngủ đủ thời lượng mà cơ thể cần
+
+### Usage
+
+`Sleep deprivation` is not getting enough sleep, whether for one night or repeatedly. It can affect alertness, mood and performance. It differs from `insomnia`, which means difficulty falling asleep or staying asleep even when sleep is possible.
+
+Common structures:
+
+- `experience/suffer from sleep deprivation`: bị thiếu ngủ
+- `chronic sleep deprivation`: tình trạng thiếu ngủ kéo dài
+- `effects of sleep deprivation`: tác động của việc thiếu ngủ
+
+### Examples
+
+1. **Sleep deprivation can make it harder to concentrate.**  
+   → Thiếu ngủ có thể khiến bạn khó tập trung hơn.
+
+2. **Several nights of short sleep left her feeling exhausted.**  
+   → Nhiều đêm ngủ ít khiến cô ấy cảm thấy kiệt sức.
+
+### Common collocations
+
+- **chronic sleep deprivation**: thiếu ngủ kéo dài
+- **sleep deprivation affects concentration**: thiếu ngủ ảnh hưởng đến sự tập trung
+- **sleep-deprived students**: học sinh/sinh viên bị thiếu ngủ
+
+### Synonyms
+
+- **lack of sleep** /læk əv sliːp/ _(noun phrase)_: thiếu ngủ; cách nói thường ngày
+- **insufficient sleep** /ˌɪn.səˈfɪʃ.ənt sliːp/ _(noun phrase)_: giấc ngủ không đủ
+- **insomnia** /ɪnˈsɒm.ni.ə/ _(noun)_: chứng mất ngủ/khó ngủ; không đồng nghĩa hoàn toàn
+
+### Word family
+
+- **deprive** /dɪˈpraɪv/ _(verb)_: tước đi, khiến ai thiếu thứ cần thiết  
+  _Example:_ Noise deprived him of sleep.  
+  → Tiếng ồn khiến anh ấy bị thiếu ngủ.
+
+- **deprivation** /ˌdep.rɪˈveɪ.ʃən/ _(noun)_: sự thiếu thốn, bị tước mất thứ gì  
+  _Example:_ Sleep deprivation affects attention.  
+  → Thiếu ngủ ảnh hưởng đến sự chú ý.
+
+- **sleep-deprived** /ˈsliːp dɪˌpraɪvd/ _(adjective)_: bị thiếu ngủ  
+  _Example:_ Sleep-deprived workers may make more mistakes.  
+  → Người lao động thiếu ngủ có thể mắc nhiều sai sót hơn.
+
+### Notes
+
+`Sleep deprivation` emphasizes insufficient sleep; `insomnia` emphasizes a difficulty with sleeping. Not everyone who sleeps too little has insomnia.
+
+---
+
+## 848. Adversely /ˈæd.vɜːs.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** theo hướng bất lợi, gây tác động xấu; một cách tiêu cực (về hậu quả)
+
+### Usage
+
+`Adversely` is a formal adverb used when something has a negative effect on a person, situation or outcome. It is particularly common with `affect`, `impact` and `influence` in formal writing.
+
+Common structures:
+
+- `adversely affect + noun`: ảnh hưởng xấu đến ...
+- `be adversely affected by + noun`: bị ảnh hưởng bất lợi bởi ...
+- `adversely impact + noun`: tác động tiêu cực đến ...
+
+### Examples
+
+1. **Lack of sleep can adversely affect concentration.**  
+   → Thiếu ngủ có thể ảnh hưởng xấu đến khả năng tập trung.
+
+2. **The new tax may adversely affect small businesses.**  
+   → Loại thuế mới có thể gây bất lợi cho các doanh nghiệp nhỏ.
+
+### Common collocations
+
+- **adversely affect health**: ảnh hưởng xấu đến sức khỏe
+- **adversely affect performance**: làm giảm hiệu quả hoạt động
+- **adversely affected by pollution**: bị ô nhiễm tác động xấu
+
+### Synonyms
+
+- **negatively** /ˈneɡ.ə.tɪv.li/ _(adverb)_: theo hướng tiêu cực
+- **unfavorably** /ʌnˈfeɪ.vər.ə.bli/ _(adverb)_: theo cách bất lợi; cách viết Mỹ
+- **harmfully** /ˈhɑːm.fəl.i/ _(adverb)_: theo cách gây hại
+
+### Word family
+
+- **adverse** /ˈæd.vɜːs/ _(adjective)_: bất lợi; có hại  
+  _Example:_ The medicine may have adverse effects.  
+  → Thuốc có thể gây ra những tác dụng không mong muốn.
+
+- **adversely** /ˈæd.vɜːs.li/ _(adverb)_: theo hướng bất lợi, gây tác động xấu  
+  _Example:_ Stress can adversely affect sleep.  
+  → Căng thẳng có thể ảnh hưởng xấu đến giấc ngủ.
+
+- **adversity** /ədˈvɜː.sə.ti/ _(noun)_: nghịch cảnh, hoàn cảnh khó khăn  
+  _Example:_ She showed courage in adversity.  
+  → Cô ấy thể hiện lòng dũng cảm trước nghịch cảnh.
+
+### Notes
+
+`Adversely` is not normally used alone to mean “rất”. The phrase `adversely affect` is natural and clear in academic writing. Avoid redundant wording like `negatively and adversely affect` unless the distinction matters.
+
+---
+
+## 849. Metabolism /məˈtæb.əl.ɪ.zəm/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** quá trình trao đổi chất: các phản ứng hóa học trong cơ thể để tạo năng lượng, xây dựng và duy trì các mô
+
+### Usage
+
+`Metabolism` is the set of chemical processes that keep an organism alive, including using nutrients for energy and building or repairing tissues. `Metabolic rate` refers more specifically to how quickly energy is used.
+
+Common structures:
+
+- `a person’s metabolism`: quá trình trao đổi chất của một người
+- `metabolism changes with + factor`: trao đổi chất thay đổi theo yếu tố nào
+- `metabolic rate`: tốc độ chuyển hóa/năng lượng tiêu hao
+
+### Examples
+
+1. **Metabolism includes the processes that turn nutrients into usable energy.**  
+   → Trao đổi chất bao gồm những quá trình chuyển chất dinh dưỡng thành năng lượng cơ thể sử dụng được.
+
+2. **Age and activity level can influence metabolic rate.**  
+   → Tuổi tác và mức độ vận động có thể ảnh hưởng đến tốc độ chuyển hóa.
+
+### Common collocations
+
+- **energy metabolism**: quá trình chuyển hóa năng lượng
+- **metabolic rate**: tốc độ chuyển hóa
+- **metabolic processes**: các quá trình trao đổi chất
+
+### Synonyms
+
+- **biochemical processes** /ˌbaɪ.əʊˈkem.ɪ.kəl ˈprəʊ.ses.ɪz/ _(plural noun)_: các quá trình sinh hóa; rộng hơn
+- **energy metabolism** /ˈen.ə.dʒi məˈtæb.əl.ɪ.zəm/ _(noun phrase)_: chuyển hóa năng lượng; một phần của metabolism
+- **metabolic activity** /ˌmet.əˈbɒl.ɪk ækˈtɪv.ɪ.ti/ _(noun phrase)_: hoạt động chuyển hóa
+
+### Word family
+
+- **metabolism** /məˈtæb.əl.ɪ.zəm/ _(noun)_: sự trao đổi chất  
+  _Example:_ Metabolism supports life.  
+  → Trao đổi chất duy trì sự sống.
+
+- **metabolic** /ˌmet.əˈbɒl.ɪk/ _(adjective)_: thuộc về trao đổi chất  
+  _Example:_ Sleep can influence metabolic processes.  
+  → Giấc ngủ có thể ảnh hưởng đến các quá trình trao đổi chất.
+
+- **metabolize** /məˈtæb.ə.laɪz/ _(verb)_: chuyển hóa một chất trong cơ thể  
+  _Example:_ The liver metabolizes many medicines.  
+  → Gan chuyển hóa nhiều loại thuốc.
+
+### Notes
+
+In Vietnamese biology texts, `metabolism` is naturally “trao đổi chất” or “chuyển hóa”. Avoid equating `metabolism` only with calorie burning or assuming a “fast metabolism” alone explains body weight.
+
+---
+
+## 850. Insulin resistance /ˈɪn.sjʊ.lɪn rɪˈzɪs.təns/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** tình trạng kháng insulin — khi các tế bào đáp ứng kém với tác dụng của hormone insulin
+
+### Usage
+
+`Insulin resistance` is a physiological condition in which cells respond less effectively to insulin, a hormone involved in regulating blood glucose. The body may initially compensate by producing more insulin. It is related to, but not identical to, type 2 diabetes.
+
+Common structures:
+
+- `develop insulin resistance`: xuất hiện tình trạng kháng insulin
+- `insulin resistance and blood glucose`: kháng insulin và đường huyết
+- `risk factors for insulin resistance`: các yếu tố nguy cơ gây kháng insulin
+
+### Examples
+
+1. **Insulin resistance means that the body’s cells respond less effectively to insulin.**  
+   → Kháng insulin nghĩa là các tế bào trong cơ thể đáp ứng kém hơn với insulin.
+
+2. **Doctors may assess insulin resistance when investigating blood sugar problems.**  
+   → Bác sĩ có thể đánh giá tình trạng kháng insulin khi tìm nguyên nhân các vấn đề về đường huyết.
+
+### Common collocations
+
+- **insulin resistance**: tình trạng kháng insulin
+- **insulin sensitivity**: độ nhạy với insulin
+- **reduced insulin sensitivity**: giảm độ nhạy với insulin
+
+### Synonyms
+
+- **reduced insulin sensitivity** /rɪˈdjuːst ˈɪn.sjʊ.lɪn ˌsen.sɪˈtɪv.ɪ.ti/ _(phrase)_: giảm độ nhạy với insulin
+- **impaired insulin response** /ɪmˈpeəd ˈɪn.sjʊ.lɪn rɪˈspɒns/ _(phrase)_: đáp ứng insulin bị suy giảm
+- **insulin insensitivity** /ˈɪn.sjʊ.lɪn ɪnˌsen.sɪˈtɪv.ɪ.ti/ _(noun phrase)_: sự kém nhạy với insulin
+
+### Word family
+
+- **insulin** /ˈɪn.sjʊ.lɪn/ _(noun)_: hormone insulin  
+  _Example:_ Insulin helps cells use glucose.  
+  → Insulin giúp tế bào sử dụng glucose.
+
+- **resistant** /rɪˈzɪs.tənt/ _(adjective)_: có khả năng kháng/chống lại; ít đáp ứng  
+  _Example:_ Some cells can become resistant to insulin.  
+  → Một số tế bào có thể trở nên kém đáp ứng với insulin.
+
+- **sensitivity** /ˌsen.sɪˈtɪv.ɪ.ti/ _(noun)_: độ nhạy, mức độ đáp ứng  
+  _Example:_ Insulin sensitivity varies between individuals.  
+  → Độ nhạy insulin khác nhau ở mỗi người.
+
+### Notes
+
+`Insulin resistance` does not mean the body has no insulin; it means insulin acts less effectively in certain tissues. It is not synonymous with diabetes, and the term alone does not establish a diagnosis.
+
+---
+
+## 851. Hormonal imbalance /hɔːˈməʊ.nəl ɪmˈbæl.əns/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** sự mất cân bằng nội tiết tố (hormone), khi mức hoặc hoạt động của hormone không ở trạng thái phù hợp
+
+### Usage
+
+`Hormonal imbalance` is a general expression for hormone levels or activity being too high, too low or otherwise out of balance for a situation. It is a broad description rather than one specific medical diagnosis.
+
+Common structures:
+
+- `have/experience a hormonal imbalance`: gặp tình trạng mất cân bằng nội tiết tố
+- `a hormonal imbalance may affect + noun`: mất cân bằng nội tiết có thể ảnh hưởng đến ...
+- `symptoms of hormonal imbalance`: các dấu hiệu/triệu chứng của mất cân bằng nội tiết
+
+### Examples
+
+1. **Certain health conditions can cause a hormonal imbalance.**  
+   → Một số tình trạng sức khỏe có thể gây mất cân bằng nội tiết tố.
+
+2. **Hormonal changes can influence sleep and mood.**  
+   → Những thay đổi hormone có thể ảnh hưởng đến giấc ngủ và tâm trạng.
+
+### Common collocations
+
+- **hormonal imbalance**: mất cân bằng nội tiết tố
+- **hormonal changes**: thay đổi nội tiết tố
+- **hormonal regulation**: sự điều hòa hormone
+
+### Synonyms
+
+- **hormone imbalance** /ˈhɔː.məʊn ɪmˈbæl.əns/ _(noun phrase)_: mất cân bằng hormone
+- **hormonal disruption** /hɔːˈməʊ.nəl dɪsˈrʌp.ʃən/ _(noun phrase)_: sự rối loạn hoạt động của hormone
+- **endocrine imbalance** /ˈen.də.krɪn ɪmˈbæl.əns/ _(noun phrase)_: mất cân bằng nội tiết
+
+### Word family
+
+- **hormone** /ˈhɔː.məʊn/ _(noun)_: hormone/nội tiết tố  
+  _Example:_ The thyroid produces hormones.  
+  → Tuyến giáp sản xuất hormone.
+
+- **hormonal** /hɔːˈməʊ.nəl/ _(adjective)_: thuộc hormone hoặc nội tiết tố  
+  _Example:_ Hormonal changes occur during puberty.  
+  → Các thay đổi nội tiết tố xảy ra trong tuổi dậy thì.
+
+- **imbalance** /ɪmˈbæl.əns/ _(noun)_: sự mất cân bằng  
+  _Example:_ An imbalance can affect the system.  
+  → Sự mất cân bằng có thể ảnh hưởng đến hệ thống.
+
+### Notes
+
+In Vietnamese, “mất cân bằng nội tiết tố” is the natural translation. The phrase is nonspecific: its meaning depends on which hormone, what change and what symptoms are actually involved.
+
+---
+
+## 852. Characterized by sth /ˈkær.ək.tə.raɪzd baɪ/
+
+- **Part of speech:** passive adjective/verb phrase
+- **Vietnamese meaning:** có đặc điểm nổi bật là ...; được đặc trưng bởi ...
+
+### Usage
+
+`Be characterized by` introduces the typical, defining feature of a person, event, condition or period. It often appears in formal, academic or scientific descriptions. British English also spells it `characterised by`.
+
+Common structures:
+
+- `be characterized by + noun`: có đặc điểm là ...
+- `a period characterized by + feature`: một giai đoạn có đặc trưng là ...
+- `a condition characterized by + symptoms`: tình trạng có biểu hiện đặc trưng là ...
+
+### Examples
+
+1. **The area is characterized by narrow streets and old houses.**  
+   → Khu vực này có đặc trưng là những con đường hẹp và các ngôi nhà cũ.
+
+2. **The meeting was characterized by open discussion.**  
+   → Cuộc họp nổi bật ở tinh thần thảo luận cởi mở.
+
+### Common collocations
+
+- **characterized by rapid growth**: có đặc điểm là tăng trưởng nhanh
+- **characterized by uncertainty**: mang đặc trưng là sự bất định
+- **a condition characterized by symptoms**: tình trạng có các triệu chứng điển hình
+
+### Synonyms
+
+- **marked by** /mɑːkt baɪ/ _(phrase)_: nổi bật bởi, được đánh dấu bằng
+- **defined by** /dɪˈfaɪnd baɪ/ _(phrase)_: được định nghĩa/định hình bởi
+- **distinguished by** /dɪˈstɪŋ.ɡwɪʃt baɪ/ _(phrase)_: nổi bật, khác biệt nhờ
+
+### Word family
+
+- **characterize** /ˈkær.ək.tə.raɪz/ _(verb)_: mô tả đặc điểm; là nét đặc trưng của  
+  _Example:_ Warm weather characterizes the region.  
+  → Thời tiết ấm áp là nét đặc trưng của vùng này.
+
+- **characteristic** /ˌkær.ək.təˈrɪs.tɪk/ _(noun/adjective)_: đặc điểm; mang tính đặc trưng  
+  _Example:_ Patience is an important characteristic.  
+  → Kiên nhẫn là một phẩm chất quan trọng.
+
+- **characterization** /ˌkær.ək.tə.raɪˈzeɪ.ʃən/ _(noun)_: sự mô tả/khắc họa đặc điểm  
+  _Example:_ The report gives a clear characterization of the problem.  
+  → Báo cáo mô tả rõ những đặc điểm của vấn đề.
+
+### Notes
+
+Use `by`, not `with`, in the standard passive phrase. `Characterized by` does not mean “gây ra bởi”; it describes a typical feature rather than necessarily a cause.
+
+---
+
+## 853. Academy /əˈkæd.ə.mi/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** học viện hoặc trường đào tạo chuyên biệt; tổ chức/hội học thuật của những người có chuyên môn
+
+### Usage
+
+`Academy` often refers to a specialist school, such as a police, military, music or sports academy. It can also refer to a learned society that promotes knowledge or the arts. An academy is not necessarily the same as a university.
+
+Common structures:
+
+- `a police/military academy`: học viện cảnh sát/quân sự
+- `an academy of sciences`: viện/hội hàn lâm khoa học
+- `attend/enrol in an academy`: theo học/đăng ký vào học viện
+
+### Examples
+
+1. **She studies music at a local academy.**  
+   → Cô ấy học âm nhạc tại một học viện trong vùng.
+
+2. **He trained at a police academy before joining the force.**  
+   → Anh ấy được đào tạo tại học viện cảnh sát trước khi gia nhập lực lượng.
+
+### Common collocations
+
+- **music academy**: học viện âm nhạc
+- **military academy**: học viện quân sự
+- **academy of sciences**: viện hàn lâm khoa học
+
+### Synonyms
+
+- **institute** /ˈɪn.stɪ.tjuːt/ _(noun)_: viện/trường chuyên ngành; đôi khi gần nghĩa
+- **specialist school** /ˈspeʃ.əl.ɪst skuːl/ _(noun phrase)_: trường đào tạo chuyên biệt
+- **learned society** /ˈlɜː.nɪd səˈsaɪ.ə.ti/ _(noun phrase)_: hội học thuật của các học giả
+
+### Word family
+
+- **academy** /əˈkæd.ə.mi/ _(noun)_: học viện; viện/hội hàn lâm  
+  _Example:_ The academy offers art classes.  
+  → Học viện mở các lớp nghệ thuật.
+
+- **academic** /ˌæk.əˈdem.ɪk/ _(adjective/noun)_: thuộc học thuật; giảng viên/nhà nghiên cứu  
+  _Example:_ Her academic work focuses on education.  
+  → Công việc nghiên cứu học thuật của cô ấy tập trung vào giáo dục.
+
+- **academia** /ˌæk.əˈdiː.mi.ə/ _(noun)_: giới học thuật, môi trường đại học và nghiên cứu  
+  _Example:_ She plans a career in academia.  
+  → Cô ấy dự định theo đuổi sự nghiệp trong giới học thuật.
+
+### Notes
+
+`Academy` is not always “học viện” in the same institutional sense: `academy of sciences` may be a learned society rather than a place offering standard degree courses.
+
+---
+
+## 854. Nurture sth /ˈnɜː.tʃər/
+
+- **Part of speech:** transitive verb; uncountable noun
+- **Vietnamese meaning:** nuôi dưỡng, chăm sóc và tạo điều kiện để ai/cái gì phát triển tốt; bồi đắp tài năng, kỹ năng, mối quan hệ hoặc phẩm chất
+
+### Usage
+
+`Nurture` means providing care, encouragement or suitable conditions for growth. It applies to children and plants, as well as skills, relationships, creativity and confidence. As a noun, `nurture` means care and environmental influence on development.
+
+Common structures:
+
+- `nurture + child/talent/relationship`: nuôi dưỡng trẻ/bồi đắp tài năng/mối quan hệ
+- `nurture an interest in + topic`: vun đắp sự quan tâm tới ...
+- `nurture confidence/creativity`: nuôi dưỡng sự tự tin/sáng tạo
+
+### Examples
+
+1. **Parents can nurture their children’s curiosity by answering questions.**  
+   → Cha mẹ có thể nuôi dưỡng tính tò mò của con bằng cách trả lời các câu hỏi.
+
+2. **The school aims to nurture students’ creativity.**  
+   → Nhà trường hướng tới việc bồi dưỡng khả năng sáng tạo của học sinh.
+
+### Common collocations
+
+- **nurture talent**: bồi dưỡng tài năng
+- **nurture a relationship**: vun đắp mối quan hệ
+- **nurture confidence**: nuôi dưỡng sự tự tin
+
+### Synonyms
+
+- **foster** /ˈfɒs.tər/ _(verb)_: thúc đẩy, nuôi dưỡng sự phát triển
+- **cultivate** /ˈkʌl.tɪ.veɪt/ _(verb)_: vun trồng, bồi dưỡng kỹ năng/phẩm chất
+- **encourage** /ɪnˈkʌr.ɪdʒ/ _(verb)_: khuyến khích, động viên
+
+### Word family
+
+- **nurture** /ˈnɜː.tʃər/ _(verb/noun)_: nuôi dưỡng, bồi đắp; sự chăm sóc nuôi dưỡng  
+  _Example:_ Good teachers nurture confidence.  
+  → Giáo viên giỏi giúp bồi đắp sự tự tin.
+
+- **nurturing** /ˈnɜː.tʃər.ɪŋ/ _(adjective)_: biết chăm sóc, nâng đỡ, tạo điều kiện phát triển  
+  _Example:_ She grew up in a nurturing environment.  
+  → Cô ấy lớn lên trong môi trường được quan tâm, nâng đỡ.
+
+- **nurtured** /ˈnɜː.tʃəd/ _(past participle)_: được chăm sóc, bồi dưỡng  
+  _Example:_ Her talent was nurtured at school.  
+  → Tài năng của cô ấy được bồi dưỡng ở trường.
+
+### Notes
+
+`Nurture` is more than simply `teach` (dạy): it involves supporting gradual development. In `nature versus nurture`, `nurture` refers broadly to the influences of upbringing and environment.
+
+---
+
+## 855. Pediatrics /ˌpiː.diˈæt.rɪks/
+
+- **Part of speech:** uncountable noun; medical specialty; US spelling
+- **Vietnamese meaning:** nhi khoa — chuyên ngành y học chăm sóc và điều trị sức khỏe cho trẻ sơ sinh, trẻ em và thanh thiếu niên
+
+### Usage
+
+`Pediatrics` (American spelling) or `paediatrics` (British spelling) is the branch of medicine concerned with the health and medical care of children. A doctor specialising in this field is a `pediatrician` (US) or `paediatrician` (UK).
+
+Common structures:
+
+- `specialize in pediatrics`: chuyên về nhi khoa
+- `a pediatrics department / department of pediatrics`: khoa nhi
+- `study/work in pediatrics`: học/làm việc trong lĩnh vực nhi khoa
+
+### Examples
+
+1. **She decided to specialize in pediatrics after medical school.**  
+   → Sau khi học y, cô ấy quyết định chuyên về nhi khoa.
+
+2. **The hospital opened a new pediatrics department.**  
+   → Bệnh viện đã mở một khoa nhi mới.
+
+### Common collocations
+
+- **pediatrics department**: khoa nhi
+- **pediatric care**: chăm sóc y tế cho trẻ em
+- **pediatric specialist**: bác sĩ chuyên khoa nhi
+
+### Synonyms
+
+- **paediatrics** /ˌpiː.diˈæt.rɪks/ _(noun)_: nhi khoa; cách viết Anh-Anh
+- **child health medicine** /tʃaɪld helθ ˈmed.ɪ.sɪn/ _(noun phrase)_: y học chăm sóc sức khỏe trẻ em; diễn đạt giải thích
+- **pediatric medicine** /ˌpiː.diˈæt.rɪk ˈmed.ɪ.sɪn/ _(noun phrase)_: y học nhi khoa
+
+### Word family
+
+- **pediatrics** /ˌpiː.diˈæt.rɪks/ _(noun)_: nhi khoa  
+  _Example:_ Pediatrics focuses on children’s health.  
+  → Nhi khoa tập trung vào sức khỏe trẻ em.
+
+- **pediatric** /ˌpiː.diˈæt.rɪk/ _(adjective)_: thuộc nhi khoa; dành cho trẻ em  
+  _Example:_ She works in a pediatric clinic.  
+  → Cô ấy làm việc tại một phòng khám nhi.
+
+- **pediatrician** /ˌpiː.di.əˈtrɪʃ.ən/ _(noun)_: bác sĩ nhi khoa  
+  _Example:_ The pediatrician examined the child.  
+  → Bác sĩ nhi khám cho đứa trẻ.
+
+### Notes
+
+`Pediatrics` is a field of medicine, not the name of a single illness. In British English, write `paediatrics`, `paediatric` and `paediatrician`; in American English, use `pediatrics`, `pediatric` and `pediatrician`.
+
+---
+
+## 856. For the sake of sth /fə ðə seɪk əv/
+
+- **Part of speech:** prepositional phrase
+- **Vietnamese meaning:** vì lợi ích của ai/cái gì; để giữ gìn hoặc bảo vệ điều gì; chỉ vì mục đích nào đó
+
+### Usage
+
+`For the sake of` introduces the reason for doing something, often to benefit or protect someone or something. It also appears in fixed phrases such as `for the sake of argument`, which means assuming something temporarily for discussion.
+
+Common structures:
+
+- `for the sake of + noun`: vì lợi ích/vì mục đích của ...
+- `for somebody’s sake`: vì ai đó, để tốt cho ai đó
+- `for the sake of argument`: cứ tạm giả sử để bàn luận
+
+### Examples
+
+1. **They moved closer to the school for the sake of their children.**  
+   → Họ chuyển đến sống gần trường hơn vì lợi ích của con cái.
+
+2. **Please be quiet for the sake of the baby.**  
+   → Làm ơn giữ yên lặng để em bé không bị làm phiền.
+
+3. **For the sake of argument, suppose the plan fails.**  
+   → Cứ tạm giả sử, để tiện bàn luận, rằng kế hoạch thất bại.
+
+### Common collocations
+
+- **for the sake of safety**: vì sự an toàn
+- **for the sake of the children**: vì lợi ích của trẻ em
+- **for the sake of argument**: cứ tạm cho là, để tiện tranh luận
+
+### Synonyms
+
+- **for the benefit of** /fə ðə ˈben.ɪ.fɪt əv/ _(phrase)_: vì lợi ích của
+- **in the interests of** /ɪn ði ˈɪn.trəsts əv/ _(phrase)_: vì lợi ích/để bảo đảm điều gì
+- **for the purpose of** /fə ðə ˈpɜː.pəs əv/ _(phrase)_: nhằm mục đích; không luôn mang nghĩa lợi ích
+
+### Word family
+
+- **sake** /seɪk/ _(noun (in phrases))_: lợi ích; mục đích (trong các thành ngữ)  
+  _Example:_ Do it for your own sake.  
+  → Hãy làm việc đó vì lợi ích của chính bạn.
+
+- **for someone’s sake** /fə ˈsʌm.wʌnz seɪk/ _(phrase)_: vì ai đó, để tốt cho ai đó  
+  _Example:_ For her sake, we stayed calm.  
+  → Vì cô ấy, chúng tôi đã giữ bình tĩnh.
+
+- **for old times’ sake** /fər əʊld taɪmz seɪk/ _(idiom)_: vì tình xưa nghĩa cũ, để nhớ kỷ niệm cũ  
+  _Example:_ We met again for old times’ sake.  
+  → Chúng tôi gặp lại nhau để ôn kỷ niệm xưa.
+
+### Notes
+
+Do not omit `of` in `for the sake of something`. The shorter form `for your sake` has no `of`. `For the sake of argument` does not literally mean doing something to benefit an argument; it means “cứ tạm giả định để bàn luận”.
+
+---
