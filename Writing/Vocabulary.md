@@ -48884,3 +48884,1167 @@ Common structures:
 Do not omit `of` in `for the sake of something`. The shorter form `for your sake` has no `of`. `For the sake of argument` does not literally mean doing something to benefit an argument; it means “cứ tạm giả định để bàn luận”.
 
 ---
+
+## 857. Virtue UK /ˈvɜː.tʃuː/ US /ˈvɝː.tʃuː/
+
+- **Part of speech:** countable/uncountable noun
+- **Vietnamese meaning:** đức hạnh, phẩm hạnh tốt đẹp, tính tốt về mặt đạo đức; một đức tính hoặc phẩm chất đáng quý (như sự trung thực, lòng nhân ái); ưu điểm, điểm tốt hoặc lợi thế của một điều gì đó (không nhất thiết liên quan đạo đức)
+
+### Usage
+
+`Virtue` can refer to moral goodness in general or a particular positive quality. In another common sense, it means a benefit or strength of a method, plan, or object. The expression `by virtue of` means *because of*, *thanks to*, or *on the basis of*, depending on context.
+
+Common structures:
+
+- `a virtue / the virtue of + noun`: một đức tính; ưu điểm của điều gì
+- `honesty/patience is a virtue`: trung thực/kiên nhẫn là một đức tính tốt
+- `by virtue of + noun`: nhờ có; do; căn cứ vào (quyền hạn/địa vị/quy định)
+
+### Examples
+
+1. **Honesty is an important virtue in any relationship.**  
+   → Sự trung thực là một đức tính quan trọng trong mọi mối quan hệ.
+
+2. **The main virtue of this design is its simplicity.**  
+   → Ưu điểm lớn nhất của thiết kế này là sự đơn giản.
+
+3. **She became the chairperson by virtue of her position.**  
+   → Cô ấy trở thành chủ tịch nhờ chức vụ mà mình đang đảm nhiệm.
+
+### Common collocations
+
+- **moral virtue**: đức hạnh, phẩm chất đạo đức tốt đẹp
+- **a personal virtue**: một đức tính tốt của cá nhân
+- **the virtue of patience**: đức tính kiên nhẫn
+- **by virtue of something**: nhờ vào, do có, căn cứ vào điều gì
+
+### Synonyms
+
+- **goodness** /ˈɡʊd.nəs/ _(noun)_: sự tốt đẹp về đạo đức; gần nghĩa khi nói về phẩm hạnh
+- **integrity** /ɪnˈteɡ.rə.ti/ _(noun)_: sự chính trực, ngay thẳng; một đức tính cụ thể
+- **merit** /ˈmer.ɪt/ _(noun)_: ưu điểm, giá trị; gần nghĩa với `virtue` khi nói về lợi thế
+
+### Word family
+
+- **virtuous** /ˈvɜː.tʃu.əs/ _(adjective)_: có đạo đức tốt, đức hạnh  
+  _Example:_ She is regarded as a virtuous and compassionate person.  
+  → Cô ấy được xem là một người có phẩm hạnh tốt và giàu lòng trắc ẩn.
+
+- **virtue** /ˈvɜː.tʃuː/ _(noun)_: đức tính tốt; ưu điểm  
+  _Example:_ One virtue of the plan is its low cost.  
+  → Một ưu điểm của kế hoạch này là chi phí thấp.
+
+- **virtuously** /ˈvɜː.tʃu.əs.li/ _(adverb)_: một cách đúng đắn về mặt đạo đức (ít gặp)  
+  _Example:_ He tried to act virtuously even under pressure.  
+  → Anh ấy cố hành động đúng đắn về mặt đạo đức ngay cả khi chịu áp lực.
+
+### Notes
+
+`Virtue` does **not** always mean `đức hạnh`: `the virtue of a product` means `ưu điểm của sản phẩm`. `By virtue of` is a fixed expression; in legal or official writing it may mean `căn cứ vào/nhờ quyền hạn có được từ`. The opposite moral idea is `vice` (thói xấu, tật xấu).
+
+---
+
+## 858. Filial piety /ˈfɪl.i.əl ˈpaɪ.ə.ti/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** lòng hiếu thảo đối với cha mẹ; đạo hiếu; ý thức kính trọng, biết ơn, chăm sóc và thực hiện bổn phận đối với cha mẹ, ông bà
+
+### Usage
+
+`Filial piety` names the moral and cultural value of respecting, caring for, and fulfilling one's responsibilities towards one's parents and, in some traditions, older family members or ancestors. It is particularly common when discussing Confucian thought, Asian family values, and ethics. It is more formal and culturally specific than simply `love for one's parents`.
+
+Common structures:
+
+- `show/practise filial piety`: thể hiện/thực hành đạo hiếu
+- `the value/concept of filial piety`: giá trị/khái niệm về đạo hiếu
+- `filial piety towards one's parents`: lòng hiếu thảo đối với cha mẹ
+
+### Examples
+
+1. **Filial piety is an important value in many Vietnamese families.**  
+   → Lòng hiếu thảo là một giá trị quan trọng trong nhiều gia đình Việt Nam.
+
+2. **She showed filial piety by caring for her elderly parents.**  
+   → Cô ấy thể hiện lòng hiếu thảo bằng cách chăm sóc cha mẹ đã cao tuổi.
+
+### Common collocations
+
+- **the tradition of filial piety**: truyền thống hiếu thảo, đạo hiếu
+- **the importance of filial piety**: tầm quan trọng của lòng hiếu thảo
+- **practise filial piety**: thực hành đạo hiếu
+
+### Synonyms
+
+- **respect for one's parents** /rɪˈspekt fə wʌnz ˈpeə.rənts/ _(noun phrase)_: sự kính trọng cha mẹ; chỉ một phần ý nghĩa
+- **devotion to one's parents** /dɪˈvəʊ.ʃən tə wʌnz ˈpeə.rənts/ _(noun phrase)_: sự tận tâm, hết lòng với cha mẹ
+- **filial devotion** /ˈfɪl.i.əl dɪˈvəʊ.ʃən/ _(noun phrase)_: lòng tận tụy và hiếu thảo của con đối với cha mẹ
+
+### Word family
+
+- **filial** /ˈfɪl.i.əl/ _(adjective)_: thuộc bổn phận/tình cảm của con đối với cha mẹ; thể hiện lòng hiếu thảo  
+  _Example:_ He takes his filial duties seriously.  
+  → Anh ấy rất coi trọng bổn phận làm con.
+
+- **piety** /ˈpaɪ.ə.ti/ _(noun)_: lòng sùng kính; lòng mộ đạo; sự hiếu kính trong cụm `filial piety`  
+  _Example:_ Her religious piety influenced her daily life.  
+  → Lòng mộ đạo ảnh hưởng đến cuộc sống hằng ngày của cô ấy.
+
+- **filial devotion** /ˈfɪl.i.əl dɪˈvəʊ.ʃən/ _(noun phrase)_: lòng tận tụy của con đối với cha mẹ  
+  _Example:_ Her filial devotion was evident in the care she provided.  
+  → Lòng hiếu thảo của cô ấy thể hiện rõ qua việc chăm sóc cha mẹ.
+
+### Notes
+
+`Filial` by itself already appears in your file as **#624** and is not repeated as a separate entry here. `Filial piety` is an uncountable concept: say `filial piety`, not normally `a filial piety`. The expression includes more than politeness or affection; it also carries a sense of responsibility and duty.
+
+---
+
+## 859. Regard UK /rɪˈɡɑːd/ US /rɪˈɡɑːrd/
+
+- **Part of speech:** transitive verb; uncountable noun; plural noun (`regards`)
+- **Vietnamese meaning:** coi, xem hoặc đánh giá ai/cái gì là như thế nào _(verb)_; sự kính trọng, coi trọng hoặc thiện cảm dành cho ai _(noun)_; sự quan tâm, lưu tâm hoặc cân nhắc đến điều gì _(noun)_; khía cạnh, phương diện trong cụm `in this regard`; lời thăm hỏi, lời chào trong `regards`
+
+### Usage
+
+As a verb, `regard` means to consider or view someone/something in a particular way. As a noun, it often means respect or consideration. The plural `regards` is used for greetings or good wishes, particularly at the end of letters and emails.
+
+Common structures:
+
+- `regard someone/something as + noun/adjective`: xem ai/cái gì là ...
+- `have regard for/to + noun`: quan tâm hoặc cân nhắc đến điều gì
+- `hold someone in high regard`: rất coi trọng, kính trọng ai
+- `in this regard`: về vấn đề/khía cạnh này
+- `send/give someone my regards`: gửi lời hỏi thăm của tôi đến ai
+
+### Examples
+
+1. **Many people regard honesty as an essential virtue.**  
+   → Nhiều người xem sự trung thực là một đức tính thiết yếu.
+
+2. **She has great regard for her former teacher.**  
+   → Cô ấy rất kính trọng người thầy cũ của mình.
+
+3. **The policy has several weaknesses. In this regard, further discussion is needed.**  
+   → Chính sách có một số điểm yếu. Về vấn đề này, cần thảo luận thêm.
+
+4. **Please give your parents my regards.**  
+   → Cho tôi gửi lời hỏi thăm đến bố mẹ bạn nhé.
+
+### Common collocations
+
+- **regard someone as an expert**: coi ai là chuyên gia
+- **high regard for someone**: sự kính trọng/đánh giá cao dành cho ai
+- **with regard to something**: liên quan đến, về việc gì
+- **in this regard**: về phương diện/vấn đề này
+- **kind regards**: trân trọng; lời chào cuối thư/email
+
+### Synonyms
+
+- **consider** /kənˈsɪd.ər/ _(verb)_: coi, xem là; gần với nghĩa động từ
+- **esteem** /ɪˈstiːm/ _(noun/verb)_: sự kính trọng, coi trọng; kính trọng
+- **respect** /rɪˈspekt/ _(noun/verb)_: sự tôn trọng; tôn trọng
+- **concerning** /kənˈsɜː.nɪŋ/ _(preposition)_: về, liên quan đến; gần nghĩa `with regard to`
+
+### Word family
+
+- **regard** /rɪˈɡɑːd/ _(noun/verb)_: sự coi trọng; xem là  
+  _Example:_ I regard her as a good leader.  
+  → Tôi xem cô ấy là một nhà lãnh đạo giỏi.
+
+- **regardless** /rɪˈɡɑːd.ləs/ _(adverb)_: bất kể, không phụ thuộc vào  
+  _Example:_ Everyone is welcome regardless of age.  
+  → Mọi người đều được chào đón, bất kể tuổi tác.
+
+- **regarding** /rɪˈɡɑː.dɪŋ/ _(preposition)_: về, liên quan đến  
+  _Example:_ I have a question regarding the schedule.  
+  → Tôi có một câu hỏi liên quan đến lịch trình.
+
+### Notes
+
+Use `regard someone **as** something`, not `regard someone to be` in ordinary modern usage. `Regards` in an email does not mean `sự kính trọng` literally; it is a conventional closing. `Regard` has different meanings in `in this regard`, `with regard to`, and `hold someone in high regard`, so translate each complete phrase rather than the word alone.
+
+---
+
+## 860. Be held in high regard /bi held ɪn haɪ rɪˈɡɑːd/
+
+- **Part of speech:** passive verb phrase
+- **Vietnamese meaning:** được coi trọng, được kính trọng, được nể phục; được đánh giá rất cao về năng lực, phẩm chất hoặc thành tích
+
+### Usage
+
+If someone or something `is held in high regard`, other people have a very positive opinion of them or it. The phrase often appears in professional, academic, community, and social contexts. It is passive; the active form is `hold someone/something in high regard`.
+
+Common structures:
+
+- `be held in high regard by + person/group`: được ai đánh giá cao
+- `hold someone in high regard`: kính trọng, rất coi trọng ai
+- `be highly regarded for + quality/achievement`: được đánh giá cao vì phẩm chất/thành tích nào
+
+### Examples
+
+1. **The doctor is held in high regard by her patients.**  
+   → Vị bác sĩ được các bệnh nhân của mình rất kính trọng.
+
+2. **His research is held in high regard within the scientific community.**  
+   → Công trình nghiên cứu của anh ấy được giới khoa học đánh giá rất cao.
+
+### Common collocations
+
+- **held in high regard by colleagues**: được đồng nghiệp rất coi trọng
+- **held in high regard across the profession**: được giới trong nghề đánh giá cao
+- **hold one's teacher in high regard**: hết sức kính trọng thầy/cô của mình
+
+### Synonyms
+
+- **be highly respected** /bi ˈhaɪ.li rɪˈspek.tɪd/ _(phrase)_: được rất kính trọng
+- **be highly regarded** /bi ˈhaɪ.li rɪˈɡɑː.dɪd/ _(phrase)_: được đánh giá rất cao
+- **be well thought of** /bi wel θɔːt əv/ _(phrase)_: được mọi người nghĩ tốt/đánh giá tốt
+
+### Word family
+
+- **regard** /rɪˈɡɑːd/ _(noun/verb)_: sự coi trọng; coi là  
+  _Example:_ The team has great regard for its coach.  
+  → Cả đội rất kính trọng huấn luyện viên của mình.
+
+- **highly regarded** /ˈhaɪ.li rɪˈɡɑː.dɪd/ _(adjective phrase)_: được đánh giá cao  
+  _Example:_ She is a highly regarded journalist.  
+  → Cô ấy là một nhà báo được đánh giá cao.
+
+- **respect** /rɪˈspekt/ _(noun/verb, related meaning)_: sự kính trọng; kính trọng  
+  _Example:_ She has earned the respect of her students.  
+  → Cô ấy đã giành được sự kính trọng của học sinh.
+
+### Notes
+
+Do not insert `a`: say `held in high regard`, not `held in a high regard`. `High regard` refers to a positive assessment or respect, **not** necessarily romantic affection. When speaking about skill or reputation, `được đánh giá cao` often sounds more natural than `được tôn kính`.
+
+---
+
+## 861. Gambling /ˈɡæm.blɪŋ/
+
+- **Part of speech:** uncountable noun; present participle of `gamble`
+- **Vietnamese meaning:** việc đánh bạc, chơi các trò may rủi có đặt cược tiền hoặc tài sản; hoạt động cờ bạc, cá cược ăn thua bằng tiền; việc liều lĩnh đặt cược vào kết quả không chắc chắn (nghĩa bóng, ít gặp hơn ở dạng danh từ)
+
+### Usage
+
+`Gambling` usually means risking money or something valuable on an uncertain outcome in the hope of winning more. It includes activities such as betting on games, races, or matches. It is normally uncountable. The verb is `gamble`.
+
+Common structures:
+
+- `gambling on + activity/event`: cá cược vào điều gì
+- `gambling addiction/problem`: chứng nghiện cờ bạc/vấn đề cờ bạc
+- `lose money through gambling`: mất tiền vì cờ bạc
+
+### Examples
+
+1. **He lost a large amount of money through gambling.**  
+   → Anh ấy đã mất rất nhiều tiền vì cờ bạc.
+
+2. **The campaign warns young people about the risks of online gambling.**  
+   → Chiến dịch cảnh báo người trẻ về những rủi ro của việc đánh bạc trực tuyến.
+
+3. **Starting a business without a plan can feel like gambling.**  
+   → Bắt đầu kinh doanh mà không có kế hoạch có thể giống như một canh bạc.
+
+### Common collocations
+
+- **online gambling**: cờ bạc/cá cược trực tuyến
+- **illegal gambling**: hoạt động đánh bạc trái phép
+- **gambling addiction**: chứng nghiện cờ bạc
+- **gambling debts**: các khoản nợ do cờ bạc
+
+### Synonyms
+
+- **betting** /ˈbet.ɪŋ/ _(noun)_: việc cá cược; một dạng gambling
+- **wagering** /ˈweɪ.dʒər.ɪŋ/ _(noun)_: việc đặt cược, cá cược; trang trọng hơn
+- **games of chance** /ɡeɪmz əv tʃɑːns/ _(noun phrase)_: trò chơi may rủi; không phải lúc nào cũng có cược tiền
+
+### Word family
+
+- **gamble** /ˈɡæm.bəl/ _(verb/noun)_: đánh bạc, cá cược; liều lĩnh đánh cược; canh bạc  
+  _Example:_ He gambled away his savings.  
+  → Anh ấy đã nướng sạch tiền tiết kiệm vào cờ bạc.
+
+- **gambler** /ˈɡæm.blər/ _(noun)_: người đánh bạc, người chơi cờ bạc  
+  _Example:_ Some gamblers struggle to control their spending.  
+  → Một số người đánh bạc gặp khó khăn trong việc kiểm soát tiền bạc.
+
+- **gambling** /ˈɡæm.blɪŋ/ _(noun)_: việc đánh bạc, hoạt động cờ bạc  
+  _Example:_ Online gambling can involve serious financial risks.  
+  → Cờ bạc trực tuyến có thể tiềm ẩn những rủi ro tài chính nghiêm trọng.
+
+### Notes
+
+`Gambling` refers to **betting**, not simply playing a game. Whether a particular activity is legal depends on the jurisdiction and rules. `Gamble on something` can also be metaphorical: `They gambled on a new strategy` = `Họ liều đánh cược vào một chiến lược mới`.
+
+---
+
+## 862. Vice /vaɪs/
+
+- **Part of speech:** countable/uncountable noun
+- **Vietnamese meaning:** thói xấu, tật xấu, thói hư; hành vi hoặc khuynh hướng bị xem là trái đạo đức (như tham lam, nghiện cờ bạc); sự sa đọa hoặc tội lỗi theo quan niệm đạo đức (nghĩa trang trọng); tệ nạn trong một số ngữ cảnh xã hội
+
+### Usage
+
+In moral discussion, a `vice` is a bad or harmful habit or character trait, contrasted with a `virtue`. `Vice` can be used humorously for a harmless weakness (`Chocolate is my only vice`) or seriously for destructive behaviour. The moral meaning should not be confused with the prefix `vice-` in job titles.
+
+Common structures:
+
+- `a vice / someone's vices`: một thói xấu / những tật xấu của ai
+- `virtue and vice`: đức hạnh và thói xấu
+- `have a weakness/vice for + noun`: có một thú mê hoặc thói quen khó bỏ
+
+### Examples
+
+1. **Greed is often described as a vice.**  
+   → Lòng tham thường được xem là một thói xấu.
+
+2. **He admitted that gambling was his greatest vice.**  
+   → Anh ấy thừa nhận rằng cờ bạc là thói xấu lớn nhất của mình.
+
+3. **Chocolate is my only vice.**  
+   → Sô-cô-la là món khoái khẩu mà tôi khó cưỡng nổi. (Cách nói đùa.)
+
+### Common collocations
+
+- **virtue and vice**: đức hạnh và thói xấu
+- **a personal vice**: một tật xấu của cá nhân
+- **vice and corruption**: tệ nạn và tham nhũng (tùy ngữ cảnh)
+- **give up a vice**: từ bỏ một thói xấu
+
+### Synonyms
+
+- **bad habit** /bæd ˈhæb.ɪt/ _(noun)_: thói quen xấu; trung tính hơn về mức độ đạo đức
+- **moral failing** /ˈmɒr.əl ˈfeɪ.lɪŋ/ _(noun)_: khuyết điểm về đạo đức
+- **wickedness** /ˈwɪk.ɪd.nəs/ _(noun)_: sự độc ác, xấu xa về đạo đức; mạnh hơn
+
+### Word family
+
+- **vice** /vaɪs/ _(noun)_: thói hư, tật xấu  
+  _Example:_ The novel explores virtue and vice.  
+  → Cuốn tiểu thuyết khai thác chủ đề đức hạnh và thói xấu.
+
+- **vicious** /ˈvɪʃ.əs/ _(adjective, historically related)_: độc ác, hung ác; nghiêm trọng, dữ dội trong một số cụm  
+  _Example:_ He launched a vicious verbal attack.  
+  → Anh ấy buông những lời công kích hết sức cay độc.
+
+- **virtue** /ˈvɜː.tʃuː/ _(noun, opposite meaning)_: đức hạnh, đức tính tốt  
+  _Example:_ Patience can be a virtue.  
+  → Kiên nhẫn có thể là một đức tính tốt.
+
+### Notes
+
+The opposite of the moral noun `vice` is `virtue`. **`Vice president` means `phó chủ tịch/phó tổng thống` and does not mean an immoral president.** American `vise` (British `vice`) can also mean `ê tô` (dụng cụ kẹp), a completely different sense. Not every `vice` is a crime.
+
+---
+
+## 863. Social vice /ˈsəʊ.ʃəl vaɪs/
+
+- **Part of speech:** countable noun phrase (often plural: `social vices`)
+- **Vietnamese meaning:** tệ nạn xã hội; hành vi hoặc hiện tượng bị coi là có hại cho cộng đồng và các chuẩn mực xã hội (tùy bối cảnh, có thể nói đến cờ bạc, mại dâm, lạm dụng chất gây nghiện hoặc những hoạt động gây hại khác)
+
+### Usage
+
+`Social vice` is used in moral, social, and policy discussions to describe behaviour perceived as damaging to the community. The plural `social vices` is common in some varieties of English, but **`social problems`, `harmful social practices`, or the name of the specific activity** may sound more neutral and natural in international writing.
+
+Common structures:
+
+- `combat/address social vices`: đấu tranh với/giải quyết các tệ nạn xã hội
+- `prevent social vices`: ngăn ngừa tệ nạn xã hội
+- `social vices such as gambling`: các tệ nạn xã hội như cờ bạc
+
+### Examples
+
+1. **The community launched a campaign against social vices.**  
+   → Cộng đồng đã phát động một chiến dịch phòng, chống tệ nạn xã hội.
+
+2. **The report discusses social problems such as illegal gambling and drug trafficking.**  
+   → Báo cáo bàn về các vấn đề xã hội như đánh bạc trái phép và buôn bán ma túy.
+
+### Common collocations
+
+- **combat social vices**: đấu tranh phòng, chống tệ nạn xã hội
+- **social vices and crime**: tệ nạn xã hội và tội phạm
+- **prevent harmful social practices**: ngăn chặn những hành vi có hại cho cộng đồng
+
+### Synonyms
+
+- **social problems** /ˈsəʊ.ʃəl ˈprɒb.ləmz/ _(plural noun)_: các vấn đề xã hội; rộng hơn và trung tính hơn
+- **social ills** /ˈsəʊ.ʃəl ɪlz/ _(plural noun)_: những tệ nạn hoặc vấn nạn trong xã hội
+- **harmful social practices** /ˈhɑːm.fəl ˈsəʊ.ʃəl ˈpræk.tɪ.sɪz/ _(plural noun phrase)_: những hành vi/tập quán gây hại cho xã hội
+
+### Word family
+
+- **vice** /vaɪs/ _(noun)_: tật xấu, thói hư  
+  _Example:_ Excessive gambling may become a destructive vice.  
+  → Cờ bạc quá mức có thể trở thành một thói xấu gây hậu quả nghiêm trọng.
+
+- **social** /ˈsəʊ.ʃəl/ _(adjective)_: thuộc về xã hội, cộng đồng  
+  _Example:_ Poverty is a complex social issue.  
+  → Nghèo đói là một vấn đề xã hội phức tạp.
+
+- **society** /səˈsaɪ.ə.ti/ _(noun)_: xã hội  
+  _Example:_ Education plays an important role in society.  
+  → Giáo dục có vai trò quan trọng trong xã hội.
+
+### Notes
+
+`Tệ nạn xã hội` is a natural Vietnamese translation of `social vice(s)` in that register, but labels can carry moral judgments. In formal international English, prefer precise terms (e.g., `illegal gambling`, `drug trafficking`) when you mean a specific activity. The plural `social vices` is usually more natural than a generic singular `a social vice`.
+
+---
+
+## 864. Lead a reckless life /liːd ə ˈrek.ləs laɪf/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** sống liều lĩnh, bất chấp rủi ro và hậu quả; sống thiếu thận trọng, thiếu trách nhiệm với bản thân hoặc người khác; sống buông thả, không biết giữ mình (chỉ khi ngữ cảnh có hành vi phóng túng)
+
+### Usage
+
+`Lead a reckless life` describes a pattern of living that involves taking unnecessary risks or acting without thinking about the consequences. `Lead` here means `live` or `have` a particular kind of life. This is more descriptive than a fixed idiom; `live recklessly` or `lead a reckless lifestyle` may be more natural in everyday English.
+
+Common structures:
+
+- `lead a + adjective + life`: sống một cuộc đời như thế nào
+- `lead a reckless lifestyle`: có lối sống liều lĩnh
+- `live recklessly`: sống liều lĩnh, bất chấp hậu quả
+
+### Examples
+
+1. **He led a reckless life when he was younger.**  
+   → Khi còn trẻ, anh ấy từng sống rất liều lĩnh, chẳng mấy khi nghĩ đến hậu quả.
+
+2. **She warned her brother that living recklessly could put him in danger.**  
+   → Cô ấy cảnh báo em trai rằng lối sống liều lĩnh có thể khiến cậu ấy gặp nguy hiểm.
+
+### Common collocations
+
+- **lead a reckless life**: sống liều lĩnh, bất chấp hậu quả
+- **a reckless lifestyle**: lối sống liều lĩnh, thiếu thận trọng
+- **reckless behaviour**: hành vi liều lĩnh, bất chấp hậu quả
+
+### Synonyms
+
+- **live recklessly** /lɪv ˈrek.ləs.li/ _(phrase)_: sống liều lĩnh
+- **lead an irresponsible life** /liːd ən ˌɪr.ɪˈspɒn.sə.bəl laɪf/ _(phrase)_: sống thiếu trách nhiệm
+- **live dangerously** /lɪv ˈdeɪn.dʒər.əs.li/ _(phrase)_: sống mạo hiểm, thường xuyên đối mặt rủi ro
+
+### Word family
+
+- **reckless** /ˈrek.ləs/ _(adjective)_: liều lĩnh, bất chấp hậu quả  
+  _Example:_ Reckless driving puts lives at risk.  
+  → Lái xe liều lĩnh gây nguy hiểm đến tính mạng.
+
+- **recklessly** /ˈrek.ləs.li/ _(adverb)_: một cách liều lĩnh  
+  _Example:_ He spent his money recklessly.  
+  → Anh ấy tiêu tiền một cách bừa bãi, không nghĩ đến hậu quả.
+
+- **recklessness** /ˈrek.ləs.nəs/ _(noun)_: sự liều lĩnh, bất chấp hậu quả  
+  _Example:_ His recklessness worried his family.  
+  → Sự liều lĩnh của anh ấy khiến gia đình lo lắng.
+
+### Notes
+
+`Reckless` focuses on **ignoring risk and consequences**. It does not always imply `immoral` or `phóng túng`. Translate as `sống buông thả` only when the context clearly involves an undisciplined or self-destructive lifestyle. `Lead` is pronounced /liːd/ in this phrase; its past tense is `led` /led/.
+
+---
+
+## 865. Pick quarrels /pɪk ˈkwɒr.əlz/
+
+- **Part of speech:** verb phrase; more commonly `pick a quarrel with somebody`
+- **Vietnamese meaning:** cố tình gây gổ, kiếm chuyện cãi nhau; khơi mào tranh cãi hoặc bắt bẻ để gây sự với người khác
+
+### Usage
+
+`Pick a quarrel with someone` means deliberately starting an argument, often for little or no good reason. The plural `pick quarrels` is possible when describing a habit of starting many disputes, but `pick a quarrel with someone` and informal `pick fights with someone` are more common.
+
+Common structures:
+
+- `pick a quarrel with + someone`: kiếm chuyện cãi nhau với ai
+- `pick quarrels over + trivial issue`: gây gổ vì chuyện nhỏ nhặt
+- `pick a fight with + someone`: cố tình gây sự với ai (thân mật hơn)
+
+### Examples
+
+1. **He is always picking quarrels with his neighbours.**  
+   → Anh ấy lúc nào cũng kiếm chuyện gây gổ với hàng xóm.
+
+2. **Please don't pick a quarrel with your sister over something so small.**  
+   → Đừng kiếm chuyện cãi nhau với em gái chỉ vì một chuyện nhỏ như thế.
+
+### Common collocations
+
+- **pick a quarrel with someone**: cố tình gây gổ với ai
+- **pick quarrels over small things**: kiếm chuyện tranh cãi vì chuyện vặt
+- **pick a fight**: gây sự, kiếm chuyện đánh/cãi nhau
+
+### Synonyms
+
+- **start an argument** /stɑːt ən ˈɑː.ɡjə.mənt/ _(verb phrase)_: bắt đầu một cuộc tranh cãi
+- **provoke someone** /prəˈvəʊk ˈsʌm.wʌn/ _(verb phrase)_: chọc tức, khiêu khích ai
+- **pick a fight** /pɪk ə faɪt/ _(verb phrase)_: cố tình gây sự
+
+### Word family
+
+- **quarrel** /ˈkwɒr.əl/ _(noun/verb)_: cuộc cãi vã; cãi vã  
+  _Example:_ The two friends had a quarrel about money.  
+  → Hai người bạn đã cãi nhau về chuyện tiền bạc.
+
+- **quarrelsome** /ˈkwɒr.əl.səm/ _(adjective)_: hay gây gổ, thích cãi cọ  
+  _Example:_ He became quarrelsome when he was stressed.  
+  → Mỗi khi căng thẳng, anh ấy lại trở nên hay gây gổ.
+
+- **quarrelling** /ˈkwɒr.əl.ɪŋ/ _(noun/verb form)_: việc cãi cọ; đang cãi nhau  
+  _Example:_ Constant quarrelling upset the children.  
+  → Việc cãi cọ liên miên khiến bọn trẻ buồn phiền.
+
+### Notes
+
+A `quarrel` is usually a verbal disagreement. `Pick a fight` can mean deliberately starting an argument **or** a physical confrontation. The phrase suggests the person **starts** the conflict intentionally, rather than merely responding to one.
+
+---
+
+## 866. Immoral /ɪˈmɒr.əl/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** trái đạo đức, vô đạo đức; sai trái về mặt luân lý; đồi bại hoặc suy đồi đạo đức (chỉ dùng khi ngữ cảnh thực sự nghiêm trọng)
+
+### Usage
+
+`Immoral` describes behaviour, choices, or actions judged to violate moral standards. It is not the same as `illegal`: something can be legal but considered immoral, and something illegal is not necessarily judged immoral by everyone.
+
+Common structures:
+
+- `immoral behaviour/conduct`: hành vi trái đạo đức
+- `consider something immoral`: coi điều gì là trái đạo đức
+- `be morally wrong/immoral`: sai trái về mặt đạo đức
+
+### Examples
+
+1. **Many people believe that cheating customers is immoral.**  
+   → Nhiều người cho rằng lừa dối khách hàng là hành vi trái đạo đức.
+
+2. **An action can be legal but still be considered immoral.**  
+   → Một hành động có thể hợp pháp nhưng vẫn bị xem là trái đạo đức.
+
+### Common collocations
+
+- **immoral behaviour**: hành vi trái đạo đức
+- **immoral conduct**: cách hành xử vô đạo đức
+- **morally unacceptable**: không thể chấp nhận về mặt đạo đức
+
+### Synonyms
+
+- **unethical** /ʌnˈeθ.ɪ.kəl/ _(adjective)_: phi đạo đức, trái chuẩn mực đạo đức nghề nghiệp/xã hội
+- **morally wrong** /ˈmɒr.əl.i rɒŋ/ _(adjective phrase)_: sai trái về mặt đạo đức
+- **wicked** /ˈwɪk.ɪd/ _(adjective)_: xấu xa, độc ác; mạnh hơn `immoral`
+
+### Word family
+
+- **moral** /ˈmɒr.əl/ _(adjective/noun)_: có đạo đức; liên quan đạo đức; bài học đạo lý  
+  _Example:_ It is a moral responsibility to tell the truth.  
+  → Nói sự thật là một trách nhiệm về mặt đạo đức.
+
+- **morality** /məˈræl.ə.ti/ _(noun)_: đạo đức, quan niệm về đúng sai  
+  _Example:_ The novel raises questions about morality.  
+  → Cuốn tiểu thuyết đặt ra những câu hỏi về đạo đức.
+
+- **immorality** /ˌɪm.əˈræl.ə.ti/ _(noun)_: sự vô đạo đức, tình trạng suy đồi đạo đức  
+  _Example:_ The writer criticised dishonesty and immorality.  
+  → Nhà văn phê phán sự thiếu trung thực và hành vi vô đạo đức.
+
+### Notes
+
+`Immoral` = `trái đạo đức`; `amoral` = `không xét đến hoặc không có ý thức về chuẩn mực đạo đức` (không hoàn toàn đồng nghĩa). Avoid translating every `immoral` as the strongly judgemental `đồi bại`. Unlike `illegal`, it expresses a moral judgment, not automatically a legal violation.
+
+---
+## 867. Out of sth /aʊt əv/
+
+- **Part of speech:** complex preposition / prepositional phrase
+- **Vietnamese meaning:** vì, do, xuất phát từ một cảm xúc/động cơ nào đó (`out of kindness/fear/curiosity`); ra khỏi, từ trong ... ra (`out of the room/bag`); hết, không còn (`out of money/time`); ngoài, không ở (`out of the office`); trong tổng số (`three out of ten`); làm từ chất liệu gì (`made out of`)
+
+### Usage
+
+`Out of` has several common meanings and must be translated **according to what follows it**. In the sense in your word list, it explains someone's motivation: they act `out of` fear, love, anger, curiosity, kindness, or respect. Other uses express movement, shortage, or a proportion.
+
+Common structures:
+
+- `do something out of + emotion/motive`: làm gì vì/xuất phát từ cảm xúc hoặc động cơ nào
+- `get/take something out of + container/place`: lấy cái gì ra khỏi nơi nào
+- `be out of + supply/resource`: hết, không còn cái gì
+- `number + out of + total`: ... trên tổng số ...
+
+### Examples
+
+1. **She helped the stranger out of kindness.**  
+   → Cô ấy giúp người lạ vì lòng tốt, chứ không phải để được trả ơn.
+
+2. **He kept silent out of fear.**  
+   → Anh ấy im lặng vì sợ hãi.
+
+3. **We are out of milk.**  
+   → Nhà mình hết sữa rồi.
+
+4. **Three out of ten students chose the first option.**  
+   → Có ba trong số mười học sinh chọn phương án đầu tiên.
+
+### Common collocations
+
+- **out of curiosity**: vì tò mò
+- **out of respect for someone**: vì tôn trọng ai
+- **out of fear**: vì sợ hãi
+- **out of stock**: hết hàng
+- **out of time**: hết thời gian
+
+### Synonyms
+
+- **because of** /bɪˈkɒz əv/ _(preposition)_: bởi vì, do; gần với nghĩa nguyên nhân
+- **motivated by** /ˈməʊ.tɪ.veɪ.tɪd baɪ/ _(phrase)_: xuất phát từ, bị thúc đẩy bởi một động cơ
+- **from inside** /frəm ɪnˈsaɪd/ _(phrase)_: từ bên trong; gần với nghĩa không gian
+
+### Word family
+
+- **out** /aʊt/ _(adverb/adjective)_: ra ngoài; không còn, hết; ở ngoài  
+  _Example:_ The lights are out.  
+  → Đèn đã tắt.
+
+- **outside** /ˌaʊtˈsaɪd/ _(adverb/preposition/noun)_: ở ngoài, bên ngoài  
+  _Example:_ Please wait outside the building.  
+  → Vui lòng đợi bên ngoài tòa nhà.
+
+- **out of respect** /aʊt əv rɪˈspekt/ _(phrase)_: vì lòng tôn trọng  
+  _Example:_ They stood up out of respect for the guest.  
+  → Họ đứng dậy để bày tỏ sự kính trọng đối với vị khách.
+
+### Notes
+
+**Do not memorize one Vietnamese meaning for all uses of `out of`.** `Out of love` = `vì tình yêu`; `out of the house` = `ra khỏi nhà`; `out of money` = `hết tiền`. For motives, `out of` often emphasizes the underlying feeling; `because of` more broadly gives a cause.
+
+---
+
+## 868. A short-term gain /ə ˌʃɔːtˈtɜːm ɡeɪn/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** lợi ích trước mắt, lợi ích ngắn hạn; khoản lợi thu được trong thời gian ngắn; mức tăng hoặc khoản lãi ngắn hạn (trong kinh tế, đầu tư hoặc số liệu)
+
+### Usage
+
+`A short-term gain` is a benefit or improvement received soon or over a relatively short period. In financial contexts, it can also be a profit or increase in value. The phrase often contrasts immediate benefit with a possible long-term cost.
+
+Common structures:
+
+- `seek/pursue short-term gains`: theo đuổi lợi ích trước mắt
+- `a short-term gain at the expense of + noun`: lợi trước mắt nhưng đánh đổi bằng điều gì
+- `short-term gains versus long-term benefits`: lợi ích ngắn hạn so với lợi ích lâu dài
+
+### Examples
+
+1. **The company cut training costs for a short-term gain.**  
+   → Công ty cắt giảm chi phí đào tạo để có lợi trước mắt.
+
+2. **We should not sacrifice our health for short-term gains.**  
+   → Chúng ta không nên đánh đổi sức khỏe để lấy những lợi ích trước mắt.
+
+3. **The investment produced a small short-term gain.**  
+   → Khoản đầu tư mang lại một khoản lãi nhỏ trong ngắn hạn.
+
+### Common collocations
+
+- **pursue short-term gains**: theo đuổi lợi ích ngắn hạn
+- **short-term financial gain**: lợi ích tài chính trước mắt
+- **at the expense of long-term growth**: phải đánh đổi bằng tăng trưởng dài hạn
+
+### Synonyms
+
+- **immediate benefit** /ɪˈmiː.di.ət ˈben.ɪ.fɪt/ _(noun phrase)_: lợi ích có được ngay, lợi ích trước mắt
+- **quick profit** /kwɪk ˈprɒf.ɪt/ _(noun phrase)_: khoản lợi nhuận kiếm được nhanh
+- **temporary advantage** /ˈtem.pər.ər.i ədˈvɑːn.tɪdʒ/ _(noun phrase)_: lợi thế tạm thời; không nhất thiết tạo ra tiền
+
+### Word family
+
+- **gain** /ɡeɪn/ _(noun/verb)_: sự gia tăng, lợi ích; đạt được, thu được  
+  _Example:_ She gained valuable experience.  
+  → Cô ấy tích lũy được kinh nghiệm quý báu.
+
+- **short-term** /ˌʃɔːtˈtɜːm/ _(adjective)_: ngắn hạn  
+  _Example:_ We need a short-term solution.  
+  → Chúng ta cần một giải pháp trước mắt.
+
+- **long-term** /ˌlɒŋˈtɜːm/ _(adjective)_: dài hạn, lâu dài  
+  _Example:_ Education offers long-term benefits.  
+  → Giáo dục mang lại những lợi ích lâu dài.
+
+### Notes
+
+`Gain` does not always mean `profit` or `tiền lời`; it may mean an improvement, benefit, or increase. Use `lợi ích trước mắt` in general life/ethics contexts and `khoản lãi ngắn hạn` when discussing money or investment. Before a noun, write `short-term` with a hyphen.
+
+---
+
+## 869. Strive /straɪv/
+
+- **Part of speech:** intransitive verb; formal
+- **Vietnamese meaning:** nỗ lực hết mình, cố gắng không ngừng; phấn đấu bền bỉ để đạt một mục tiêu, lý tưởng hoặc tiêu chuẩn; ra sức vượt qua khó khăn để đạt được điều gì
+
+### Usage
+
+`Strive` emphasizes making strong, sustained efforts towards a meaningful or difficult goal. It is slightly more formal than `try` and often appears in personal development, education, work, leadership, and ethics.
+
+Common structures:
+
+- `strive to + base verb`: nỗ lực, phấn đấu làm gì
+- `strive for + noun`: phấn đấu hướng tới điều gì
+- `strive towards + goal`: nỗ lực hướng tới một mục tiêu
+
+### Examples
+
+1. **She strives to become a better teacher every year.**  
+   → Cô ấy không ngừng phấn đấu để trở thành một giáo viên tốt hơn qua từng năm.
+
+2. **We should strive for fairness and honesty.**  
+   → Chúng ta nên phấn đấu vì sự công bằng và trung thực.
+
+3. **He continued to strive despite repeated setbacks.**  
+   → Anh ấy vẫn tiếp tục nỗ lực dù gặp thất bại hết lần này đến lần khác.
+
+### Common collocations
+
+- **strive for excellence**: phấn đấu đạt sự xuất sắc
+- **strive to improve**: nỗ lực cải thiện
+- **strive for success**: phấn đấu để thành công
+- **strive towards a goal**: bền bỉ hướng tới mục tiêu
+
+### Synonyms
+
+- **endeavour** /ɪnˈdev.ər/ _(verb)_: cố gắng, nỗ lực; trang trọng
+- **work hard** /wɜːk hɑːd/ _(verb phrase)_: chăm chỉ, nỗ lực làm việc
+- **persevere** /ˌpɜː.sɪˈvɪər/ _(verb)_: kiên trì bất chấp khó khăn; nhấn mạnh không bỏ cuộc
+
+### Word family
+
+- **striving** /ˈstraɪ.vɪŋ/ _(noun/verb form)_: sự cố gắng, nỗ lực phấn đấu; đang phấn đấu  
+  _Example:_ Her striving for improvement inspired others.  
+  → Nỗ lực không ngừng để tiến bộ của cô ấy đã truyền cảm hứng cho người khác.
+
+- **striver** /ˈstraɪ.vər/ _(noun)_: người luôn nỗ lực vươn lên (ít dùng hơn)  
+  _Example:_ She is a determined striver.  
+  → Cô ấy là người luôn quyết tâm phấn đấu vươn lên.
+
+- **strive** /straɪv/ _(verb)_: phấn đấu, nỗ lực hết sức  
+  _Example:_ They strive to provide better service.  
+  → Họ nỗ lực cung cấp dịch vụ tốt hơn.
+
+### Notes
+
+Common past forms are `strove` and `strived`; past participles include `striven` and `strived`. `Strive to **do** something` but `strive **for** something`. Compared with `try`, `strive` suggests more persistent and deliberate effort.
+
+---
+
+## 870. Bear the consequences of sth /beə ðə ˈkɒn.sɪ.kwən.sɪz əv/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** gánh chịu hậu quả của một hành động, quyết định hoặc sự việc; phải chịu những hệ quả, thường là bất lợi, do điều gì gây ra; chấp nhận chịu hậu quả do việc mình làm
+
+### Usage
+
+`Bear the consequences` means experiencing or having to accept the results of an action, especially unpleasant or costly ones. It is often used in moral discussions, responsibility, family life, and decision-making. The related expression `face the consequences` is more conversational.
+
+Common structures:
+
+- `bear the consequences of + action/decision`: gánh chịu hậu quả của hành động/quyết định
+- `bear the consequences for one's actions`: chịu hậu quả từ hành động của mình
+- `be prepared to bear the consequences`: sẵn sàng chấp nhận hậu quả
+
+### Examples
+
+1. **If you lie to your friends, you may have to bear the consequences.**  
+   → Nếu nói dối bạn bè, bạn có thể sẽ phải gánh chịu hậu quả.
+
+2. **The entire family bore the consequences of his reckless decisions.**  
+   → Cả gia đình đã phải gánh chịu hậu quả từ những quyết định liều lĩnh của anh ấy.
+
+### Common collocations
+
+- **bear the consequences**: gánh chịu hậu quả
+- **bear the consequences of a mistake**: chịu hậu quả của một sai lầm
+- **face the consequences of one's actions**: đối mặt với hậu quả do mình gây ra
+
+### Synonyms
+
+- **face the consequences** /feɪs ðə ˈkɒn.sɪ.kwən.sɪz/ _(phrase)_: đối mặt với hậu quả
+- **suffer the consequences** /ˈsʌf.ər ðə ˈkɒn.sɪ.kwən.sɪz/ _(phrase)_: chịu thiệt hại hoặc đau khổ vì hậu quả
+- **pay the price for** /peɪ ðə praɪs fɔːr/ _(idiom)_: phải trả giá cho điều gì
+
+### Word family
+
+- **bear** /beə/ _(irregular verb)_: chịu đựng, gánh vác; mang/chịu  
+  _Example:_ Parents should not have to bear all the costs.  
+  → Cha mẹ không nên phải gánh toàn bộ chi phí.
+
+- **consequence** /ˈkɒn.sɪ.kwəns/ _(noun)_: hậu quả, hệ quả  
+  _Example:_ Every decision has consequences.  
+  → Mỗi quyết định đều có những hệ quả.
+
+- **consequently** /ˈkɒn.sɪ.kwənt.li/ _(adverb)_: vì vậy, do đó, kết quả là  
+  _Example:_ He missed the deadline and consequently lost the opportunity.  
+  → Anh ấy bỏ lỡ hạn chót và vì thế đánh mất cơ hội.
+
+### Notes
+
+`Bear – bore – borne` are the key forms in this meaning. `Consequence` can be neutral (`hệ quả`) in isolation, but `bear the consequences` often implies **unpleasant results** (`gánh chịu hậu quả`). The phrase does not necessarily mean the person is legally guilty: an innocent person may also bear the consequences of someone else's actions.
+
+---
+
+## 871. Do sth with restraint /duː ˈsʌm.θɪŋ wɪð rɪˈstreɪnt/
+
+- **Part of speech:** verb phrase / adverbial construction
+- **Vietnamese meaning:** làm gì một cách có chừng mực, tiết chế; biết kiềm chế, tự chủ, không hành động hoặc thể hiện cảm xúc quá mức; hành động thận trọng, không thái quá
+
+### Usage
+
+`With restraint` describes acting with self-control rather than giving in to an impulse or reacting excessively. It commonly modifies specific verbs such as `speak`, `respond`, `behave`, or `act`. The fixed phrase `exercise restraint` means deliberately controlling your words or actions.
+
+Common structures:
+
+- `act/respond/speak with restraint`: hành động/phản ứng/nói năng có chừng mực
+- `exercise/show restraint`: kiềm chế, tỏ ra biết kiềm chế
+- `with great/considerable restraint`: với sự kiềm chế rất lớn
+
+### Examples
+
+1. **Even when he was angry, he responded with restraint.**  
+   → Ngay cả khi tức giận, anh ấy vẫn đáp lại một cách có chừng mực.
+
+2. **The teacher handled the argument with restraint.**  
+   → Giáo viên xử lý cuộc tranh cãi một cách bình tĩnh và biết kiềm chế.
+
+3. **We should exercise restraint when criticising others.**  
+   → Chúng ta nên biết tiết chế lời nói khi phê bình người khác.
+
+### Common collocations
+
+- **act with restraint**: hành động có chừng mực
+- **speak with restraint**: nói năng kiềm chế, chừng mực
+- **exercise restraint**: thực hành sự tự kiềm chế
+- **show great restraint**: thể hiện khả năng kiềm chế rất cao
+
+### Synonyms
+
+- **act with self-control** /ækt wɪð ˌself.kənˈtrəʊl/ _(phrase)_: hành động có khả năng tự kiểm soát
+- **show moderation** /ʃəʊ ˌmɒd.ərˈeɪ.ʃən/ _(phrase)_: biết điều độ, không quá mức
+- **hold back** /həʊld bæk/ _(phrasal verb)_: kìm lại, nén lại cảm xúc/hành động
+
+### Word family
+
+- **restrain** /rɪˈstreɪn/ _(verb)_: kiềm chế, ngăn giữ; khống chế ai/cái gì  
+  _Example:_ She restrained herself from shouting.  
+  → Cô ấy cố kiềm chế để không hét lên.
+
+- **restraint** /rɪˈstreɪnt/ _(noun)_: sự kiềm chế, tiết chế; sự hạn chế/ràng buộc trong ngữ cảnh khác  
+  _Example:_ He showed remarkable restraint during the dispute.  
+  → Anh ấy đã thể hiện sự kiềm chế đáng nể trong cuộc tranh cãi.
+
+- **restrained** /rɪˈstreɪnd/ _(adjective)_: điềm tĩnh, kiềm chế, không phô trương  
+  _Example:_ Her response was calm and restrained.  
+  → Cách cô ấy đáp lại rất bình tĩnh và có chừng mực.
+
+### Notes
+
+`Do something with restraint` is a general pattern, but **`act with restraint`, `respond with restraint`, and `exercise restraint`** are more natural expressions to memorise. `Restraint` can also mean a physical restriction or limitation; the intended meaning here is `sự tự kiềm chế`.
+
+---
+
+## 872. Refrain from doing sth /rɪˈfreɪn frəm ˈduː.ɪŋ/
+
+- **Part of speech:** verb-preposition construction; formal
+- **Vietnamese meaning:** kiềm chế để không làm điều gì; chủ động tránh/không thực hiện một hành động; nhịn không làm điều gì dù có thể muốn hoặc định làm
+
+### Usage
+
+`Refrain from` means deliberately choosing **not** to do something, usually out of self-control, politeness, or compliance with a rule. It is frequent on signs, in formal requests, and in discussions about proper behaviour.
+
+Common structures:
+
+- `refrain from + verb-ing`: tránh, kiềm chế không làm gì
+- `refrain from + noun`: không tham gia/không làm điều gì
+- `please refrain from + verb-ing`: vui lòng không ... (lời yêu cầu lịch sự, trang trọng)
+
+### Examples
+
+1. **Please refrain from using your phone during the examination.**  
+   → Vui lòng không sử dụng điện thoại trong thời gian làm bài thi.
+
+2. **He refrained from swearing even when he was angry.**  
+   → Anh ấy kiềm chế không chửi thề ngay cả khi đang tức giận.
+
+3. **She refrained from commenting on the private matter.**  
+   → Cô ấy chọn không bình luận về chuyện riêng tư đó.
+
+### Common collocations
+
+- **refrain from smoking**: không hút thuốc, kiềm chế không hút thuốc
+- **refrain from making comments**: tránh đưa ra bình luận
+- **refrain from using abusive language**: không sử dụng lời lẽ lăng mạ
+
+### Synonyms
+
+- **avoid doing something** /əˈvɔɪd ˈduː.ɪŋ/ _(phrase)_: tránh làm điều gì; rộng nghĩa hơn
+- **abstain from** /əbˈsteɪn frəm/ _(verb phrase)_: kiêng, không tham gia/không sử dụng thứ gì
+- **hold oneself back from** /həʊld wʌnˈself bæk frəm/ _(phrase)_: tự kiềm mình không làm gì
+
+### Word family
+
+- **refrain** /rɪˈfreɪn/ _(verb)_: kiềm chế, tránh không làm  
+  _Example:_ Please refrain from shouting.  
+  → Vui lòng không la hét.
+
+- **restraint** /rɪˈstreɪnt/ _(noun, related meaning)_: sự kiềm chế  
+  _Example:_ She showed restraint and said nothing.  
+  → Cô ấy kiềm chế và không nói gì.
+
+- **abstain** /əbˈsteɪn/ _(verb, related meaning)_: kiêng, không tham gia hoặc không sử dụng  
+  _Example:_ He decided to abstain from alcohol.  
+  → Anh ấy quyết định kiêng rượu bia.
+
+### Notes
+
+The `from` is a **preposition**, so use `refrain from **doing**`, not `refrain from do`. `Refrain` is more formal than `stop` or `avoid`. Also, `refrain` as a **noun** /rɪˈfreɪn/ can mean `điệp khúc` in music; that is a different meaning.
+
+---
+
+## 873. Abusive language /əˈbjuː.sɪv ˈlæŋ.ɡwɪdʒ/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** lời lẽ lăng mạ, xúc phạm hoặc miệt thị; những lời nói có tính công kích, sỉ nhục, đe dọa hoặc làm tổn thương người khác; ngôn từ mang tính bạo hành tinh thần trong ngữ cảnh nghiêm trọng
+
+### Usage
+
+`Abusive language` means words used to insult, attack, threaten, humiliate, or mistreat someone verbally. It may include swear words, but `abusive` is about **how language is used against someone**, not merely whether it contains profanity.
+
+Common structures:
+
+- `use abusive language towards/against someone`: dùng lời lẽ lăng mạ người nào
+- `be subjected to abusive language`: phải hứng chịu lời lẽ xúc phạm
+- `prohibit abusive language`: cấm sử dụng ngôn từ lăng mạ
+
+### Examples
+
+1. **The manager warned him not to use abusive language towards customers.**  
+   → Người quản lý cảnh cáo anh ấy không được dùng lời lẽ lăng mạ khách hàng.
+
+2. **No employee should have to tolerate abusive language at work.**  
+   → Không nhân viên nào đáng phải chịu đựng những lời lẽ xúc phạm tại nơi làm việc.
+
+3. **The child was upset by the abusive language used during the argument.**  
+   → Đứa trẻ buồn và sợ hãi vì những lời lăng mạ trong cuộc cãi vã.
+
+### Common collocations
+
+- **use abusive language**: dùng lời lẽ lăng mạ, xúc phạm
+- **a stream of abusive language**: một tràng lời lẽ lăng mạ
+- **a ban on abusive language**: lệnh cấm dùng ngôn từ xúc phạm
+- **abusive language towards someone**: lời lăng mạ nhắm vào ai
+
+### Synonyms
+
+- **insulting language** /ɪnˈsʌl.tɪŋ ˈlæŋ.ɡwɪdʒ/ _(noun phrase)_: lời lẽ xúc phạm
+- **offensive language** /əˈfen.sɪv ˈlæŋ.ɡwɪdʒ/ _(noun phrase)_: ngôn từ gây khó chịu, xúc phạm; rộng hơn
+- **verbal abuse** /ˈvɜː.bəl əˈbjuːs/ _(noun phrase)_: hành vi lăng mạ, xúc phạm/bạo hành bằng lời nói
+
+### Word family
+
+- **abuse** /əˈbjuːs/ _(noun)_; /əˈbjuːz/ _(verb)_: sự lạm dụng, ngược đãi, hành vi xúc phạm; lạm dụng, ngược đãi  
+  _Example:_ Verbal abuse can seriously affect someone's confidence.  
+  → Việc bị lăng mạ bằng lời nói có thể ảnh hưởng nghiêm trọng đến sự tự tin của một người.
+
+- **abusive** /əˈbjuː.sɪv/ _(adjective)_: có tính lạm dụng, ngược đãi; lăng mạ, xúc phạm  
+  _Example:_ The caller became abusive when asked to wait.  
+  → Người gọi điện bắt đầu buông lời lăng mạ khi bị yêu cầu chờ.
+
+- **abuser** /əˈbjuː.zər/ _(noun)_: người có hành vi ngược đãi, lạm dụng hoặc bạo hành  
+  _Example:_ The abuser repeatedly threatened the victim.  
+  → Người có hành vi bạo hành đã nhiều lần đe dọa nạn nhân. 
+
+### Notes
+
+`Abusive language` is **uncountable**; do not say `an abusive language` for one insult. `Swearing` (`chửi thề/văng tục`) and `abusive language` overlap, but are not identical: a person may swear without targeting anyone, while someone can insult another person without using swear words. `Swear` itself is already covered in entry **#407**.
+
+---
+
+## 874. Belittle sb /bɪˈlɪt.əl/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** hạ thấp, xem nhẹ giá trị hoặc năng lực của ai; coi thường, xem thường; nói hoặc làm điều gì khiến người khác cảm thấy mình kém cỏi, nhỏ bé hoặc không quan trọng; đánh giá thấp một thành tích, vấn đề hay nỗ lực
+
+### Usage
+
+`Belittle` means making someone or something seem less important, valuable, capable, or worthy of respect than they are. It often describes hurtful criticism, mockery, or dismissive behaviour.
+
+Common structures:
+
+- `belittle + someone`: hạ thấp, coi thường ai
+- `belittle someone's achievements/efforts`: xem nhẹ thành tích/nỗ lực của ai
+- `belittle someone for + reason`: hạ thấp ai vì lý do gì
+
+### Examples
+
+1. **You should never belittle someone for making a mistake.**  
+   → Bạn không nên hạ thấp hay coi thường người khác chỉ vì họ mắc lỗi.
+
+2. **His manager constantly belittled his achievements.**  
+   → Người quản lý của anh ấy liên tục xem nhẹ những thành tích mà anh ấy đạt được.
+
+3. **She felt hurt when her classmates belittled her ideas.**  
+   → Cô ấy thấy tổn thương khi các bạn cùng lớp coi thường ý tưởng của mình.
+
+### Common collocations
+
+- **belittle someone's achievements**: coi nhẹ thành tích của ai
+- **belittle someone's efforts**: xem thường công sức của ai
+- **belittle someone in public**: hạ thấp ai trước mặt mọi người
+
+### Synonyms
+
+- **look down on** /lʊk daʊn ɒn/ _(phrasal verb)_: coi thường, khinh thường ai
+- **demean** /dɪˈmiːn/ _(verb)_: hạ nhục, làm mất phẩm giá
+- **disparage** /dɪˈspær.ɪdʒ/ _(verb)_: nói xấu, hạ thấp giá trị hoặc uy tín của ai/cái gì
+
+### Word family
+
+- **belittle** /bɪˈlɪt.əl/ _(verb)_: hạ thấp, coi thường  
+  _Example:_ Do not belittle other people's work.  
+  → Đừng coi nhẹ công sức của người khác.
+
+- **belittling** /bɪˈlɪt.əl.ɪŋ/ _(adjective/noun form)_: mang tính hạ thấp, coi thường  
+  _Example:_ His belittling comments upset her.  
+  → Những lời nhận xét mang tính coi thường của anh ấy khiến cô ấy buồn.
+
+- **belittlement** /bɪˈlɪt.əl.mənt/ _(noun)_: sự hạ thấp, sự coi thường (ít gặp hơn)  
+  _Example:_ Repeated belittlement can damage a person's confidence.  
+  → Việc liên tục bị hạ thấp có thể làm tổn hại sự tự tin của một người.
+
+### Notes
+
+`Belittle` can target **a person, a person's achievements, or an issue**. It is stronger than simply `disagree with` or `criticise`: it implies treating something as unimportant or inferior, often in an insulting way. Translate it as `xem nhẹ` when the object is `achievements/efforts`, and `hạ thấp/coi thường` when it refers to a person.
+
+---
+
+## 875. A sense of dignity /ə sens əv ˈdɪɡ.nə.ti/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** ý thức về phẩm giá của bản thân; lòng tự trọng, cảm nhận rằng mình có giá trị và xứng đáng được tôn trọng; ý thức giữ gìn tư cách, sự đàng hoàng và phẩm giá
+
+### Usage
+
+`A sense of dignity` means an awareness of one's own worth and a desire to be treated with respect. It also suggests maintaining self-respect even in difficult circumstances. Related `human dignity` refers more broadly to the inherent worth of every human being.
+
+Common structures:
+
+- `maintain/preserve one's sense of dignity`: giữ gìn lòng tự trọng/phẩm giá
+- `restore someone's sense of dignity`: giúp ai lấy lại lòng tự trọng
+- `a strong sense of dignity`: ý thức sâu sắc về phẩm giá của bản thân
+
+### Examples
+
+1. **Everyone deserves to be treated with dignity and respect.**  
+   → Mọi người đều xứng đáng được đối xử đàng hoàng và được tôn trọng phẩm giá.
+
+2. **Despite losing his job, he maintained a strong sense of dignity.**  
+   → Dù mất việc, anh ấy vẫn giữ được lòng tự trọng và sự đàng hoàng của mình.
+
+3. **The programme helped older people regain a sense of dignity.**  
+   → Chương trình đã giúp người cao tuổi lấy lại cảm giác được tôn trọng và có giá trị.
+
+### Common collocations
+
+- **maintain a sense of dignity**: giữ gìn lòng tự trọng, phẩm giá
+- **regain one's sense of dignity**: lấy lại lòng tự trọng
+- **human dignity**: phẩm giá con người
+- **treat someone with dignity**: đối xử đàng hoàng và tôn trọng phẩm giá của ai
+
+### Synonyms
+
+- **self-respect** /ˌself.rɪˈspekt/ _(noun)_: lòng tự trọng; gần nghĩa khi nhấn mạnh tự đánh giá bản thân
+- **sense of self-worth** /sens əv ˌselfˈwɜːθ/ _(noun phrase)_: cảm nhận về giá trị bản thân
+- **personal dignity** /ˈpɜː.sən.əl ˈdɪɡ.nə.ti/ _(noun phrase)_: phẩm giá cá nhân
+
+### Word family
+
+- **dignity** /ˈdɪɡ.nə.ti/ _(noun)_: phẩm giá, sự trang nghiêm, tư cách đáng kính  
+  _Example:_ Every person has a right to dignity.  
+  → Mỗi người đều có quyền được tôn trọng phẩm giá.
+
+- **dignified** /ˈdɪɡ.nɪ.faɪd/ _(adjective)_: đàng hoàng, có phẩm giá, trang nghiêm  
+  _Example:_ She gave a calm and dignified response.  
+  → Cô ấy đáp lại một cách bình tĩnh và đàng hoàng.
+
+- **indignity** /ɪnˈdɪɡ.nə.ti/ _(noun)_: điều sỉ nhục, hành động làm tổn hại phẩm giá  
+  _Example:_ He refused to accept such indignity.  
+  → Anh ấy không chấp nhận sự sỉ nhục như thế.
+
+### Notes
+
+`A sense of dignity` is **not** the same as arrogance or exaggerated pride. It refers to self-worth and respect. `Self-esteem` is often `mức độ đánh giá tích cực về bản thân`, whereas `dignity` emphasizes inherent worth and respectful treatment. Translate `dignity` as `phẩm giá`, not automatically `danh dự` in every context.
+
+---
+
+## 876. Commitment to doing sth /kəˈmɪt.mənt tə ˈduː.ɪŋ/
+
+- **Part of speech:** countable/uncountable noun phrase
+- **Vietnamese meaning:** sự cam kết thực hiện một việc; quyết tâm theo đuổi một mục tiêu đến cùng; sự tận tâm, hết lòng đối với công việc, trách nhiệm hoặc giá trị nào đó; sự ràng buộc/trách nhiệm đã nhận (trong một số ngữ cảnh)
+
+### Usage
+
+`Commitment` can mean (1) a promise or decision to do something, (2) sustained dedication to a goal, responsibility, or relationship, or (3) an obligation that takes time or resources. In the pattern `commitment to + verb-ing`, `to` is a preposition. However, **`a commitment to do something`** is also grammatical when expressing a promise to perform a specific action.
+
+Common structures:
+
+- `a commitment to + noun/verb-ing`: sự cam kết/sự tận tâm với việc gì
+- `make a commitment to do something`: đưa ra lời cam kết sẽ làm gì
+- `show/demonstrate commitment to + noun/verb-ing`: thể hiện quyết tâm/tận tâm đối với điều gì
+- `be committed to + noun/verb-ing`: cam kết, quyết tâm hoặc tận tâm với việc gì
+
+### Examples
+
+1. **Her commitment to helping disadvantaged children is admirable.**  
+   → Sự tận tâm của cô ấy trong việc giúp đỡ trẻ em có hoàn cảnh khó khăn thật đáng ngưỡng mộ.
+
+2. **The company made a commitment to reduce plastic waste.**  
+   → Công ty đã đưa ra cam kết giảm rác thải nhựa.
+
+3. **Learning a language requires time and commitment.**  
+   → Học một ngôn ngữ đòi hỏi thời gian và sự kiên trì, quyết tâm gắn bó.
+
+4. **I cannot join another project because of my family commitments.**  
+   → Tôi không thể tham gia thêm dự án nào vì còn những trách nhiệm với gia đình.
+
+### Common collocations
+
+- **commitment to improving quality**: cam kết/quyết tâm nâng cao chất lượng
+- **strong commitment to one's work**: sự tận tâm cao đối với công việc
+- **make a commitment**: đưa ra lời cam kết
+- **honour/fulfil a commitment**: giữ lời/thực hiện cam kết
+- **family commitments**: những trách nhiệm, việc cần lo cho gia đình
+
+### Synonyms
+
+- **dedication** /ˌded.ɪˈkeɪ.ʃən/ _(noun)_: sự tận tâm, cống hiến; gần nghĩa với sự gắn bó lâu dài
+- **determination** /dɪˌtɜː.mɪˈneɪ.ʃən/ _(noun)_: quyết tâm; nhấn mạnh ý chí đạt mục tiêu
+- **pledge** /pledʒ/ _(noun)_: lời cam kết, lời hứa trang trọng
+- **obligation** /ˌɒb.lɪˈɡeɪ.ʃən/ _(noun)_: nghĩa vụ, trách nhiệm phải thực hiện; gần với nghĩa `a commitment` là điều đã nhận làm
+
+### Word family
+
+- **commit** /kəˈmɪt/ _(verb)_: cam kết dành thời gian/công sức; thực hiện/gây ra hành vi trong các nghĩa khác  
+  _Example:_ She committed herself to learning English.  
+  → Cô ấy quyết tâm dành tâm sức cho việc học tiếng Anh.
+
+- **committed** /kəˈmɪt.ɪd/ _(adjective)_: tận tâm, hết lòng, có quyết tâm  
+  _Example:_ He is a committed volunteer.  
+  → Anh ấy là một tình nguyện viên rất tận tâm.
+
+- **commitment** /kəˈmɪt.mənt/ _(noun)_: sự cam kết, quyết tâm, tận tâm; nghĩa vụ đã nhận  
+  _Example:_ The job requires a high level of commitment.  
+  → Công việc đòi hỏi mức độ tận tâm rất cao.
+
+### Notes
+
+Do not treat every `commitment` as a legally binding promise: it may mean personal **dedication** (`sự tận tâm`) or existing obligations (`những trách nhiệm phải lo`). Both `a commitment **to improving** quality` and `a commitment **to improve** quality` can be correct, with the former emphasizing dedication to an activity and the latter often expressing a specific promise or intention. Distinguish `commitment` from `commit a crime` (`phạm tội`), another meaning of the verb `commit`.
