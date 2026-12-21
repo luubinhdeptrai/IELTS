@@ -48892,7 +48892,7 @@ Do not omit `of` in `for the sake of something`. The shorter form `for your sake
 
 ### Usage
 
-`Virtue` can refer to moral goodness in general or a particular positive quality. In another common sense, it means a benefit or strength of a method, plan, or object. The expression `by virtue of` means *because of*, *thanks to*, or *on the basis of*, depending on context.
+`Virtue` can refer to moral goodness in general or a particular positive quality. In another common sense, it means a benefit or strength of a method, plan, or object. The expression `by virtue of` means _because of_, _thanks to_, or _on the basis of_, depending on context.
 
 Common structures:
 
@@ -49457,6 +49457,7 @@ Common structures:
 `Immoral` = `trái đạo đức`; `amoral` = `không xét đến hoặc không có ý thức về chuẩn mực đạo đức` (không hoàn toàn đồng nghĩa). Avoid translating every `immoral` as the strongly judgemental `đồi bại`. Unlike `illegal`, it expresses a moral judgment, not automatically a legal violation.
 
 ---
+
 ## 867. Out of sth /aʊt əv/
 
 - **Part of speech:** complex preposition / prepositional phrase
@@ -49861,7 +49862,7 @@ Common structures:
 
 - **abuser** /əˈbjuː.zər/ _(noun)_: người có hành vi ngược đãi, lạm dụng hoặc bạo hành  
   _Example:_ The abuser repeatedly threatened the victim.  
-  → Người có hành vi bạo hành đã nhiều lần đe dọa nạn nhân. 
+  → Người có hành vi bạo hành đã nhiều lần đe dọa nạn nhân.
 
 ### Notes
 
@@ -50048,3 +50049,1000 @@ Common structures:
 ### Notes
 
 Do not treat every `commitment` as a legally binding promise: it may mean personal **dedication** (`sự tận tâm`) or existing obligations (`những trách nhiệm phải lo`). Both `a commitment **to improving** quality` and `a commitment **to improve** quality` can be correct, with the former emphasizing dedication to an activity and the latter often expressing a specific promise or intention. Distinguish `commitment` from `commit a crime` (`phạm tội`), another meaning of the verb `commit`.
+
+---
+
+## 877. Care about /ker əˈbaʊt/
+
+- **Part of speech:** phrasal verb / verb–preposition construction
+- **Vietnamese meaning:** quan tâm đến, để tâm đến ai/điều gì; coi điều gì là quan trọng đối với mình; lo lắng cho, muốn điều tốt đẹp đến với ai
+
+### Usage
+
+`Care about` means that someone or something matters to you. When talking about a person, it commonly expresses affection and concern for their feelings or well-being. With a subject such as the environment or a project, it means considering that subject important. Negatives like `don't care about` can imply indifference.
+
+Common structures:
+
+- `care about + person`: quan tâm, lo lắng cho ai
+- `care about + noun/issue`: coi một điều/vấn đề là quan trọng, để tâm đến
+- `care about + what/how/whether ...`: quan tâm đến điều gì/cách thức/liệu điều gì xảy ra
+
+### Examples
+
+1. **I care about my parents, so I try not to make them worry.**  
+   → Tôi quan tâm đến cha mẹ nên cố gắng không để họ phải lo lắng.
+
+2. **She cares deeply about animal welfare.**  
+   → Cô ấy rất quan tâm đến phúc lợi động vật.
+
+3. **He doesn't care about what other people think of his clothes.**  
+   → Anh ấy không để tâm đến việc người khác nghĩ gì về quần áo của mình.
+
+### Common collocations
+
+- **care deeply about someone**: rất quan tâm, yêu thương ai
+- **care about other people's feelings**: quan tâm đến cảm xúc của người khác
+- **care about the environment**: quan tâm đến môi trường
+
+### Synonyms
+
+- **be concerned about** /bi kənˈsɝːnd əˈbaʊt/ _(phrase)_: quan tâm hoặc lo lắng về; thường nhấn mạnh sự lo ngại
+- **value** /ˈvæl.juː/ _(verb)_: coi trọng, trân trọng
+- **give a damn about** /ɡɪv ə dæm əˈbaʊt/ _(informal phrase)_: quan tâm, để tâm; thường dùng trong câu phủ định, hơi suồng sã
+
+### Word family
+
+- **care** /ker/ _(noun/verb)_: sự quan tâm, chăm sóc; quan tâm  
+  _Example:_ Children need love and care.  
+  → Trẻ em cần tình yêu thương và sự chăm sóc.
+
+- **caring** /ˈker.ɪŋ/ _(adjective)_: biết quan tâm, chu đáo  
+  _Example:_ She is a caring friend.  
+  → Cô ấy là một người bạn rất biết quan tâm.
+
+- **careless** /ˈker.ləs/ _(adjective)_: bất cẩn, thiếu cẩn thận  
+  _Example:_ A careless mistake caused the problem.  
+  → Một sai sót bất cẩn đã gây ra vấn đề.
+
+### Notes
+
+`Care about` focuses on **feelings and importance**, not necessarily practical care. `I care about my grandmother` means I love and worry about her; `I take care of my grandmother` means I help look after her needs. Both can be true, but they are not identical.
+
+---
+
+## 878. Care for /ker fɔːr/; Take care of /teɪk ker əv/; Look after /lʊk ˈæf.tɚ/
+
+- **Part of speech:** verb–preposition constructions / phrasal verbs
+- **Vietnamese meaning:** chăm sóc, trông nom, chăm lo cho người hoặc vật; `take care of` còn có nghĩa là lo liệu, xử lý một việc; `care for` còn có nghĩa là thích hoặc muốn điều gì (thường trong câu phủ định, câu hỏi, lời mời)
+
+### Usage
+
+All three expressions can describe giving practical help or attention to a child, an older person, an animal, or someone who is ill. `Look after` is especially common in British English; `take care of` is widely used in both British and American English; `care for` can sound more formal when referring to caregiving. They are **not exact synonyms in every situation**.
+
+Common structures:
+
+- `care for / take care of / look after + someone`: chăm sóc, trông nom ai
+- `take care of + task/problem`: lo liệu, xử lý công việc/vấn đề
+- `not care for + something/someone`: không thích lắm điều gì/ai
+- `Would you care for + something?`: Bạn có muốn dùng/uống gì không? (lịch sự, hơi trang trọng)
+
+### Examples
+
+1. **She takes care of her grandmother every weekend.**  
+   → Cuối tuần nào cô ấy cũng chăm sóc bà của mình.
+
+2. **Could you look after my cat while I'm away?**  
+   → Bạn có thể trông giúp con mèo của tôi khi tôi đi vắng không?
+
+3. **I'll take care of the paperwork tomorrow.**  
+   → Ngày mai tôi sẽ lo liệu phần giấy tờ.
+
+4. **I don't really care for very spicy food.**  
+   → Tôi không thích đồ ăn quá cay lắm.
+
+### Common collocations
+
+- **care for elderly relatives**: chăm sóc người thân lớn tuổi
+- **take care of a child**: chăm sóc một đứa trẻ
+- **look after someone's pets**: trông thú cưng giúp ai
+- **take care of a problem**: xử lý một vấn đề
+
+### Synonyms
+
+- **nurse** /nɝːs/ _(verb)_: chăm sóc, săn sóc người bị bệnh
+- **tend to** /tend tuː/ _(verb phrase)_: chăm nom, săn sóc (người bệnh, cây cối...)
+- **watch over** /wɑːtʃ ˈoʊ.vɚ/ _(phrasal verb)_: trông chừng, bảo vệ ai
+
+### Word family
+
+- **caregiver** /ˈkerˌɡɪv.ɚ/ _(noun)_: người chăm sóc  
+  _Example:_ Her father needs a full-time caregiver.  
+  → Cha cô ấy cần một người chăm sóc toàn thời gian.
+
+- **care** /ker/ _(noun/verb)_: sự chăm sóc; chăm sóc  
+  _Example:_ The child needs proper care.  
+  → Đứa trẻ cần được chăm sóc đúng cách.
+
+- **caretaker** /ˈkerˌteɪ.kɚ/ _(noun)_: người trông coi, chăm nom tài sản hoặc người khác  
+  _Example:_ The caretaker checks the building every evening.  
+  → Người trông coi kiểm tra tòa nhà mỗi tối.
+
+### Notes
+
+`Take care of` is broader than `look after` because it can mean **handle a task**: `I'll take care of it` = _Để tôi lo việc đó_. `I don't care for coffee` usually means _Tôi không thích cà phê lắm_, not _Tôi không chăm sóc cà phê_. `Take care!` used alone means _Giữ gìn sức khỏe nhé!_ or _Bảo trọng nhé!_
+
+---
+
+## 879. Help someone out /help ˈsʌm.wʌn aʊt/
+
+- **Part of speech:** separable phrasal verb
+- **Vietnamese meaning:** giúp đỡ ai lúc họ đang gặp khó khăn hoặc cần hỗ trợ; giúp ai một tay để giải quyết việc cụ thể
+
+### Usage
+
+`Help someone out` is informal and friendly. It often emphasizes helping a person deal with a problem, complete a task, or get through a difficult situation. It is close to `help`, but `out` highlights the practical support that improves the person's situation.
+
+Common structures:
+
+- `help someone out with + something`: giúp ai một tay về việc gì
+- `help someone out by + verb-ing`: giúp ai bằng cách làm gì
+- `Could you help me out?`: Bạn giúp mình một tay được không?
+
+### Examples
+
+1. **Can you help me out with this assignment?**  
+   → Bạn giúp mình một tay làm bài tập này được không?
+
+2. **My sister helped me out when I was short of money.**  
+   → Chị gái đã giúp tôi khi tôi thiếu tiền.
+
+3. **Thanks for helping us out with the move.**  
+   → Cảm ơn bạn đã giúp chúng tôi chuyển nhà.
+
+### Common collocations
+
+- **help a friend out**: giúp bạn lúc cần
+- **help someone out financially**: hỗ trợ ai về tiền bạc
+- **help someone out of a difficult situation**: giúp ai thoát khỏi tình huống khó khăn
+
+### Synonyms
+
+- **lend someone a hand** /lend ˈsʌm.wʌn ə hænd/ _(idiom)_: giúp ai một tay
+- **give someone a hand** /ɡɪv ˈsʌm.wʌn ə hænd/ _(idiom)_: phụ giúp ai
+- **assist** /əˈsɪst/ _(verb)_: hỗ trợ, giúp đỡ; trang trọng hơn
+
+### Word family
+
+- **help** /help/ _(noun/verb)_: sự giúp đỡ; giúp đỡ  
+  _Example:_ I need some help with my homework.  
+  → Tôi cần được giúp một chút với bài tập về nhà.
+
+- **helpful** /ˈhelp.fəl/ _(adjective)_: hữu ích; hay giúp đỡ  
+  _Example:_ Her advice was very helpful.  
+  → Lời khuyên của cô ấy rất hữu ích.
+
+- **helper** /ˈhelp.ɚ/ _(noun)_: người phụ giúp  
+  _Example:_ We need another helper at the event.  
+  → Chúng tôi cần thêm một người phụ giúp ở sự kiện.
+
+### Notes
+
+This phrasal verb is separable: `help me out` is natural; `help out me` is incorrect. `Help out` can also be used without an object: `I helped out at the school fair` = _Tôi phụ giúp ở hội chợ của trường_.
+
+---
+
+## 880. There's more to X than Y /ðerz mɔːr tə ... ðæn .../
+
+- **Part of speech:** sentence pattern / comparative construction
+- **Vietnamese meaning:** X còn bao hàm nhiều điều hơn chỉ Y; X không chỉ đơn giản là Y; để thực sự hiểu hoặc làm tốt X thì chỉ Y thôi là chưa đủ
+
+### Usage
+
+Use `There's more to X than Y` to say that a subject, role, experience, or activity is broader or more complex than one obvious aspect. The speaker is **not denying** that Y matters; they are saying Y is only part of X. Here `to` is a preposition and can be followed by a noun or a gerund (`-ing`).
+
+Common structures:
+
+- `There's more to + noun + than + noun/clause`: X còn nhiều khía cạnh hơn Y
+- `There's more to + verb-ing + than + verb-ing`: việc X không chỉ là việc Y
+- `There's more to life than + noun/verb-ing`: cuộc sống còn nhiều điều khác ngoài...
+
+### Examples
+
+1. **There's more to being a good son or daughter than buying gifts for your parents.**  
+   → Để là một người con tốt, chỉ mua quà cho cha mẹ thôi là chưa đủ.
+
+2. **There's more to learning English than memorizing words.**  
+   → Học tiếng Anh không chỉ đơn thuần là học thuộc từ vựng.
+
+3. **There's more to a good friendship than spending time together.**  
+   → Một tình bạn tốt không chỉ dừng ở việc dành thời gian bên nhau.
+
+### Common collocations
+
+- **there's more to life than money**: cuộc sống còn nhiều điều đáng quan tâm hơn tiền bạc
+- **there's more to success than talent**: thành công không chỉ dựa vào tài năng
+- **there's more to being a parent than...**: làm cha mẹ không chỉ là...
+
+### Synonyms
+
+- **X involves more than Y** /ɪnˈvɑːlvz mɔːr ðæn/ _(sentence pattern)_: X bao gồm nhiều điều hơn Y
+- **X isn't just about Y** /ˈɪz.ənt dʒʌst əˈbaʊt/ _(sentence pattern)_: X không chỉ xoay quanh Y
+- **X goes beyond Y** /ɡoʊz bɪˈjɑːnd/ _(sentence pattern)_: X vượt ra ngoài phạm vi Y
+
+### Word family
+
+- **more** /mɔːr/ _(determiner/pronoun/adverb)_: nhiều hơn; hơn nữa  
+  _Example:_ We need more time to decide.  
+  → Chúng ta cần thêm thời gian để quyết định.
+
+- **meaningful** /ˈmiː.nɪŋ.fəl/ _(adjective; related concept, not derived form)_: có ý nghĩa  
+  _Example:_ Meaningful relationships require trust.  
+  → Những mối quan hệ có ý nghĩa cần sự tin tưởng.
+
+### Notes
+
+This is a **sentence pattern**, so it has no single dedicated word family; the items above are related vocabulary, not morphological derivatives of the whole expression. Compare `There's more to X than Y` (X is more complex) with `X is better than Y` (X is superior): the meanings are different. Common mistake: write `more to being`, not `more to be`, when the following idea is a gerund.
+
+---
+
+## 881. Get hooked (on something) /ɡet hʊkt ɑːn/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** trở nên mê mẩn, bị cuốn vào hoặc rất thích một thứ đến mức khó dứt ra; nghiện hoặc lệ thuộc vào thứ gì (đặc biệt khi nói về chất gây nghiện)
+
+### Usage
+
+`Get hooked on` often means starting to like an activity, game, show, or hobby so much that you keep wanting more. Depending on context, it can be playful (_mê một bộ phim_) or serious (_nghiện ma túy_). `Get` highlights the **change into** that state; `be hooked` describes the state itself.
+
+Common structures:
+
+- `get hooked on + noun/verb-ing`: bắt đầu mê mẩn/nghiện điều gì
+- `be hooked on + something`: đang mê mẩn hoặc nghiện điều gì
+- `get someone hooked on + something`: khiến ai mê mẩn/nghiện điều gì
+
+### Examples
+
+1. **I got hooked on that TV series after the first episode.**  
+   → Tôi mê luôn bộ phim truyền hình đó ngay sau tập đầu tiên.
+
+2. **He got hooked on playing online games.**  
+   → Anh ấy trở nên mê mẩn việc chơi game trực tuyến.
+
+3. **Some people become hooked on nicotine.**  
+   → Một số người trở nên nghiện nicotine.
+
+### Common collocations
+
+- **get hooked on a TV show**: mê một chương trình truyền hình
+- **be hooked on video games**: mê mẩn hoặc nghiện trò chơi điện tử
+- **get hooked on drugs**: nghiện ma túy
+
+### Synonyms
+
+- **become addicted to** /bɪˈkʌm əˈdɪk.tɪd tuː/ _(phrase)_: trở nên nghiện, lệ thuộc; mạnh hơn và thường nghiêm trọng hơn
+- **be obsessed with** /bi əbˈsest wɪð/ _(phrase)_: bị ám ảnh, quá mê mẩn một điều
+- **be captivated by** /bi ˈkæp.tɪ.veɪ.tɪd baɪ/ _(phrase)_: bị hấp dẫn, lôi cuốn
+
+### Word family
+
+- **hook** /hʊk/ _(noun/verb)_: cái móc; móc, lôi cuốn  
+  _Example:_ The opening scene hooked me immediately.  
+  → Cảnh mở đầu cuốn hút tôi ngay lập tức.
+
+- **hooked** /hʊkt/ _(adjective)_: mê mẩn, nghiện; có dạng móc cong (nghĩa khác)  
+  _Example:_ I'm hooked on this podcast.  
+  → Tôi mê chương trình podcast này rồi.
+
+- **hooking** /ˈhʊk.ɪŋ/ _(verb form)_: đang lôi cuốn/móc vào  
+  _Example:_ The game is hooking new players.  
+  → Trò chơi đang thu hút và khiến nhiều người chơi mới mê mẩn.
+
+### Notes
+
+`Hooked on` can be casual enthusiasm; **do not automatically translate it as a medical addiction**. In serious healthcare contexts, `addicted to` may be more precise. The preposition is `on`, not `in`: `hooked on a game`.
+
+---
+
+## 882. Go around + doing something /ɡoʊ əˈraʊnd/
+
+- **Part of speech:** idiomatic verb pattern
+- **Vietnamese meaning:** cứ đi đây đi đó làm một việc gì; thường xuyên hoặc vô tư làm một việc (thường bị chê trách); làm việc gì khắp nơi hay với nhiều người
+
+### Usage
+
+`Go around doing something` describes a habitual or repeated behaviour. It often carries criticism when the activity is unkind, careless, annoying, or inappropriate. In `Life's too short to go around picking fights`, it means _cuộc đời quá ngắn để cứ đi kiếm chuyện gây gổ với người khác_.
+
+Common structures:
+
+- `go around + verb-ing`: cứ làm việc gì hết chỗ này đến chỗ khác
+- `go around telling/saying + ...`: cứ đi nói với mọi người rằng...
+- `don't go around + verb-ing`: đừng cứ đi làm việc gì một cách bừa bãi
+
+### Examples
+
+1. **Life's too short to go around picking fights.**  
+   → Cuộc đời quá ngắn để cứ đi gây gổ, kiếm chuyện với người khác.
+
+2. **He goes around telling everyone that he's a millionaire.**  
+   → Anh ta cứ đi khoe với mọi người rằng mình là triệu phú.
+
+3. **Don't go around blaming people without evidence.**  
+   → Đừng cứ đi đổ lỗi cho người khác khi không có bằng chứng.
+
+### Common collocations
+
+- **go around picking fights**: cứ đi kiếm chuyện gây gổ
+- **go around spreading rumours**: đi tung tin đồn khắp nơi
+- **go around telling everyone**: đi nói với hết người này đến người khác
+
+### Synonyms
+
+- **keep doing something** /kiːp ˈduː.ɪŋ/ _(pattern)_: cứ tiếp tục làm điều gì
+- **constantly do something** /ˈkɑːn.stənt.li/ _(pattern)_: liên tục làm điều gì
+- **go about doing something** /ɡoʊ əˈbaʊt/ _(pattern)_: tiến hành việc gì theo cách nào đó; không nhất thiết mang nghĩa chê trách
+
+### Word family
+
+- **go** /ɡoʊ/ _(verb)_: đi, di chuyển  
+  _Example:_ I go to school by bus.  
+  → Tôi đi học bằng xe buýt.
+
+- **around** /əˈraʊnd/ _(adverb/preposition)_: xung quanh; đây đó  
+  _Example:_ We walked around the park.  
+  → Chúng tôi đi dạo quanh công viên.
+
+- **go around** /ɡoʊ əˈraʊnd/ _(phrasal verb; other meaning)_: đi vòng quanh; lưu truyền; đủ để chia  
+  _Example:_ There's enough food to go around.  
+  → Có đủ đồ ăn cho mọi người.
+
+### Notes
+
+`Go around doing` is **not the same as** `go around something` (_đi vòng quanh một vật_), and it is not merely `go + around + V-ing` describing physical travel. The entire pattern is idiomatic. The `-ing` form is essential: say `go around making trouble`, not `go around make trouble`.
+
+---
+
+## 883. Buck; a quick buck /bʌk/; /ə kwɪk bʌk/
+
+- **Part of speech:** countable informal noun; idiomatic noun phrase
+- **Vietnamese meaning:** `buck`: một đô la Mỹ (cách nói thân mật); `a quick buck`: khoản tiền kiếm được nhanh chóng, tiền kiếm nhanh, thường hàm ý ham lợi trước mắt hoặc không quá quan tâm cách kiếm; `buck` còn có nghĩa là con đực của một số loài động vật, hoặc trách nhiệm trong thành ngữ `pass the buck`
+
+### Usage
+
+In informal American English, `buck` means one US dollar (`ten bucks` = _mười đô_). `Make a quick buck` means to earn money quickly, often with a hint of opportunism or questionable priorities, although the activity is **not necessarily illegal**. Other meanings of `buck` are unrelated to money.
+
+Common structures:
+
+- `X bucks`: X đô la (thân mật)
+- `make/earn a quick buck`: kiếm tiền nhanh, kiếm một khoản lợi trước mắt
+- `pass the buck (to someone)`: đùn đẩy trách nhiệm (cho ai)
+- `the buck stops here`: trách nhiệm cuối cùng thuộc về tôi/người ở đây
+
+### Examples
+
+1. **I paid twenty bucks for this book.**  
+   → Tôi mua cuốn sách này hết hai mươi đô.
+
+2. **He lied to customers just to make a quick buck.**  
+   → Anh ta nói dối khách hàng chỉ để kiếm chút tiền nhanh chóng.
+
+3. **Don't pass the buck when you make a mistake.**  
+   → Khi mắc lỗi, đừng đùn đẩy trách nhiệm.
+
+### Common collocations
+
+- **a few bucks**: vài đô la
+- **make a quick buck**: kiếm tiền nhanh, kiếm lợi trước mắt
+- **pass the buck**: đổ/đùn đẩy trách nhiệm
+
+### Synonyms
+
+- **dollar** /ˈdɑː.lɚ/ _(noun)_: đô la (trung tính; nghĩa tiền)
+- **easy money** /ˈiː.zi ˈmʌn.i/ _(noun phrase)_: tiền kiếm dễ dàng; không nhất thiết kiếm nhanh
+- **fast cash** /fæst kæʃ/ _(informal noun phrase)_: tiền mặt kiếm được nhanh
+
+### Word family
+
+- **bucks** /bʌks/ _(plural noun)_: những đô la (cách nói thân mật)  
+  _Example:_ The ticket costs five bucks.  
+  → Vé có giá năm đô.
+
+- **buck** /bʌk/ _(verb)_: chống lại, phản kháng; (động vật) nhảy chồm, hất người cưỡi  
+  _Example:_ The company tried to buck the trend.  
+  → Công ty cố đi ngược xu hướng.
+
+- **buck** /bʌk/ _(noun; animal)_: con đực của một số loài như hươu, nai, thỏ  
+  _Example:_ We saw a buck in the forest.  
+  → Chúng tôi nhìn thấy một con hươu đực trong rừng.
+
+### Notes
+
+`A quick buck` often sounds slightly disapproving, but it does **not automatically mean illegal money**. `Buck` as a US dollar is informal; use `dollars` in formal financial documents. `A quick buck` is singular as an idiomatic phrase even when describing earnings greater than one dollar.
+
+---
+
+## 884. Mess up /mes ʌp/
+
+- **Part of speech:** separable phrasal verb; informal
+- **Vietnamese meaning:** làm hỏng, làm rối tung một việc hoặc tình huống; mắc lỗi, làm sai; làm đảo lộn hoặc gây ảnh hưởng xấu đến cuộc sống, kế hoạch, cảm xúc của ai; `mess up` (không tân ngữ): làm hỏng việc, phạm sai lầm
+
+### Usage
+
+`Mess up` is very common in everyday English. With an object, it often means ruining a plan, task, or relationship, or making something untidy. Without an object, `I messed up` means _Tôi làm sai rồi / Tôi đã gây ra rắc rối_. The phrase is informal and can convey regret.
+
+Common structures:
+
+- `mess up + noun` / `mess + noun + up`: làm hỏng hoặc làm rối tung điều gì
+- `mess something up badly`: làm hỏng việc nghiêm trọng
+- `mess up someone's plans/life`: làm đảo lộn kế hoạch/cuộc sống của ai
+- `I messed up`: tôi làm sai, tôi gây ra chuyện rồi
+
+### Examples
+
+1. **I messed up my presentation because I was nervous.**  
+   → Tôi làm hỏng phần thuyết trình vì quá hồi hộp.
+
+2. **I know I messed up, and I'm sorry.**  
+   → Tôi biết mình đã làm sai, và tôi xin lỗi.
+
+3. **The sudden change messed up our travel plans.**  
+   → Sự thay đổi đột ngột khiến kế hoạch đi chơi của chúng tôi bị đảo lộn.
+
+### Common collocations
+
+- **mess up a relationship**: làm rạn nứt/hỏng một mối quan hệ
+- **mess up an exam**: làm bài thi tệ, làm hỏng bài thi
+- **mess things up**: làm mọi chuyện rối tung, hỏng bét
+
+### Synonyms
+
+- **screw up** /skruː ʌp/ _(informal phrasal verb)_: làm hỏng việc, phạm lỗi; hơi mạnh hơn `mess up`
+- **ruin** /ˈruː.ɪn/ _(verb)_: phá hỏng, hủy hoại
+- **make a mistake** /meɪk ə mɪˈsteɪk/ _(phrase)_: mắc lỗi (trung tính hơn)
+
+### Word family
+
+- **mess** /mes/ _(noun)_: mớ hỗn độn, tình trạng rối ren  
+  _Example:_ My desk is a mess.  
+  → Bàn làm việc của tôi bừa bộn quá.
+
+- **messy** /ˈmes.i/ _(adjective)_: bừa bộn, lộn xộn; phức tạp, rắc rối  
+  _Example:_ Their breakup was messy.  
+  → Cuộc chia tay của họ rất rắc rối.
+
+- **messed-up** /ˌmest ˈʌp/ _(adjective; informal)_: rối ren, có vấn đề nghiêm trọng  
+  _Example:_ The situation is really messed-up.  
+  → Tình hình thực sự rất rối ren.
+
+### Notes
+
+`Mess up` is separable: `mess it up`, not `mess up it`. Compare `mess up` (_làm hỏng, làm rối_) with `mess around` (_lãng phí thời gian, đùa nghịch, không nghiêm túc_), which has different meanings.
+
+---
+
+## 885. It's up to someone to do something /ɪts ʌp tə ˈsʌm.wʌn tə duː ˈsʌm.θɪŋ/
+
+- **Part of speech:** idiomatic sentence pattern
+- **Vietnamese meaning:** việc làm gì là trách nhiệm của ai; chính ai phải tự quyết định hoặc đứng ra thực hiện việc gì; tùy ai quyết định
+
+### Usage
+
+`It's up to someone to do something` identifies who has responsibility or the power to decide. Depending on context, it means either _ai đó có trách nhiệm làm_ or _việc đó tùy vào quyết định của ai_. `It's up to you` can mean _Tùy bạn_ without implying an obligation.
+
+Common structures:
+
+- `It's up to + person + to + verb`: ai đó có trách nhiệm/quyền quyết định làm gì
+- `It's up to + person`: tùy ai, do ai quyết
+- `It's up to + person + whether/when/how ...`: ai đó quyết định liệu/khi nào/bằng cách nào...
+
+### Examples
+
+1. **It's up to you to decide whether to accept the offer.**  
+   → Việc có nhận lời đề nghị hay không là do bạn quyết định.
+
+2. **It's up to parents to teach their children good manners.**  
+   → Cha mẹ có trách nhiệm dạy con cách cư xử đúng mực.
+
+3. **We can leave now or later. It's up to you.**  
+   → Chúng ta có thể đi bây giờ hoặc lát nữa. Tùy bạn.
+
+### Common collocations
+
+- **it's up to you**: tùy bạn, do bạn quyết
+- **it's up to the manager to decide**: quản lý là người có trách nhiệm/quyền đưa ra quyết định
+- **it's entirely up to you**: hoàn toàn tùy bạn
+
+### Synonyms
+
+- **be someone's responsibility** /bi ˈsʌm.wʌnz rɪˌspɑːn.səˈbɪl.ə.ti/ _(phrase)_: là trách nhiệm của ai
+- **be someone's decision** /bi ˈsʌm.wʌnz dɪˈsɪʒ.ən/ _(phrase)_: do ai quyết định
+- **be for someone to decide** /bi fɔːr ˈsʌm.wʌn tə dɪˈsaɪd/ _(phrase)_: thuộc quyền quyết định của ai
+
+### Word family
+
+- **decide** /dɪˈsaɪd/ _(verb; related concept)_: quyết định  
+  _Example:_ You need to decide what matters most.  
+  → Bạn cần quyết định điều gì quan trọng nhất.
+
+- **responsibility** /rɪˌspɑːn.səˈbɪl.ə.ti/ _(noun; related concept)_: trách nhiệm  
+  _Example:_ It's my responsibility to finish the task.  
+  → Hoàn thành nhiệm vụ là trách nhiệm của tôi.
+
+### Notes
+
+The correct form is **`It's up to ...`**, not `It up to ...`; `It's` means `It is`. This is an idiomatic pattern, not a single word with a direct word family; the entries above are related concepts. Do not confuse it with `be up to something` meaning _đang làm điều gì_ or sometimes _đang mưu tính điều gì_: `What are you up to?` = _Bạn đang làm gì đấy?_
+
+---
+
+## 886. Go beyond /ɡoʊ bɪˈjɑːnd/
+
+- **Part of speech:** verb–preposition construction
+- **Vietnamese meaning:** vượt ra ngoài phạm vi, giới hạn hoặc mức độ của điều gì; không chỉ dừng lại ở điều gì; vượt quá kỳ vọng hoặc tiêu chuẩn
+
+### Usage
+
+`Go beyond` means exceeding a limit, expectation, simple definition, or narrow requirement. It can be literal (crossing a physical boundary) but is more often figurative in discussions of personal growth, work, education, or relationships. It commonly suggests that something involves **more than** the stated minimum.
+
+Common structures:
+
+- `go beyond + noun`: vượt ra ngoài điều gì
+- `go beyond expectations`: vượt kỳ vọng
+- `go beyond + verb-ing`: không chỉ dừng ở việc làm gì
+- `go beyond the scope/limits of something`: vượt quá phạm vi/giới hạn của điều gì
+
+### Examples
+
+1. **Being a good friend goes beyond giving someone gifts.**  
+   → Làm một người bạn tốt không chỉ dừng lại ở việc tặng quà cho người khác.
+
+2. **Her performance went beyond our expectations.**  
+   → Thành tích của cô ấy vượt ngoài mong đợi của chúng tôi.
+
+3. **This question goes beyond the scope of today's lesson.**  
+   → Câu hỏi này nằm ngoài phạm vi bài học hôm nay.
+
+### Common collocations
+
+- **go beyond expectations**: vượt ngoài mong đợi
+- **go beyond the basics**: vượt qua mức kiến thức cơ bản
+- **go beyond one's duties**: làm nhiều hơn phạm vi trách nhiệm được giao
+
+### Synonyms
+
+- **exceed** /ɪkˈsiːd/ _(verb)_: vượt quá một mức, giới hạn
+- **surpass** /sɚˈpæs/ _(verb)_: vượt trội, vượt hơn về thành tích, chất lượng
+- **extend beyond** /ɪkˈstend bɪˈjɑːnd/ _(phrase)_: vượt ra ngoài phạm vi hoặc thời gian
+
+### Word family
+
+- **beyond** /bɪˈjɑːnd/ _(preposition/adverb)_: bên kia; vượt ngoài  
+  _Example:_ The village lies beyond the river.  
+  → Ngôi làng nằm bên kia con sông.
+
+- **go** /ɡoʊ/ _(verb)_: đi; tiến triển  
+  _Example:_ The meeting went well.  
+  → Cuộc họp diễn ra suôn sẻ.
+
+- **go beyond** /ɡoʊ bɪˈjɑːnd/ _(verb phrase)_: vượt quá, không chỉ dừng ở  
+  _Example:_ We need to go beyond short-term solutions.  
+  → Chúng ta cần vượt ra khỏi các giải pháp ngắn hạn.
+
+### Notes
+
+`Go beyond` is followed by a **noun** or `verb-ing` because `beyond` is a preposition. Say `go beyond memorizing vocabulary`, not `go beyond memorize vocabulary`. Compare `go beyond` (_vượt quá_) and `go through` (_trải qua; xem xét; đi xuyên qua_): they have distinct meanings.
+
+---
+
+## 887. Growing up /ˈɡroʊ.ɪŋ ʌp/
+
+- **Part of speech:** gerund / participial phrase from the phrasal verb `grow up`
+- **Vietnamese meaning:** quá trình lớn lên, trưởng thành; khi còn nhỏ, trong những năm tháng tuổi thơ (khi dùng đầu câu kể lại quá khứ); dần trở nên chín chắn hơn
+
+### Usage
+
+`Grow up` means developing from childhood into adulthood or becoming more mature. `Growing up` can describe that ongoing process or introduce a memory about childhood. For example, `Growing up, I...` usually means _Hồi nhỏ, tôi..._, not _Khi tôi đang lớn lên_ in stiff literal Vietnamese.
+
+Common structures:
+
+- `grow up in + place`: lớn lên ở đâu
+- `grow up with + people/things`: lớn lên cùng ai/điều gì
+- `Growing up, + clause`: hồi nhỏ, khi còn bé...
+- `as someone grows up`: khi ai đó dần lớn lên
+
+### Examples
+
+1. **Growing up, I spent every summer at my grandparents' house.**  
+   → Hồi nhỏ, hè nào tôi cũng ở nhà ông bà.
+
+2. **She grew up in a small town.**  
+   → Cô ấy lớn lên ở một thị trấn nhỏ.
+
+3. **Growing up means learning to take responsibility for your actions.**  
+   → Trưởng thành là học cách chịu trách nhiệm về hành động của mình.
+
+### Common collocations
+
+- **growing up in a big family**: lớn lên trong một gia đình đông người
+- **growing up with siblings**: lớn lên cùng anh chị em
+- **while growing up**: trong quá trình lớn lên
+
+### Synonyms
+
+- **during childhood** /ˈdʊr.ɪŋ ˈtʃaɪld.hʊd/ _(phrase)_: trong thời thơ ấu; gần nghĩa với `growing up` khi kể lại quá khứ
+- **mature** /məˈtʃʊr/ _(verb)_: trưởng thành về thể chất hoặc suy nghĩ
+- **come of age** /kʌm əv eɪdʒ/ _(idiom)_: đến tuổi trưởng thành
+
+### Word family
+
+- **grow** /ɡroʊ/ _(verb)_: lớn lên; phát triển; trồng  
+  _Example:_ Children grow at different rates.  
+  → Trẻ em lớn lên với tốc độ khác nhau.
+
+- **grown-up** /ˈɡroʊn.ʌp/ _(noun/adjective)_: người lớn; trưởng thành  
+  _Example:_ She wants to make her own decisions like a grown-up.  
+  → Cô bé muốn tự đưa ra quyết định như người lớn.
+
+- **growth** /ɡroʊθ/ _(noun)_: sự tăng trưởng, phát triển  
+  _Example:_ Personal growth takes time.  
+  → Sự trưởng thành và phát triển bản thân cần thời gian.
+
+### Notes
+
+`Growing up` at the start of a sentence may function as a **participial phrase**: `Growing up, I was shy` = _Hồi nhỏ, tôi nhút nhát_. `Grow up!` can also be an impatient expression meaning _Trưởng thành lên đi!_ / _Đừng trẻ con nữa!_ and may sound rude.
+
+---
+
+## 888. Call someone names /kɔːl ˈsʌm.wʌn neɪmz/
+
+- **Part of speech:** idiom / verb phrase
+- **Vietnamese meaning:** gọi ai bằng những từ ngữ xúc phạm; chửi bới, chế giễu, miệt thị hoặc đặt những biệt danh ác ý để làm tổn thương người khác
+
+### Usage
+
+`Call someone names` means insulting a person with offensive words or unkind labels. It is frequently used when discussing bullying, arguments, parenting, and respectful speech. In this idiom, **names** is plural. It does not mean simply calling or addressing someone by their ordinary name.
+
+Common structures:
+
+- `call + person + names`: chửi bới, gọi ai bằng lời lẽ xúc phạm
+- `stop calling someone names`: ngừng xúc phạm người khác
+- `be called names`: bị chửi bới, bị gọi bằng những từ ngữ miệt thị
+
+### Examples
+
+1. **The children were told not to call each other names.**  
+   → Bọn trẻ được dặn không được dùng lời lẽ xúc phạm nhau.
+
+2. **He called me names when we disagreed.**  
+   → Anh ta chửi bới tôi khi chúng tôi bất đồng ý kiến.
+
+3. **No one deserves to be called names at school.**  
+   → Không ai đáng bị miệt thị bằng lời nói ở trường.
+
+### Common collocations
+
+- **call each other names**: chửi bới, xúc phạm nhau
+- **stop calling me names**: đừng gọi tôi bằng những từ ngữ xúc phạm nữa
+- **name-calling and bullying**: hành vi chửi bới, miệt thị và bắt nạt
+
+### Synonyms
+
+- **insult** /ɪnˈsʌlt/ _(verb)_: xúc phạm, lăng mạ
+- **verbally abuse** /ˈvɝː.bəl.i əˈbjuːz/ _(verb phrase)_: lăng mạ, ngược đãi bằng lời nói; nghiêm trọng hơn
+- **mock** /mɑːk/ _(verb)_: chế giễu, nhạo báng
+
+### Word family
+
+- **name-calling** /ˈneɪmˌkɔː.lɪŋ/ _(noun)_: hành vi chửi bới, miệt thị bằng lời  
+  _Example:_ Name-calling can damage a child's confidence.  
+  → Việc dùng lời lẽ miệt thị có thể làm tổn hại sự tự tin của trẻ.
+
+- **name** /neɪm/ _(noun/verb)_: tên; đặt tên, nêu tên  
+  _Example:_ What's the name of your school?  
+  → Trường của bạn tên là gì?
+
+- **nickname** /ˈnɪk.neɪm/ _(noun)_: biệt danh, tên gọi thân mật hoặc trêu chọc  
+  _Example:_ His friends gave him a funny nickname.  
+  → Bạn bè đặt cho anh ấy một biệt danh vui.
+
+### Notes
+
+`Call someone names` ≠ `call someone by their name` (_gọi đúng tên ai_). Also compare `call someone a liar` (_gọi ai là kẻ nói dối_), which may be a specific insult, with the broader idiom `call someone names`. `Name-calling` is normally negative and differs from harmless teasing among friends.
+
+---
+
+## 889. Own up to /oʊn ʌp tuː/
+
+- **Part of speech:** inseparable phrasal verb / verb–preposition construction
+- **Vietnamese meaning:** thừa nhận mình đã làm sai; nhận lỗi, thú nhận hành vi hoặc sai lầm của mình thay vì che giấu hay đổ lỗi cho người khác
+
+### Usage
+
+`Own up to` means admitting responsibility for a mistake, wrongdoing, or unpleasant truth, often after initially hiding it or avoiding accountability. It implies honesty and acceptance of responsibility. The `to` is a **preposition**, so use a noun or gerund (`-ing`) after it.
+
+Common structures:
+
+- `own up to + mistake/lie`: nhận lỗi/thừa nhận đã nói dối
+- `own up to + verb-ing`: thú nhận đã làm việc gì
+- `own up (to someone)`: thú nhận (với ai) mà không nêu cụ thể hành vi
+
+### Examples
+
+1. **He finally owned up to breaking the window.**  
+   → Cuối cùng anh ấy cũng thừa nhận mình đã làm vỡ cửa sổ.
+
+2. **You should own up to your mistakes instead of blaming others.**  
+   → Bạn nên nhận lỗi thay vì đổ lỗi cho người khác.
+
+3. **She owned up to her parents about what happened.**  
+   → Cô ấy đã thú nhận với cha mẹ về chuyện đã xảy ra.
+
+### Common collocations
+
+- **own up to a mistake**: thừa nhận lỗi sai
+- **own up to lying**: thú nhận đã nói dối
+- **finally own up**: cuối cùng cũng chịu thú nhận
+
+### Synonyms
+
+- **admit** /ədˈmɪt/ _(verb)_: thừa nhận (trung tính hơn)
+- **confess** /kənˈfes/ _(verb)_: thú nhận; thường về lỗi lầm hoặc điều khó nói
+- **take responsibility for** /teɪk rɪˌspɑːn.səˈbɪl.ə.ti fɔːr/ _(phrase)_: nhận trách nhiệm về
+
+### Word family
+
+- **own** /oʊn/ _(verb/adjective)_: sở hữu; của chính mình  
+  _Example:_ She owns a small business.  
+  → Cô ấy sở hữu một doanh nghiệp nhỏ.
+
+- **ownership** /ˈoʊ.nɚ.ʃɪp/ _(noun)_: quyền sở hữu; việc chủ động nhận trách nhiệm (nghĩa mở rộng)  
+  _Example:_ He took ownership of his mistake.  
+  → Anh ấy chủ động nhận trách nhiệm về lỗi của mình.
+
+- **own up** /oʊn ʌp/ _(phrasal verb)_: chịu thú nhận, nhận lỗi  
+  _Example:_ It's time to own up.  
+  → Đã đến lúc phải nhận lỗi rồi.
+
+### Notes
+
+Say `own up to **making** a mistake`, not `own up to **make** a mistake`. `Own up` emphasizes admitting what you did; `apologize` (_xin lỗi_) is a separate act. Someone can own up without apologizing, and can apologize without fully admitting their wrongdoing.
+
+---
+
+## 890. It's what ... that matters /ɪts wʌt ... ðæt ˈmæt.ɚz/
+
+- **Part of speech:** cleft-sentence pattern / emphasis construction
+- **Vietnamese meaning:** điều thực sự quan trọng chính là ...; chính những gì ... mới là điều đáng kể; điều quyết định nằm ở ...
+
+### Usage
+
+`It's what ... that matters` is an **it-cleft** structure, used to emphasize exactly which action, choice, or quality is important. Compare `What I do matters` with `It's what I do that matters`: the second sentence draws stronger attention to the emphasized information. `What ...` introduces a noun clause.
+
+Common structures:
+
+- `It's what + subject + verb + that matters`: điều quan trọng chính là những gì ai làm
+- `It's what + subject + choose(s) not to do + that matters`: điều quan trọng là những việc ai chủ động chọn không làm
+- `It's not what ...; it's what ... that matters`: không phải ... mà chính ... mới quan trọng
+
+### Examples
+
+1. **Sometimes, it's what I choose not to do that matters.**  
+   → Đôi khi, điều quan trọng lại là những việc tôi chủ động quyết định không làm.
+
+2. **It's what you do that matters, not what you say.**  
+   → Điều quan trọng là những gì bạn làm, chứ không phải những gì bạn nói.
+
+3. **It's how you treat people that matters most.**  
+   → Điều quan trọng nhất là cách bạn đối xử với mọi người.
+
+### Common collocations
+
+- **it's what you do that matters**: chính hành động của bạn mới là điều quan trọng
+- **it's what happens next that matters**: điều quan trọng là chuyện gì xảy ra tiếp theo
+- **it's what you choose that matters**: điều quan trọng là lựa chọn của bạn
+
+### Synonyms
+
+- **what matters is ...** /wʌt ˈmæt.ɚz ɪz/ _(sentence pattern)_: điều quan trọng là...
+- **the important thing is ...** /ði ɪmˈpɔːr.tənt θɪŋ ɪz/ _(sentence pattern)_: điều quan trọng là...
+- **what really counts is ...** /wʌt ˈrɪl.i kaʊnts ɪz/ _(idiomatic pattern)_: điều thực sự đáng kể là...
+
+### Word family
+
+- **matter** /ˈmæt.ɚ/ _(verb)_: quan trọng, có ý nghĩa  
+  _Example:_ Your feelings matter.  
+  → Cảm xúc của bạn rất quan trọng.
+
+- **matter** /ˈmæt.ɚ/ _(noun)_: vấn đề; sự việc; vật chất  
+  _Example:_ This is a private matter.  
+  → Đây là chuyện riêng tư.
+
+- **what matters** /wʌt ˈmæt.ɚz/ _(noun clause)_: điều quan trọng  
+  _Example:_ What matters is your honesty.  
+  → Điều quan trọng là sự trung thực của bạn.
+
+### Notes
+
+`It` here is a **dummy introductory subject**, and `that` connects the emphasized phrase to the rest of the cleft sentence. `Matters` has `-s` because the subject is the singular noun clause `what ...`. `It's what I choose not to do that matters` is grammatical; `It's what I choose not to do matters` is not. The pattern can also use `how`, `why`, or `when`: `It's how you respond that matters`.
+
+---
+
+## 891. Much of + something; much of how ... /mʌtʃ əv/
+
+- **Part of speech:** quantifier phrase + noun / noun clause
+- **Vietnamese meaning:** phần lớn, một phần đáng kể của một điều hoặc một tổng thể; `much of how ...`: phần lớn cách mà ...; nhiều khía cạnh trong cách ...
+
+### Usage
+
+`Much of` refers to a large amount or proportion of something, typically an **uncountable noun**, a definite portion, or a **noun clause** such as `how we learn`, `what we know`, or `why people act this way`. `Much of how we learn` means **a large part of the process or way we learn**, not _nhiều của cách chúng ta học_.
+
+Common structures:
+
+- `much of + the/my/this + uncountable noun`: phần lớn một lượng/công việc/thời gian đã xác định
+- `much of + what + clause`: phần lớn những gì ...
+- `much of + how + clause`: phần lớn cách ...; nhiều khía cạnh của cách ...
+- `much of + the time`: phần lớn thời gian
+
+### Examples
+
+1. **Much of my free time is spent reading books.**  
+   → Tôi dành phần lớn thời gian rảnh để đọc sách.
+
+2. **Much of what she said was true.**  
+   → Phần lớn những điều cô ấy nói đều đúng.
+
+3. **Much of how we learn is shaped by our environment.**  
+   → Cách chúng ta học hỏi phần lớn chịu ảnh hưởng từ môi trường xung quanh.
+
+4. **Much of the work has already been completed.**  
+   → Phần lớn công việc đã được hoàn thành.
+
+### Common collocations
+
+- **much of the time**: phần lớn thời gian
+- **much of my life**: phần lớn cuộc đời tôi
+- **much of what we know**: phần lớn những gì chúng ta biết
+- **much of how we think**: nhiều khía cạnh trong cách chúng ta suy nghĩ
+
+### Synonyms
+
+- **a large part of** /ə lɑːrdʒ pɑːrt əv/ _(phrase)_: một phần lớn của
+- **a great deal of** /ə ɡreɪt diːl əv/ _(quantifier phrase)_: rất nhiều (chủ yếu với danh từ không đếm được)
+- **a substantial proportion of** /ə səbˈstæn.ʃəl prəˈpɔːr.ʃən əv/ _(formal phrase)_: một tỷ lệ đáng kể của
+
+### Word family
+
+- **much** /mʌtʃ/ _(determiner/pronoun/adverb)_: nhiều; rất  
+  _Example:_ I don't have much time today.  
+  → Hôm nay tôi không có nhiều thời gian.
+
+- **much more** /mʌtʃ mɔːr/ _(quantifier/adverb phrase)_: nhiều hơn rất nhiều  
+  _Example:_ This method takes much more effort.  
+  → Cách này tốn nhiều công sức hơn hẳn.
+
+- **most of** /moʊst əv/ _(quantifier phrase)_: hầu hết, phần lớn; không hoàn toàn đồng nghĩa trong mọi tình huống  
+  _Example:_ Most of the students arrived early.  
+  → Hầu hết học sinh đều đến sớm.
+
+### Notes
+
+Use `many of` with countable plural things: `many of the students`, not usually `much of the students`. Use `much of the water`, not `many of the water`. If the complement is `how/what + clause`, the whole clause functions like a noun: `Much of how we communicate **is** nonverbal` (singular verb because the phrase refers to a proportion of one process). `Much of` is not always `most of`: `much` indicates a large proportion without necessarily implying more than half.
+
+---
+
+## 892. High-paying /ˌhaɪˈpeɪ.ɪŋ/
+
+- **Part of speech:** compound adjective
+- **Vietnamese meaning:** trả lương cao, có mức thù lao cao (nói về công việc, vị trí, nghề nghiệp); mang lại thu nhập cao
+
+### Usage
+
+`High-paying` describes a job or position that **pays a lot of money**. It usually modifies a noun and is hyphenated before it: `a high-paying job`. It does not directly describe a person's skill or effort. Compare `high-paying job` with `high-paid employee`: the former is about the job, the latter about the person receiving the salary.
+
+Common structures:
+
+- `a high-paying + job/position/career`: công việc/vị trí/nghề có thu nhập cao
+- `find/get a high-paying job`: tìm/kiếm được công việc lương cao
+- `high-paying opportunities`: những cơ hội việc làm có thu nhập cao
+
+### Examples
+
+1. **She wants to find a high-paying job after graduation.**  
+   → Cô ấy muốn tìm một công việc lương cao sau khi tốt nghiệp.
+
+2. **Not every high-paying job offers a healthy work-life balance.**  
+   → Không phải công việc lương cao nào cũng giúp cân bằng tốt giữa công việc và cuộc sống.
+
+3. **He left a high-paying position to spend more time with his children.**  
+   → Anh ấy nghỉ một công việc có thu nhập cao để dành nhiều thời gian hơn cho con.
+
+### Common collocations
+
+- **high-paying job**: công việc lương cao
+- **high-paying career**: nghề nghiệp có thu nhập cao
+- **high-paying position**: vị trí có mức thù lao cao
+
+### Synonyms
+
+- **well-paid** /ˌwelˈpeɪd/ _(adjective)_: được trả lương cao; dùng cho cả người và công việc tùy cấu trúc
+- **lucrative** /ˈluː.krə.tɪv/ _(adjective)_: sinh lợi nhiều, đem lại lợi nhuận/thu nhập cao (công việc, hợp đồng, thương vụ)
+- **well-remunerated** /ˌwel rɪˈmjuː.nə.reɪ.tɪd/ _(formal adjective)_: được trả thù lao hậu hĩnh
+
+### Word family
+
+- **pay** /peɪ/ _(verb/noun)_: trả tiền; tiền lương, tiền công  
+  _Example:_ This job pays well.  
+  → Công việc này trả lương khá cao.
+
+- **well-paid** /ˌwelˈpeɪd/ _(adjective)_: được trả lương cao  
+  _Example:_ She is a well-paid engineer.  
+  → Cô ấy là một kỹ sư được trả lương cao.
+
+- **low-paying** /ˌloʊˈpeɪ.ɪŋ/ _(adjective)_: trả lương thấp  
+  _Example:_ He took a low-paying job to gain experience.  
+  → Anh ấy nhận một công việc lương thấp để tích lũy kinh nghiệm.
+
+### Notes
+
+`High-paying` is a compound adjective: include the hyphen in `a high-paying job`. `High-paid job` exists but `high-paying job` is usually more natural; `high-paid worker` describes the worker. Not every `high-paying` job is `lucrative` in the business-profit sense; context determines the best synonym.
+
+---
+
+## 893. Just because ... doesn't mean ... /dʒʌst bɪˈkɔːz ... ˈdʌz.ənt miːn .../
+
+- **Part of speech:** complex sentence pattern / concessive reasoning construction
+- **Vietnamese meaning:** chỉ vì ... không có nghĩa là ...; không thể chỉ dựa vào việc ... mà kết luận rằng ...; việc ... không đồng nghĩa với việc ...
+
+### Usage
+
+`Just because X doesn't mean Y` rejects the assumption that X automatically proves or causes Y. The first clause states a fact, reason, or situation; the main clause says the assumed conclusion does **not** necessarily follow. It is common in conversation, advice, and argumentative writing. A fuller, more formal version is `Just because X, it doesn't mean Y` (or `The fact that X doesn't mean Y`).
+
+Common structures:
+
+- `Just because + clause + doesn't mean + clause`: chỉ vì X không có nghĩa là Y
+- `Just because + clause + doesn't mean + noun phrase`: chỉ vì X không có nghĩa là Y
+- `Just because + clause, it doesn't mean + clause`: biến thể có chủ ngữ `it`
+
+### Examples
+
+1. **Just because someone earns a lot of money doesn't mean they're happy.**  
+   → Không phải cứ kiếm được nhiều tiền là sẽ hạnh phúc.
+
+2. **Just because I'm quiet doesn't mean I'm angry.**  
+   → Không phải cứ thấy tôi im lặng là có nghĩa tôi đang giận.
+
+3. **Just because you made one mistake doesn't mean you're a failure.**  
+   → Chỉ vì bạn mắc một lỗi không có nghĩa là bạn là kẻ thất bại.
+
+4. **Just because your parents disagree with you doesn't mean they don't care about you.**  
+   → Cha mẹ không đồng ý với bạn không có nghĩa là họ không quan tâm đến bạn.
+
+### Common collocations
+
+- **just because I'm ... doesn't mean ...**: chỉ vì tôi ... không có nghĩa là ...
+- **just because something is easy doesn't mean ...**: chỉ vì việc gì dễ không có nghĩa là ...
+- **just because you can doesn't mean you should**: làm được một điều không có nghĩa là nên làm điều đó
+
+### Synonyms
+
+- **the fact that X doesn't mean Y** /ðə fækt ðæt .../ _(sentence pattern)_: việc X không có nghĩa là Y
+- **X does not necessarily imply Y** /ˌnes.əˈser.əl.i ɪmˈplaɪ/ _(formal pattern)_: X không nhất thiết hàm ý Y
+- **X doesn't automatically mean Y** /ˌɔː.təˈmæt.ɪ.kəl.i/ _(pattern)_: X không tự động đồng nghĩa với Y
+
+### Word family
+
+- **mean** /miːn/ _(verb)_: có nghĩa là; hàm ý  
+  _Example:_ Being busy doesn't always mean being productive.  
+  → Bận rộn không phải lúc nào cũng có nghĩa là làm việc hiệu quả.
+
+- **meaning** /ˈmiː.nɪŋ/ _(noun)_: ý nghĩa  
+  _Example:_ The meaning depends on the context.  
+  → Ý nghĩa phụ thuộc vào ngữ cảnh.
+
+- **necessarily** /ˌnes.əˈser.əl.i/ _(adverb; related concept)_: nhất thiết, tất yếu  
+  _Example:_ Expensive things are not necessarily better.  
+  → Đồ đắt tiền chưa chắc đã tốt hơn.
+
+### Notes
+
+The pattern is a **logical correction**, not a statement that X is false. In `Just because I'm quiet doesn't mean I'm angry`, being quiet may be true; the speaker rejects the conclusion that they are angry. Avoid confusing it with `Because X, Y` (a direct cause/effect claim). The `doesn't` agrees with the singular idea expressed by the entire `just because ...` clause. For formal writing, `The fact that X does not necessarily mean Y` can sound smoother.
+
+---
