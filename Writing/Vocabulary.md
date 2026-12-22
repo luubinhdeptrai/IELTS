@@ -51046,3 +51046,766 @@ Common structures:
 The pattern is a **logical correction**, not a statement that X is false. In `Just because I'm quiet doesn't mean I'm angry`, being quiet may be true; the speaker rejects the conclusion that they are angry. Avoid confusing it with `Because X, Y` (a direct cause/effect claim). The `doesn't` agrees with the singular idea expressed by the entire `just because ...` clause. For formal writing, `The fact that X does not necessarily mean Y` can sound smoother.
 
 ---
+
+## 894. Soft-boiled /ˌsɔːftˈbɔɪld/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** (trứng) luộc lòng đào, có lòng đỏ còn mềm hoặc sánh/chảy; đối lập với trứng luộc chín kỹ (hard-boiled)
+
+### Usage
+
+`Soft-boiled` describes an egg cooked in its shell in boiling or hot water for a relatively short time, so the yolk remains soft or runny. The white is usually set, although the exact result depends on the cooking time and egg size. It is an adjective, most often placed before `egg`.
+
+Common structures:
+
+- `soft-boiled + egg(s)`: trứng luộc lòng đào
+- `a soft-boiled egg with a runny yolk`: một quả trứng lòng đào có lòng đỏ còn chảy
+- `soft-boiled versus hard-boiled eggs`: trứng luộc lòng đào so với trứng luộc chín kỹ
+
+### Examples
+
+1. **I prefer soft-boiled eggs because the yolks are still creamy.**  
+   → Tôi thích trứng luộc lòng đào hơn vì lòng đỏ vẫn mềm mịn, béo ngậy.
+
+2. **She ordered a soft-boiled egg for breakfast.**  
+   → Cô ấy gọi một quả trứng luộc lòng đào cho bữa sáng.
+
+3. **A soft-boiled egg is not the same as a fully cooked egg.**  
+   → Trứng luộc lòng đào không giống trứng được nấu chín hoàn toàn.
+
+### Common collocations
+
+- **soft-boiled egg**: trứng luộc lòng đào
+- **soft-boiled egg yolk**: lòng đỏ của trứng luộc lòng đào
+- **soft-boiled or hard-boiled**: luộc lòng đào hay luộc chín kỹ
+
+### Synonyms
+
+- **lightly boiled** /ˈlaɪt.li bɔɪld/ _(adjective phrase)_: được luộc vừa tới; cách diễn đạt rộng hơn, không dành riêng cho trứng
+- **runny-yolked** /ˌrʌn.iˈjoʊkt/ _(adjective)_: có lòng đỏ còn lỏng; nhấn mạnh trạng thái lòng đỏ
+- **medium-boiled** /ˌmiː.di.əmˈbɔɪld/ _(adjective)_: trứng luộc chín vừa; lòng đỏ thường đặc hơn trứng lòng đào
+
+### Word family
+
+- **boil** /bɔɪl/ _(verb)_: luộc; đun sôi  
+  _Example:_ Boil the eggs for a few minutes.  
+  → Luộc trứng trong vài phút.
+
+- **boiled** /bɔɪld/ _(adjective / verb form)_: được luộc, đã luộc  
+  _Example:_ She ate two boiled eggs.  
+  → Cô ấy ăn hai quả trứng luộc.
+
+- **hard-boiled** /ˌhɑːrdˈbɔɪld/ _(adjective)_: (trứng) luộc chín kỹ, lòng đỏ đã đông lại  
+  _Example:_ Hard-boiled eggs have firm yolks.  
+  → Trứng luộc chín kỹ có lòng đỏ rắn chắc.
+
+### Notes
+
+In food contexts, `soft-boiled` describes **how the egg is cooked**, not a specific guaranteed cooking time. Do not confuse it with `poached` (trứng chần, thường được nấu không có vỏ). Because the yolk may not be fully cooked, food-safety recommendations can differ for higher-risk groups.
+
+---
+
+## 895. Creamy /ˈkriː.mi/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** mịn màng, mềm mượt và béo ngậy (kết cấu/mùi vị thức ăn); có nhiều kem hoặc vị như kem; màu kem/trắng ngà (màu sắc)
+
+### Usage
+
+`Creamy` is especially common when describing food with a smooth, rich, soft texture. It does **not** necessarily mean that cream was added: a cooked egg yolk, avocado, or sauce can be `creamy` because of its texture. The word can also describe a pale cream-like colour.
+
+Common structures:
+
+- `creamy + texture/sauce/yolk`: kết cấu/nước sốt/lòng đỏ mềm mịn, béo ngậy
+- `taste creamy`: có vị béo, mượt như kem
+- `a creamy shade of white`: màu trắng ngà
+
+### Examples
+
+1. **The soft-boiled egg has a creamy yolk.**  
+   → Quả trứng luộc lòng đào có lòng đỏ mềm mịn, béo ngậy.
+
+2. **This soup is rich and creamy, even without cream.**  
+   → Món súp này đậm đà, sánh mịn dù không cho kem vào.
+
+3. **She chose a creamy white colour for the walls.**  
+   → Cô ấy chọn màu trắng ngà cho các bức tường.
+
+### Common collocations
+
+- **creamy texture**: kết cấu mịn mượt, béo ngậy
+- **rich and creamy**: đậm đà và béo mịn
+- **creamy sauce**: nước sốt sánh mịn
+- **creamy yolk**: lòng đỏ mềm mịn, béo ngậy
+
+### Synonyms
+
+- **smooth** /smuːð/ _(adjective)_: mịn, không lợn cợn; không nhất thiết có vị béo
+- **velvety** /ˈvel.və.ti/ _(adjective)_: mượt như nhung, mềm mịn
+- **rich** /rɪtʃ/ _(adjective)_: đậm đà, béo; nhấn mạnh mùi vị nhiều hơn kết cấu
+
+### Word family
+
+- **cream** /kriːm/ _(noun)_: kem; lớp váng sữa; màu kem  
+  _Example:_ Add a little cream to the soup.  
+  → Cho một ít kem vào súp.
+
+- **creamy** /ˈkriː.mi/ _(adjective)_: mịn, béo ngậy; màu kem  
+  _Example:_ The egg yolk tastes creamy.  
+  → Lòng đỏ trứng có vị béo mịn.
+
+- **creaminess** /ˈkriː.mi.nəs/ _(noun)_: độ béo mịn, độ sánh mượt  
+  _Example:_ The sauce gets its creaminess from yogurt.  
+  → Nước sốt có độ béo mịn nhờ sữa chua.
+
+### Notes
+
+Differentiate `creamy` (béo mịn, mượt) from `crispy` (giòn rụm) and `runny` (lỏng, dễ chảy). A `creamy yolk` can be thick and soft without being fully liquid.
+
+---
+
+## 896. Yolk /joʊk/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** lòng đỏ trứng (phần thường có màu vàng/cam bên trong quả trứng)
+
+### Usage
+
+A `yolk` is the yellow or orange part inside an egg, surrounded by the `egg white`. It is commonly discussed in cooking, nutrition and baking. Use singular `yolk` for one and plural `yolks` for more than one.
+
+Common structures:
+
+- `egg yolk`: lòng đỏ trứng
+- `separate the yolk from the white`: tách lòng đỏ ra khỏi lòng trắng
+- `a runny/firm yolk`: lòng đỏ còn chảy/đã đông đặc
+
+### Examples
+
+1. **The yolk is still runny, but the egg white is firm.**  
+   → Lòng đỏ vẫn còn lỏng, nhưng lòng trắng đã đông lại.
+
+2. **Separate the yolks from the whites before making the cake.**  
+   → Hãy tách lòng đỏ khỏi lòng trắng trước khi làm bánh.
+
+3. **Egg yolks contain fat as well as protein.**  
+   → Lòng đỏ trứng chứa chất béo cũng như protein.
+
+### Common collocations
+
+- **egg yolk**: lòng đỏ trứng
+- **runny yolk**: lòng đỏ còn lỏng, còn chảy
+- **firm yolk**: lòng đỏ đã đông chắc
+- **yolk and egg white**: lòng đỏ và lòng trắng trứng
+
+### Synonyms
+
+- **egg yolk** /eɡ joʊk/ _(noun phrase)_: lòng đỏ trứng; cách gọi đầy đủ
+- **yellow of an egg** /ˈjel.oʊ əv ən eɡ/ _(informal phrase)_: phần màu vàng của trứng; cách diễn đạt mô tả, không phải thuật ngữ chính
+
+### Word family
+
+- **yolk** /joʊk/ _(noun)_: lòng đỏ trứng  
+  _Example:_ The yolk broke when I cracked the egg.  
+  → Lòng đỏ bị vỡ khi tôi đập trứng.
+
+- **yolks** /joʊks/ _(plural noun)_: các lòng đỏ trứng  
+  _Example:_ Use three yolks for this recipe.  
+  → Dùng ba lòng đỏ cho công thức này.
+
+- **yolk-free** /ˈjoʊk friː/ _(adjective)_: không chứa lòng đỏ trứng  
+  _Example:_ This yolk-free recipe uses only egg whites.  
+  → Công thức không dùng lòng đỏ này chỉ sử dụng lòng trắng trứng.
+
+### Notes
+
+`Yolk` is pronounced like `yoke` /joʊk/ but means something different. The white part is `egg white` or `albumen` (lòng trắng trứng). Do not translate `yolk` as the entire egg.
+
+---
+
+## 897. Denature /diːˈneɪ.tʃɚ/
+
+- **Part of speech:** transitive and intransitive verb (scientific)
+- **Vietnamese meaning:** làm biến tính (protein hoặc phân tử sinh học); bị biến tính, thay đổi cấu trúc không gian vốn có
+
+### Usage
+
+In biology and chemistry, `denature` means changing a protein's normal three-dimensional structure, often because of heat, changes in acidity or chemicals. The protein may lose its normal activity or change texture. Cooking eggs provides a familiar example: heating denatures proteins, allowing them to form a firmer network. The word can also describe rendering certain substances unsuitable for their original use, as in `denatured alcohol`.
+
+Common structures:
+
+- `heat denatures proteins`: nhiệt làm protein biến tính
+- `protein denatures when heated`: protein bị biến tính khi đun nóng
+- `denatured protein/alcohol`: protein bị biến tính/cồn đã bị pha chất để không dùng làm đồ uống
+
+### Examples
+
+1. **Heat denatures proteins in egg whites.**  
+   → Nhiệt làm các protein trong lòng trắng trứng bị biến tính.
+
+2. **Some digestive enzymes denature at high temperatures.**  
+   → Một số enzym tiêu hóa bị biến tính ở nhiệt độ cao.
+
+3. **Denatured alcohol is not intended for drinking.**  
+   → Cồn biến tính không được dùng để uống.
+
+### Common collocations
+
+- **denature proteins**: làm protein biến tính
+- **heat-denatured protein**: protein bị biến tính do nhiệt
+- **denatured alcohol**: cồn biến tính
+- **protein denaturation**: sự biến tính protein
+
+### Synonyms
+
+- **alter the structure of** /ˈɔːl.tɚ ðə ˈstrʌk.tʃɚ əv/ _(verb phrase)_: làm thay đổi cấu trúc của; cách diễn đạt rộng hơn
+- **unfold** /ʌnˈfoʊld/ _(verb)_: làm duỗi/mở cấu trúc gấp cuộn; chỉ một khía cạnh của sự biến tính
+- **inactivate** /ɪnˈæk.tɪ.veɪt/ _(verb)_: làm mất hoạt tính; nhấn mạnh chức năng, không nhất thiết cấu trúc
+
+### Word family
+
+- **denature** /diːˈneɪ.tʃɚ/ _(verb)_: làm biến tính  
+  _Example:_ Acid can denature certain proteins.  
+  → Axit có thể làm một số protein bị biến tính.
+
+- **denatured** /diːˈneɪ.tʃɚd/ _(adjective)_: đã bị biến tính  
+  _Example:_ The denatured proteins form new bonds.  
+  → Các protein đã biến tính hình thành những liên kết mới.
+
+- **denaturation** /diːˌneɪ.tʃəˈreɪ.ʃən/ _(noun)_: sự biến tính  
+  _Example:_ Protein denaturation changes food texture.  
+  → Sự biến tính protein làm thay đổi kết cấu thực phẩm.
+
+### Notes
+
+`Denature` does **not** mean that all nutrients are destroyed. In the common biochemical sense, the protein’s folding changes, while its amino-acid sequence usually stays intact. Also distinguish `denature` (thay đổi cấu trúc) from `deactivate` (làm ngừng hoạt động): an enzyme can lose activity without necessarily being denatured.
+
+---
+
+## 898. Unfold /ʌnˈfoʊld/
+
+- **Part of speech:** transitive and intransitive verb
+- **Vietnamese meaning:** mở ra, giở ra, duỗi ra (thứ đang gấp); mở cuộn/duỗi cấu trúc (protein); diễn ra, dần hé lộ hoặc phát triển (sự kiện/câu chuyện)
+
+### Usage
+
+`Unfold` first means opening something that was folded, such as a map, blanket or letter. In science, it can mean a folded protein structure opens out. Figuratively, when a story, event or situation `unfolds`, it develops and becomes known gradually.
+
+Common structures:
+
+- `unfold a map/blanket`: mở bản đồ/trải chăn đã gấp
+- `proteins unfold when heated`: protein mở cấu trúc gấp cuộn khi bị đun nóng
+- `events/the story unfold`: sự việc/câu chuyện dần diễn ra
+
+### Examples
+
+1. **He unfolded the paper to read the note.**  
+   → Anh ấy mở tờ giấy đã gấp ra để đọc lời nhắn.
+
+2. **Some proteins begin to unfold as the temperature rises.**  
+   → Một số protein bắt đầu duỗi cấu trúc gấp cuộn khi nhiệt độ tăng.
+
+3. **We watched the story unfold over several days.**  
+   → Chúng tôi theo dõi câu chuyện dần diễn ra trong vài ngày.
+
+### Common collocations
+
+- **unfold a map**: mở bản đồ ra
+- **unfold a blanket**: trải tấm chăn đã gấp
+- **unfolding events**: những diễn biến đang dần xảy ra
+- **unfold a protein**: làm duỗi cấu trúc gấp cuộn của protein
+
+### Synonyms
+
+- **open out** /ˈoʊ.pən aʊt/ _(phrasal verb)_: mở rộng ra từ trạng thái gấp
+- **spread out** /spred aʊt/ _(phrasal verb)_: trải ra, dàn ra
+- **develop** /dɪˈvel.əp/ _(verb)_: diễn tiến, phát triển (sự kiện)
+
+### Word family
+
+- **fold** /foʊld/ _(verb)_: gấp lại  
+  _Example:_ Fold the paper in half.  
+  → Gấp tờ giấy làm đôi.
+
+- **unfold** /ʌnˈfoʊld/ _(verb)_: mở ra; dần diễn ra  
+  _Example:_ The situation continued to unfold.  
+  → Tình hình tiếp tục diễn biến.
+
+- **unfolding** /ʌnˈfoʊl.dɪŋ/ _(adjective / noun)_: đang diễn ra; sự diễn biến  
+  _Example:_ Reporters followed the unfolding crisis.  
+  → Các phóng viên theo dõi cuộc khủng hoảng đang diễn biến.
+
+### Notes
+
+In science, `unfolding` can be involved in `denaturation`, but the two are not perfectly identical. In news, `as events unfold` means “khi các sự việc tiếp tục diễn ra,” not literally opening something.
+
+---
+
+## 899. Digestive enzyme /daɪˈdʒes.tɪv ˈen.zaɪm/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** enzym (men) tiêu hóa; chất xúc tác sinh học giúp phân giải thức ăn thành các phân tử nhỏ hơn để cơ thể tiêu hóa/hấp thu
+
+### Usage
+
+A `digestive enzyme` is a biological catalyst that helps break food components such as starch, protein and fat into smaller substances. Different enzymes work on different nutrients; for example, amylase acts on starch, proteases on proteins, and lipases on fats. The phrase is common in biology, nutrition and health writing.
+
+Common structures:
+
+- `digestive enzymes break down food`: enzym tiêu hóa phân giải thức ăn
+- `produce/release digestive enzymes`: sản xuất/tiết ra các enzym tiêu hóa
+- `enzymes that digest proteins`: các enzym phân giải protein
+
+### Examples
+
+1. **Digestive enzymes help the body break down food.**  
+   → Các enzym tiêu hóa giúp cơ thể phân giải thức ăn.
+
+2. **The pancreas produces several digestive enzymes.**  
+   → Tuyến tụy sản xuất nhiều loại enzym tiêu hóa.
+
+3. **Heat can deactivate some enzymes.**  
+   → Nhiệt có thể làm mất hoạt tính của một số enzym.
+
+### Common collocations
+
+- **digestive enzyme activity**: hoạt tính của enzym tiêu hóa
+- **produce digestive enzymes**: sản xuất enzym tiêu hóa
+- **break down proteins and fats**: phân giải protein và chất béo
+- **enzyme deficiency**: sự thiếu hụt enzym
+
+### Synonyms
+
+- **digestive catalyst** /daɪˈdʒes.tɪv ˈkæt.ə.lɪst/ _(descriptive phrase)_: chất xúc tác tham gia tiêu hóa; cách diễn đạt khoa học rộng hơn
+- **digestive ferment** /daɪˈdʒes.tɪv ˈfɝː.ment/ _(dated term)_: men tiêu hóa; cách gọi cũ, không nên ưu tiên
+
+### Word family
+
+- **digest** /daɪˈdʒest/ _(verb)_: tiêu hóa; hiểu/tiếp thu thông tin  
+  _Example:_ The body digests food in stages.  
+  → Cơ thể tiêu hóa thức ăn qua nhiều giai đoạn.
+
+- **digestion** /daɪˈdʒes.tʃən/ _(noun)_: sự tiêu hóa  
+  _Example:_ Digestion begins in the mouth.  
+  → Quá trình tiêu hóa bắt đầu ở miệng.
+
+- **enzyme** /ˈen.zaɪm/ _(noun)_: enzym, men sinh học  
+  _Example:_ Each enzyme has a specific role.  
+  → Mỗi enzym có một vai trò riêng.
+
+### Notes
+
+`Enzyme` is spelled **-zyme** in English; in Vietnamese, both `enzym` and `enzyme` appear, but `enzym` is common in textbooks. A digestive enzyme does not simply “dissolve” food: it catalyses specific chemical reactions.
+
+---
+
+## 900. Deactivate /diːˈæk.tɪ.veɪt/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** vô hiệu hóa, làm ngừng hoạt động/chức năng; tắt hoặc ngừng kích hoạt tài khoản/tính năng/thiết bị; làm mất hoạt tính (enzym, chất sinh học)
+
+### Usage
+
+`Deactivate` means making something inactive, unavailable, or no longer working. It is used for accounts, functions, alarms and biological substances. In chemistry or biology, `deactivate an enzyme` means stopping or reducing its catalytic activity. It does not always mean physically destroying the enzyme.
+
+Common structures:
+
+- `deactivate an account/feature`: vô hiệu hóa tài khoản/tính năng
+- `deactivate an alarm`: tắt/vô hiệu hóa báo động
+- `heat deactivates an enzyme`: nhiệt làm enzym mất hoạt tính
+
+### Examples
+
+1. **You can deactivate your account in the settings.**  
+   → Bạn có thể vô hiệu hóa tài khoản trong phần cài đặt.
+
+2. **High temperatures can deactivate certain enzymes.**  
+   → Nhiệt độ cao có thể làm một số enzym mất hoạt tính.
+
+3. **The technician deactivated the security alarm.**  
+   → Kỹ thuật viên đã tắt hệ thống báo động an ninh.
+
+### Common collocations
+
+- **deactivate an account**: vô hiệu hóa tài khoản
+- **deactivate a feature**: tắt một tính năng
+- **deactivate an enzyme**: làm enzym mất hoạt tính
+- **temporarily deactivate**: tạm thời vô hiệu hóa
+
+### Synonyms
+
+- **disable** /dɪsˈeɪ.bəl/ _(verb)_: vô hiệu hóa chức năng; thường dùng trong công nghệ
+- **inactivate** /ɪnˈæk.tɪ.veɪt/ _(verb)_: làm mất hoạt tính; phổ biến trong sinh học
+- **switch off** /swɪtʃ ɔːf/ _(phrasal verb)_: tắt thiết bị hoặc chức năng
+
+### Word family
+
+- **active** /ˈæk.tɪv/ _(adjective)_: đang hoạt động, có hoạt tính  
+  _Example:_ The enzyme remains active at this temperature.  
+  → Enzym vẫn còn hoạt tính ở nhiệt độ này.
+
+- **deactivate** /diːˈæk.tɪ.veɪt/ _(verb)_: vô hiệu hóa; làm mất hoạt tính  
+  _Example:_ Please deactivate the old device.  
+  → Hãy vô hiệu hóa thiết bị cũ.
+
+- **deactivation** /diːˌæk.tɪˈveɪ.ʃən/ _(noun)_: sự vô hiệu hóa; sự làm mất hoạt tính  
+  _Example:_ Account deactivation may be temporary.  
+  → Việc vô hiệu hóa tài khoản có thể chỉ là tạm thời.
+
+### Notes
+
+Distinguish `deactivate` from `delete`: a deactivated account may still exist and be recoverable, while a deleted account is removed according to the service’s rules. For proteins, `deactivate` focuses on **function**, while `denature` focuses on **structure**.
+
+---
+
+## 901. Texture /ˈteks.tʃɚ/
+
+- **Part of speech:** countable and uncountable noun
+- **Vietnamese meaning:** kết cấu, độ mềm/cứng/mịn/giòn/sánh (đặc tính cảm nhận của đồ ăn); bề mặt, độ nhám/mịn của vật liệu; chất liệu/cấu trúc bề mặt của tác phẩm nghệ thuật
+
+### Usage
+
+`Texture` describes how something feels to the touch or in the mouth, or how its surface is structured. Food texture includes qualities such as crunchy, chewy, smooth, creamy or firm. `Taste` describes flavour; `texture` describes the physical sensation. It is also used in textiles, art and design.
+
+Common structures:
+
+- `the texture of + food/material`: kết cấu của món ăn/vật liệu
+- `a smooth/rough texture`: kết cấu hoặc bề mặt mịn/nhám
+- `change the texture`: làm thay đổi kết cấu
+
+### Examples
+
+1. **Cooking time changes the texture of an egg yolk.**  
+   → Thời gian nấu làm thay đổi kết cấu của lòng đỏ trứng.
+
+2. **This bread has a soft texture but a crispy crust.**  
+   → Bánh mì này có ruột mềm nhưng lớp vỏ giòn.
+
+3. **I like the rough texture of this fabric.**  
+   → Tôi thích bề mặt hơi thô nhám của loại vải này.
+
+### Common collocations
+
+- **creamy texture**: kết cấu mềm mịn, béo ngậy
+- **smooth texture**: kết cấu/bề mặt mịn
+- **rough texture**: bề mặt thô nhám
+- **food texture**: kết cấu, cảm giác khi ăn của thực phẩm
+
+### Synonyms
+
+- **consistency** /kənˈsɪs.tən.si/ _(noun)_: độ đặc/lỏng hoặc độ đồng nhất (đặc biệt của chất lỏng và thực phẩm)
+- **feel** /fiːl/ _(noun)_: cảm giác khi chạm hoặc sử dụng
+- **surface quality** /ˈsɝː.fɪs ˈkwɑː.lə.ti/ _(noun phrase)_: đặc tính bề mặt; cách nói rộng hơn
+
+### Word family
+
+- **texture** /ˈteks.tʃɚ/ _(noun)_: kết cấu; bề mặt có cảm giác nhất định  
+  _Example:_ The sauce has a smooth texture.  
+  → Nước sốt có kết cấu sánh mịn.
+
+- **textured** /ˈteks.tʃɚd/ _(adjective)_: có bề mặt/kết cấu nổi rõ  
+  _Example:_ The wall has a textured finish.  
+  → Bức tường có lớp hoàn thiện tạo vân nổi.
+
+- **textural** /ˈteks.tʃɚ.əl/ _(adjective)_: thuộc về kết cấu/bề mặt  
+  _Example:_ The dish has an interesting textural contrast.  
+  → Món ăn có sự tương phản thú vị về kết cấu.
+
+### Notes
+
+For food, translating `texture` as `kết cấu` or `cảm giác khi ăn` is usually more accurate than `cấu trúc` alone. `The texture is creamy` describes mouthfeel, not necessarily the amount of cream or fat.
+
+---
+
+## 902. Contaminate /kənˈtæm.ə.neɪt/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** làm nhiễm bẩn, làm ô nhiễm; làm nhiễm vi khuẩn/vi sinh vật hoặc hóa chất khiến thực phẩm, nước, bề mặt không còn an toàn; làm lẫn tạp chất vào một chất
+
+### Usage
+
+`Contaminate` means introducing something unwanted or harmful into a substance, place or sample, making it impure or potentially unsafe. It is used for food safety, drinking water, soil, laboratory samples and medical equipment. `Contaminated` means đã bị nhiễm bẩn/nhiễm tác nhân gây hại.
+
+Common structures:
+
+- `contaminate food with bacteria`: làm thực phẩm nhiễm vi khuẩn
+- `water contaminated by chemicals`: nước bị nhiễm hóa chất
+- `cross-contaminate raw and cooked food`: gây nhiễm chéo giữa thực phẩm sống và chín
+
+### Examples
+
+1. **Raw eggs can be contaminated with harmful bacteria.**  
+   → Trứng sống có thể bị nhiễm vi khuẩn gây hại.
+
+2. **Dirty equipment can contaminate food.**  
+   → Dụng cụ bẩn có thể làm thực phẩm bị nhiễm bẩn.
+
+3. **The chemical spill contaminated the river.**  
+   → Vụ tràn hóa chất đã làm ô nhiễm con sông.
+
+### Common collocations
+
+- **contaminate food**: làm thực phẩm nhiễm bẩn
+- **bacterial contamination**: sự nhiễm khuẩn
+- **contaminated water**: nước bị ô nhiễm/nhiễm bẩn
+- **cross-contamination**: sự nhiễm chéo
+
+### Synonyms
+
+- **pollute** /pəˈluːt/ _(verb)_: gây ô nhiễm, thường dùng với môi trường
+- **taint** /teɪnt/ _(verb)_: làm vấy bẩn, làm hỏng độ tinh khiết hoặc danh tiếng
+- **infect** /ɪnˈfekt/ _(verb)_: làm nhiễm bệnh/tác nhân gây bệnh; không đồng nghĩa hoàn toàn với contaminate
+
+### Word family
+
+- **contaminate** /kənˈtæm.ə.neɪt/ _(verb)_: làm nhiễm bẩn, ô nhiễm  
+  _Example:_ Bacteria can contaminate food.  
+  → Vi khuẩn có thể làm thực phẩm bị nhiễm bẩn.
+
+- **contamination** /kənˌtæm.əˈneɪ.ʃən/ _(noun)_: sự nhiễm bẩn/ô nhiễm  
+  _Example:_ Proper storage helps prevent contamination.  
+  → Bảo quản đúng cách giúp ngăn ngừa nhiễm bẩn.
+
+- **contaminant** /kənˈtæm.ə.nənt/ _(noun)_: tác nhân/chất gây nhiễm bẩn  
+  _Example:_ The lab detected a contaminant in the sample.  
+  → Phòng thí nghiệm phát hiện một chất gây nhiễm bẩn trong mẫu.
+
+### Notes
+
+`Contaminate` is broader than `infect`: food can be contaminated with bacteria even though food itself is not “sick.” `Cross-contamination` often refers to bacteria transferred from raw foods to ready-to-eat foods.
+
+---
+
+## 903. Pregnant /ˈpreɡ.nənt/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** đang mang thai, có thai, có bầu (người/động vật); chứa đựng, đầy ắp khả năng hoặc ý nghĩa (nghĩa bóng, trang trọng)
+
+### Usage
+
+`Pregnant` most commonly describes a person or animal carrying a developing baby or babies. The standard phrases are `be pregnant`, `become/get pregnant`, and `pregnant with + baby/child`. A less common literary meaning is “full of potential or significance,” as in `pregnant with possibilities`.
+
+Common structures:
+
+- `be pregnant`: đang mang thai/có bầu
+- `become/get pregnant`: mang thai, có thai
+- `pregnant women/people`: phụ nữ/người đang mang thai
+
+### Examples
+
+1. **She is three months pregnant.**  
+   → Cô ấy đang mang thai ba tháng.
+
+2. **Pregnant women are often advised to avoid certain undercooked foods.**  
+   → Phụ nữ mang thai thường được khuyên tránh một số thực phẩm chưa nấu chín kỹ.
+
+3. **The new year is pregnant with possibilities.**  
+   → Năm mới mở ra vô vàn khả năng (cách nói văn chương).
+
+### Common collocations
+
+- **pregnant woman**: phụ nữ mang thai
+- **become pregnant**: có thai
+- **pregnancy test**: que thử thai/xét nghiệm thai
+- **three months pregnant**: mang thai được ba tháng
+
+### Synonyms
+
+- **expecting** /ɪkˈspek.tɪŋ/ _(adjective)_: đang có em bé, đang mang thai; cách nói nhẹ nhàng
+- **with child** /wɪð tʃaɪld/ _(older phrase)_: đang mang thai; cách nói cổ/trang trọng
+- **carrying a baby** /ˈker.i.ɪŋ ə ˈbeɪ.bi/ _(phrase)_: đang mang em bé trong bụng
+
+### Word family
+
+- **pregnant** /ˈpreɡ.nənt/ _(adjective)_: mang thai  
+  _Example:_ She is pregnant with her first child.  
+  → Cô ấy đang mang thai con đầu lòng.
+
+- **pregnancy** /ˈpreɡ.nən.si/ _(noun)_: thai kỳ; việc mang thai  
+  _Example:_ Good nutrition matters during pregnancy.  
+  → Dinh dưỡng tốt rất quan trọng trong thai kỳ.
+
+- **pregnancies** /ˈpreɡ.nən.siz/ _(plural noun)_: những lần mang thai, các thai kỳ  
+  _Example:_ Every pregnancy is different.  
+  → Mỗi thai kỳ đều khác nhau.
+
+### Notes
+
+Do not say `she is a pregnant`; `pregnant` is an adjective, so say `she is pregnant` or `she is a pregnant woman`. The question `Are you pregnant?` can be personal; use tact. In health advice, the intended group may include anyone who is pregnant.
+
+---
+
+## 904. Immune system /ɪˈmjuːn ˈsɪs.təm/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** hệ miễn dịch; hệ thống tế bào, mô và cơ quan giúp cơ thể nhận biết và chống lại tác nhân gây bệnh
+
+### Usage
+
+The `immune system` is the network of cells, tissues and organs that protects the body against infections and other threats. It recognises and responds to bacteria, viruses and other substances. The phrase is common in health, biology and discussions of sleep, nutrition and vaccination.
+
+Common structures:
+
+- `a healthy/strong immune system`: hệ miễn dịch khỏe mạnh/hoạt động tốt
+- `support the immune system`: hỗ trợ hệ miễn dịch
+- `weaken the immune system`: làm suy yếu hệ miễn dịch
+
+### Examples
+
+1. **The immune system helps the body fight infections.**  
+   → Hệ miễn dịch giúp cơ thể chống lại các bệnh nhiễm trùng.
+
+2. **Lack of sleep can affect how well the immune system works.**  
+   → Thiếu ngủ có thể ảnh hưởng đến khả năng hoạt động của hệ miễn dịch.
+
+3. **Vaccines train the immune system to recognise specific threats.**  
+   → Vắc-xin giúp hệ miễn dịch học cách nhận biết những tác nhân gây bệnh cụ thể.
+
+### Common collocations
+
+- **weakened immune system**: hệ miễn dịch suy yếu
+- **immune system response**: phản ứng của hệ miễn dịch
+- **support immune function**: hỗ trợ chức năng miễn dịch
+- **immune defence**: cơ chế bảo vệ miễn dịch
+
+### Synonyms
+
+- **immune defence system** /ɪˈmjuːn dɪˈfens ˈsɪs.təm/ _(descriptive phrase)_: hệ thống bảo vệ miễn dịch
+- **body’s defence system** /ˈbɑː.diz dɪˈfens ˈsɪs.təm/ _(informal phrase)_: hệ thống phòng vệ của cơ thể
+
+### Word family
+
+- **immune** /ɪˈmjuːn/ _(adjective)_: có khả năng miễn dịch; được miễn khỏi (trách nhiệm/hình phạt)  
+  _Example:_ Some people are immune to certain diseases.  
+  → Một số người có miễn dịch đối với một số bệnh.
+
+- **immunity** /ɪˈmjuː.nə.ti/ _(noun)_: khả năng miễn dịch; quyền miễn trừ  
+  _Example:_ Vaccination can help build immunity.  
+  → Tiêm chủng có thể giúp tạo miễn dịch.
+
+- **immunise** /ˈɪm.jə.naɪz/ _(verb (British spelling))_: tạo miễn dịch, chủng ngừa  
+  _Example:_ The programme aims to immunise children.  
+  → Chương trình nhằm tiêm chủng cho trẻ em.
+
+### Notes
+
+`A strong immune system` is common everyday wording but not a single measurable medical score. Avoid the oversimplification that any supplement automatically “boosts immunity.” `Immune` also has a nonmedical meaning: `immune from prosecution` = được miễn truy tố in a specific legal context.
+
+---
+
+## 905. Preferably /ˈpref.ɚ.ə.bli/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** tốt nhất là, nếu có thể thì nên; ưu tiên là, mong muốn hơn là (diễn đạt phương án được ưa chuộng, không phải điều bắt buộc)
+
+### Usage
+
+`Preferably` introduces an option that is considered better or more desirable than alternatives. It is common in recommendations, instructions, job advertisements and everyday preferences. It often implies that another option may still be acceptable if the preferred one is unavailable.
+
+Common structures:
+
+- `preferably + adjective/adverb/phrase`: tốt nhất là + đặc điểm/cách làm
+- `preferably before/after + time`: tốt nhất là trước/sau thời điểm
+- `preferably with + noun`: tốt nhất là có/kèm theo thứ gì
+
+### Examples
+
+1. **Cook the eggs thoroughly, preferably until both the white and yolk are firm.**  
+   → Hãy nấu trứng chín kỹ, tốt nhất là đến khi cả lòng trắng lẫn lòng đỏ đều đông lại.
+
+2. **Please reply by Friday, preferably before noon.**  
+   → Vui lòng phản hồi trước thứ Sáu, nếu được thì trước buổi trưa.
+
+3. **We need someone with experience, preferably in customer service.**  
+   → Chúng tôi cần người có kinh nghiệm, ưu tiên là kinh nghiệm chăm sóc khách hàng.
+
+### Common collocations
+
+- **preferably before noon**: tốt nhất là trước buổi trưa
+- **preferably with experience**: ưu tiên người có kinh nghiệm
+- **preferably in writing**: tốt nhất là bằng văn bản
+- **ideally and preferably**: lý tưởng nhất và được ưu tiên (thường chỉ chọn một trong hai từ)
+
+### Synonyms
+
+- **ideally** /aɪˈdiː.ə.li/ _(adverb)_: lý tưởng nhất là; nhấn mạnh điều kiện tốt nhất
+- **if possible** /ɪf ˈpɑː.sə.bəl/ _(phrase)_: nếu có thể
+- **by preference** /baɪ ˈpref.ɚ.əns/ _(phrase)_: theo sự ưu tiên/lựa chọn mong muốn
+
+### Word family
+
+- **prefer** /prɪˈfɝː/ _(verb)_: thích hơn, ưu tiên hơn  
+  _Example:_ I prefer tea to coffee.  
+  → Tôi thích trà hơn cà phê.
+
+- **preferable** /ˈpref.ɚ.ə.bəl/ _(adjective)_: đáng chọn hơn, tốt hơn  
+  _Example:_ A quiet room would be preferable.  
+  → Một căn phòng yên tĩnh sẽ tốt hơn.
+
+- **preference** /ˈpref.ɚ.əns/ _(noun)_: sở thích; sự ưu tiên  
+  _Example:_ Do you have a preference?  
+  → Bạn có ưu tiên lựa chọn nào không?
+
+### Notes
+
+`Preferably` (adverb) is different from `preferable` (adjective). Say `preferably before noon` but `It would be preferable to reply before noon.` The word generally signals a **recommendation or preference**, not an absolute requirement.
+
+---
+
+## 906. Come down to sth /kʌm daʊn tuː/
+
+- **Part of speech:** phrasal verb / verb-preposition construction (informal to neutral)
+- **Vietnamese meaning:** rốt cuộc là do/phụ thuộc vào điều gì; xét cho cùng, cốt lõi nằm ở điều gì; cuối cùng được quyết định bởi yếu tố nào
+
+### Usage
+
+`Come down to something` means that, after considering different details, the main issue, explanation or deciding factor is one particular thing. It is especially useful in conversation, analysis and conclusions. The related expression `what it comes down to is ...` introduces the essential point.
+
+Common structures:
+
+- `it comes down to + noun/gerund`: rốt cuộc là do/phụ thuộc vào điều gì
+- `it comes down to whether + clause`: cuối cùng phụ thuộc vào việc liệu ...
+- `what it comes down to is + noun/clause`: nói cho cùng, điều cốt yếu là ...
+
+### Examples
+
+1. **The choice comes down to personal preference.**  
+   → Suy cho cùng, lựa chọn đó phụ thuộc vào sở thích cá nhân.
+
+2. **Whether the eggs are safe to eat comes down to how they are handled and cooked.**  
+   → Trứng có an toàn để ăn hay không, xét cho cùng, phụ thuộc vào cách bảo quản, xử lý và nấu chín.
+
+3. **What it comes down to is how much time we have.**  
+   → Nói cho cùng, điều quyết định là chúng ta có bao nhiêu thời gian.
+
+### Common collocations
+
+- **come down to personal preference**: rốt cuộc phụ thuộc vào sở thích cá nhân
+- **come down to trust**: xét cho cùng là vấn đề lòng tin
+- **come down to one thing**: quy về một yếu tố cốt lõi
+- **what it all comes down to**: điều mà tất cả cuối cùng quy về
+
+### Synonyms
+
+- **boil down to** /bɔɪl daʊn tuː/ _(phrasal verb)_: suy cho cùng quy về; gần nghĩa nhất
+- **depend on** /dɪˈpend ɑːn/ _(phrasal verb)_: phụ thuộc vào; nghĩa rộng hơn
+- **hinge on** /hɪndʒ ɑːn/ _(phrasal verb)_: phụ thuộc quyết định vào yếu tố then chốt
+
+### Word family
+
+- **come down to** /kʌm daʊn tuː/ _(phrasal verb)_: suy cho cùng phụ thuộc vào  
+  _Example:_ It comes down to preparation.  
+  → Rốt cuộc, điều đó phụ thuộc vào sự chuẩn bị.
+
+- **boil down to** /bɔɪl daʊn tuː/ _(related phrasal verb)_: quy lại thành, cốt lõi là  
+  _Example:_ The debate boils down to cost.  
+  → Cuộc tranh luận rốt cuộc xoay quanh vấn đề chi phí.
+
+- **deciding factor** /dɪˈsaɪ.dɪŋ ˈfæk.tɚ/ _(related noun phrase)_: yếu tố quyết định  
+  _Example:_ Cost was the deciding factor.  
+  → Chi phí là yếu tố quyết định.
+
+### Notes
+
+Do not confuse the idiomatic `come down to` (quy về/phụ thuộc vào) with literal movement such as `come down to the ground floor` (xuống tầng trệt). The word `to` is a preposition here, so say `It comes down to choosing carefully`, not `It comes down to choose carefully`. Related but not identical: `depend on` simply means “phụ thuộc vào,” while `come down to` stresses the **main underlying factor after everything is considered**.
+
+---
