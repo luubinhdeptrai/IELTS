@@ -51809,3 +51809,597 @@ Common structures:
 Do not confuse the idiomatic `come down to` (quy về/phụ thuộc vào) with literal movement such as `come down to the ground floor` (xuống tầng trệt). The word `to` is a preposition here, so say `It comes down to choosing carefully`, not `It comes down to choose carefully`. Related but not identical: `depend on` simply means “phụ thuộc vào,” while `come down to` stresses the **main underlying factor after everything is considered**.
 
 ---
+
+## 907. All the way through /ɔːl ðə weɪ θruː/
+
+- **Part of speech:** adverbial phrase
+- **Vietnamese meaning:** từ đầu đến cuối, suốt toàn bộ quá trình hoặc khoảng thời gian; xuyên suốt đến tận cuối; đi xuyên qua hết (một vật hoặc không gian, tùy ngữ cảnh)
+
+### Usage
+
+`All the way through` emphasizes that something continues **without stopping before the end**, or that someone completes an experience from its beginning to its end. It can refer to reading, watching, cooking, or a period of time. With a physical object, `through` can also describe movement from one side to the other.
+
+Common structures:
+
+- `read/watch/listen to + something + all the way through`: đọc/xem/nghe hết từ đầu đến cuối
+- `cook + something + all the way through`: nấu cho chín kỹ từ ngoài vào trong
+- `stay/continue + all the way through + an event`: ở lại/tiếp tục cho đến hết sự kiện
+
+### Examples
+
+1. **I read the article all the way through before taking notes.**  
+   → Tôi đọc hết bài viết từ đầu đến cuối rồi mới ghi chú.
+
+2. **Make sure the chicken is cooked all the way through.**  
+   → Hãy bảo đảm thịt gà được nấu chín kỹ cả bên trong.
+
+3. **She stayed with her friend all the way through the difficult treatment.**  
+   → Cô ấy luôn ở bên bạn mình trong suốt quá trình điều trị khó khăn ấy.
+
+### Common collocations
+
+- **read it all the way through**: đọc hết từ đầu đến cuối
+- **cooked all the way through**: chín kỹ cả bên trong
+- **all the way through the process**: xuyên suốt toàn bộ quá trình
+
+### Synonyms
+
+- **from beginning to end** /frəm bɪˈɡɪn.ɪŋ tə end/ _(adverbial phrase)_: từ đầu đến cuối
+- **throughout** /θruːˈaʊt/ _(preposition/adverb)_: trong suốt, xuyên suốt (không nhất thiết nhấn mạnh hoàn thành)
+- **the whole way through** /ðə hoʊl weɪ θruː/ _(adverbial phrase)_: suốt cả quá trình
+
+### Word family
+
+- **through** /θruː/ _(preposition/adverb)_: xuyên qua; từ đầu đến cuối  
+  _Example:_ We walked through the tunnel.  
+  → Chúng tôi đi xuyên qua đường hầm.
+
+- **throughout** /θruːˈaʊt/ _(preposition/adverb)_: trong suốt; khắp  
+  _Example:_ He remained calm throughout the meeting.  
+  → Anh ấy vẫn bình tĩnh trong suốt cuộc họp.
+
+- **all the way** /ɔːl ðə weɪ/ _(related adverbial phrase)_: suốt quãng đường; đến tận nơi; hoàn toàn (tùy ngữ cảnh)  
+  _Example:_ We walked all the way home.  
+  → Chúng tôi đi bộ suốt quãng đường về nhà.
+
+### Notes
+
+`All the way through` strongly highlights **reaching the end**. `Throughout` means “trong suốt” and can describe something present during an entire period without highlighting the endpoint. In food contexts, `cooked all the way through` means *chín kỹ cả bên trong*, not merely *chín ở bề mặt*. Do not confuse it with `go through something`, which can mean trải qua một chuyện khó khăn or xem xét một việc.
+
+---
+
+## 908. It helps to be clear about ... /ɪt helps tə biː klɪr əˈbaʊt/
+
+- **Part of speech:** sentence pattern / impersonal expression
+- **Vietnamese meaning:** sẽ hữu ích nếu xác định rõ hoặc hiểu rõ về ...; tốt nhất nên làm rõ ...; việc hiểu rõ ... sẽ giúp ích
+
+### Usage
+
+`It helps to be clear about ...` gently recommends making an idea, question, goal, or distinction clear before continuing. Here, `it` is a **dummy subject**: it does not refer to a specific thing. `To be clear about` means to understand or state something precisely; it does **not** mean making a physical object transparent.
+
+Common structures:
+
+- `It helps to be clear about + noun`: sẽ hữu ích nếu làm rõ điều gì
+- `It helps to be clear about + what/how/why + clause`: nên hiểu rõ điều gì/cách thức/lý do ...
+- `It helps to + base verb`: làm việc gì sẽ có ích
+
+### Examples
+
+1. **It helps to be clear about what the question is asking.**  
+   → Sẽ dễ hơn nếu ta hiểu rõ câu hỏi đang yêu cầu điều gì.
+
+2. **Before choosing a diet, it helps to be clear about your goals.**  
+   → Trước khi chọn chế độ ăn, bạn nên xác định rõ mục tiêu của mình.
+
+3. **It helps to be clear about the difference between food safety and nutrition.**  
+   → Việc phân biệt rõ an toàn thực phẩm và dinh dưỡng sẽ giúp ích.
+
+### Common collocations
+
+- **be clear about your goals**: xác định rõ mục tiêu của mình
+- **be clear about the difference**: hiểu rõ sự khác biệt
+- **be clear about what matters**: xác định rõ điều gì quan trọng
+
+### Synonyms
+
+- **It is useful to clarify ...** /ɪt ɪz ˈjuːs.fəl tə ˈkler.ə.faɪ/ _(sentence pattern)_: làm rõ ... sẽ hữu ích
+- **It is helpful to understand ...** /ɪt ɪz ˈhelp.fəl tə ˌʌn.dɚˈstænd/ _(sentence pattern)_: hiểu ... sẽ có ích
+- **It is worth clarifying ...** /ɪt ɪz wɝːθ ˈkler.ə.faɪ.ɪŋ/ _(sentence pattern)_: đáng để làm rõ ...
+
+### Word family
+
+- **clear** /klɪr/ _(adjective/verb)_: rõ ràng; làm rõ, dọn sạch  
+  _Example:_ The instructions are clear.  
+  → Hướng dẫn rất rõ ràng.
+
+- **clearly** /ˈklɪr.li/ _(adverb)_: một cách rõ ràng  
+  _Example:_ Please explain your point clearly.  
+  → Hãy giải thích ý của bạn cho rõ ràng.
+
+- **clarify** /ˈkler.ə.faɪ/ _(verb)_: làm sáng tỏ, giải thích cho rõ  
+  _Example:_ The teacher clarified the grammar rule.  
+  → Giáo viên đã giải thích rõ quy tắc ngữ pháp.
+
+### Notes
+
+`It helps to ...` means *làm như vậy sẽ hữu ích*, **not** *điều đó giúp để ...* word for word. Compare `be clear about your goals` (bản thân hiểu rõ mục tiêu) with `make your goals clear to others` (trình bày mục tiêu cho người khác hiểu rõ). After `about`, use a noun or an embedded question: `about what you want`, **not** `about what do you want`.
+
+---
+
+## 909. Some + noun vs. some of the + noun /sʌm/; /sʌm əv ðə/
+
+- **Part of speech:** quantifier comparison / grammar pattern
+- **Vietnamese meaning:** `some + danh từ`: một số, vài, hoặc một ít ... (không giới hạn vào nhóm đã xác định); `some of the + danh từ`: một số trong những ... hoặc một phần của lượng ... đã được xác định
+
+### Usage
+
+`Some + noun` normally introduces an unspecified quantity or members of a group. `Some of the + noun` selects **part of a particular group or amount** already identified by `the`. Both can occur with plural countable nouns and uncountable nouns, but `of` requires a determiner or pronoun after it: `some of the students`, `some of my friends`, `some of them`.
+
+Common structures:
+
+- `some + plural countable noun`: một số + danh từ số nhiều
+- `some + uncountable noun`: một ít/một lượng + danh từ không đếm được
+- `some of + the/these/my/our + noun`: một phần trong nhóm/lượng đã xác định
+- `some of + object pronoun (us/them/you)`: một số người trong chúng ta/họ/các bạn
+
+### Examples
+
+1. **Some students prefer studying at night.**  
+   → Một số học sinh thích học vào ban đêm. (Nói chung, không giới hạn vào một nhóm cụ thể.)
+
+2. **Some of the students in my class prefer studying at night.**  
+   → Một số học sinh trong lớp tôi thích học vào ban đêm. (Chọn ra một phần của lớp đã xác định.)
+
+3. **I drank some water.**  
+   → Tôi đã uống một ít nước.
+
+4. **I drank some of the water in the bottle.**  
+   → Tôi đã uống một phần nước trong chai đó.
+
+### Common collocations
+
+- **some people**: một số người nói chung
+- **some of the people**: một số người trong nhóm đã xác định
+- **some information / some of the information**: một ít thông tin / một phần thông tin đã nói đến
+- **some of them**: một số người hoặc vật trong số họ/chúng
+
+### Synonyms
+
+- **a few** /ə fjuː/ _(quantifier)_: một vài (danh từ đếm được số nhiều)
+- **several** /ˈsev.ɚ.əl/ _(quantifier)_: một vài, vài ba, nhiều hơn hai (danh từ đếm được)
+- **a portion of** /ə ˈpɔːr.ʃən əv/ _(noun phrase)_: một phần của một lượng/tổng thể cụ thể
+
+### Word family
+
+- **some** /sʌm/ _(determiner/pronoun)_: một số, một ít  
+  _Example:_ Some children are shy.  
+  → Một số trẻ em khá nhút nhát.
+
+- **someone** /ˈsʌm.wʌn/ _(indefinite pronoun)_: ai đó, một người nào đó  
+  _Example:_ Someone left a bag here.  
+  → Có ai đó để quên một chiếc túi ở đây.
+
+- **something** /ˈsʌm.θɪŋ/ _(indefinite pronoun)_: điều gì đó, thứ gì đó  
+  _Example:_ I want to ask you something.  
+  → Tôi muốn hỏi bạn một điều.
+
+### Notes
+
+Do **not** say `some of students` or `some of water`: use `some students`, `some water`, `some of the students`, or `some of the water`. The difference is **specificity**, not necessarily a different numerical amount. `Some of the students` does not by itself tell us exactly how many students. In `some of the information`, the verb is singular because `information` is uncountable; in `some of the students are ...`, the verb is plural.
+
+---
+
+## 910. Get in the way of something /ɡet ɪn ðə weɪ əv/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** cản trở, gây trở ngại cho ...; làm vướng víu, khiến việc gì khó thực hiện; chen vào làm ảnh hưởng đến một kế hoạch, mối quan hệ hoặc mục tiêu
+
+### Usage
+
+`Get in the way of` means to obstruct someone's progress or prevent something from happening as intended. It is often figurative: work, pride, fear, bad habits, or distractions can `get in the way of` a goal. `Get in the way` without `of` can also mean physically đứng chắn đường.
+
+Common structures:
+
+- `get in the way of + noun`: cản trở điều gì
+- `get in the way of + V-ing`: cản trở việc làm gì
+- `don't let + noun + get in the way of + goal`: đừng để ... cản trở mục tiêu
+
+### Examples
+
+1. **Don't let fear get in the way of your dreams.**  
+   → Đừng để nỗi sợ cản trở ước mơ của bạn.
+
+2. **Too many notifications can get in the way of studying.**  
+   → Quá nhiều thông báo có thể khiến bạn khó tập trung học.
+
+3. **His pride got in the way of an honest conversation.**  
+   → Lòng tự ái đã cản trở một cuộc trò chuyện thẳng thắn.
+
+### Common collocations
+
+- **get in the way of progress**: cản trở tiến bộ
+- **get in the way of learning**: gây trở ngại cho việc học
+- **get in the way of a relationship**: làm ảnh hưởng xấu đến một mối quan hệ
+
+### Synonyms
+
+- **hinder** /ˈhɪn.dɚ/ _(verb)_: cản trở, khiến tiến trình khó khăn hơn
+- **interfere with** /ˌɪn.tɚˈfɪr wɪð/ _(verb phrase)_: can thiệp gây ảnh hưởng, làm gián đoạn
+- **stand in the way of** /stænd ɪn ðə weɪ əv/ _(idiomatic phrase)_: ngăn cản, trở thành chướng ngại đối với
+
+### Word family
+
+- **way** /weɪ/ _(noun)_: đường đi; cách thức, phương pháp  
+  _Example:_ Is there another way to solve this problem?  
+  → Có cách nào khác để giải quyết vấn đề này không?
+
+- **in the way** /ɪn ðə weɪ/ _(adverbial phrase)_: chắn đường, gây vướng víu  
+  _Example:_ Please move your chair; it's in the way.  
+  → Vui lòng dịch ghế ra; nó đang chắn lối.
+
+- **out of the way** /aʊt əv ðə weɪ/ _(adverbial phrase)_: ra khỏi lối đi; không còn cản trở  
+  _Example:_ Move the boxes out of the way.  
+  → Dời các thùng hàng ra chỗ khác để khỏi chắn đường.
+
+### Notes
+
+After `of`, use a **noun** or **gerund**: `get in the way of learning`, not `get in the way of learn`. Compare `get in the way of` (bắt đầu hoặc đang cản trở) and `be in the way` (đang ở vị trí cản trở). In the idiom, `the way` is fixed: do not say `get in a way of`.
+
+---
+
+## 911. What + verb + is + whether + subject + verb /wʌt ... ɪz ˈweð.ɚ/
+
+- **Part of speech:** sentence pattern / fused relative clause + embedded whether-clause
+- **Vietnamese meaning:** điều ... là liệu ... hay không; điều quan trọng/đáng quan tâm/cần xem xét là việc liệu ... có ... hay không
+
+### Usage
+
+This pattern places a **what-clause** in subject position and a **whether-clause** after the linking verb `is`. It is useful when stating the key issue rather than answering it directly. In a sentence such as `What matters is whether the food is safe`, `What matters` means *điều quan trọng*, while `whether the food is safe` presents the question to be considered.
+
+Common structures:
+
+- `What matters is whether + subject + verb ...`: điều quan trọng là liệu ...
+- `What matters more is whether + clause`: điều quan trọng hơn là liệu ...
+- `What counts is whether + clause`: điều đáng kể/có ý nghĩa là liệu ...
+- `What we need to know is whether + clause`: điều ta cần biết là liệu ...
+
+### Examples
+
+1. **What matters more is whether the eggs are safe to eat.**  
+   → Điều quan trọng hơn là trứng có an toàn để ăn hay không.
+
+2. **What counts is whether you keep your promises.**  
+   → Điều đáng kể là bạn có giữ lời hứa hay không.
+
+3. **What we need to know is whether the treatment works.**  
+   → Điều chúng ta cần biết là phương pháp điều trị có hiệu quả hay không.
+
+### Common collocations
+
+- **what matters is whether ...**: điều quan trọng là liệu ...
+- **what matters most is whether ...**: điều quan trọng nhất là liệu ...
+- **what we need to decide is whether ...**: điều cần quyết định là có nên ... hay không
+
+### Synonyms
+
+- **The important question is whether ...** /ði ɪmˈpɔːr.tənt ˈkwes.tʃən ɪz ˈweð.ɚ/ _(sentence pattern)_: câu hỏi quan trọng là liệu ...
+- **The key issue is whether ...** /ðə kiː ˈɪʃ.uː ɪz ˈweð.ɚ/ _(sentence pattern)_: vấn đề mấu chốt là liệu ...
+- **It depends on whether ...** /ɪt dɪˈpendz ɑːn ˈweð.ɚ/ _(sentence pattern)_: điều đó phụ thuộc vào việc liệu ... (không hoàn toàn đồng nghĩa)
+
+### Word family
+
+- **matter** /ˈmæt.ɚ/ _(verb/noun)_: quan trọng, có ý nghĩa; vấn đề  
+  _Example:_ Your safety matters.  
+  → Sự an toàn của bạn rất quan trọng.
+
+- **whether** /ˈweð.ɚ/ _(conjunction)_: liệu ... hay không; có ... hay không  
+  _Example:_ I don't know whether she will come.  
+  → Tôi không biết liệu cô ấy có đến hay không.
+
+- **what matters** /wʌt ˈmæt.ɚz/ _(related noun clause)_: điều quan trọng  
+  _Example:_ What matters is honesty.  
+  → Điều quan trọng là sự trung thực.
+
+### Notes
+
+`What matters` acts as a **singular subject**, so we say `What matters **is** ...`. The verb after `whether` follows **statement word order**: `whether the eggs are safe`, not `whether are the eggs safe`. `Whether` is especially natural when two alternatives (yes/no) are implied; `if` can sometimes substitute in indirect questions, but `whether` is preferable after `is` when identifying the central issue. The pattern is **not** a rule that any verb can freely replace `matters`: the `what` clause must be grammatically complete and meaningful.
+
+---
+
+## 912. The same goes for ... /ðə seɪm ɡoʊz fɔːr/
+
+- **Part of speech:** idiomatic sentence pattern
+- **Vietnamese meaning:** điều tương tự cũng đúng với ...; ... cũng vậy; điều vừa nói cũng áp dụng cho ...
+
+### Usage
+
+`The same goes for ...` extends a statement, rule, recommendation, or situation to another person or thing. It avoids repeating a complete sentence. It is common in conversation and explanatory writing; in more formal writing, `the same applies to ...` is useful.
+
+Common structures:
+
+- `The same goes for + noun/pronoun`: điều tương tự cũng đúng với ...
+- `The same goes for + V-ing`: điều tương tự cũng áp dụng cho việc ...
+- `The same applies to + noun`: điều đó cũng áp dụng cho ...
+
+### Examples
+
+1. **Children need enough sleep. The same goes for adults.**  
+   → Trẻ em cần ngủ đủ giấc. Người lớn cũng vậy.
+
+2. **You should wash your hands before cooking. The same goes for preparing raw vegetables.**  
+   → Bạn nên rửa tay trước khi nấu ăn. Việc sơ chế rau sống cũng vậy.
+
+3. **I try not to waste money, and the same goes for my brother.**  
+   → Tôi cố gắng không tiêu tiền lãng phí, và em trai tôi cũng thế.
+
+### Common collocations
+
+- **the same goes for you**: bạn cũng vậy
+- **the same goes for children**: trẻ em cũng vậy
+- **the same goes for other situations**: các tình huống khác cũng tương tự
+
+### Synonyms
+
+- **the same applies to** /ðə seɪm əˈplaɪz tuː/ _(sentence pattern)_: điều tương tự cũng áp dụng cho
+- **likewise** /ˈlaɪk.waɪz/ _(adverb)_: tương tự, cũng như vậy
+- **similarly** /ˈsɪm.ə.lɚ.li/ _(adverb)_: tương tự như thế
+
+### Word family
+
+- **same** /seɪm/ _(adjective/pronoun)_: giống nhau, cùng một  
+  _Example:_ We have the same problem.  
+  → Chúng tôi gặp cùng một vấn đề.
+
+- **go for** /ɡoʊ fɔːr/ _(phrasal verb)_: chọn, nhắm đến (nghĩa khác với thành ngữ đang học)  
+  _Example:_ I'll go for the cheaper option.  
+  → Tôi sẽ chọn phương án rẻ hơn.
+
+- **apply to** /əˈplaɪ tuː/ _(verb phrase)_: áp dụng cho; nộp đơn vào (tùy ngữ cảnh)  
+  _Example:_ This rule applies to everyone.  
+  → Quy định này áp dụng cho tất cả mọi người.
+
+### Notes
+
+`The same goes for` refers **back to an earlier statement**; on its own, it gives too little information. The verb `goes` is singular because the subject is `the same`. Do not confuse the whole phrase with `go for` meaning *chọn*: `I'll go for tea` = *Tôi sẽ chọn trà*, not *trà cũng vậy*.
+
+---
+
+## 913. Subject + like + object + adjective /laɪk/
+
+- **Part of speech:** verb-complement grammar pattern
+- **Vietnamese meaning:** thích ai/cái gì ở trạng thái hoặc có đặc điểm ...; thích ... được làm/để theo kiểu ...; thích ... như thế nào
+
+### Usage
+
+`Subject + like + object + adjective` expresses a preference for the **state, condition, or quality** of an object. The adjective is an **object complement** describing that object; it is not an adverb describing the act of liking. This is especially natural with food, drinks, and conditions such as `hot`, `cold`, `soft-boiled`, `quiet`, and `clean`.
+
+Common structures:
+
+- `I like + food/drink + adjective`: tôi thích món/đồ uống ... ở trạng thái ...
+- `I like + it/them/mine + adjective`: tôi thích nó/chúng/phần của tôi ...
+- `Subject + prefer + object + adjective`: ai thích ... ở trạng thái ... hơn
+
+### Examples
+
+1. **I like my eggs soft-boiled.**  
+   → Tôi thích ăn trứng luộc lòng đào.
+
+2. **She likes her coffee hot.**  
+   → Cô ấy thích uống cà phê nóng.
+
+3. **I like mine runny, not hard-boiled.**  
+   → Tôi thích phần trứng của mình có lòng đỏ còn lỏng, chứ không luộc chín kỹ.
+
+4. **We like the house quiet in the evening.**  
+   → Buổi tối, chúng tôi thích nhà cửa yên tĩnh.
+
+### Common collocations
+
+- **like your eggs runny**: thích trứng có lòng đỏ còn lỏng
+- **like your coffee strong**: thích cà phê đậm
+- **like your room tidy**: thích phòng mình gọn gàng
+
+### Synonyms
+
+- **prefer + object + adjective** /prɪˈfɝː/ _(verb pattern)_: thích ... ở trạng thái ... hơn
+- **like + object + to be + adjective** /laɪk ... tə biː/ _(verb pattern)_: thích ... ở trạng thái ...
+- **want + object + adjective** /wɑːnt/ _(verb pattern)_: muốn ... ở trạng thái ... (không nhất thiết diễn tả sở thích lâu dài)
+
+### Word family
+
+- **like** /laɪk/ _(verb)_: thích, ưa  
+  _Example:_ I like my tea sweet.  
+  → Tôi thích uống trà ngọt.
+
+- **liking** /ˈlaɪ.kɪŋ/ _(noun)_: sự yêu thích, thị hiếu  
+  _Example:_ This soup is too salty for my liking.  
+  → Món súp này hơi mặn so với khẩu vị của tôi.
+
+- **preference** /ˈpref.ɚ.əns/ _(related noun)_: sở thích, sự ưu tiên  
+  _Example:_ Everyone has different food preferences.  
+  → Mỗi người có sở thích ăn uống khác nhau.
+
+### Notes
+
+The adjective describes **the object**, not the subject: `I like my coffee hot` means *tôi thích cà phê nóng*, **not** *tôi thích cà phê một cách nóng*. `Mine` is a possessive pronoun replacing an understood noun phrase: `I like mine soft-boiled` = `I like my eggs soft-boiled` when eggs are the topic. Not every adjective fits naturally in this pattern; the adjective must describe a plausible desired condition.
+
+---
+
+## 914. To be on the safe side /tə biː ɑːn ðə seɪf saɪd/
+
+- **Part of speech:** idiomatic phrase / adverbial expression
+- **Vietnamese meaning:** để cho chắc ăn; để phòng xa, đề phòng rủi ro; để yên tâm hơn và tránh điều không mong muốn
+
+### Usage
+
+`To be on the safe side` introduces a precaution taken even when a problem is **not certain**. It can appear at the beginning of a sentence or after the action. It means choosing the safer option because the potential cost of being wrong is undesirable.
+
+Common structures:
+
+- `To be on the safe side, + clause`: để cho chắc ăn thì ...
+- `Do + something + just to be on the safe side`: làm gì đó để đề phòng
+- `It's better to + verb + to be on the safe side`: làm ... thì an toàn hơn
+
+### Examples
+
+1. **To be on the safe side, cook the eggs thoroughly.**  
+   → Để an toàn hơn, hãy nấu trứng chín kỹ.
+
+2. **I'll leave ten minutes early, just to be on the safe side.**  
+   → Tôi sẽ đi sớm mười phút cho chắc ăn.
+
+3. **To be on the safe side, save another copy of the document.**  
+   → Để đề phòng, hãy lưu thêm một bản sao tài liệu.
+
+### Common collocations
+
+- **just to be on the safe side**: chỉ để cho chắc ăn
+- **to be on the safe side, ...**: để đề phòng thì ...
+- **better safe than sorry**: cẩn tắc vô áy náy (thành ngữ gần nghĩa)
+
+### Synonyms
+
+- **as a precaution** /æz ə prɪˈkɔː.ʃən/ _(adverbial phrase)_: để phòng ngừa
+- **just in case** /dʒʌst ɪn keɪs/ _(adverbial phrase)_: phòng khi có chuyện xảy ra
+- **to play it safe** /tə pleɪ ɪt seɪf/ _(idiom)_: chọn cách an toàn, tránh mạo hiểm
+
+### Word family
+
+- **safe** /seɪf/ _(adjective)_: an toàn  
+  _Example:_ This water is safe to drink.  
+  → Nước này an toàn để uống.
+
+- **safety** /ˈseɪf.ti/ _(noun)_: sự an toàn  
+  _Example:_ Food safety is important.  
+  → An toàn thực phẩm rất quan trọng.
+
+- **safely** /ˈseɪf.li/ _(adverb)_: một cách an toàn  
+  _Example:_ Store the food safely.  
+  → Hãy bảo quản thực phẩm đúng cách để bảo đảm an toàn.
+
+### Notes
+
+`To be on the safe side` is **not** the same as `to be safe` in all contexts. It specifically emphasizes **extra caution under uncertainty**. `Just in case` often introduces a possible event: `Take an umbrella just in case it rains`. `To be on the safe side` focuses on the cautious decision itself. Use `on the safe side`, not `in the safe side`.
+
+---
+
+## 915. There is no basis for assuming that ... /ðer ɪz noʊ ˈbeɪ.sɪs fɔːr əˈsuː.mɪŋ ðæt/
+
+- **Part of speech:** formal sentence pattern / evidential statement
+- **Vietnamese meaning:** không có cơ sở nào để cho rằng ...; không có căn cứ để mặc nhiên kết luận rằng ...; chưa có bằng chứng hoặc lý do xác đáng để giả định rằng ...
+
+### Usage
+
+`There is no basis for assuming that ...` challenges an inference or belief because **adequate supporting grounds are lacking**. It is useful in academic argument, scientific discussion, and careful everyday reasoning. Crucially, it does **not** mean that the opposite statement has already been proved true.
+
+Common structures:
+
+- `There is no basis for assuming that + clause`: không có cơ sở để cho rằng ...
+- `There is little basis for assuming that + clause`: có rất ít cơ sở để cho rằng ...
+- `There is no evidence to suggest that + clause`: không có bằng chứng cho thấy ...
+
+### Examples
+
+1. **There is no basis for assuming that everyone prefers the same food.**  
+   → Không có cơ sở nào để cho rằng ai cũng thích cùng một món ăn.
+
+2. **There is no basis for assuming that a higher price always means better quality.**  
+   → Không có căn cứ để mặc nhiên cho rằng giá cao hơn lúc nào cũng đồng nghĩa với chất lượng tốt hơn.
+
+3. **Without test results, there is no basis for assuming that the system is secure.**  
+   → Khi chưa có kết quả kiểm thử, không có cơ sở để khẳng định hệ thống an toàn.
+
+### Common collocations
+
+- **no basis for assuming that ...**: không có cơ sở để giả định rằng ...
+- **no factual basis**: không có cơ sở thực tế
+- **no scientific basis**: không có căn cứ khoa học
+
+### Synonyms
+
+- **There is no evidence that ...** /ðer ɪz noʊ ˈev.ə.dəns ðæt/ _(sentence pattern)_: không có bằng chứng cho thấy ...
+- **There is no justification for ...** /ðer ɪz noʊ ˌdʒʌs.tə.fəˈkeɪ.ʃən fɔːr/ _(sentence pattern)_: không có lý do chính đáng để ...
+- **It is unfounded to assume that ...** /ɪt ɪz ʌnˈfaʊn.dɪd tə əˈsuːm ðæt/ _(sentence pattern)_: việc cho rằng ... là thiếu căn cứ
+
+### Word family
+
+- **basis** /ˈbeɪ.sɪs/ _(noun)_: cơ sở, nền tảng, căn cứ  
+  _Example:_ We need a reliable basis for this decision.  
+  → Chúng ta cần một cơ sở đáng tin cậy cho quyết định này.
+
+- **assume** /əˈsuːm/ _(verb)_: cho rằng, giả định (khi chưa chắc chắn)  
+  _Example:_ Don't assume that everyone agrees.  
+  → Đừng mặc nhiên cho rằng ai cũng đồng ý.
+
+- **assumption** /əˈsʌmp.ʃən/ _(noun)_: giả định, điều được cho là đúng khi chưa kiểm chứng  
+  _Example:_ That assumption needs evidence.  
+  → Giả định đó cần có bằng chứng.
+
+### Notes
+
+`For` is a **preposition**, so use `for assuming`, **not** `for assume`. `No basis for assuming X` means we lack good grounds **to accept X**; it does **not** prove `not X`. `Basis` has the irregular plural `bases` /ˈbeɪ.siːz/ (not `basises`). In conversational English, `We have no reason to assume that ...` often sounds more natural.
+
+---
+
+## 916. Older people; older adults; the elderly /ˈoʊl.dɚ ˈpiː.pəl/; /ˈoʊl.dɚ əˈdʌlts/; /ði ˈel.dɚ.li/
+
+- **Part of speech:** plural noun phrases; collective nominalized adjective (`the elderly`)
+- **Vietnamese meaning:** người lớn tuổi, người cao tuổi (lịch sự, trung tính); người già (cách nói thông dụng nhưng tùy ngữ cảnh có thể nghe hơi trực diện); những người thuộc nhóm tuổi cao hơn
+
+### Usage
+
+Vietnamese **“người già”** can be expressed as `older people` or `older adults` in respectful, neutral modern English. `Older adults` is especially common in health care, medicine, and research. `Elderly people` and `the elderly` are grammatically correct, but they can sound old-fashioned, distancing, or overly focused on frailty; many writers prefer person-first alternatives. `Senior citizens` is common in discussions of benefits, discounts, and services, often implying an age threshold.
+
+Common structures:
+
+- `older people / older adults + plural verb`: người cao tuổi ...
+- `an older person / an older adult`: một người lớn tuổi
+- `services for older adults`: các dịch vụ dành cho người cao tuổi
+- `the elderly + plural verb`: người cao tuổi nói chung (ít được ưa chuộng hơn trong một số văn cảnh hiện đại)
+
+### Examples
+
+1. **Older adults may need extra support when using unfamiliar technology.**  
+   → Người lớn tuổi có thể cần được hỗ trợ thêm khi sử dụng công nghệ chưa quen thuộc.
+
+2. **The community center organizes activities for older people.**  
+   → Trung tâm sinh hoạt cộng đồng tổ chức các hoạt động dành cho người cao tuổi.
+
+3. **Some shops offer discounts to senior citizens.**  
+   → Một số cửa hàng có ưu đãi giảm giá cho người cao tuổi.
+
+4. **Respect for older people is important in many families.**  
+   → Việc kính trọng người lớn tuổi được nhiều gia đình coi trọng.
+
+### Common collocations
+
+- **older adults**: người trưởng thành lớn tuổi; người cao tuổi (thường trong y tế/nghiên cứu)
+- **older people**: người lớn tuổi, người cao tuổi (cách nói phổ thông, lịch sự)
+- **senior citizens' discount**: ưu đãi giảm giá cho người cao tuổi
+- **care for older people**: chăm sóc người cao tuổi
+
+### Synonyms
+
+- **elderly people** /ˈel.dɚ.li ˈpiː.pəl/ _(noun phrase)_: người cao tuổi; đôi khi gợi cảm giác già yếu, nên cân nhắc ngữ cảnh
+- **senior citizens** /ˈsiː.njɚ ˈsɪt.ə.zənz/ _(plural noun phrase)_: công dân cao tuổi; thường dùng trong ưu đãi/dịch vụ
+- **older adults** /ˈoʊl.dɚ əˈdʌlts/ _(plural noun phrase)_: người trưởng thành lớn tuổi; cách nói trung tính, phổ biến trong y tế
+
+### Word family
+
+- **old** /oʊld/ _(adjective)_: già, lớn tuổi; cũ (đồ vật)  
+  _Example:_ This building is very old.  
+  → Tòa nhà này rất cũ.
+
+- **older** /ˈoʊl.dɚ/ _(comparative adjective)_: lớn tuổi hơn; già hơn; cũ hơn (tùy danh từ)  
+  _Example:_ My brother is older than me.  
+  → Anh trai tôi lớn tuổi hơn tôi.
+
+- **elderly** /ˈel.dɚ.li/ _(adjective)_: cao tuổi; đôi khi gợi cảm giác già yếu  
+  _Example:_ An elderly neighbor asked for help.  
+  → Một người hàng xóm lớn tuổi nhờ giúp đỡ.
+
+### Notes
+
+Prefer **`older people`** or **`older adults`** for a neutral, respectful general reference. `Old people` is grammatical but can sound blunt; `the elderly` is common but sometimes considered impersonal because it labels people as a category. `Elderly` is generally used for people, not ordinary objects. Do not confuse `older` (comparative of `old`) with `elder` in phrases such as `my elder sister` (chị gái tôi). No single age universally defines someone as an “older adult”; context and institution may use different thresholds.
+
+---
