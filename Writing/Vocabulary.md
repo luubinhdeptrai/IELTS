@@ -52403,3 +52403,1058 @@ Common structures:
 Prefer **`older people`** or **`older adults`** for a neutral, respectful general reference. `Old people` is grammatical but can sound blunt; `the elderly` is common but sometimes considered impersonal because it labels people as a category. `Elderly` is generally used for people, not ordinary objects. Do not confuse `older` (comparative of `old`) with `elder` in phrases such as `my elder sister` (chị gái tôi). No single age universally defines someone as an “older adult”; context and institution may use different thresholds.
 
 ---
+<!-- New sections only. Duplicate omitted: "Give way to" is already entry #228 in Vocabulary(6).md. -->
+
+## 917. Nestled somewhere /ˈnes.əld/
+
+- **Part of speech:** adjective (past participle of `nestle`); descriptive verb phrase
+- **Vietnamese meaning:** nằm nép mình ở một nơi (như ngôi làng giữa núi, ngôi nhà giữa rừng); nằm lọt thỏm/ẩn mình giữa những thứ bao quanh; nép sát, rúc vào ai/cái gì (khi nói về người hoặc động vật)
+
+### Usage
+
+`Nestled` describes a place that sits comfortably or picturesquely within a surrounding landscape. In travel writing, `a village nestled in the mountains` suggests a small village tucked among mountains, not merely a village located there. For people or animals, `nestle` means moving close to someone or something for comfort or warmth.
+
+Common structures:
+
+- `be nestled in/among/between + place/things`: nằm nép mình/ẩn mình trong, giữa ...
+- `nestle against/into + someone/something`: nép sát/rúc vào ai hoặc cái gì
+- `a village nestled at the foot of a mountain`: ngôi làng nằm nép dưới chân núi
+
+### Examples
+
+1. **The village is nestled among green hills.**  
+   → Ngôi làng nằm nép mình giữa những ngọn đồi xanh.
+
+2. **A little cabin nestled deep in the forest caught our attention.**  
+   → Một căn nhà gỗ nhỏ ẩn mình sâu trong rừng đã thu hút sự chú ý của chúng tôi.
+
+3. **The child nestled against her mother.**  
+   → Đứa bé nép sát vào mẹ.
+
+### Common collocations
+
+- **nestled in the mountains**: nằm nép mình giữa núi non
+- **nestled among the trees**: ẩn mình giữa những hàng cây
+- **nestled in a valley**: nằm nép mình trong một thung lũng
+
+### Synonyms
+
+- **tucked away** /tʌkt əˈweɪ/ _(adjective phrase)_: nằm khuất, ẩn mình ở nơi ít người để ý
+- **situated** /ˈsɪtʃ.u.eɪ.tɪd/ _(adjective)_: tọa lạc (trung tính, không gợi vẻ ấm cúng)
+- **snuggled** /ˈsnʌɡ.əld/ _(verb/adjective)_: rúc sát vào, nép sát để được ấm áp
+
+### Word family
+
+- **nestle** /ˈnes.əl/ _(verb)_: nép mình; nằm lọt giữa; rúc vào  
+  _Example:_ The village nestles in a quiet valley.  
+  → Ngôi làng nằm nép mình trong một thung lũng yên tĩnh.
+
+- **nestled** /ˈnes.əld/ _(past participle/adjective)_: nằm nép mình, ẩn mình  
+  _Example:_ We found a café nestled between old buildings.  
+  → Chúng tôi tìm thấy một quán cà phê nằm nép giữa những tòa nhà cổ.
+
+- **nest** /nest/ _(noun/verb)_: tổ; làm tổ  
+  _Example:_ Birds built a nest under the roof.  
+  → Chim làm tổ bên dưới mái nhà.
+
+### Notes
+
+`Nestled` is figurative in descriptions of landscapes; it does **not** mean a village is physically hugging the mountains. Prefer `nestled in/among` for scenic locations. `Nestled` is often more vivid than the neutral `located` or `situated`.
+
+---
+
+## 918. Take on sth /teɪk ɑːn/
+
+- **Part of speech:** phrasal verb (multiple meanings); may also take a person as its object
+- **Vietnamese meaning:** đảm nhận/gánh vác công việc hoặc trách nhiệm; nhận lời đương đầu với thử thách/đối thủ; mang vẻ/đặc tính mới; tuyển thêm người vào làm; nhận thêm hành khách/hàng hóa (tùy ngữ cảnh)
+
+### Usage
+
+`Take on` has several common meanings. It can mean accepting responsibility (`take on a project`), confronting someone (`take on a rival`), developing a quality or appearance (`take on a golden glow`), or employing someone (`take on new staff`). Context determines the translation.
+
+Common structures:
+
+- `take on + responsibility/work/project`: nhận, đảm nhận trách nhiệm/công việc/dự án
+- `take on + opponent/challenge`: đối đầu với đối thủ/chấp nhận thử thách
+- `take on + appearance/colour/meaning`: mang diện mạo/màu sắc/ý nghĩa mới
+- `take on + employees/passengers`: tuyển thêm nhân viên/đón thêm hành khách
+
+### Examples
+
+1. **She took on more responsibility after her promotion.**  
+   → Sau khi được thăng chức, cô ấy đảm nhận thêm nhiều trách nhiệm.
+
+2. **The mountains took on a pink glow at sunset.**  
+   → Những ngọn núi ánh lên sắc hồng lúc hoàng hôn.
+
+3. **Our team is ready to take on the champions.**  
+   → Đội của chúng tôi đã sẵn sàng đối đầu với nhà vô địch.
+
+4. **The company plans to take on ten new employees.**  
+   → Công ty dự định tuyển thêm mười nhân viên mới.
+
+### Common collocations
+
+- **take on a challenge**: nhận lời đối mặt với thử thách
+- **take on responsibility**: gánh vác trách nhiệm
+- **take on a different appearance**: mang một diện mạo khác
+- **take on new staff**: tuyển thêm nhân sự
+
+### Synonyms
+
+- **undertake** /ˌʌn.dɚˈteɪk/ _(verb)_: đảm nhận, bắt tay thực hiện (công việc)
+- **confront** /kənˈfrʌnt/ _(verb)_: đối mặt, đương đầu (với ai/vấn đề)
+- **acquire** /əˈkwaɪr/ _(verb)_: có thêm, mang lấy một tính chất mới
+
+### Word family
+
+- **take** /teɪk/ _(verb)_: lấy, nhận, đảm nhận (tùy cụm)  
+  _Example:_ She will take charge of the project.  
+  → Cô ấy sẽ phụ trách dự án.
+
+- **takeover** /ˈteɪkˌoʊ.vɚ/ _(noun)_: vụ tiếp quản; vụ thâu tóm  
+  _Example:_ The takeover changed the company's management.  
+  → Vụ thâu tóm đã làm thay đổi ban lãnh đạo công ty.
+
+- **undertaking** /ˌʌn.dɚˈteɪ.kɪŋ/ _(noun)_: công việc lớn/việc đảm nhận  
+  _Example:_ Restoring the castle was a major undertaking.  
+  → Việc trùng tu lâu đài là một công việc lớn.
+
+### Notes
+
+`Take on` does **not** always mean `accept`. In scenic descriptions, `the town takes on a fairytale appearance` means **thị trấn mang vẻ đẹp như trong truyện cổ tích**. For some meanings it is separable (`take the work on`), but `take on a rival` is normally kept together. Past form: `took on`; past participle: `taken on`.
+
+---
+
+## 919. Fairy tale; fairytale /ˈfer.i teɪl/
+
+- **Part of speech:** countable noun (`fairy tale`); adjective (`fairytale`, usually before a noun)
+- **Vietnamese meaning:** truyện cổ tích; câu chuyện hoang đường/khó tin; (tính từ) đẹp hoặc kỳ ảo như trong truyện cổ tích, như ở xứ thần tiên
+
+### Usage
+
+A `fairy tale` is a traditional or imaginary story involving magic, extraordinary events, or fantastic creatures. Figuratively, it describes an idyllic or seemingly unbelievable experience. `Fairytale` is commonly used as a one-word adjective in `fairytale village`, `fairytale castle`, or `fairytale ending`; noun spelling varies by style, but **fairy tale** is the clearest default.
+
+Common structures:
+
+- `a fairy tale about + someone/something`: truyện cổ tích kể về ...
+- `a fairytale + noun`: ... đẹp/kỳ ảo như trong truyện cổ tích
+- `a fairy-tale ending / fairytale ending`: kết thúc đẹp như cổ tích
+
+### Examples
+
+1. **My grandmother told us a fairy tale before bed.**  
+   → Bà kể cho chúng tôi một câu chuyện cổ tích trước giờ đi ngủ.
+
+2. **The snow-covered village looked like a fairytale scene.**  
+   → Ngôi làng phủ tuyết trông như một khung cảnh trong truyện cổ tích.
+
+3. **Their unexpected victory felt like a fairy-tale ending.**  
+   → Chiến thắng bất ngờ của họ giống như một cái kết đẹp như cổ tích.
+
+### Common collocations
+
+- **fairy-tale castle / fairytale castle**: lâu đài như trong truyện cổ tích
+- **fairytale village**: ngôi làng đẹp tựa cổ tích
+- **fairy-tale ending**: cái kết đẹp như cổ tích
+
+### Synonyms
+
+- **folktale** /ˈfoʊk.teɪl/ _(noun)_: truyện dân gian (không nhất thiết có yếu tố phép thuật)
+- **fantasy** /ˈfæn.tə.si/ _(noun)_: truyện/điều tưởng tượng, kỳ ảo
+- **storybook** /ˈstɔː.ri.bʊk/ _(adjective)_: đẹp như trong sách truyện, đặc biệt với cảnh vật
+
+### Word family
+
+- **fairy** /ˈfer.i/ _(noun)_: nàng tiên, tiên  
+  _Example:_ The story features a kind fairy.  
+  → Câu chuyện có một nàng tiên tốt bụng.
+
+- **tale** /teɪl/ _(noun)_: câu chuyện, truyện kể  
+  _Example:_ He told a tale about a mysterious forest.  
+  → Ông ấy kể một câu chuyện về khu rừng bí ẩn.
+
+- **fairy-tale** /ˈfer.i teɪl/ _(adjective)_: tựa cổ tích  
+  _Example:_ They stayed in a fairy-tale cottage.  
+  → Họ ở trong một căn nhà nhỏ đẹp như truyện cổ tích.
+
+### Notes
+
+Don't confuse `fairy tale` (truyện cổ tích) with `fairytale` as a scenic adjective (như cổ tích). `A fairy tale` is figurative in `a fairytale wedding`—it need not involve fairies. The compound adjective may also be hyphenated: `fairy-tale village`.
+
+---
+
+## 920. Be bathed in sth /biː beɪðd ɪn/
+
+- **Part of speech:** passive verb phrase; figurative descriptive expression
+- **Vietnamese meaning:** ngập trong/tràn ngập ánh sáng, màu sắc hoặc âm thanh; được bao phủ, được nhuộm bởi ánh sáng/màu sắc; (nghĩa đen ít gặp) được tắm/ngâm trong chất lỏng
+
+### Usage
+
+In travel and descriptive writing, `be bathed in` means that light, colour, or a sensory quality surrounds something completely. It is particularly common with sunlight, moonlight, golden light, and a soft glow. It does not usually imply someone actually took a bath.
+
+Common structures:
+
+- `be bathed in + sunlight/moonlight`: ngập trong nắng/ánh trăng
+- `be bathed in + colour/glow`: được nhuộm trong sắc màu/ánh sáng
+- `a town bathed in golden light`: thị trấn ngập trong ánh nắng vàng
+
+### Examples
+
+1. **The village was bathed in warm afternoon sunlight.**  
+   → Ngôi làng ngập trong ánh nắng chiều ấm áp.
+
+2. **At dawn, the mountains were bathed in a soft pink glow.**  
+   → Lúc bình minh, những ngọn núi được phủ bởi ánh hồng dịu nhẹ.
+
+3. **The room was bathed in blue light from the screen.**  
+   → Căn phòng ngập trong ánh sáng xanh từ màn hình.
+
+### Common collocations
+
+- **bathed in sunlight**: ngập trong ánh nắng
+- **bathed in moonlight**: được ánh trăng bao phủ
+- **bathed in a golden glow**: chìm trong ánh sáng vàng óng
+
+### Synonyms
+
+- **flooded with** /ˈflʌd.ɪd wɪð/ _(phrase)_: tràn ngập (ánh sáng, cảm xúc, người...)
+- **illuminated by** /ɪˈluː.mə.neɪ.tɪd baɪ/ _(phrase)_: được chiếu sáng bởi
+- **suffused with** /səˈfjuːzd wɪð/ _(formal phrase)_: thấm đẫm/lan tỏa khắp bởi sắc thái hay cảm xúc
+
+### Word family
+
+- **bathe** /beɪð/ _(verb)_: tắm; ngâm; bao phủ trong ánh sáng (nghĩa bóng)  
+  _Example:_ The setting sun bathed the walls in orange light.  
+  → Nắng chiều tà nhuộm những bức tường màu cam.
+
+- **bathed** /beɪðd/ _(participle/adjective)_: được bao phủ/ngập trong ánh sáng  
+  _Example:_ The courtyard was bathed in sunshine.  
+  → Khoảng sân tràn ngập nắng.
+
+- **bath** /bæθ/ _(noun)_: bồn tắm; việc tắm  
+  _Example:_ A warm bath helped her relax.  
+  → Việc tắm nước ấm giúp cô ấy thư giãn.
+
+### Notes
+
+`Bathe` as a verb is pronounced /beɪð/ (voiced `th`), while `bath` is /bæθ/ in American English. `Bathed in sunlight` is more evocative than `well lit` (được chiếu sáng tốt). A natural Vietnamese translation often uses **ngập trong ánh nắng** rather than translating `bathed` word for word.
+
+---
+
+## 921. Sloping roof /ˈsloʊ.pɪŋ ruːf/
+
+- **Part of speech:** noun phrase (`sloping` = adjective/participial modifier; `roof` = countable noun)
+- **Vietnamese meaning:** mái nhà dốc; mái nhà có độ nghiêng để nước mưa/tuyết trượt xuống; mái nghiêng (khác với mái bằng)
+
+### Usage
+
+A `sloping roof` is a roof whose surface angles down rather than lying flat. It is common in mountain architecture because sloped roofs can help shed rain or snow. Related phrases include `pitched roof` and `steeply sloping roof`; the latter indicates a pronounced angle.
+
+Common structures:
+
+- `a house with a sloping roof`: ngôi nhà có mái dốc
+- `a steeply sloping roof`: mái nhà dốc nhiều
+- `sloping roofs help shed snow`: mái dốc giúp tuyết trượt xuống
+
+### Examples
+
+1. **The mountain houses have steeply sloping roofs.**  
+   → Những ngôi nhà miền núi có mái dốc khá đứng.
+
+2. **Snow slides off the sloping roof more easily.**  
+   → Tuyết dễ trượt khỏi mái dốc hơn.
+
+3. **The cabin's sloping roof gives it a traditional appearance.**  
+   → Mái dốc khiến căn nhà gỗ trông mang dáng vẻ truyền thống.
+
+### Common collocations
+
+- **steeply sloping roof**: mái dốc đứng
+- **gently sloping roof**: mái dốc thoải
+- **traditional sloping roofs**: các mái nhà dốc kiểu truyền thống
+
+### Synonyms
+
+- **pitched roof** /pɪtʃt ruːf/ _(noun phrase)_: mái nhà dốc, thường có hai hoặc nhiều mặt nghiêng
+- **slanted roof** /ˈslæn.tɪd ruːf/ _(noun phrase)_: mái nghiêng
+- **inclined roof** /ɪnˈklaɪnd ruːf/ _(noun phrase)_: mái có độ nghiêng (mang sắc thái kỹ thuật)
+
+### Word family
+
+- **slope** /sloʊp/ _(noun/verb)_: độ dốc, sườn dốc; nghiêng, dốc  
+  _Example:_ The path slopes down toward the lake.  
+  → Con đường dốc xuống phía hồ.
+
+- **sloping** /ˈsloʊ.pɪŋ/ _(adjective)_: nghiêng, dốc  
+  _Example:_ The village lies on sloping ground.  
+  → Ngôi làng nằm trên vùng đất dốc.
+
+- **roof** /ruːf/ _(noun)_: mái nhà  
+  _Example:_ Thick snow covered the roof.  
+  → Tuyết dày phủ kín mái nhà.
+
+### Notes
+
+`Sloping` describes the shape/angle, **not** that the roof is falling over. `Roof` plural is normally `roofs`. `Sloping roof` and `pitched roof` overlap, but `pitched` often suggests a deliberately designed roof with distinct slanted planes.
+
+---
+
+## 922. Resemble /rɪˈzem.bəl/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** trông giống ai/cái gì về vẻ ngoài; giống, có nét tương đồng với ai/cái gì về đặc điểm, tính chất hoặc cách hành xử
+
+### Usage
+
+`Resemble` means to look like someone or share noticeable qualities with someone or something. It is used with people, places, buildings, sounds, and situations. Unlike `look like`, it is a little more formal and **takes a direct object without `to` or `with`**.
+
+Common structures:
+
+- `resemble + person/object`: giống ai/cái gì
+- `closely/strongly resemble + noun`: rất giống, giống nhiều
+- `resemble someone in + feature/quality`: giống ai ở đặc điểm/phẩm chất nào đó
+
+### Examples
+
+1. **This village resembles a scene from a fairy tale.**  
+   → Ngôi làng này trông như một khung cảnh trong truyện cổ tích.
+
+2. **She closely resembles her older sister.**  
+   → Cô ấy rất giống chị gái mình.
+
+3. **His voice resembles his father's.**  
+   → Giọng của anh ấy giống giọng bố mình.
+
+### Common collocations
+
+- **closely resemble**: rất giống
+- **resemble each other**: giống nhau
+- **resemble a castle**: trông giống một lâu đài
+
+### Synonyms
+
+- **look like** /lʊk laɪk/ _(verb phrase)_: trông giống (tự nhiên trong hội thoại)
+- **be similar to** /biː ˈsɪm.ə.lɚ tuː/ _(phrase)_: tương tự, có điểm giống với
+- **take after** /teɪk ˈæf.tɚ/ _(phrasal verb)_: giống người thân trong gia đình về ngoại hình/tính cách
+
+### Word family
+
+- **resemblance** /rɪˈzem.bləns/ _(noun)_: sự giống nhau, nét tương đồng  
+  _Example:_ There's a striking resemblance between the two buildings.  
+  → Hai tòa nhà có nét giống nhau rất rõ.
+
+- **resembling** /rɪˈzem.blɪŋ/ _(present participle)_: giống với  
+  _Example:_ She wore a hat resembling a flower.  
+  → Cô ấy đội chiếc mũ trông giống một bông hoa.
+
+- **resemble** /rɪˈzem.bəl/ _(verb)_: giống, tương tự  
+  _Example:_ The twins resemble each other.  
+  → Hai người sinh đôi trông giống nhau.
+
+### Notes
+
+Say **`She resembles her mother`**, not `resembles with her mother` or `resembles to her mother`. Compare **`resemble` = giống** with **`assemble` = lắp ráp/tập hợp**; they are not interchangeable. The noun often appears in `a resemblance between A and B`.
+
+---
+
+## 923. Assemble /əˈsem.bəl/
+
+- **Part of speech:** transitive/intransitive verb
+- **Vietnamese meaning:** lắp ráp các bộ phận thành một vật hoàn chỉnh; tập hợp/tập trung người ở một nơi; thu thập/sắp xếp lại nhiều thứ thành một bộ hoặc nhóm
+
+### Usage
+
+`Assemble` can mean putting components together to make something, or bringing people or items together. It may be transitive (`assemble a chair`) or intransitive (`people assembled outside`). The literal physical sense is common in manufacturing and furniture instructions; the collective sense appears in formal or descriptive writing.
+
+Common structures:
+
+- `assemble + furniture/equipment/machine`: lắp ráp đồ nội thất/thiết bị/máy móc
+- `assemble in/at + location`: tụ tập, tập trung tại đâu
+- `assemble a team/collection`: tập hợp một đội ngũ/bộ sưu tập
+
+### Examples
+
+1. **We assembled the bookshelf using the instructions.**  
+   → Chúng tôi lắp ráp chiếc kệ sách theo hướng dẫn.
+
+2. **Visitors assembled in the town square before the tour.**  
+   → Du khách tập trung tại quảng trường thị trấn trước chuyến tham quan.
+
+3. **The museum assembled a collection of historic photographs.**  
+   → Bảo tàng đã tập hợp một bộ sưu tập ảnh lịch sử.
+
+### Common collocations
+
+- **assemble furniture**: lắp ráp đồ nội thất
+- **assemble a team**: tập hợp/thiết lập một đội ngũ
+- **assemble in the square**: tập trung ở quảng trường
+
+### Synonyms
+
+- **put together** /pʊt təˈɡeð.ɚ/ _(phrasal verb)_: lắp ráp, ghép lại (thông dụng)
+- **gather** /ˈɡæð.ɚ/ _(verb)_: tập hợp, tụ tập
+- **compile** /kəmˈpaɪl/ _(verb)_: tập hợp/biên soạn thông tin, danh sách
+
+### Word family
+
+- **assembly** /əˈsem.bli/ _(noun)_: sự lắp ráp; buổi tập trung/cuộc họp; bộ phận lắp ghép  
+  _Example:_ The factory has an automated assembly line.  
+  → Nhà máy có dây chuyền lắp ráp tự động.
+
+- **reassemble** /ˌriː.əˈsem.bəl/ _(verb)_: lắp ráp lại, tập hợp lại  
+  _Example:_ He reassembled the laptop after cleaning it.  
+  → Anh ấy lắp ráp lại máy tính xách tay sau khi vệ sinh.
+
+- **disassemble** /ˌdɪs.əˈsem.bəl/ _(verb)_: tháo rời thành các bộ phận  
+  _Example:_ The technician disassembled the device.  
+  → Kỹ thuật viên đã tháo rời thiết bị.
+
+### Notes
+
+`Assemble` = **put together**; `disassemble` = **take apart**; `reassemble` = **put together again**. Do **not** confuse `assemble` with `resemble`, which means “giống”. The past form is `assembled`.
+
+---
+
+## 924. Miniature /ˈmɪn.i.ə.tʃɚ/
+
+- **Part of speech:** adjective; countable noun
+- **Vietnamese meaning:** (tính từ) thu nhỏ, nhỏ xíu như phiên bản thu nhỏ của vật thật; (danh từ) mô hình/phiên bản thu nhỏ; bức tranh hoặc chân dung cỡ nhỏ (nghĩa chuyên biệt)
+
+### Usage
+
+`Miniature` describes a much smaller version of an object, often with the same essential appearance or details. As a noun, it can name the scaled-down object itself. In travel writing, a town may be described as `a miniature version of a larger city`.
+
+Common structures:
+
+- `miniature + model/building/train`: mô hình/tòa nhà/đoàn tàu thu nhỏ
+- `a miniature of + object/place`: phiên bản thu nhỏ của ...
+- `in miniature`: dưới dạng thu nhỏ
+
+### Examples
+
+1. **The museum displays a miniature model of the old town.**  
+   → Bảo tàng trưng bày một mô hình thu nhỏ của khu phố cổ.
+
+2. **The small village looks like a city in miniature.**  
+   → Ngôi làng nhỏ trông như một thành phố thu nhỏ.
+
+3. **She collects miniature houses.**  
+   → Cô ấy sưu tầm những ngôi nhà mô hình tí hon.
+
+### Common collocations
+
+- **miniature model**: mô hình thu nhỏ
+- **miniature village**: ngôi làng mô hình thu nhỏ
+- **in miniature**: ở dạng thu nhỏ
+
+### Synonyms
+
+- **tiny** /ˈtaɪ.ni/ _(adjective)_: rất nhỏ (không nhất thiết là bản sao)
+- **scaled-down** /ˌskeɪld ˈdaʊn/ _(adjective)_: được thu nhỏ theo tỉ lệ
+- **model** /ˈmɑː.dəl/ _(noun)_: mô hình của một vật/công trình
+
+### Word family
+
+- **miniature** /ˈmɪn.i.ə.tʃɚ/ _(noun/adjective)_: mô hình thu nhỏ; thu nhỏ  
+  _Example:_ The castle is shown in miniature.  
+  → Lâu đài được tái hiện dưới dạng mô hình thu nhỏ.
+
+- **miniaturize** /ˈmɪn.i.ə.tʃə.raɪz/ _(verb)_: thu nhỏ kích thước (thiết bị/đồ vật)  
+  _Example:_ Engineers miniaturized the sensor.  
+  → Các kỹ sư đã thu nhỏ cảm biến.
+
+- **miniaturization** /ˌmɪn.i.ə.tʃə.rəˈzeɪ.ʃən/ _(noun)_: quá trình thu nhỏ  
+  _Example:_ Miniaturization has transformed electronic devices.  
+  → Quá trình thu nhỏ đã làm thay đổi các thiết bị điện tử.
+
+### Notes
+
+`Miniature` often suggests a **scaled-down counterpart**, not merely an item that happens to be small. Compare `tiny house` (ngôi nhà rất nhỏ, có thể ở được) with `miniature house` (nhà mô hình thu nhỏ).
+
+---
+
+## 925. Mountainside /ˈmaʊn.tən.saɪd/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** sườn núi, triền núi; phần đất dốc ở một bên ngọn núi (không phải đỉnh núi)
+
+### Usage
+
+A `mountainside` is the sloping side of a mountain. Houses, paths, farms, and forests can be located `on the mountainside`. When something is `farther up the mountainside`, it is higher along the slope, not necessarily at the summit.
+
+Common structures:
+
+- `on the mountainside`: trên sườn núi
+- `up/down the mountainside`: lên/xuống theo sườn núi
+- `a village built on a mountainside`: ngôi làng được xây trên sườn núi
+
+### Examples
+
+1. **Colourful houses cling to the steep mountainside.**  
+   → Những ngôi nhà đầy màu sắc nằm bám theo sườn núi dốc.
+
+2. **A narrow path winds up the mountainside.**  
+   → Một lối mòn hẹp uốn lượn lên sườn núi.
+
+3. **The view changes as you climb higher up the mountainside.**  
+   → Cảnh quan thay đổi khi bạn leo cao hơn trên sườn núi.
+
+### Common collocations
+
+- **steep mountainside**: sườn núi dốc đứng
+- **wooded mountainside**: sườn núi phủ cây cối
+- **hillside village / mountainside village**: làng trên sườn đồi / sườn núi
+
+### Synonyms
+
+- **mountain slope** /ˈmaʊn.tən sloʊp/ _(noun phrase)_: sườn dốc của núi
+- **hillside** /ˈhɪl.saɪd/ _(noun)_: sườn đồi (đồi nhỏ hơn núi)
+- **flank** /flæŋk/ _(noun)_: sườn/mặt bên của núi (sắc thái địa lý)
+
+### Word family
+
+- **mountain** /ˈmaʊn.tən/ _(noun)_: núi  
+  _Example:_ Snow covers the mountain in winter.  
+  → Tuyết phủ ngọn núi vào mùa đông.
+
+- **mountainous** /ˈmaʊn.tən.əs/ _(adjective)_: nhiều núi, có địa hình đồi núi  
+  _Example:_ The region is mountainous and remote.  
+  → Khu vực này nhiều núi và hẻo lánh.
+
+- **mountainside** /ˈmaʊn.tən.saɪd/ _(noun)_: sườn núi  
+  _Example:_ Wildflowers grow on the mountainside.  
+  → Hoa dại mọc trên sườn núi.
+
+### Notes
+
+A **mountainside** is the sloping part of a mountain; a **mountaintop/summit** is the highest point. In Vietnamese, **sườn núi** is the most precise default translation, while **triền núi** can sound more descriptive or literary.
+
+---
+## 926. Stand out /stænd aʊt/
+
+- **Part of speech:** phrasal verb (intransitive)
+- **Vietnamese meaning:** nổi bật, dễ được chú ý giữa những người/vật khác; khác biệt rõ rệt; xuất sắc hoặc gây ấn tượng đặc biệt; nhô ra (nghĩa vật lý, tùy ngữ cảnh)
+
+### Usage
+
+`Stand out` means being easily noticed because something looks different, is unusually good, or contrasts with its surroundings. It is particularly useful for describing architecture, colours, achievements, and personal qualities. The subject itself stands out; do not normally put a direct object immediately after `stand out`.
+
+Common structures:
+
+- `stand out from/among + group`: nổi bật giữa/so với một nhóm
+- `stand out against + background`: nổi bật trên nền ...
+- `stand out as + role/quality`: nổi bật với tư cách là ...
+
+### Examples
+
+1. **The church's tall spire stands out against the mountains.**  
+   → Ngọn tháp nhọn cao của nhà thờ nổi bật trên nền núi.
+
+2. **Her bright red coat made her stand out in the crowd.**  
+   → Chiếc áo khoác đỏ rực khiến cô ấy nổi bật giữa đám đông.
+
+3. **One student stood out for her creativity.**  
+   → Một học sinh nổi bật nhờ sự sáng tạo của mình.
+
+### Common collocations
+
+- **stand out from the crowd**: nổi bật giữa đám đông
+- **stand out against the sky**: nổi bật trên nền trời
+- **stand out for one's achievements**: nổi bật nhờ thành tích
+
+### Synonyms
+
+- **be conspicuous** /biː kənˈspɪk.ju.əs/ _(phrase)_: dễ thấy, nổi bật, đập vào mắt
+- **be distinctive** /biː dɪˈstɪŋk.tɪv/ _(phrase)_: có nét riêng, khác biệt rõ
+- **catch the eye** /kætʃ ði aɪ/ _(idiom)_: thu hút ánh nhìn
+
+### Word family
+
+- **standout** /ˈstænd.aʊt/ _(noun/adjective)_: người/vật nổi bật; xuất sắc  
+  _Example:_ The old cathedral is the standout attraction.  
+  → Nhà thờ lớn cổ kính là điểm tham quan nổi bật nhất.
+
+- **outstanding** /aʊtˈstæn.dɪŋ/ _(adjective)_: xuất sắc, nổi trội  
+  _Example:_ She did outstanding work.  
+  → Cô ấy đã làm việc rất xuất sắc.
+
+- **stand out** /stænd aʊt/ _(phrasal verb)_: nổi bật  
+  _Example:_ The white buildings stand out against the forest.  
+  → Những tòa nhà trắng nổi bật trên nền rừng cây.
+
+### Notes
+
+**`Stand out`** (two words) is a verb; **`standout`** (one word) is a noun/adjective. `Stand out` can be positive (nổi trội) or simply visual (khác màu nên dễ thấy). `Stand out against` often describes contrast with a background.
+
+---
+
+## 927. Soaring /ˈsɔːr.ɪŋ/
+
+- **Part of speech:** adjective; present participle of `soar`
+- **Vietnamese meaning:** vươn cao, cao vút, sừng sững (tháp, núi, công trình); bay vút lên trời (chim, máy bay); tăng vọt, tăng mạnh (giá cả, nhu cầu, chi phí); dâng cao (cảm xúc, âm nhạc)
+
+### Usage
+
+`Soaring` can describe great height, upward flight, or a sharp increase. In scenic writing, `soaring mountains` and `soaring spires` suggest impressive height and verticality. In economics, `soaring prices` means prices are rising rapidly, not merely high.
+
+Common structures:
+
+- `soaring + spire/mountain/cliff`: ngọn tháp/đỉnh núi/vách đá cao vút
+- `soaring + prices/costs`: giá cả/chi phí tăng vọt
+- `soar above/into + place`: bay/vươn cao phía trên, lên ...
+
+### Examples
+
+1. **Soaring church spires dominate the town's skyline.**  
+   → Những ngọn tháp nhọn của nhà thờ vươn cao, nổi bật trên đường chân trời của thị trấn.
+
+2. **An eagle was soaring above the valley.**  
+   → Một con đại bàng đang bay lượn trên cao phía trên thung lũng.
+
+3. **Soaring housing costs have made life difficult for young families.**  
+   → Chi phí nhà ở tăng vọt đã khiến cuộc sống của các gia đình trẻ trở nên khó khăn.
+
+### Common collocations
+
+- **soaring spires**: những ngọn tháp nhọn cao vút
+- **soaring mountains**: những dãy núi vươn cao sừng sững
+- **soaring prices**: giá cả tăng vọt
+
+### Synonyms
+
+- **towering** /ˈtaʊ.ɚ.ɪŋ/ _(adjective)_: cao sừng sững, vượt hẳn lên
+- **skyrocketing** /ˈskaɪˌrɑː.kɪ.tɪŋ/ _(adjective)_: tăng vọt rất nhanh (giá/số liệu)
+- **rising** /ˈraɪ.zɪŋ/ _(adjective)_: đang tăng/đang vươn lên (ít mạnh hơn)
+
+### Word family
+
+- **soar** /sɔːr/ _(verb)_: bay vút, vươn cao, tăng vọt  
+  _Example:_ The bird soared high above the lake.  
+  → Con chim bay vút lên cao phía trên hồ.
+
+- **soaring** /ˈsɔːr.ɪŋ/ _(adjective)_: cao vút; tăng vọt  
+  _Example:_ The town has soaring towers.  
+  → Thị trấn có những tòa tháp cao vút.
+
+- **soared** /sɔːrd/ _(past tense/past participle)_: đã bay cao, đã tăng vọt  
+  _Example:_ Fuel prices soared last year.  
+  → Giá nhiên liệu đã tăng vọt năm ngoái.
+
+### Notes
+
+`Soaring` is figurative for a tall, stationary building: the spire does not literally fly. In `soaring prices`, the **increase** is important; use `high prices` if you only mean prices are expensive, without saying they are going up.
+
+---
+
+## 928. Pointed /ˈpɔɪn.tɪd/
+
+- **Part of speech:** adjective; past tense/past participle of `point`
+- **Vietnamese meaning:** nhọn, có đầu nhọn (mái nhà, ngọn tháp, bút chì); thẳng thắn và có chủ đích, đôi khi mang tính chỉ trích (câu hỏi/lời nhận xét); đã chỉ/trỏ về phía nào đó (dạng động từ)
+
+### Usage
+
+As an adjective, `pointed` describes something ending in a sharp, narrow tip. Figuratively, a `pointed question` or `pointed remark` is direct and deliberate, often putting someone under pressure or hinting at criticism. As a verb form, `pointed` is the past tense of `point`.
+
+Common structures:
+
+- `pointed + roof/spire/tip`: mái/tháp/đầu nhọn
+- `pointed + question/remark`: câu hỏi/lời nhận xét sắc sảo, có ý nhắm thẳng vào vấn đề
+- `point at/to + object`: chỉ vào/chỉ hướng tới ...
+
+### Examples
+
+1. **The church has a pointed roof and a tall stone tower.**  
+   → Nhà thờ có mái nhọn và một tòa tháp đá cao.
+
+2. **The reporter asked a pointed question about the missing funds.**  
+   → Phóng viên đặt một câu hỏi thẳng vào vấn đề số tiền bị thất lạc.
+
+3. **She pointed toward the castle on the hill.**  
+   → Cô ấy chỉ về phía tòa lâu đài trên đồi.
+
+### Common collocations
+
+- **pointed roof**: mái nhọn
+- **pointed spire**: đỉnh tháp nhọn
+- **pointed question**: câu hỏi sắc bén, hỏi thẳng vào vấn đề
+- **pointed remark**: lời nhận xét có ý nhắm vào ai/điều gì
+
+### Synonyms
+
+- **sharp-tipped** /ˌʃɑːrp ˈtɪpt/ _(adjective)_: có đầu nhọn
+- **tapered** /ˈteɪ.pɚd/ _(adjective)_: thon dần về phía đầu
+- **direct** /dəˈrekt/ _(adjective)_: thẳng thắn, trực diện (về câu hỏi/lời nói)
+
+### Word family
+
+- **point** /pɔɪnt/ _(noun/verb)_: điểm, đầu nhọn; chỉ, trỏ  
+  _Example:_ He pointed at the map.  
+  → Anh ấy chỉ vào bản đồ.
+
+- **pointed** /ˈpɔɪn.tɪd/ _(adjective)_: nhọn; có chủ đích, sắc bén  
+  _Example:_ The tower has a pointed top.  
+  → Tòa tháp có phần chóp nhọn.
+
+- **pointless** /ˈpɔɪnt.ləs/ _(adjective)_: vô ích, không có ý nghĩa/mục đích  
+  _Example:_ Arguing about that now is pointless.  
+  → Tranh cãi về chuyện đó lúc này chẳng có ích gì.
+
+### Notes
+
+`Pointed` (nhọn) differs from `sharp` (sắc/bén), although they overlap. A `pointed roof` has a sharp-looking **shape**; it need not have a cutting edge. Do not translate `pointed question` as *câu hỏi nhọn*; its meaning is figurative.
+
+---
+
+## 929. Spire /spaɪr/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** ngọn tháp nhọn; phần chóp tháp cao, thon và vươn lên (đặc biệt trên nhà thờ); đỉnh nhọn của một kiến trúc cao
+
+### Usage
+
+A `spire` is the tall, tapering pointed part on top of a building, especially a church. In descriptions of historic European towns, a `church spire` often forms an important feature of the skyline. A `spire` is usually narrower and more pointed than the main tower beneath it.
+
+Common structures:
+
+- `church/cathedral spire`: ngọn tháp nhọn của nhà thờ/nhà thờ chính tòa
+- `a spire rises above + place`: ngọn tháp vươn cao trên ...
+- `the pointed spire of + building`: ngọn tháp nhọn của công trình ...
+
+### Examples
+
+1. **The church spire rises above the rooftops.**  
+   → Ngọn tháp nhọn của nhà thờ vươn cao hơn những mái nhà.
+
+2. **From the lake, we could see the cathedral's tall spire.**  
+   → Từ phía hồ, chúng tôi có thể nhìn thấy ngọn tháp nhọn cao của nhà thờ chính tòa.
+
+3. **The old town is famous for its red roofs and slender spires.**  
+   → Khu phố cổ nổi tiếng với những mái nhà đỏ và các ngọn tháp nhọn thanh mảnh.
+
+### Common collocations
+
+- **church spire**: ngọn tháp nhọn nhà thờ
+- **soaring spire**: ngọn tháp nhọn cao vút
+- **slender spire**: ngọn tháp nhọn thanh mảnh
+
+### Synonyms
+
+- **steeple** /ˈstiː.pəl/ _(noun)_: tháp chuông/ngọn tháp nhà thờ; thường chỉ cả cấu trúc tháp và chóp
+- **pinnacle** /ˈpɪn.ə.kəl/ _(noun)_: đỉnh nhọn hoặc tháp nhọn trang trí
+- **tower** /ˈtaʊ.ɚ/ _(noun)_: tòa tháp (rộng nghĩa hơn `spire`)
+
+### Word family
+
+- **spire** /spaɪr/ _(noun)_: chóp tháp nhọn  
+  _Example:_ The spire is visible from across the valley.  
+  → Có thể nhìn thấy ngọn tháp nhọn từ bên kia thung lũng.
+
+- **spired** /spaɪrd/ _(adjective, uncommon)_: có chóp tháp nhọn  
+  _Example:_ The spired church dominates the square.  
+  → Nhà thờ có chóp tháp nhọn nổi bật giữa quảng trường.
+
+- **spire-like** /ˈspaɪr laɪk/ _(adjective)_: có hình dáng giống tháp nhọn  
+  _Example:_ A spire-like rock formation rose above the trees.  
+  → Một khối đá có hình dáng như ngọn tháp nhọn vươn lên trên những tán cây.
+
+### Notes
+
+A `spire` is typically the **tapering, pointed part**, whereas `tower` can refer to the whole tall structure. `Steeple` can refer to a church tower including its spire. Natural Vietnamese options are **ngọn tháp nhọn**, **chóp tháp**, or (in context) **tháp chuông nhà thờ**; choose based on what is actually being described.
+
+---
+
+## 930. Farther up the mountainside /ˈfɑːr.ðɚ ʌp ðə ˈmaʊn.tən.saɪd/
+
+- **Part of speech:** comparative adverbial phrase of place/direction
+- **Vietnamese meaning:** ở cao hơn nữa trên sườn núi; đi xa hơn lên phía trên triền núi; sâu hơn về phía trên của sườn núi (tùy góc nhìn và hướng di chuyển)
+
+### Usage
+
+`Farther up the mountainside` indicates a location or movement at a greater distance along the upward slope of a mountain. It combines `farther` (more distant) with `up` (toward higher ground). It can describe both where something is located and where a traveller goes.
+
+Common structures:
+
+- `farther up the mountainside, + clause`: cao hơn nữa trên sườn núi thì ...
+- `walk/climb farther up the mountainside`: đi/leo lên cao hơn theo sườn núi
+- `a house farther up the mountainside`: ngôi nhà ở vị trí cao hơn trên sườn núi
+
+### Examples
+
+1. **Farther up the mountainside, the houses become fewer and smaller.**  
+   → Càng lên cao trên sườn núi, những ngôi nhà càng thưa và nhỏ hơn.
+
+2. **We walked farther up the mountainside to get a better view.**  
+   → Chúng tôi đi lên cao hơn theo sườn núi để ngắm cảnh rõ hơn.
+
+3. **An old chapel stands farther up the mountainside.**  
+   → Một nhà nguyện cổ nằm ở vị trí cao hơn trên sườn núi.
+
+### Common collocations
+
+- **walk farther up the mountainside**: đi xa hơn lên sườn núi
+- **farther up the slope**: cao hơn trên sườn dốc
+- **farther up the mountain**: lên cao hơn trên núi
+
+### Synonyms
+
+- **higher up the mountain** /ˈhaɪ.ɚ ʌp ðə ˈmaʊn.tən/ _(phrase)_: ở cao hơn trên núi
+- **further uphill** /ˈfɝː.ðɚ ʌpˈhɪl/ _(phrase)_: đi lên dốc xa hơn
+- **farther along the slope** /ˈfɑːr.ðɚ əˈlɔːŋ ðə sloʊp/ _(phrase)_: xa hơn dọc theo sườn dốc (không nhất thiết cao hơn)
+
+### Word family
+
+- **far** /fɑːr/ _(adverb/adjective)_: xa  
+  _Example:_ The village is far from the main road.  
+  → Ngôi làng nằm xa đường chính.
+
+- **farther** /ˈfɑːr.ðɚ/ _(comparative)_: xa hơn  
+  _Example:_ The next village is farther away.  
+  → Ngôi làng kế tiếp ở xa hơn.
+
+- **uphill** /ˌʌpˈhɪl/ _(adverb/adjective)_: lên dốc; dốc lên  
+  _Example:_ We walked uphill for an hour.  
+  → Chúng tôi đi bộ lên dốc trong một giờ.
+
+### Notes
+
+Both `farther` and `further` can refer to physical distance, although `farther` is especially clear for measurable distance in American English; `further` also commonly means “thêm nữa” in abstract contexts. **`Up the mountainside`** means lên dọc theo sườn núi, not necessarily to the summit. Avoid automatically translating `farther` here as **xa hơn** alone; **cao hơn nữa trên sườn núi** is more natural in the typical scenic context.
+
+---
+
+## 931. Salt mining /ˈsɔːlt ˌmaɪ.nɪŋ/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** hoạt động khai thác muối (đặc biệt muối mỏ trong lòng đất); nghề/ngành khai thác muối; việc đào, lấy muối từ các mỏ muối
+
+### Usage
+
+`Salt mining` refers to extracting salt from underground salt deposits or mines. It is part of the history and economy of some mountain regions. It should be distinguished from `salt production by evaporation`, where sea water or salty water is evaporated to obtain salt. Vietnam's `làm muối` at coastal salt fields is not normally described as underground `salt mining`.
+
+Common structures:
+
+- `salt mining industry`: ngành khai thác muối mỏ
+- `history of salt mining`: lịch sử khai thác muối
+- `salt mine / underground salt mine`: mỏ muối / mỏ muối dưới lòng đất
+
+### Examples
+
+1. **Salt mining was once a major source of income for the town.**  
+   → Khai thác muối mỏ từng là nguồn thu nhập chính của thị trấn.
+
+2. **Visitors can explore the region's historic salt mines.**  
+   → Du khách có thể tham quan những mỏ muối lâu đời của vùng.
+
+3. **The museum explains how salt mining shaped local history.**  
+   → Bảo tàng giải thích hoạt động khai thác muối đã định hình lịch sử địa phương như thế nào.
+
+### Common collocations
+
+- **underground salt mining**: khai thác muối mỏ dưới lòng đất
+- **salt mining industry**: ngành khai thác muối
+- **historic salt mine**: mỏ muối có giá trị lịch sử
+
+### Synonyms
+
+- **salt extraction** /ˈsɔːlt ɪkˈstræk.ʃən/ _(noun phrase)_: sự khai thác/chiết tách muối (rộng hơn)
+- **mining of rock salt** /ˈmaɪ.nɪŋ əv rɑːk sɔːlt/ _(noun phrase)_: khai thác muối mỏ dạng đá
+- **salt production** /ˈsɔːlt prəˈdʌk.ʃən/ _(noun phrase)_: sản xuất muối (bao gồm nhiều phương pháp)
+
+### Word family
+
+- **mine** /maɪn/ _(noun/verb)_: mỏ; khai thác mỏ  
+  _Example:_ Workers mined salt from deep underground.  
+  → Công nhân khai thác muối từ sâu dưới lòng đất.
+
+- **miner** /ˈmaɪ.nɚ/ _(noun)_: thợ mỏ  
+  _Example:_ Miners worked in tunnels beneath the mountain.  
+  → Thợ mỏ làm việc trong những đường hầm bên dưới ngọn núi.
+
+- **mining** /ˈmaɪ.nɪŋ/ _(noun)_: hoạt động khai thác mỏ  
+  _Example:_ Mining shaped the town's economy.  
+  → Ngành khai thác mỏ đã định hình nền kinh tế của thị trấn.
+
+### Notes
+
+`Salt mining` = **khai thác muối mỏ**, not necessarily `làm muối biển`. A `salt mine` is a place where salt is extracted from underground; `salt flats`/`salt pans` may be places where brine is evaporated to produce salt. In historical descriptions, `salt mining` may refer to an entire local industry.
+
+---
+
+## 932. Stroll /stroʊl/
+
+- **Part of speech:** intransitive verb; countable noun
+- **Vietnamese meaning:** đi dạo, đi bộ thong thả/nhàn nhã không vội vã; cuộc đi dạo, chuyến tản bộ
+
+### Usage
+
+`Stroll` means walking in a relaxed, unhurried way, usually for pleasure rather than to reach a destination quickly. It is common in travel writing with old towns, streets, promenades, parks, and lakes. As a noun, `a stroll` is a short, pleasant walk.
+
+Common structures:
+
+- `stroll through/around + place`: thong thả đi dạo qua/quanh ...
+- `stroll along + street/river`: tản bộ dọc theo con phố/dòng sông
+- `go for/take a stroll`: đi dạo một vòng
+
+### Examples
+
+1. **We strolled through the old town after dinner.**  
+   → Sau bữa tối, chúng tôi thong thả đi dạo quanh khu phố cổ.
+
+2. **The couple took a stroll along the lakeside.**  
+   → Cặp đôi đi dạo bên bờ hồ.
+
+3. **You can stroll along the narrow streets and admire the houses.**  
+   → Bạn có thể thong thả dạo bước trên những con phố hẹp và ngắm những ngôi nhà.
+
+### Common collocations
+
+- **stroll through the village**: đi dạo thong thả qua ngôi làng
+- **stroll along the waterfront**: tản bộ dọc bờ nước
+- **take a leisurely stroll**: đi dạo một cách thư thả
+
+### Synonyms
+
+- **wander** /ˈwɑːn.dɚ/ _(verb)_: đi lang thang, không theo lộ trình rõ ràng
+- **amble** /ˈæm.bəl/ _(verb)_: đi thong dong, chậm rãi
+- **take a walk** /teɪk ə wɔːk/ _(verb phrase)_: đi bộ/đi dạo (trung tính hơn)
+
+### Word family
+
+- **stroll** /stroʊl/ _(verb/noun)_: đi dạo; cuộc đi dạo  
+  _Example:_ Let's go for a stroll in the park.  
+  → Mình đi dạo trong công viên nhé.
+
+- **stroller** /ˈstroʊ.lɚ/ _(noun)_: người đi dạo; xe đẩy trẻ em (nghĩa thường gặp trong tiếng Anh-Mỹ)  
+  _Example:_ They pushed the baby in a stroller.  
+  → Họ đẩy em bé bằng xe đẩy.
+
+- **strolling** /ˈstroʊ.lɪŋ/ _(participle/adjective)_: đang đi dạo, thong thả dạo bước  
+  _Example:_ Tourists were strolling along the river.  
+  → Du khách đang thong thả dạo bước bên bờ sông.
+
+### Notes
+
+`Stroll` suggests a **relaxed pace and enjoyment**. `Walk` is neutral; `hike` means đi bộ đường dài/đi bộ trên đường mòn (thường vất vả hơn); `wander` can suggest no clear destination. `Stroll around` a town is natural, but `stroll a town` is not.
+
+---
+
+## 933. Leisurely /ˈliː.ʒɚ.li/
+
+- **Part of speech:** adjective; adverb
+- **Vietnamese meaning:** thong thả, nhàn nhã, thư thả, không vội vàng; (trạng từ) một cách chậm rãi, ung dung và thoải mái
+
+### Usage
+
+`Leisurely` describes activities done at a relaxed pace, without urgency. It can be an adjective before a noun (`a leisurely stroll`) or an adverb modifying a verb (`walk leisurely`). In conversation, `at a leisurely pace` or `take your time` is often more natural than using the adverb directly.
+
+Common structures:
+
+- `a leisurely + walk/stroll/breakfast`: cuộc đi dạo/bữa sáng thong thả
+- `at a leisurely pace`: với nhịp độ ung dung, chậm rãi
+- `spend a leisurely afternoon`: trải qua một buổi chiều thư thả
+
+### Examples
+
+1. **We enjoyed a leisurely breakfast overlooking the lake.**  
+   → Chúng tôi thong thả ăn sáng và ngắm hồ.
+
+2. **They took a leisurely stroll through the village.**  
+   → Họ thong thả đi dạo qua ngôi làng.
+
+3. **We explored the narrow streets at a leisurely pace.**  
+   → Chúng tôi thong dong khám phá những con phố hẹp.
+
+### Common collocations
+
+- **leisurely stroll**: cuộc đi dạo thư thả
+- **leisurely breakfast**: bữa sáng thong thả, không vội vã
+- **leisurely pace**: nhịp độ chậm rãi, ung dung
+
+### Synonyms
+
+- **unhurried** /ʌnˈhɝː.id/ _(adjective)_: không vội, ung dung
+- **relaxed** /rɪˈlækst/ _(adjective)_: thư giãn, thoải mái
+- **at an easy pace** /æt ən ˈiː.zi peɪs/ _(phrase)_: với nhịp độ nhẹ nhàng, vừa phải
+
+### Word family
+
+- **leisure** /ˈliː.ʒɚ/ _(noun)_: thời gian rảnh; hoạt động giải trí  
+  _Example:_ She enjoys reading in her leisure time.  
+  → Cô ấy thích đọc sách vào thời gian rảnh.
+
+- **leisurely** /ˈliː.ʒɚ.li/ _(adjective/adverb)_: thong thả; một cách thư thả  
+  _Example:_ We took a leisurely walk.  
+  → Chúng tôi đi dạo một cách thư thả.
+
+- **leisure time** /ˈliː.ʒɚ taɪm/ _(noun phrase)_: thời gian nhàn rỗi/rảnh rỗi  
+  _Example:_ I spend my leisure time outdoors.  
+  → Tôi dành thời gian rảnh cho các hoạt động ngoài trời.
+
+### Notes
+
+`Leisurely` expresses an **unhurried and enjoyable** pace; `slow` only describes speed and may have a negative meaning in some contexts. It is both an adjective and an adverb: `a leisurely walk` and `walk leisurely`. Don't confuse `leisure` (thời gian rảnh) with `lazy` (lười biếng).
+
+---
+
+## 934. Treasure /ˈtreʒ.ɚ/
+
+- **Part of speech:** countable/uncountable noun; transitive verb
+- **Vietnamese meaning:** (danh từ) kho báu, châu báu, của cải quý giá; báu vật/vật quý, điều hoặc người vô cùng quý giá; (động từ) trân trọng, nâng niu, gìn giữ trong lòng một người/kỷ niệm/điều có ý nghĩa
+
+### Usage
+
+As a noun, `treasure` can mean valuable objects such as gold and jewels, or anything cherished for its historical, cultural, or emotional significance. As a verb, `treasure` means valuing someone or something deeply. In travel writing, a historic town may be called a `cultural treasure` or `hidden treasure`.
+
+Common structures:
+
+- `a treasure / hidden treasure`: báu vật/kho báu; kho báu ẩn giấu
+- `cultural/historical treasure`: báu vật văn hóa/lịch sử
+- `treasure + memories/moments/relationship`: trân trọng kỷ niệm/khoảnh khắc/mối quan hệ
+- `treasure trove of + things`: kho tàng phong phú các thứ ...
+
+### Examples
+
+1. **The old town is a treasure of traditional architecture.**  
+   → Khu phố cổ là một báu vật của kiến trúc truyền thống.
+
+2. **Archaeologists discovered a chest of buried treasure.**  
+   → Các nhà khảo cổ phát hiện một rương châu báu được chôn giấu.
+
+3. **I treasure the memories of our family trips.**  
+   → Tôi luôn trân trọng những kỷ niệm từ những chuyến đi cùng gia đình.
+
+4. **The museum is a treasure trove of local history.**  
+   → Bảo tàng là cả một kho tàng tư liệu và hiện vật về lịch sử địa phương.
+
+### Common collocations
+
+- **hidden treasure**: kho báu/báu vật được giấu kín; nơi/điều quý giá ít người biết
+- **national treasure**: quốc bảo; người/vật được cả nước quý trọng
+- **treasure memories**: trân trọng những kỷ niệm
+- **treasure trove**: kho tàng quý giá, nguồn phong phú thứ đáng quý
+
+### Synonyms
+
+- **valuables** /ˈvæl.ju.ə.bəlz/ _(plural noun)_: đồ đạc/vật dụng có giá trị
+- **prize** /praɪz/ _(verb)_: coi trọng, đánh giá cao
+- **cherish** /ˈtʃer.ɪʃ/ _(verb)_: trân quý, nâng niu (kỷ niệm, người thân...)
+
+### Word family
+
+- **treasure** /ˈtreʒ.ɚ/ _(noun/verb)_: kho báu/báu vật; trân trọng  
+  _Example:_ She treasures letters from her grandmother.  
+  → Cô ấy trân quý những lá thư của bà mình.
+
+- **treasured** /ˈtreʒ.ɚd/ _(adjective)_: được yêu quý, trân trọng  
+  _Example:_ This photograph is a treasured family possession.  
+  → Bức ảnh này là kỷ vật gia đình được hết sức trân trọng.
+
+- **treasury** /ˈtreʒ.ɚ.i/ _(noun)_: kho bạc; cơ quan quản lý ngân khố  
+  _Example:_ The payment was transferred to the state treasury.  
+  → Khoản tiền được chuyển vào kho bạc nhà nước.
+
+### Notes
+
+In `a treasure of old buildings`, `treasure` is metaphorical: **di sản/báu vật quý giá**, not literal gold. `Treasures` can mean individual precious objects; `treasure` as valuables in general is often uncountable. `Treasure someone` means **rất trân trọng/yêu quý ai**, not “cất giữ người đó”.
+
+---
