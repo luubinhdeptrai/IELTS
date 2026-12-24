@@ -53458,3 +53458,1453 @@ Common structures:
 In `a treasure of old buildings`, `treasure` is metaphorical: **di sản/báu vật quý giá**, not literal gold. `Treasures` can mean individual precious objects; `treasure` as valuables in general is often uncountable. `Treasure someone` means **rất trân trọng/yêu quý ai**, not “cất giữ người đó”.
 
 ---
+## 935. Tuck /tʌk/
+
+- **Part of speech:** transitive verb; intransitive verb in some phrasal uses; countable noun (less common)
+- **Vietnamese meaning:** nhét, giắt hoặc gài gọn một vật vào chỗ nào đó; sơ vin/bỏ vạt áo vào quần; đắp, kéo chăn gọn quanh người; (với `tuck away`) nằm nép mình/khuất trong một nơi; (với `tuck into`, Anh-Anh) ăn ngon lành; (danh từ) nếp gấp hoặc đường chiết trên vải
+
+### Usage
+
+`Tuck` means putting something into a small or secure space, often neatly. In travel descriptions, `be tucked away in/among` describes a place hidden or sheltered within a landscape. The meaning changes in phrasal verbs such as `tuck in`, `tuck away`, and `tuck into`.
+
+Common structures:
+
+- `tuck something into/under/behind something`: nhét/giắt thứ gì vào, xuống dưới hoặc ra sau thứ khác
+- `tuck in your shirt / tuck a child in`: sơ vin áo / đắp chăn, giúp em bé nằm ngủ ấm áp
+- `be tucked away in/among + place`: nằm khuất/ẩn mình giữa hoặc trong một nơi
+
+### Examples
+
+1. **She tucked the letter into her coat pocket.**  
+   → Cô ấy giắt lá thư vào túi áo khoác.
+
+2. **The village is tucked away among forested hills.**  
+   → Ngôi làng nằm nép mình giữa những ngọn đồi phủ rừng.
+
+3. **He tucked his daughter in and turned off the light.**  
+   → Anh ấy đắp chăn cho con gái nằm ngủ rồi tắt đèn.
+
+### Common collocations
+
+- **tuck in a shirt**: sơ vin áo
+- **tuck a child into bed**: đưa trẻ lên giường và đắp chăn cho trẻ
+- **tucked-away village**: ngôi làng nằm khuất, ẩn mình
+
+### Synonyms
+
+- **insert** /ɪnˈsɝːt/ _(verb)_: đưa, nhét vào; trung tính hơn
+- **slip** /slɪp/ _(verb)_: luồn/nhét nhanh và khéo vào
+- **nestle** /ˈnes.əl/ _(verb)_: nép mình, nằm gọn trong một vị trí; gần nghĩa khi tả địa điểm
+
+### Word family
+
+- **tucked** /tʌkt/ _(adjective/past participle)_: được nhét/gài gọn; nằm khuất  
+  _Example:_ A tucked-away café serves homemade cakes.  
+  → Một quán cà phê nằm khuất phục vụ bánh tự làm.
+
+- **tucked in** /tʌkt ɪn/ _(adjective phrase/past participle)_: được sơ vin hoặc được đắp chăn gọn gàng  
+  _Example:_ The child was safely tucked in for the night.  
+  → Em bé đã được đắp chăn ấm áp để ngủ qua đêm.
+
+- **untuck** /ʌnˈtʌk/ _(verb)_: kéo thứ đã nhét/gài ra; bỏ áo khỏi quần  
+  _Example:_ He untucked his shirt after work.  
+  → Anh ấy bỏ vạt áo ra khỏi quần sau giờ làm.
+
+### Notes
+
+`Tuck` does not always mean “cất giấu.” It often expresses neatness, protection, or a snug position. `Tuck into a meal` (mainly British English) means **ăn ngon lành**, not “nhét vào bữa ăn.” Compare `tucked away` (often hidden) with `nestled` (resting comfortably in a setting).
+
+---
+
+## 936. Mist /mɪst/
+
+- **Part of speech:** countable/uncountable noun; transitive/intransitive verb
+- **Vietnamese meaning:** sương mỏng, màn sương mờ; hơi nước li ti; (động từ) phun sương, xịt một lớp nước mịn; phủ sương hoặc mờ hơi nước; (mắt) ngân ngấn nước
+
+### Usage
+
+`Mist` consists of tiny water droplets suspended in the air and usually reduces visibility less than dense `fog`. As a verb, it can refer to spraying tiny droplets or to a surface becoming misty. It is common in travel writing and everyday descriptions.
+
+Common structures:
+
+- `a thin layer/veil of mist`: một lớp/màn sương mỏng
+- `mist over / mist up`: mờ đi vì hơi nước; (mắt) ngấn lệ
+- `mist plants with water`: phun sương tưới cây
+
+### Examples
+
+1. **A thin mist covered the valley at sunrise.**  
+   → Lúc bình minh, một màn sương mỏng phủ khắp thung lũng.
+
+2. **The bathroom mirror misted up after the hot shower.**  
+   → Gương phòng tắm mờ hơi nước sau khi tắm nước nóng.
+
+3. **Mist the leaves lightly to keep them moist.**  
+   → Phun sương nhẹ lên lá để giữ ẩm.
+
+### Common collocations
+
+- **morning mist**: sương sớm
+- **shrouded in mist**: bị sương mù bao phủ
+- **mist-covered mountains**: những ngọn núi phủ sương
+
+### Synonyms
+
+- **haze** /heɪz/ _(noun)_: lớp mờ trong không khí; có thể do bụi, khói hoặc hơi nước
+- **fog** /fɑːɡ/ _(noun)_: sương mù dày, làm hạn chế tầm nhìn hơn
+- **spray** /spreɪ/ _(verb)_: phun, xịt; có thể tạo hạt lớn hơn phun sương
+
+### Word family
+
+- **misty** /ˈmɪs.ti/ _(adjective)_: có sương, mờ sương; (mắt) ngấn lệ  
+  _Example:_ We walked along a misty lakeside path.  
+  → Chúng tôi đi dạo trên con đường ven hồ mờ sương.
+
+- **misting** /ˈmɪs.tɪŋ/ _(noun/verb form)_: sự phun sương; đang phủ sương  
+  _Example:_ Regular misting helps keep these plants moist.  
+  → Phun sương thường xuyên giúp những cây này giữ được độ ẩm.
+
+- **mist-covered** /ˈmɪst ˌkʌv.ɚd/ _(adjective)_: phủ sương  
+  _Example:_ The mist-covered hills looked peaceful.  
+  → Những ngọn đồi phủ sương trông thật yên bình.
+
+### Notes
+
+`Mist` is often naturally translated as **sương mờ/sương mỏng**; `fog` is **sương mù** and often denser. `Mist` is not `miss` /mɪs/ (bỏ lỡ, nhớ ai). `Misty-eyed` may mean **rưng rưng xúc động**, not literally having fog in one's eyes.
+
+---
+
+## 937. Savor (UK: Savour) /ˈseɪ.vɚ/
+
+- **Part of speech:** transitive verb
+- **Vietnamese meaning:** thưởng thức chậm rãi để cảm nhận trọn vẹn hương vị; tận hưởng, trân trọng một khoảnh khắc hoặc trải nghiệm đáng quý
+
+### Usage
+
+To `savor` something is to enjoy it attentively rather than rush through it. The object can be food or an experience, such as a quiet moment, a victory, or time with family. `Savor` is American spelling; `savour` is British spelling.
+
+Common structures:
+
+- `savor + food/drink/flavor`: thưởng thức và cảm nhận trọn vẹn món ăn/thức uống/hương vị
+- `savor the moment`: tận hưởng, trân trọng khoảnh khắc
+- `savor every bite`: nhẩn nha thưởng thức từng miếng
+
+### Examples
+
+1. **She took a small bite and savored the rich chocolate flavor.**  
+   → Cô ấy cắn một miếng nhỏ rồi nhẩn nha thưởng thức vị sô-cô-la đậm đà.
+
+2. **We sat quietly, savoring the view of the lake.**  
+   → Chúng tôi ngồi yên, tận hưởng khung cảnh hồ nước.
+
+3. **He wanted to savor every moment with his grandparents.**  
+   → Anh ấy muốn trân trọng từng khoảnh khắc bên ông bà.
+
+### Common collocations
+
+- **savor the flavor**: thưởng thức, cảm nhận trọn vẹn hương vị
+- **savor the moment**: tận hưởng khoảnh khắc
+- **savor a victory**: tận hưởng niềm vui chiến thắng
+
+### Synonyms
+
+- **relish** /ˈrel.ɪʃ/ _(verb)_: thích thú, tận hưởng hết mình
+- **enjoy** /ɪnˈdʒɔɪ/ _(verb)_: thích, tận hưởng; nghĩa rộng hơn
+- **appreciate** /əˈpriː.ʃi.eɪt/ _(verb)_: cảm nhận và trân trọng giá trị của điều gì
+
+### Word family
+
+- **savory** (UK: **savoury**) /ˈseɪ.vɚ.i/ _(adjective)_: có vị mặn/đậm đà, không ngọt; không đồng nghĩa trực tiếp với `savor`  
+  _Example:_ She prefers savory snacks to sweet ones.  
+  → Cô ấy thích đồ ăn vặt vị mặn hơn đồ ngọt.
+
+- **savoring** /ˈseɪ.vɚ.ɪŋ/ _(noun/gerund)_: việc chủ ý tận hưởng, cảm nhận một trải nghiệm  
+  _Example:_ Savoring small moments can make a holiday more memorable.  
+  → Việc trân trọng những khoảnh khắc nhỏ có thể khiến chuyến đi đáng nhớ hơn.
+
+- **savor** /ˈseɪ.vɚ/ _(verb)_: thưởng thức, tận hưởng  
+  _Example:_ Take time to savor your breakfast.  
+  → Hãy dành thời gian thong thả thưởng thức bữa sáng.
+
+### Notes
+
+`Savor` emphasizes **enjoyment with attention and time**, not simply liking something. Compare `taste` (nếm hoặc cảm nhận vị), `eat` (ăn), and `savor` (thưởng thức từng chút một). Use `savor something` without `of`.
+
+---
+
+## 938. Take-home salary /ˌteɪkˈhoʊm ˈsæl.ɚ.i/
+
+- **Part of speech:** noun phrase
+- **Vietnamese meaning:** lương thực nhận, số tiền lương còn lại và được nhận sau khi trừ thuế cùng các khoản khấu trừ bắt buộc hoặc áp dụng; lương mang về nhà (cách nói thông tục)
+
+### Usage
+
+`Take-home salary` refers to the amount of salary an employee actually receives after relevant deductions. The more idiomatic terms are `take-home pay` and `net pay`. It differs from `gross salary`, which is the amount before deductions.
+
+Common structures:
+
+- `monthly take-home pay`: lương thực nhận hằng tháng
+- `gross salary versus take-home salary`: lương trước khấu trừ so với lương thực nhận
+- `have a take-home salary of + amount`: có mức lương thực nhận là bao nhiêu
+
+### Examples
+
+1. **Her monthly take-home pay is lower than her gross salary.**  
+   → Lương thực nhận hằng tháng của cô ấy thấp hơn lương trước khi khấu trừ.
+
+2. **After taxes and other payroll deductions, his take-home salary is 18 million đồng.**  
+   → Sau khi trừ thuế và các khoản khấu trừ qua bảng lương khác, anh ấy thực nhận 18 triệu đồng.
+
+3. **They calculate their household budget using their take-home pay.**  
+   → Họ lập ngân sách gia đình dựa trên thu nhập lương thực nhận.
+
+### Common collocations
+
+- **take-home pay**: lương thực nhận
+- **net monthly salary**: lương ròng hằng tháng
+- **gross-to-net calculation**: phép tính từ lương trước khấu trừ sang lương thực nhận
+
+### Synonyms
+
+- **net pay** /net peɪ/ _(noun phrase)_: tiền lương ròng, tiền lương thực nhận
+- **net salary** /net ˈsæl.ɚ.i/ _(noun phrase)_: lương sau các khoản khấu trừ
+- **after-deduction pay** /ˌæf.tɚ dɪˈdʌk.ʃən peɪ/ _(descriptive noun phrase)_: tiền lương sau khấu trừ
+
+### Word family
+
+- **take-home** /ˈteɪk.hoʊm/ _(adjective)_: mang về; (về lương) thực nhận  
+  _Example:_ My take-home pay covers the rent.  
+  → Lương thực nhận của tôi đủ trả tiền thuê nhà.
+
+- **salary** /ˈsæl.ɚ.i/ _(noun)_: tiền lương (thường trả định kỳ theo hợp đồng)  
+  _Example:_ The company pays salaries at the end of each month.  
+  → Công ty trả lương vào cuối mỗi tháng.
+
+- **salaried** /ˈsæl.ɚ.id/ _(adjective)_: hưởng lương cố định/định kỳ  
+  _Example:_ She is a salaried employee.  
+  → Cô ấy là nhân viên hưởng lương định kỳ.
+
+### Notes
+
+The word `take-home` does **not** mean that a person literally brings physical cash home. `Net pay` can differ from what enters a bank account if there are additional arrangements outside payroll. `Take-home pay` is the most natural expression in everyday English; `take-home salary` is understandable but less usual.
+
+---
+
+## 939. Amount to sth /əˈmaʊnt tuː/
+
+- **Part of speech:** intransitive phrasal/prepositional verb
+- **Vietnamese meaning:** tổng cộng lên tới, cộng lại thành một số lượng/giá trị; tương đương với, thực chất được coi là; (trong `amount to nothing/little`) chẳng đi đến đâu, không có giá trị/kết quả đáng kể
+
+### Usage
+
+`Amount to` can express a total, or the significance and nature of an action. When followed by an abstract noun such as `fraud`, it means the behavior is equivalent to that thing, not that it has a numerical value.
+
+Common structures:
+
+- `amount to + sum/number`: tổng cộng lên tới một số tiền/con số
+- `amount to + act/condition`: thực chất tương đương, cấu thành hành vi/tình trạng nào
+- `amount to nothing / not amount to much`: chẳng thành công/chẳng đi đến đâu
+
+### Examples
+
+1. **Their monthly household expenses amount to nearly 20 million đồng.**  
+   → Tổng chi tiêu hằng tháng của gia đình họ lên tới gần 20 triệu đồng.
+
+2. **Deliberately hiding these facts may amount to fraud.**  
+   → Việc cố tình che giấu những sự thật này có thể bị xem là hành vi gian lận.
+
+3. **All his promises amounted to nothing.**  
+   → Rốt cuộc, tất cả những lời hứa của anh ta đều chẳng đem lại kết quả gì.
+
+### Common collocations
+
+- **amount to a total of**: tổng cộng lên tới
+- **amount to fraud**: cấu thành hành vi gian lận
+- **amount to nothing**: chẳng đi đến đâu; không đem lại kết quả
+
+### Synonyms
+
+- **total** /ˈtoʊ.təl/ _(verb)_: tổng cộng được (một lượng)
+- **come to** /kʌm tuː/ _(phrasal verb)_: cộng lại thành, lên tới
+- **constitute** /ˈkɑːn.stə.tuːt/ _(verb)_: cấu thành/được coi là; gần nghĩa với nghĩa phi số lượng
+
+### Word family
+
+- **amount** /əˈmaʊnt/ _(noun)_: lượng, số tiền  
+  _Example:_ The amount on the bill seems incorrect.  
+  → Số tiền ghi trên hóa đơn có vẻ không đúng.
+
+- **amounting to** /əˈmaʊn.tɪŋ tuː/ _(verb phrase)_: tổng cộng bằng; tương đương với  
+  _Example:_ They reported losses amounting to $5,000.  
+  → Họ báo cáo khoản lỗ lên tới 5.000 đô la.
+
+- **amount to** /əˈmaʊnt tuː/ _(verb phrase)_: cộng lại thành; tương đương với  
+  _Example:_ These actions amount to a serious breach of trust.  
+  → Những hành động này thực chất là sự vi phạm lòng tin nghiêm trọng.
+
+### Notes
+
+Do not confuse `amount to` with `account for`. `Expenses amount to $1,000` gives the **total**; `rent accounts for half the expenses` gives the **share**. `Amount to doing something` is possible in the sense of being equivalent to an action: `That amounts to admitting defeat`.
+
+---
+
+## 940. Account for sth /əˈkaʊnt fɔːr/
+
+- **Part of speech:** phrasal/prepositional verb
+- **Vietnamese meaning:** chiếm (một tỷ lệ/phần trong tổng thể); giải thích, lý giải nguyên nhân; là nguyên nhân tạo nên kết quả; kiểm kê/xác định được vị trí hay tung tích của từng người hoặc vật
+
+### Usage
+
+`Account for` has several distinct meanings. In statistics, it expresses a proportion. In explanations, it means explaining or causing a result. In inventory or emergencies, `be accounted for` means that every item or person has been located or included.
+
+Common structures:
+
+- `account for + percentage/share`: chiếm bao nhiêu phần trăm/phần trong tổng số
+- `account for + difference/change/result`: giải thích/là nguyên nhân của sự khác biệt, thay đổi, kết quả
+- `be accounted for`: đã được kiểm đếm, xác định đủ hoặc xác định được tung tích
+
+### Examples
+
+1. **Rent accounts for about 40% of their monthly expenses.**  
+   → Tiền thuê nhà chiếm khoảng 40% tổng chi tiêu hằng tháng của họ.
+
+2. **Higher fuel prices partly account for the increase in delivery costs.**  
+   → Giá nhiên liệu tăng là một phần nguyên nhân khiến chi phí giao hàng tăng.
+
+3. **After the evacuation, all residents were accounted for.**  
+   → Sau khi sơ tán, người ta đã xác định được đầy đủ tung tích của tất cả cư dân.
+
+### Common collocations
+
+- **account for a large proportion of**: chiếm tỷ trọng lớn trong
+- **account for the difference**: lý giải sự khác biệt
+- **all passengers accounted for**: đã xác định đủ tất cả hành khách
+
+### Synonyms
+
+- **make up** /meɪk ʌp/ _(phrasal verb)_: chiếm, cấu thành một phần
+- **explain** /ɪkˈspleɪn/ _(verb)_: giải thích, lý giải
+- **be responsible for** /bi rɪˈspɑːn.sə.bəl fɔːr/ _(phrase)_: là nguyên nhân gây ra/chịu trách nhiệm về
+
+### Word family
+
+- **account** /əˈkaʊnt/ _(noun)_: tài khoản; bản tường thuật; tài khoản kế toán  
+  _Example:_ She opened a savings account.  
+  → Cô ấy mở một tài khoản tiết kiệm.
+
+- **accounting** /əˈkaʊn.tɪŋ/ _(noun)_: công việc kế toán, ngành kế toán  
+  _Example:_ He studied accounting at university.  
+  → Anh ấy học ngành kế toán ở đại học.
+
+- **accountable** /əˈkaʊn.tə.bəl/ _(adjective)_: phải giải trình, phải chịu trách nhiệm  
+  _Example:_ Managers are accountable for their decisions.  
+  → Người quản lý phải chịu trách nhiệm về các quyết định của mình.
+
+### Notes
+
+`Account for 30%` = **chiếm 30%**; `amount to $300` = **tổng cộng 300 đô la**; `take something into account` = **tính đến/yếu tố cân nhắc**. All three share a word but have different grammatical structures and meanings.
+
+---
+
+## 941. Go towards sth /ɡoʊ təˈwɔːrdz/
+
+- **Part of speech:** phrasal/prepositional verb construction
+- **Vietnamese meaning:** được dùng để chi trả/đóng góp vào một khoản hoặc mục đích; góp phần giúp đạt được điều gì; đi về phía/hướng tới một địa điểm (nghĩa đen)
+
+### Usage
+
+Money, resources, or effort can `go towards` an expense or goal, meaning they help pay for or achieve it. `Go toward` (especially American English) and `go towards` (common in British English) are both possible. The phrase does not take another `to` after `towards`.
+
+Common structures:
+
+- `money goes towards + expense`: tiền được dùng để chi trả một khoản
+- `go towards + V-ing`: góp phần vào việc làm gì
+- `go towards + place`: đi về phía một địa điểm
+
+### Examples
+
+1. **Most of her take-home pay goes towards rent and childcare.**  
+   → Phần lớn lương thực nhận của cô ấy được dùng để trả tiền thuê nhà và chăm sóc con.
+
+2. **Your donation will go towards buying school supplies.**  
+   → Khoản quyên góp của bạn sẽ được dùng để mua đồ dùng học tập.
+
+3. **We walked towards the entrance of the museum.**  
+   → Chúng tôi đi về phía lối vào bảo tàng.
+
+### Common collocations
+
+- **go towards paying the bills**: được dùng để trả các hóa đơn
+- **go towards tuition fees**: được dùng để đóng học phí
+- **go towards achieving a goal**: góp phần giúp đạt được mục tiêu
+
+### Synonyms
+
+- **be used for** /bi juːzd fɔːr/ _(phrase)_: được dùng cho mục đích gì
+- **contribute to** /kənˈtrɪb.juːt tuː/ _(verb phrase)_: đóng góp vào
+- **be allocated to** /bi ˈæl.ə.keɪ.tɪd tuː/ _(phrase)_: được phân bổ cho
+
+### Word family
+
+- **towards** /təˈwɔːrdz/ _(preposition)_: hướng tới; nhằm vào; góp vào  
+  _Example:_ She put money towards a new laptop.  
+  → Cô ấy dành tiền góp vào khoản mua máy tính xách tay mới.
+
+- **go** /ɡoʊ/ _(verb)_: đi; được dùng/chi vào trong cấu trúc này  
+  _Example:_ Half our budget goes on food.  
+  → Một nửa ngân sách của chúng tôi được chi cho ăn uống.
+
+- **contribution** /ˌkɑːn.trəˈbjuː.ʃən/ _(related noun)_: khoản đóng góp; sự đóng góp  
+  _Example:_ Her contribution went towards the hospital fund.  
+  → Khoản đóng góp của cô ấy được chuyển vào quỹ bệnh viện.
+
+### Notes
+
+**Incorrect:** `go towards to paying rent` or `go towards to rent`. **Correct:** `go towards paying rent` / `go towards rent`. Since `towards` is itself a preposition, the following action takes `-ing`, not `to + verb`. `Money goes towards rent` is usually about allocation of funds; `we go towards the station` is physical movement.
+
+---
+
+## 942. Daily necessity /ˈdeɪ.li nəˈses.ə.ti/
+
+- **Part of speech:** countable noun phrase (often plural: `daily necessities`)
+- **Vietnamese meaning:** nhu yếu phẩm hằng ngày; thứ thiết yếu cần dùng trong sinh hoạt mỗi ngày; (nghĩa rộng) nhu cầu hoặc việc cần thiết trong cuộc sống thường nhật
+
+### Usage
+
+A `daily necessity` is something needed in everyday life, such as food, drinking water, soap, or basic household supplies. The plural `daily necessities` and the phrase `basic necessities` are more common when referring to a group of essential goods.
+
+Common structures:
+
+- `daily/basic necessities`: các nhu yếu phẩm hằng ngày/thiết yếu
+- `afford daily necessities`: có đủ khả năng chi trả những nhu yếu phẩm thiết yếu
+- `the cost of daily necessities`: chi phí mua nhu yếu phẩm hằng ngày
+
+### Examples
+
+1. **Food, soap, and clean drinking water are daily necessities.**  
+   → Thực phẩm, xà phòng và nước uống sạch đều là những nhu yếu phẩm hằng ngày.
+
+2. **With prices rising, some families struggle to afford basic necessities.**  
+   → Giá cả tăng khiến một số gia đình chật vật mới đủ tiền mua những thứ thiết yếu.
+
+3. **The charity distributes daily necessities to low-income households.**  
+   → Tổ chức từ thiện phân phát nhu yếu phẩm hằng ngày cho các hộ thu nhập thấp.
+
+### Common collocations
+
+- **basic necessities**: các nhu yếu phẩm/nhu cầu thiết yếu
+- **daily necessities**: các vật dụng, hàng hóa thiết yếu hằng ngày
+- **afford the necessities of life**: đủ khả năng trang trải những nhu cầu thiết yếu của cuộc sống
+
+### Synonyms
+
+- **essentials** /ɪˈsen.ʃəlz/ _(plural noun)_: những thứ thiết yếu
+- **basic needs** /ˈbeɪ.sɪk niːdz/ _(plural noun phrase)_: các nhu cầu cơ bản; rộng hơn hàng hóa
+- **necessities** /nəˈses.ə.tiz/ _(plural noun)_: các thứ cần thiết, nhu yếu phẩm
+
+### Word family
+
+- **necessity** /nəˈses.ə.ti/ _(noun)_: sự cần thiết; một thứ thiết yếu  
+  _Example:_ Electricity is a necessity for many households.  
+  → Điện là thứ thiết yếu đối với nhiều hộ gia đình.
+
+- **necessary** /ˈnes.ə.ser.i/ _(adjective)_: cần thiết  
+  _Example:_ Clean water is necessary for good health.  
+  → Nước sạch là điều cần thiết để có sức khỏe tốt.
+
+- **necessarily** /ˌnes.əˈser.ə.li/ _(adverb)_: nhất thiết; một cách tất yếu  
+  _Example:_ Expensive products are not necessarily better.  
+  → Sản phẩm đắt tiền chưa chắc đã tốt hơn.
+
+### Notes
+
+`A daily necessity` is singular, but **daily necessities** is more typical for a shopping or household budget context. `Needs` are things people require; `necessities` are especially the items or essentials that fulfill those needs. `Daily necessities` differs from `luxuries` (hàng xa xỉ).
+
+---
+
+## 943. Social obligation /ˈsoʊ.ʃəl ˌɑː.bləˈɡeɪ.ʃən/
+
+- **Part of speech:** countable noun phrase (often plural: `social obligations`)
+- **Vietnamese meaning:** nghĩa vụ xã hội; trách nhiệm hoặc bổn phận đối với người khác trong cộng đồng; những việc phải làm vì quan hệ, phép xã giao hoặc sự kỳ vọng của gia đình/xã hội (ví dụ dự đám cưới, đám tang, thăm hỏi)
+
+### Usage
+
+`Social obligations` can mean responsibilities toward society or commitments arising from social relationships and expectations. In household-spending contexts, it may refer to the time and money spent attending ceremonies, giving gifts, or supporting others. Not every social obligation is a legal requirement.
+
+Common structures:
+
+- `meet/fulfill social obligations`: thực hiện, chu toàn các nghĩa vụ xã hội
+- `social obligations to + people/community`: trách nhiệm đối với người khác/cộng đồng
+- `spend money on social obligations`: chi tiền cho các khoản quan hệ, hiếu hỉ, xã giao
+
+### Examples
+
+1. **Wedding gifts and funeral contributions are common social obligations in some communities.**  
+   → Ở một số cộng đồng, tiền mừng cưới và tiền phúng viếng là những khoản chi thường gặp vì trách nhiệm xã giao.
+
+2. **He struggles to balance work, family duties, and social obligations.**  
+   → Anh ấy chật vật cân bằng công việc, trách nhiệm gia đình và các nghĩa vụ xã hội.
+
+3. **People sometimes feel pressure to attend events because of social obligations.**  
+   → Đôi khi, người ta cảm thấy bị áp lực phải tham dự các sự kiện vì những ràng buộc trong quan hệ xã hội.
+
+### Common collocations
+
+- **meet social obligations**: thực hiện nghĩa vụ xã hội
+- **social and family obligations**: trách nhiệm xã hội và gia đình
+- **financial burden of social obligations**: gánh nặng tài chính từ các khoản chi vì quan hệ xã hội
+
+### Synonyms
+
+- **social commitments** /ˈsoʊ.ʃəl kəˈmɪt.mənts/ _(plural noun phrase)_: các cam kết, cuộc hẹn mang tính xã hội
+- **social responsibilities** /ˈsoʊ.ʃəl rɪˌspɑːn.səˈbɪl.ə.tiz/ _(plural noun phrase)_: các trách nhiệm đối với xã hội
+- **social expectations** /ˈsoʊ.ʃəl ˌek.spekˈteɪ.ʃənz/ _(plural noun phrase)_: các kỳ vọng của xã hội; không luôn là nghĩa vụ
+
+### Word family
+
+- **obligation** /ˌɑː.bləˈɡeɪ.ʃən/ _(noun)_: nghĩa vụ, trách nhiệm phải thực hiện  
+  _Example:_ Parents have an obligation to care for their children.  
+  → Cha mẹ có trách nhiệm chăm sóc con cái.
+
+- **obligated** /ˈɑː.blə.ɡeɪ.tɪd/ _(adjective)_: có nghĩa vụ/bị ràng buộc phải làm  
+  _Example:_ She felt obligated to attend the ceremony.  
+  → Cô ấy cảm thấy mình có bổn phận phải tham dự buổi lễ.
+
+- **obligatory** /əˈblɪɡ.ə.tɔːr.i/ _(adjective)_: bắt buộc, có tính nghĩa vụ  
+  _Example:_ Attendance is obligatory for all employees.  
+  → Tất cả nhân viên bắt buộc phải tham dự.
+
+### Notes
+
+In Vietnamese contexts, social obligations may naturally be translated as **những khoản hiếu hỉ, xã giao** when discussing money, but that is a **contextual rendering**, not a universal definition. `Social obligation` is broader than `social event` (sự kiện xã hội). It can be moral or cultural rather than legally enforceable.
+
+---
+## 944. Funeral /ˈfjuː.nɚ.əl/
+
+- **Part of speech:** countable noun; adjective (attributive use)
+- **Vietnamese meaning:** đám tang, tang lễ; buổi lễ tưởng niệm/tiễn biệt người qua đời; (dùng trước danh từ) thuộc về tang lễ
+
+### Usage
+
+A `funeral` is a ceremony or set of ceremonies held after a person's death to honor, remember, or say goodbye to them. It may include burial or cremation, but the funeral is not the same thing as the burial itself. In a household budget, funeral costs or contributions can become unexpected expenses.
+
+Common structures:
+
+- `attend a funeral`: đi dự đám tang
+- `hold/arrange a funeral for someone`: tổ chức tang lễ cho ai
+- `funeral expenses/costs`: chi phí tang lễ
+
+### Examples
+
+1. **Many relatives traveled home to attend their grandfather's funeral.**  
+   → Nhiều người thân về quê để dự đám tang của ông.
+
+2. **The family struggled to cover the funeral expenses.**  
+   → Gia đình gặp khó khăn trong việc trang trải chi phí tang lễ.
+
+3. **She sent flowers because she could not attend the funeral.**  
+   → Cô ấy gửi hoa viếng vì không thể đến dự tang lễ.
+
+### Common collocations
+
+- **funeral service**: lễ tang, buổi lễ tiễn biệt
+- **funeral procession**: đoàn đưa tang
+- **funeral costs**: chi phí tang lễ
+
+### Synonyms
+
+- **memorial service** /məˈmɔːr.i.əl ˌsɝː.vɪs/ _(noun phrase)_: lễ tưởng niệm; có thể không có thi hài
+- **burial ceremony** /ˈber.i.əl ˈser.ə.moʊ.ni/ _(noun phrase)_: lễ an táng; chỉ một phần/quy trình cụ thể
+- **farewell ceremony** /ˌferˈwel ˈser.ə.moʊ.ni/ _(noun phrase)_: buổi lễ tiễn biệt; nghĩa rộng hơn
+
+### Word family
+
+- **funeral** /ˈfjuː.nɚ.əl/ _(noun)_: tang lễ  
+  _Example:_ The funeral took place on Monday.  
+  → Tang lễ diễn ra vào thứ Hai.
+
+- **funeral home** /ˈfjuː.nɚ.əl hoʊm/ _(noun phrase)_: nhà tang lễ/cơ sở dịch vụ tang lễ  
+  _Example:_ They contacted a funeral home to arrange the service.  
+  → Họ liên hệ một cơ sở dịch vụ tang lễ để sắp xếp buổi lễ.
+
+- **funerary** /ˈfjuː.nə.rer.i/ _(adjective)_: thuộc về nghi thức chôn cất hoặc tang lễ  
+  _Example:_ The museum displays ancient funerary objects.  
+  → Bảo tàng trưng bày các đồ vật dùng trong nghi lễ mai táng thời xưa.
+
+### Notes
+
+`Funeral` = **tang lễ/đám tang**; `burial` = **việc chôn cất/an táng**; `cremation` = **việc hỏa táng**. A funeral can take place with either burial or cremation. For Vietnamese **tiền phúng điếu**, a natural translation is `condolence money` or `a monetary condolence gift`, depending on context.
+
+---
+
+## 945. Diaper /ˈdaɪ.pɚ/
+
+- **Part of speech:** countable noun; transitive verb (mainly American English)
+- **Vietnamese meaning:** tã, bỉm dùng cho trẻ sơ sinh/trẻ nhỏ hoặc người cần chăm sóc; (động từ, Mỹ) mặc hoặc thay tã cho ai
+
+### Usage
+
+A `diaper` is absorbent underwear worn by babies, toddlers, or people with certain care needs. American English uses `diaper`; British English usually uses `nappy` (plural `nappies`). The word often appears when discussing the cost of raising a child.
+
+Common structures:
+
+- `change a baby's diaper`: thay tã cho em bé
+- `disposable/reusable diapers`: tã dùng một lần/tã tái sử dụng
+- `spend money on diapers`: chi tiền mua tã, bỉm
+
+### Examples
+
+1. **New parents spend a surprising amount of money on diapers.**  
+   → Những người mới làm cha mẹ tốn một khoản tiền đáng kể để mua tã, bỉm.
+
+2. **The baby needs a diaper change.**  
+   → Em bé cần được thay tã.
+
+3. **They switched from disposable diapers to cloth diapers.**  
+   → Họ chuyển từ tã dùng một lần sang tã vải.
+
+### Common collocations
+
+- **diaper change**: việc thay tã
+- **disposable diapers**: tã dùng một lần
+- **diaper rash**: hăm tã, hăm vùng mặc bỉm
+
+### Synonyms
+
+- **nappy** /ˈnæp.i/ _(noun, British English)_: tã, bỉm
+- **cloth diaper** /klɔːθ ˈdaɪ.pɚ/ _(noun phrase)_: tã vải
+- **incontinence brief** /ɪnˈkɑːn.tə.nəns briːf/ _(noun phrase)_: tã/bỉm dành cho người gặp khó khăn kiểm soát tiểu tiện hoặc đại tiện; không đồng nghĩa hoàn toàn
+
+### Word family
+
+- **diapered** /ˈdaɪ.pɚd/ _(adjective/past participle)_: đang mặc tã, được mặc tã  
+  _Example:_ The diapered baby slept peacefully.  
+  → Em bé mặc tã ngủ yên giấc.
+
+- **diapering** /ˈdaɪ.pɚ.ɪŋ/ _(noun/gerund)_: việc mặc hoặc thay tã  
+  _Example:_ The parenting class covers feeding and diapering.  
+  → Lớp học làm cha mẹ hướng dẫn cách cho bé ăn và thay tã.
+
+- **diaper bag** /ˈdaɪ.pɚ bæɡ/ _(noun phrase)_: túi đựng đồ thay tã và vật dụng cho bé  
+  _Example:_ She packed a diaper bag before leaving.  
+  → Cô ấy chuẩn bị túi đồ cho bé trước khi ra ngoài.
+
+### Notes
+
+`Diaper` (US) and `nappy` (UK) describe the same basic item. `Diaper` can also be used for adult care; don't assume the wearer is always a baby. `Diaper rash` is **hăm tã**, not simply any skin rash.
+
+---
+
+## 946. Daycare fee /ˈdeɪ.ker fiː/
+
+- **Part of speech:** countable noun phrase (more commonly plural: `daycare fees`)
+- **Vietnamese meaning:** phí gửi trẻ/giữ trẻ; tiền phải trả cho cơ sở trông trẻ hoặc dịch vụ chăm sóc trẻ ban ngày; phí nhà trẻ (tùy loại hình cơ sở)
+
+### Usage
+
+A `daycare fee` is a charge for supervising or caring for a child during the day, usually while parents work. `Daycare` is common in American English; `nursery fees` or `childcare fees` may be more common in British contexts. This cost is different from primary-school tuition.
+
+Common structures:
+
+- `pay daycare fees`: đóng tiền gửi trẻ
+- `monthly daycare fees`: phí giữ trẻ hằng tháng
+- `daycare fees account for + share`: phí gửi trẻ chiếm một tỷ lệ trong tổng chi tiêu
+
+### Examples
+
+1. **Monthly daycare fees take up much of their take-home pay.**  
+   → Tiền gửi trẻ hằng tháng chiếm phần lớn lương thực nhận của họ.
+
+2. **They compared daycare fees before deciding where to enroll their child.**  
+   → Họ so sánh các khoản phí giữ trẻ trước khi quyết định gửi con ở đâu.
+
+3. **Some employers help workers cover childcare costs.**  
+   → Một số doanh nghiệp hỗ trợ nhân viên trang trải chi phí chăm sóc con nhỏ.
+
+### Common collocations
+
+- **monthly daycare fees**: tiền gửi trẻ hằng tháng
+- **daycare center fees**: phí của trung tâm/cơ sở giữ trẻ
+- **rising childcare costs**: chi phí chăm sóc con trẻ ngày càng tăng
+
+### Synonyms
+
+- **childcare fees** /ˈtʃaɪld.ker fiːz/ _(noun phrase)_: phí chăm sóc/trông giữ trẻ; khái niệm rộng hơn
+- **nursery fees** /ˈnɝː.sɚ.i fiːz/ _(noun phrase, chiefly British)_: học phí/phí giữ trẻ ở nhà trẻ
+- **daycare charges** /ˈdeɪ.ker ˈtʃɑːr.dʒɪz/ _(noun phrase)_: các khoản tiền dịch vụ trông giữ trẻ
+
+### Word family
+
+- **daycare** /ˈdeɪ.ker/ _(noun)_: dịch vụ/cơ sở chăm sóc ban ngày (thường cho trẻ)  
+  _Example:_ Their son attends daycare three days a week.  
+  → Con trai họ được gửi ở nhà trẻ ba ngày mỗi tuần.
+
+- **childcare** /ˈtʃaɪld.ker/ _(noun)_: việc chăm sóc, trông giữ trẻ  
+  _Example:_ Affordable childcare helps working parents.  
+  → Dịch vụ chăm sóc trẻ với chi phí hợp lý giúp ích cho các bậc cha mẹ đi làm.
+
+- **daycare center** /ˈdeɪ.ker ˈsen.tɚ/ _(noun phrase)_: cơ sở hoặc trung tâm giữ trẻ  
+  _Example:_ The daycare center opens at seven.  
+  → Trung tâm giữ trẻ mở cửa lúc bảy giờ.
+
+### Notes
+
+`Daycare fee` in the singular can mean **một khoản phí**; `daycare fees` usually refers to the total charges paid periodically. `Daycare` doesn't always mean formal schooling: it primarily emphasizes **care and supervision**. In Vietnamese, `tiền gửi trẻ/tiền giữ trẻ` is often more natural than `học phí nhà trẻ`, depending on the service.
+
+---
+
+## 947. Shortfall /ˈʃɔːrt.fɑːl/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** khoản thiếu hụt, khoản thâm hụt so với mức cần có/dự kiến; mức thiếu so với mục tiêu, nhu cầu hoặc nguồn cung cần thiết
+
+### Usage
+
+A `shortfall` is the difference between what is available or achieved and what is needed, expected, or required. It commonly describes money, revenue, supplies, workforce, or production. It usually suggests a negative gap, not simply a small quantity.
+
+Common structures:
+
+- `a shortfall of + amount`: thiếu hụt một khoản/mức bao nhiêu
+- `a shortfall in + revenue/funding/supply`: sự thiếu hụt về doanh thu/ngân sách/nguồn cung
+- `make up/cover a shortfall`: bù đắp khoản thiếu hụt
+
+### Examples
+
+1. **The family faces a monthly shortfall of two million đồng.**  
+   → Mỗi tháng, gia đình bị thiếu hụt hai triệu đồng so với số tiền cần chi.
+
+2. **The charity needs more donations to cover its funding shortfall.**  
+   → Tổ chức từ thiện cần thêm tiền quyên góp để bù đắp phần kinh phí còn thiếu.
+
+3. **A shortfall in nurses has put pressure on local hospitals.**  
+   → Tình trạng thiếu nhân lực điều dưỡng đã gây áp lực lên các bệnh viện địa phương.
+
+### Common collocations
+
+- **budget shortfall**: khoản thiếu hụt ngân sách
+- **revenue shortfall**: phần doanh thu thấp hơn dự kiến
+- **make up the shortfall**: bù đắp khoản thiếu hụt
+
+### Synonyms
+
+- **deficit** /ˈdef.ə.sɪt/ _(noun)_: khoản thâm hụt; thường dùng trong tài chính/ngân sách
+- **shortage** /ˈʃɔːr.tɪdʒ/ _(noun)_: sự thiếu hụt nguồn cung/số lượng
+- **gap** /ɡæp/ _(noun)_: khoảng chênh lệch; rộng nghĩa hơn
+
+### Word family
+
+- **fall short** /fɔːl ʃɔːrt/ _(verb phrase)_: không đạt mức yêu cầu/mong đợi  
+  _Example:_ Sales fell short of expectations.  
+  → Doanh số không đạt mức kỳ vọng.
+
+- **shortage** /ˈʃɔːr.tɪdʒ/ _(related noun)_: sự thiếu hụt  
+  _Example:_ There is a shortage of affordable housing.  
+  → Đang thiếu nhà ở có giá phù hợp khả năng chi trả.
+
+- **shortfall** /ˈʃɔːrt.fɑːl/ _(noun)_: khoản chênh lệch thiếu hụt  
+  _Example:_ Savings helped cover the shortfall.  
+  → Tiền tiết kiệm giúp bù phần thiếu hụt.
+
+### Notes
+
+A `shortfall` always compares an **actual amount** with a **required/expected amount**. It is not identical to `debt`: a shortfall is a gap, while debt is money owed to another party. `Run a deficit` is often used for a budget that spends more than its income.
+
+---
+
+## 948. Spouse /spaʊs/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** vợ hoặc chồng; người phối ngẫu (cách nói trang trọng/pháp lý); người bạn đời trong quan hệ hôn nhân
+
+### Usage
+
+`Spouse` is a gender-neutral formal term for a person's husband or wife. It appears in legal forms, immigration, health insurance, employment benefits, and articles about family income. Unlike `partner`, it ordinarily indicates marriage.
+
+Common structures:
+
+- `a spouse / one's spouse`: vợ hoặc chồng của một người
+- `spouse and children`: vợ/chồng và các con
+- `spousal benefits/support`: các quyền lợi/hỗ trợ dành cho vợ/chồng
+
+### Examples
+
+1. **Employees can add their spouse to the health insurance plan.**  
+   → Nhân viên có thể đăng ký thêm vợ hoặc chồng vào gói bảo hiểm y tế.
+
+2. **Her spouse took unpaid leave to care for their newborn baby.**  
+   → Chồng cô ấy nghỉ không lương để chăm sóc em bé mới sinh.
+
+3. **The application asks for your spouse's name.**  
+   → Mẫu đơn yêu cầu điền họ tên vợ hoặc chồng của bạn.
+
+### Common collocations
+
+- **surviving spouse**: người vợ/chồng còn sống sau khi bạn đời qua đời
+- **spouse's income**: thu nhập của vợ/chồng
+- **spousal support**: tiền cấp dưỡng/hỗ trợ dành cho vợ hoặc chồng (thường trong bối cảnh ly hôn)
+
+### Synonyms
+
+- **husband or wife** /ˈhʌz.bənd ɔːr waɪf/ _(noun phrase)_: chồng hoặc vợ; cách nói thông dụng
+- **married partner** /ˈmer.id ˈpɑːrt.nɚ/ _(noun phrase)_: người bạn đời đã kết hôn
+- **life partner** /laɪf ˈpɑːrt.nɚ/ _(noun phrase)_: bạn đời/người gắn bó lâu dài; không nhất thiết đã kết hôn
+
+### Word family
+
+- **spousal** /ˈspaʊ.zəl/ _(adjective)_: thuộc về vợ hoặc chồng  
+  _Example:_ The policy includes spousal benefits.  
+  → Chính sách bao gồm quyền lợi dành cho vợ hoặc chồng.
+
+- **spouse** /spaʊs/ _(noun)_: vợ/chồng  
+  _Example:_ You may bring your spouse to the event.  
+  → Bạn có thể đưa vợ hoặc chồng đi cùng đến sự kiện.
+
+- **spouses** /ˈspaʊ.sɪz/ _(plural noun)_: những người vợ/chồng  
+  _Example:_ Both spouses signed the document.  
+  → Cả hai vợ chồng đều ký vào tài liệu.
+
+### Notes
+
+`Spouse` is more formal than `husband` or `wife`. `Partner` might refer to a girlfriend, boyfriend, cohabiting partner, or spouse; context matters. In official English forms, `spouse` usually means **người đã kết hôn hợp pháp**.
+
+---
+
+## 949. Prenatal check-up /ˌpriːˈneɪ.təl ˈtʃek.ʌp/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** buổi khám thai; lần khám sức khỏe trước sinh dành cho thai phụ và theo dõi sự phát triển của thai nhi; lần kiểm tra thai kỳ định kỳ
+
+### Usage
+
+A `prenatal check-up` is a routine medical appointment during pregnancy to monitor the pregnant person's health and the baby's development. `Prenatal` is common in American English; `antenatal` is common in British English. The phrase names the appointment, not necessarily a specific ultrasound or laboratory test.
+
+Common structures:
+
+- `go for/have a prenatal check-up`: đi khám thai
+- `regular prenatal check-ups`: các buổi khám thai định kỳ
+- `prenatal care`: chăm sóc sức khỏe trước sinh/trong thai kỳ
+
+### Examples
+
+1. **She has a prenatal check-up scheduled for next week.**  
+   → Cô ấy có lịch khám thai vào tuần tới.
+
+2. **Regular prenatal check-ups help doctors monitor the pregnancy.**  
+   → Khám thai định kỳ giúp bác sĩ theo dõi tình trạng thai kỳ.
+
+3. **The couple set aside money for prenatal check-ups and delivery costs.**  
+   → Hai vợ chồng dành riêng một khoản tiền cho việc khám thai và chi phí sinh nở.
+
+### Common collocations
+
+- **routine prenatal check-up**: buổi khám thai định kỳ
+- **prenatal care**: chăm sóc thai kỳ
+- **prenatal screening**: sàng lọc trước sinh
+
+### Synonyms
+
+- **antenatal check-up** /ˌæn.tiˈneɪ.təl ˈtʃek.ʌp/ _(noun phrase, especially British)_: buổi khám thai
+- **pregnancy check-up** /ˈpreɡ.nən.si ˈtʃek.ʌp/ _(noun phrase)_: buổi kiểm tra sức khỏe thai kỳ
+- **prenatal appointment** /ˌpriːˈneɪ.təl əˈpɔɪnt.mənt/ _(noun phrase)_: lịch hẹn khám, tư vấn trong thai kỳ
+
+### Word family
+
+- **prenatal** /ˌpriːˈneɪ.təl/ _(adjective)_: trước sinh, thuộc thai kỳ  
+  _Example:_ Prenatal care is an important part of pregnancy health.  
+  → Chăm sóc sức khỏe thai kỳ là phần quan trọng trong việc bảo vệ sức khỏe khi mang thai.
+
+- **postnatal** /ˌpoʊstˈneɪ.təl/ _(adjective)_: sau sinh  
+  _Example:_ Postnatal care supports recovery after childbirth.  
+  → Chăm sóc sau sinh giúp hỗ trợ quá trình hồi phục sau khi sinh.
+
+- **antenatal** /ˌæn.tiˈneɪ.təl/ _(adjective)_: trước sinh, thuộc quá trình mang thai (thường dùng ở Anh)  
+  _Example:_ The clinic provides antenatal classes.  
+  → Phòng khám tổ chức các lớp hướng dẫn dành cho thai phụ.
+
+### Notes
+
+`Prenatal` and `antenatal` are largely equivalent, but are used differently across varieties of English. `Prenatal check-up` = **khám thai**, whereas `prenatal screening` = **sàng lọc trước sinh**; these are not interchangeable. `Postnatal` means **sau sinh**.
+
+---
+
+## 950. Maternity benefit /məˈtɝː.nə.ti ˈben.ə.fɪt/
+
+- **Part of speech:** countable noun phrase (often plural: `maternity benefits`)
+- **Vietnamese meaning:** chế độ thai sản; quyền lợi hoặc khoản trợ cấp dành cho người mang thai, sinh con; các khoản hỗ trợ trong thời gian nghỉ thai sản (tùy hệ thống pháp luật/bảo hiểm)
+
+### Usage
+
+`Maternity benefits` refers to support provided to eligible people around pregnancy, childbirth, and maternity leave. It may include payments, paid leave arrangements, medical coverage, or other benefits, depending on a country's rules and an employer's policy. Do not assume identical entitlements in every country.
+
+Common structures:
+
+- `receive/claim maternity benefits`: nhận/làm thủ tục hưởng chế độ thai sản
+- `qualify for maternity benefits`: đủ điều kiện hưởng quyền lợi thai sản
+- `maternity benefits and maternity leave`: chế độ trợ cấp thai sản và thời gian nghỉ thai sản
+
+### Examples
+
+1. **She checked whether she qualified for maternity benefits before taking leave.**  
+   → Trước khi nghỉ thai sản, cô ấy kiểm tra xem mình có đủ điều kiện hưởng chế độ thai sản không.
+
+2. **Maternity benefits can help families manage expenses after childbirth.**  
+   → Các khoản trợ cấp thai sản có thể giúp gia đình xoay xở chi phí sau khi sinh con.
+
+3. **The employer explained the difference between maternity leave and maternity pay.**  
+   → Người sử dụng lao động giải thích sự khác nhau giữa thời gian nghỉ thai sản và khoản tiền được nhận trong thời gian đó.
+
+### Common collocations
+
+- **maternity benefits entitlement**: quyền được hưởng chế độ thai sản
+- **claim maternity benefits**: làm thủ tục nhận trợ cấp/quyền lợi thai sản
+- **paid maternity leave**: thời gian nghỉ thai sản có hưởng lương hoặc trợ cấp
+
+### Synonyms
+
+- **maternity allowance** /məˈtɝː.nə.ti əˈlaʊ.əns/ _(noun phrase)_: trợ cấp thai sản; ở một số nước là tên một quyền lợi cụ thể
+- **maternity pay** /məˈtɝː.nə.ti peɪ/ _(noun phrase)_: tiền trả trong thời gian nghỉ thai sản; nghĩa hẹp hơn
+- **parental benefits** /pəˈren.təl ˈben.ə.fɪts/ _(plural noun phrase)_: quyền lợi/trợ cấp dành cho cha mẹ; thường rộng hơn chế độ thai sản
+
+### Word family
+
+- **maternity** /məˈtɝː.nə.ti/ _(noun/adjective used attributively)_: tình trạng làm mẹ, thai sản; thuộc thai sản  
+  _Example:_ The hospital has a maternity ward.  
+  → Bệnh viện có khoa sản.
+
+- **maternal** /məˈtɝː.nəl/ _(adjective)_: thuộc về người mẹ; về phía mẹ  
+  _Example:_ Maternal health affects the whole family.  
+  → Sức khỏe của người mẹ ảnh hưởng đến cả gia đình.
+
+- **maternity leave** /məˈtɝː.nə.ti liːv/ _(noun phrase)_: thời gian nghỉ thai sản  
+  _Example:_ She plans to begin maternity leave in March.  
+  → Cô ấy dự định bắt đầu nghỉ thai sản vào tháng Ba.
+
+### Notes
+
+`Maternity benefits` are **quyền lợi/chế độ thai sản** broadly; `maternity pay` refers specifically to **tiền chi trả**; `maternity leave` is **thời gian nghỉ**. The exact Vietnamese equivalent depends on the benefit being discussed. Avoid translating all three simply as “tiền thai sản”.
+
+---
+
+## 951. Leave /liːv/
+
+- **Part of speech:** intransitive/transitive verb; countable/uncountable noun
+- **Vietnamese meaning:** (động từ) rời đi, đi khỏi; để/quên/bỏ lại; để lại cho ai; khiến/để thứ gì ở trạng thái nào; (danh từ) thời gian nghỉ phép, nghỉ việc được cho phép; sự cho phép (trang trọng)
+
+### Usage
+
+`Leave` has several important meanings. As a verb, it often means departing or not taking something with you. As a noun in employment, it refers to an authorized absence from work, including annual, sick, and maternity leave. `Leave` is not automatically paid.
+
+Common structures:
+
+- `leave + place / leave for + destination`: rời khỏi nơi nào / khởi hành đến đâu
+- `leave something behind / leave something + adjective`: bỏ quên/bỏ lại thứ gì / để thứ gì ở trạng thái nào
+- `take/be on + annual/sick/maternity/unpaid leave`: nghỉ phép năm/nghỉ ốm/nghỉ thai sản/nghỉ không lương
+
+### Examples
+
+1. **She is on maternity leave after giving birth.**  
+   → Cô ấy đang nghỉ thai sản sau khi sinh con.
+
+2. **Please leave the door open.**  
+   → Vui lòng để cửa mở.
+
+3. **He left his wallet at home and had to go back.**  
+   → Anh ấy để quên ví ở nhà nên phải quay lại.
+
+4. **They left for the airport at six.**  
+   → Họ khởi hành đến sân bay lúc sáu giờ.
+
+### Common collocations
+
+- **annual leave**: nghỉ phép năm
+- **sick leave**: nghỉ ốm
+- **unpaid leave**: nghỉ không lương
+
+### Synonyms
+
+- **depart** /dɪˈpɑːrt/ _(verb)_: khởi hành, rời đi; trang trọng hơn
+- **go away** /ɡoʊ əˈweɪ/ _(phrasal verb)_: rời đi, đi khỏi; gần nghĩa với động từ `leave`
+- **time off** /taɪm ɔːf/ _(noun phrase)_: thời gian nghỉ làm/nghỉ học; rộng hơn quyền nghỉ phép chính thức
+
+### Word family
+
+- **leaving** /ˈliː.vɪŋ/ _(noun/gerund)_: việc rời đi  
+  _Example:_ Leaving early helped us avoid traffic.  
+  → Việc đi sớm giúp chúng tôi tránh kẹt xe.
+
+- **left** /left/ _(past tense/past participle)_: đã rời đi; bị bỏ lại; còn lại  
+  _Example:_ There is very little money left.  
+  → Chỉ còn lại rất ít tiền.
+
+- **leave-taking** /ˈliːvˌteɪ.kɪŋ/ _(noun, formal)_: sự chào từ biệt  
+  _Example:_ Their leave-taking was emotional.  
+  → Buổi chia tay của họ đầy xúc động.
+
+### Notes
+
+Irregular forms: **leave – left – left**. In employment, `go on leave` = **bắt đầu nghỉ phép**, `be on leave` = **đang nghỉ phép**. `Leave` (noun) does not guarantee pay; compare `paid leave` with `unpaid leave`. `Leave someone alone` = **để ai được yên**, a common idiom.
+
+---
+
+## 952. At precisely the time when /æt prɪˈsaɪs.li ðə taɪm wen/
+
+- **Part of speech:** adverbial time expression / subordinating construction
+- **Vietnamese meaning:** đúng ngay vào lúc mà; chính xác vào thời điểm khi; trớ trêu là ngay lúc mà (nếu ngữ cảnh nhấn mạnh sự bất tiện hoặc đối lập)
+
+### Usage
+
+This phrase highlights that an event happens **at exactly the same time** as another event. It can be neutral, but writers often use it to emphasize awkward timing or a contrast, such as rising expenses at the exact moment income falls. `At precisely the time when` is more emphatic than `when` or `at a time when`.
+
+Common structures:
+
+- `something happens at precisely the time when + clause`: điều gì diễn ra đúng vào lúc một sự việc khác xảy ra
+- `at exactly the moment when + clause`: đúng vào thời khắc mà
+- `at a time when + clause`: vào giai đoạn/lúc mà; không nhất thiết trùng khớp chính xác
+
+### Examples
+
+1. **Their expenses rose at precisely the time when their income fell.**  
+   → Chi phí của họ tăng lên đúng vào lúc thu nhập lại giảm xuống.
+
+2. **The baby became ill at precisely the time when both parents had to work overtime.**  
+   → Em bé bị ốm đúng vào lúc cả bố lẫn mẹ đều phải làm thêm giờ.
+
+3. **The lights went out at precisely the time when the ceremony began.**  
+   → Đèn tắt đúng vào thời điểm buổi lễ bắt đầu.
+
+### Common collocations
+
+- **at precisely the time when costs rise**: đúng lúc chi phí tăng
+- **at precisely the time when support is needed**: đúng lúc cần được hỗ trợ
+- **at exactly the moment when**: chính xác vào khoảnh khắc mà
+
+### Synonyms
+
+- **just as** /dʒʌst æz/ _(conjunction)_: đúng lúc, ngay khi
+- **at the exact moment when** /æt ði ɪɡˈzækt ˈmoʊ.mənt wen/ _(phrase)_: đúng vào khoảnh khắc mà
+- **right when** /raɪt wen/ _(informal phrase)_: ngay đúng lúc
+
+### Word family
+
+- **precise** /prɪˈsaɪs/ _(adjective)_: chính xác, rõ ràng đến từng chi tiết  
+  _Example:_ We need a precise date for the appointment.  
+  → Chúng tôi cần ngày hẹn chính xác.
+
+- **precisely** /prɪˈsaɪs.li/ _(adverb)_: chính xác; đúng như thế  
+  _Example:_ The meeting began precisely at nine.  
+  → Cuộc họp bắt đầu đúng chín giờ.
+
+- **precision** /prɪˈsɪʒ.ən/ _(noun)_: độ chính xác  
+  _Example:_ The instrument measures distance with high precision.  
+  → Thiết bị đo khoảng cách với độ chính xác cao.
+
+### Notes
+
+The word `precisely` adds emphasis. `At precisely the time when` does **not** by itself mean “because”; it expresses timing. In fluent everyday speech, **just as** or **right when** is often shorter and more natural.
+
+---
+## 953. Virtually /ˈvɝː.tʃu.ə.li/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** gần như, hầu như; trên thực tế, xét về bản chất thì gần như; qua mạng/trực tuyến, bằng phương thức ảo (trong ngữ cảnh công nghệ)
+
+### Usage
+
+`Virtually` most commonly means `almost` or `nearly`, especially in phrases such as `virtually impossible`, `virtually all`, and `virtually identical`. In digital contexts, it can also mean doing something remotely or through a virtual system, rather than being physically present.
+
+Common structures:
+
+- `virtually all/everyone/everything`: hầu như tất cả/mọi người/mọi thứ
+- `virtually impossible/identical`: gần như không thể/giống hệt nhau
+- `meet/attend/work virtually`: họp/tham dự/làm việc trực tuyến
+
+### Examples
+
+1. **With childcare and rent so expensive, saving money is virtually impossible for them.**  
+   → Vì tiền chăm sóc con và tiền thuê nhà quá đắt đỏ, việc tiết kiệm tiền đối với họ gần như là không thể.
+
+2. **Virtually all the students completed the assignment.**  
+   → Hầu như tất cả học sinh đều hoàn thành bài tập.
+
+3. **The team met virtually because its members lived in different cities.**  
+   → Nhóm họp trực tuyến vì các thành viên sống ở những thành phố khác nhau.
+
+### Common collocations
+
+- **virtually impossible**: gần như không thể
+- **virtually identical**: gần như giống hệt
+- **virtually everyone**: hầu như tất cả mọi người
+
+### Synonyms
+
+- **almost** /ˈɔːl.moʊst/ _(adverb)_: gần như
+- **nearly** /ˈnɪr.li/ _(adverb)_: suýt, gần như
+- **remotely** /rɪˈmoʊt.li/ _(adverb)_: từ xa; gần nghĩa trong ngữ cảnh trực tuyến
+
+### Word family
+
+- **virtual** /ˈvɝː.tʃu.əl/ _(adjective)_: gần như thực chất; ảo, trên môi trường số  
+  _Example:_ We attended a virtual conference.  
+  → Chúng tôi tham dự một hội nghị trực tuyến.
+
+- **virtual reality** /ˌvɝː.tʃu.əl riˈæl.ə.ti/ _(related noun phrase)_: thực tế ảo  
+  _Example:_ Students used virtual reality to explore a historical site.  
+  → Học sinh dùng công nghệ thực tế ảo để khám phá một di tích lịch sử.
+
+- **virtually** /ˈvɝː.tʃu.ə.li/ _(adverb)_: gần như; trực tuyến  
+  _Example:_ The new and old models are virtually identical.  
+  → Mẫu mới và mẫu cũ gần như giống hệt nhau.
+
+### Notes
+
+**Context is essential:** `virtually impossible` means **gần như không thể**, not “không thể theo cách ảo”; `meet virtually` means **họp trực tuyến**. `Virtually` is often stronger than a casual `almost` in formal writing, but it does not mean literally 100%.
+
+---
+
+## 954. A pipe dream /ə ˈpaɪp driːm/
+
+- **Part of speech:** countable idiomatic noun phrase
+- **Vietnamese meaning:** giấc mơ viển vông; hy vọng/ước mơ đẹp nhưng rất khó thành hiện thực; kế hoạch thiếu tính thực tế, gần như không thể thực hiện trong hoàn cảnh hiện tại
+
+### Usage
+
+A `pipe dream` is a hope or plan that is highly unrealistic or unlikely to come true. The expression often sounds skeptical or pessimistic, so it may be discouraging if used about another person's ambitions. It is stronger than simply saying `a dream`.
+
+Common structures:
+
+- `be/feel like a pipe dream`: là/có vẻ chỉ là giấc mơ viển vông
+- `remain a pipe dream`: vẫn chỉ là ước mơ xa vời
+- `dismiss something as a pipe dream`: gạt bỏ điều gì vì cho rằng nó thiếu thực tế
+
+### Examples
+
+1. **Buying a home feels like a pipe dream on their current income.**  
+   → Với mức thu nhập hiện tại, chuyện mua nhà đối với họ dường như chỉ là một giấc mơ xa vời.
+
+2. **Without enough funding, the proposed project may remain a pipe dream.**  
+   → Nếu không có đủ kinh phí, dự án được đề xuất có thể mãi chỉ là kế hoạch viển vông.
+
+3. **She refused to dismiss her goal as a pipe dream.**  
+   → Cô ấy không chịu xem mục tiêu của mình là một ước mơ không thực tế.
+
+### Common collocations
+
+- **remain a pipe dream**: mãi chỉ là giấc mơ xa vời
+- **seem like a pipe dream**: có vẻ là điều viển vông
+- **dismiss a plan as a pipe dream**: cho rằng kế hoạch là bất khả thi/thiếu thực tế
+
+### Synonyms
+
+- **unrealistic dream** /ˌʌn.riː.əˈlɪs.tɪk driːm/ _(noun phrase)_: giấc mơ không thực tế
+- **wishful thinking** /ˈwɪʃ.fəl ˈθɪŋ.kɪŋ/ _(noun phrase)_: suy nghĩ mang tính mong ước, tự huyễn hoặc
+- **fantasy** /ˈfæn.tə.si/ _(noun)_: điều tưởng tượng/viễn tưởng; rộng nghĩa hơn
+
+### Word family
+
+- **dream** /driːm/ _(noun/verb)_: giấc mơ, ước mơ; mơ ước  
+  _Example:_ Her dream is to open a small bakery.  
+  → Ước mơ của cô ấy là mở một tiệm bánh nhỏ.
+
+- **dreamer** /ˈdriː.mɚ/ _(noun)_: người hay mơ mộng, người có ước mơ  
+  _Example:_ He is a dreamer with ambitious plans.  
+  → Anh ấy là người nhiều mơ ước và có những kế hoạch đầy tham vọng.
+
+- **dreamlike** /ˈdriːm.laɪk/ _(adjective)_: như trong mơ, đẹp hoặc lạ như mơ  
+  _Example:_ The snowy town had a dreamlike beauty.  
+  → Thị trấn phủ tuyết có vẻ đẹp như trong mơ.
+
+### Notes
+
+`Pipe dream` is an **idiom**, not a dream about plumbing. It implies **very little realistic chance**, while `ambition` and `aspiration` can describe serious, achievable goals. The phrase is usually written as two words: `pipe dream`.
+
+---
+
+## 955. Take sth into account /teɪk ˈsʌm.θɪŋ ˌɪn.tuː əˈkaʊnt/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** tính đến, xét đến một yếu tố khi quyết định; cân nhắc, đưa một thông tin/hoàn cảnh vào quá trình đánh giá hoặc tính toán; lưu ý đến điều gì
+
+### Usage
+
+To `take something into account` means to consider it when making a judgment, plan, or calculation. It doesn't necessarily mean agreeing with that factor; it means **not ignoring it**. The noun can appear between `take` and `into account`, or after `into account`.
+
+Common structures:
+
+- `take + factor + into account`: tính đến một yếu tố
+- `take into account + noun / the fact that + clause`: cân nhắc một điều/sự thật rằng ...
+- `take account of + noun`: lưu ý, xét đến; cách diễn đạt tương đương
+
+### Examples
+
+1. **You should take childcare costs into account before planning your monthly budget.**  
+   → Bạn nên tính đến chi phí chăm sóc con trước khi lập ngân sách hằng tháng.
+
+2. **The estimate takes into account the possibility of unexpected medical expenses.**  
+   → Bản dự toán đã xét đến khả năng phát sinh chi phí y tế ngoài dự kiến.
+
+3. **We must take into account the fact that prices may rise.**  
+   → Chúng ta phải tính đến việc giá cả có thể tăng.
+
+### Common collocations
+
+- **take inflation into account**: tính đến lạm phát
+- **take someone's circumstances into account**: xét đến hoàn cảnh của ai
+- **take all relevant factors into account**: cân nhắc mọi yếu tố liên quan
+
+### Synonyms
+
+- **consider** /kənˈsɪd.ɚ/ _(verb)_: cân nhắc, xem xét
+- **factor in** /ˈfæk.tɚ ɪn/ _(phrasal verb)_: đưa một yếu tố vào phép tính/kế hoạch
+- **allow for** /əˈlaʊ fɔːr/ _(phrasal verb)_: tính trước, dự trù cho một khả năng hoặc nhu cầu
+
+### Word family
+
+- **account** /əˈkaʊnt/ _(noun)_: tài khoản; bản tường thuật; trong thành ngữ này là sự cân nhắc  
+  _Example:_ We need to take the cost into account.  
+  → Chúng ta cần tính đến chi phí.
+
+- **consideration** /kənˌsɪd.əˈreɪ.ʃən/ _(related noun)_: sự cân nhắc  
+  _Example:_ Cost is an important consideration.  
+  → Chi phí là một yếu tố quan trọng cần cân nhắc.
+
+- **accountable** /əˈkaʊn.tə.bəl/ _(adjective)_: phải chịu trách nhiệm/giải trình; không đồng nghĩa với thành ngữ này  
+  _Example:_ Managers are accountable for spending decisions.  
+  → Người quản lý phải chịu trách nhiệm về các quyết định chi tiêu.
+
+### Notes
+
+**Correct:** `take something into account` or `take into account something`; **incorrect:** `take into account of something`. For pronouns, prefer `take it into account`, not `take into account it`. Compare `account for` (**chiếm/lý giải**) and `amount to` (**tổng cộng/tương đương**).
+
+---
+
+## 956. Well-fed /ˌwelˈfed/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** được ăn uống đầy đủ, không thiếu ăn; được cho ăn no đủ; (đôi khi) có vẻ khỏe mạnh, mập mạp nhờ được ăn uống tốt
+
+### Usage
+
+`Well-fed` describes a person or animal who receives enough food or is regularly fed adequately. It is often contrasted with `hungry`, `undernourished`, or `malnourished`. It does not always mean the diet is perfectly balanced or healthy.
+
+Common structures:
+
+- `a well-fed child/animal`: em bé/con vật được ăn uống đầy đủ
+- `keep someone well-fed`: đảm bảo ai được ăn no đủ
+- `well-fed and adequately clothed`: được ăn uống đầy đủ và có đủ quần áo mặc
+
+### Examples
+
+1. **They want their children to grow up well-fed and healthy.**  
+   → Họ muốn con cái lớn lên được ăn uống đầy đủ và khỏe mạnh.
+
+2. **Even during difficult times, the grandparents kept the children well-fed.**  
+   → Ngay cả trong thời kỳ khó khăn, ông bà vẫn lo cho các cháu được ăn no đủ.
+
+3. **A well-fed child may still need a more balanced diet.**  
+   → Một đứa trẻ được ăn đủ no vẫn có thể cần chế độ ăn cân bằng hơn.
+
+### Common collocations
+
+- **well-fed children**: những đứa trẻ được ăn uống đầy đủ
+- **well-fed and healthy**: ăn uống đầy đủ và khỏe mạnh
+- **keep the family well-fed**: lo cho cả gia đình được ăn no đủ
+
+### Synonyms
+
+- **adequately fed** /ˈæd.ə.kwət.li fed/ _(adjective phrase)_: được cho ăn đủ lượng cần thiết
+- **properly nourished** /ˈprɑː.pɚ.li ˈnɝː.ɪʃt/ _(adjective phrase)_: được nuôi dưỡng với dinh dưỡng phù hợp; nhấn mạnh chất lượng dinh dưỡng
+- **well-nourished** /ˌwelˈnɝː.ɪʃt/ _(adjective)_: được nuôi dưỡng tốt, đủ dinh dưỡng
+
+### Word family
+
+- **feed** /fiːd/ _(verb)_: cho ăn, nuôi ăn  
+  _Example:_ They feed the baby every few hours.  
+  → Họ cho em bé ăn cách vài tiếng một lần.
+
+- **fed** /fed/ _(past tense/past participle)_: đã được cho ăn; đã cho ăn  
+  _Example:_ The children were fed before bedtime.  
+  → Những đứa trẻ được cho ăn trước giờ đi ngủ.
+
+- **underfed** /ˌʌn.dɚˈfed/ _(adjective)_: thiếu ăn, không được ăn đủ  
+  _Example:_ The rescue team found several underfed animals.  
+  → Đội cứu hộ tìm thấy vài con vật bị thiếu ăn.
+
+### Notes
+
+`Well-fed` focuses on **getting enough food**. `Well-nourished` emphasizes **nutritional adequacy**, which is not guaranteed simply by eating a lot. `Fed` is the irregular past form of `feed`: **feed – fed – fed**.
+
+---
+
+## 957. Adequately clothed /ˈæd.ə.kwət.li kloʊðd/
+
+- **Part of speech:** adjective phrase (adverb + past-participle adjective)
+- **Vietnamese meaning:** có đủ quần áo để mặc; được mặc quần áo đầy đủ, phù hợp với thời tiết và hoàn cảnh; không bị thiếu thốn về trang phục thiết yếu
+
+### Usage
+
+`Adequately clothed` means having sufficient clothing for safety, warmth, dignity, or the situation. It does **not** necessarily mean wearing fashionable or expensive clothing. It is common in discussions about basic living standards and child welfare.
+
+Common structures:
+
+- `be adequately clothed`: được mặc đủ, có đủ quần áo
+- `keep children adequately clothed`: bảo đảm trẻ em có đủ quần áo phù hợp
+- `well-fed and adequately clothed`: được ăn đủ no và mặc đủ ấm/đủ quần áo
+
+### Examples
+
+1. **Every child should be well-fed and adequately clothed.**  
+   → Mọi đứa trẻ đều cần được ăn no đủ và có đủ quần áo để mặc.
+
+2. **The charity helps families keep their children adequately clothed during winter.**  
+   → Tổ chức từ thiện giúp các gia đình có đủ quần áo ấm cho con vào mùa đông.
+
+3. **He was adequately clothed for the cold weather but still felt uncomfortable outside.**  
+   → Anh ấy mặc đủ ấm để đối phó với thời tiết lạnh, nhưng vẫn thấy khó chịu khi ở ngoài trời.
+
+### Common collocations
+
+- **adequately clothed children**: trẻ em được mặc đủ, không thiếu quần áo
+- **adequately clothed for winter**: mặc đủ ấm cho mùa đông
+- **fed, housed, and adequately clothed**: được bảo đảm ăn uống, chỗ ở và quần áo thiết yếu
+
+### Synonyms
+
+- **properly dressed** /ˈprɑː.pɚ.li drest/ _(adjective phrase)_: ăn mặc phù hợp; có thể nhấn mạnh đúng hoàn cảnh hơn là đủ quần áo
+- **suitably clothed** /ˈsuː.tə.bli kloʊðd/ _(adjective phrase)_: mặc trang phục thích hợp
+- **sufficiently dressed** /səˈfɪʃ.ənt.li drest/ _(adjective phrase)_: mặc đủ quần áo
+
+### Word family
+
+- **adequate** /ˈæd.ə.kwət/ _(adjective)_: đủ đáp ứng yêu cầu tối thiểu  
+  _Example:_ They have adequate supplies for the trip.  
+  → Họ có đủ vật dụng cần thiết cho chuyến đi.
+
+- **adequately** /ˈæd.ə.kwət.li/ _(adverb)_: một cách đầy đủ/đủ mức cần thiết  
+  _Example:_ The room is adequately heated.  
+  → Căn phòng được sưởi đủ ấm.
+
+- **clothing** /ˈkloʊ.ðɪŋ/ _(uncountable noun)_: quần áo, trang phục  
+  _Example:_ Children need suitable clothing in cold weather.  
+  → Trẻ em cần quần áo phù hợp khi trời lạnh.
+
+### Notes
+
+`Adequately` means **đủ ở mức cần thiết**, not necessarily lavishly or perfectly. `Clothed` /kloʊðd/ is a past participle/adjective; `clothes` /kloʊðz/ is a plural noun. Vietnamese **mặc đủ ấm** is best when weather is relevant; otherwise **có đủ quần áo để mặc** is more accurate.
+
+---
+
+## 958. Fraught with sth /frɔːt wɪð/
+
+- **Part of speech:** adjective + preposition construction
+- **Vietnamese meaning:** đầy rẫy, tiềm ẩn nhiều khó khăn/rủi ro/nguy hiểm; chất chứa lo âu hoặc căng thẳng; (đặc biệt về một quá trình/tình huống) vô cùng khó khăn và nhiều bất trắc
+
+### Usage
+
+`Fraught with` describes a situation filled with problems, danger, anxiety, or tension. It is relatively formal and usually carries a **negative meaning**. The adjective `fraught` can also appear alone, meaning very tense or worried, as in `a fraught conversation`.
+
+Common structures:
+
+- `be fraught with + difficulties/problems`: đầy khó khăn, rắc rối
+- `be fraught with + risk/danger`: tiềm ẩn nhiều rủi ro/nguy hiểm
+- `a fraught situation/relationship`: tình huống/mối quan hệ căng thẳng
+
+### Examples
+
+1. **Raising children on a very limited income can be fraught with difficulties.**  
+   → Nuôi con với thu nhập quá eo hẹp có thể gặp vô vàn khó khăn.
+
+2. **The journey through the mountains was fraught with danger.**  
+   → Chuyến đi xuyên núi tiềm ẩn rất nhiều hiểm nguy.
+
+3. **Their discussion about money became increasingly fraught.**  
+   → Cuộc trao đổi của họ về tiền bạc ngày càng trở nên căng thẳng.
+
+### Common collocations
+
+- **fraught with difficulties**: đầy khó khăn
+- **fraught with risks**: tiềm ẩn nhiều rủi ro
+- **emotionally fraught**: nặng nề, đầy căng thẳng về mặt cảm xúc
+
+### Synonyms
+
+- **rife with** /raɪf wɪð/ _(adjective phrase)_: đầy rẫy (thường là điều xấu)
+- **filled with problems** /fɪld wɪð ˈprɑː.bləmz/ _(phrase)_: chứa đầy vấn đề/rắc rối
+- **risky** /ˈrɪs.ki/ _(adjective)_: đầy rủi ro; chỉ gần nghĩa khi nói về nguy hiểm
+
+### Word family
+
+- **fraught** /frɔːt/ _(adjective)_: căng thẳng, đầy âu lo; đầy rủi ro/khó khăn  
+  _Example:_ It was a fraught decision for the family.  
+  → Đó là một quyết định đầy áp lực và lo âu đối với gia đình.
+
+- **fraught situation** /frɔːt ˌsɪtʃ.uˈeɪ.ʃən/ _(related noun phrase)_: tình huống đầy căng thẳng, bất trắc  
+  _Example:_ They faced a fraught situation after losing their savings.  
+  → Họ rơi vào tình thế đầy căng thẳng sau khi mất hết tiền tiết kiệm.
+
+- **fraught with danger** /frɔːt wɪð ˈdeɪn.dʒɚ/ _(related phrase)_: đầy hiểm nguy, tiềm ẩn nhiều nguy hiểm  
+  _Example:_ The crossing was fraught with danger.  
+  → Việc băng qua khu vực đó đầy rẫy hiểm nguy.
+
+### Notes
+
+`Fraught with` usually takes a **negative noun** (problems, risks, tension, danger). Avoid `fraught with happiness` as a neutral positive statement. `Fraught` is an adjective, not commonly used as a modern verb. For everyday speech, **full of problems** or **really stressful** may sound more natural.
+
+---
+
+## 959. Fall into debt /fɔːl ˌɪn.tuː det/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** rơi vào cảnh nợ nần; lâm vào tình trạng mắc nợ, thường vì khó khăn tài chính; bắt đầu phải vay nợ/không đủ tiền trang trải và phát sinh nợ
+
+### Usage
+
+`Fall into debt` emphasizes entering a state of owing money, often unexpectedly or because financial circumstances worsen. It is usually negative. `Get into debt` and `go into debt` are common alternatives, but not every debt is necessarily caused by financial distress.
+
+Common structures:
+
+- `fall into debt because of + expense`: rơi vào nợ nần vì một khoản chi
+- `fall deeper into debt`: lún sâu hơn vào nợ nần
+- `avoid falling into debt`: tránh rơi vào cảnh nợ nần
+
+### Examples
+
+1. **The couple fell into debt after a series of unexpected medical bills.**  
+   → Hai vợ chồng rơi vào cảnh nợ nần sau hàng loạt hóa đơn y tế phát sinh ngoài dự kiến.
+
+2. **Without emergency savings, families may fall into debt when their income drops.**  
+   → Nếu không có tiền tiết kiệm dự phòng, các gia đình có thể lâm vào nợ nần khi thu nhập giảm.
+
+3. **They took a second job to avoid falling deeper into debt.**  
+   → Họ nhận thêm công việc thứ hai để tránh lún sâu hơn vào nợ nần.
+
+### Common collocations
+
+- **fall heavily into debt**: lâm vào cảnh nợ nần chồng chất
+- **fall deeper into debt**: ngày càng lún sâu vào nợ nần
+- **avoid falling into debt**: tránh lâm vào cảnh mắc nợ
+
+### Synonyms
+
+- **get into debt** /ɡet ˌɪn.tuː det/ _(verb phrase)_: rơi vào/tích lũy nợ
+- **go into debt** /ɡoʊ ˌɪn.tuː det/ _(verb phrase)_: bắt đầu mắc nợ
+- **become indebted** /bɪˈkʌm ɪnˈdet.ɪd/ _(verb phrase, formal)_: trở thành người mắc nợ
+
+### Word family
+
+- **debt** /det/ _(noun)_: khoản nợ; tình trạng nợ nần  
+  _Example:_ Their debt grew after they lost their jobs.  
+  → Khoản nợ của họ tăng lên sau khi họ mất việc.
+
+- **indebted** /ɪnˈdet.ɪd/ _(adjective)_: mắc nợ; (nghĩa bóng) mang ơn  
+  _Example:_ The company is heavily indebted.  
+  → Công ty đang gánh khoản nợ rất lớn.
+
+- **debt-free** /ˌdetˈfriː/ _(adjective)_: không còn nợ nần  
+  _Example:_ Their goal is to become debt-free in five years.  
+  → Mục tiêu của họ là trả hết nợ trong vòng năm năm.
+
+### Notes
+
+`Debt` is pronounced **/det/**; the letter **b is silent**. `Fall into debt` describes **entering debt**, while `be in debt` describes **already owing money**. `Fall into debt` is not the same as `fall short` (không đạt mức cần thiết) or `a shortfall` (khoản thiếu hụt): a shortfall may lead to debt, but the two are not identical.
+
+---
