@@ -54908,3 +54908,1073 @@ Common structures:
 `Debt` is pronounced **/det/**; the letter **b is silent**. `Fall into debt` describes **entering debt**, while `be in debt` describes **already owing money**. `Fall into debt` is not the same as `fall short` (không đạt mức cần thiết) or `a shortfall` (khoản thiếu hụt): a shortfall may lead to debt, but the two are not identical.
 
 ---
+## 960. Impurity /ɪmˈpjʊr.ə.ti/
+
+- **Part of speech:** countable noun (usually plural); uncountable noun in general use
+- **Vietnamese meaning:** tạp chất, chất lẫn vào làm giảm độ tinh khiết hoặc chất lượng; sự không tinh khiết (nghĩa trừu tượng, ít gặp).
+
+### Usage
+
+An `impurity` is a substance present in another substance that should ideally be pure. It may affect appearance, taste, or quality, but it is **not necessarily harmful**. Use `impurities in + substance` or `remove impurities from + substance`.
+
+### Examples
+
+1. **Straining the broth can remove some visible impurities.**  
+   → Lọc nước dùng có thể loại bỏ một phần tạp chất nhìn thấy được.
+2. **The laboratory tested the water for impurities.**  
+   → Phòng thí nghiệm kiểm tra xem nước có chứa tạp chất hay không.
+3. **Not every impurity in food is dangerous.**  
+   → Không phải tạp chất nào trong thực phẩm cũng nguy hiểm.
+
+### Common collocations
+
+- **remove impurities**: loại bỏ tạp chất
+- **trace impurities**: tạp chất ở lượng rất nhỏ
+- **impurities in water**: tạp chất trong nước
+
+### Synonyms
+
+- **contaminant** /kənˈtæm.ə.nənt/ _(noun)_: chất gây nhiễm bẩn; thường nhấn mạnh sự không mong muốn hoặc nguy cơ gây hại
+- **foreign matter** /ˈfɔːr.ən ˈmæt.ɚ/ _(noun phrase)_: vật chất lạ lẫn vào
+- **adulterant** /əˈdʌl.tɚ.ənt/ _(noun)_: chất bị cố ý pha trộn vào sản phẩm, thường nhằm gian lận hoặc làm giảm chất lượng
+
+### Word family
+
+- **impure** /ɪmˈpjʊr/ _(adjective)_: không tinh khiết, lẫn tạp chất.  
+  _Example:_ Impure water may need treatment. → Nước lẫn tạp chất có thể cần được xử lý.
+- **pure** /pjʊr/ _(adjective)_: tinh khiết, nguyên chất.  
+  _Example:_ Pure salt contains no added ingredients. → Muối nguyên chất không chứa thành phần được thêm vào.
+- **purify** /ˈpjʊr.ə.faɪ/ _(verb)_: làm tinh khiết, lọc sạch.  
+  _Example:_ This filter helps purify drinking water. → Bộ lọc này giúp làm sạch nước uống.
+
+### Notes
+
+`Impurity` is not always equivalent to `pathogen` (mầm bệnh). A visible particle may be an impurity without being infectious, while some harmful microorganisms are invisible. Also compare `contamination` (sự nhiễm bẩn), which often emphasizes an unwanted substance entering food or water.
+
+---
+
+## 961. Hygienic /haɪˈdʒiː.nɪk/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** hợp vệ sinh, bảo đảm vệ sinh; sạch sẽ theo cách giúp hạn chế lây nhiễm hoặc nguy cơ mất vệ sinh.
+
+### Usage
+
+`Hygienic` describes practices, conditions, and products that help maintain cleanliness and prevent disease. Use `hygienic food preparation`, `hygienic conditions`, or `keep something hygienic`.
+
+### Examples
+
+1. **Wash your hands before preparing food to maintain hygienic conditions.**  
+   → Hãy rửa tay trước khi chế biến thực phẩm để bảo đảm điều kiện vệ sinh.
+2. **A clean-looking kitchen is not necessarily hygienic.**  
+   → Một căn bếp trông sạch sẽ chưa chắc đã bảo đảm vệ sinh.
+
+### Common collocations
+
+- **hygienic practices**: các biện pháp thực hành bảo đảm vệ sinh
+- **hygienic conditions**: điều kiện vệ sinh
+- **hygienic food handling**: việc xử lý thực phẩm hợp vệ sinh
+
+### Synonyms
+
+- **sanitary** /ˈsæn.ə.ter.i/ _(adjective)_: hợp vệ sinh; thường dùng trong quy định, cơ sở vật chất
+- **clean** /kliːn/ _(adjective)_: sạch sẽ; chưa chắc đáp ứng tiêu chuẩn vệ sinh
+- **sterile** /ˈster.əl/ _(adjective)_: vô trùng; mạnh hơn nhiều so với `hygienic`
+
+### Word family
+
+- **hygiene** /ˈhaɪ.dʒiːn/ _(noun)_: vệ sinh, việc giữ gìn vệ sinh.  
+  _Example:_ Good kitchen hygiene matters. → Việc giữ vệ sinh nhà bếp rất quan trọng.
+- **hygienically** /haɪˈdʒiː.nɪ.kəl.i/ _(adverb)_: một cách hợp vệ sinh.  
+  _Example:_ Store the ingredients hygienically. → Hãy bảo quản nguyên liệu hợp vệ sinh.
+- **unhygienic** /ˌʌn.haɪˈdʒiː.nɪk/ _(adjective)_: mất vệ sinh, không hợp vệ sinh.  
+  _Example:_ Leaving cooked food uncovered can be unhygienic. → Để thức ăn chín không đậy kín có thể mất vệ sinh.
+
+### Notes
+
+`Hygienic` does **not** mean completely free of microbes. `Sterile` means free of viable microorganisms under the relevant definition; everyday cooking conditions need to be safe, not necessarily sterile.
+
+---
+
+## 962. Glass noodles (a glass noodle) /ɡlæs ˈnuː.dəlz/
+
+- **Part of speech:** plural noun; countable noun (`a glass noodle` for one strand)
+- **Vietnamese meaning:** miến; các sợi miến trong, thường làm từ tinh bột đậu xanh, khoai lang hoặc loại tinh bột khác.
+
+### Usage
+
+`Glass noodles` are translucent noodles that become soft and more transparent after cooking. They are common in East and Southeast Asian cuisines. Usually say `glass noodles` in a recipe, even when referring to the dish generally.
+
+### Examples
+
+1. **Soak the glass noodles in water before adding them to the soup.**  
+   → Ngâm miến trong nước trước khi cho vào súp.
+2. **My family often eats glass noodles with chicken and mushrooms.**  
+   → Gia đình tôi thường ăn miến nấu với thịt gà và nấm.
+
+### Common collocations
+
+- **mung bean glass noodles**: miến đậu xanh
+- **stir-fried glass noodles**: miến xào
+- **soak glass noodles**: ngâm miến
+
+### Synonyms
+
+- **cellophane noodles** /ˈsel.ə.feɪn ˈnuː.dəlz/ _(plural noun)_: miến; tên gọi khác của `glass noodles`
+- **bean-thread noodles** /ˈbiːn θred ˈnuː.dəlz/ _(plural noun)_: miến làm từ tinh bột đậu (thường là đậu xanh)
+- **vermicelli** /ˌvɝː.mɪˈtʃel.i/ _(noun)_: sợi bún/miến nhỏ; nghĩa thay đổi theo vùng, không phải lúc nào cũng là miến
+
+### Word family
+
+These are **related culinary terms**, not all morphological derivatives:
+
+- **noodle** /ˈnuː.dəl/ _(noun)_: sợi mì, bún hoặc miến tùy loại.  
+  _Example:_ This noodle is made from starch. → Sợi miến này được làm từ tinh bột.
+- **noodle soup** /ˈnuː.dəl suːp/ _(noun phrase)_: món nước với sợi mì/bún/miến.  
+  _Example:_ Noodle soup is a popular breakfast. → Các món nước với sợi như bún, phở rất phổ biến vào bữa sáng.
+- **starch-based** /ˈstɑːrtʃ beɪst/ _(adjective)_: làm chủ yếu từ tinh bột.  
+  _Example:_ Glass noodles are usually starch-based. → Miến thường được làm chủ yếu từ tinh bột.
+
+### Notes
+
+In Vietnamese, `miến` is different from `bún` (usually `rice vermicelli`). `Glass noodles` do not have to be made from glass or even from mung beans; the name refers to their translucent appearance.
+
+---
+
+## 963. Bamboo shoot /ˌbæmˈbuː ʃuːt/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** măng, chồi non của cây tre hoặc trúc dùng làm thực phẩm.
+
+### Usage
+
+A `bamboo shoot` is a young, edible shoot growing from a bamboo plant. Use plural `bamboo shoots` when talking about the ingredient generally. Bamboo shoots may be fresh, dried, pickled, or canned.
+
+### Examples
+
+1. **She added sliced bamboo shoots to the pork soup.**  
+   → Cô ấy cho măng thái lát vào món canh thịt heo.
+2. **Some kinds of fresh bamboo shoots need appropriate preparation before eating.**  
+   → Một số loại măng tươi cần được sơ chế đúng cách trước khi ăn.
+
+### Common collocations
+
+- **fresh bamboo shoots**: măng tươi
+- **dried bamboo shoots**: măng khô
+- **pickled bamboo shoots**: măng ngâm chua
+
+### Synonyms
+
+- **bamboo sprout** /ˌbæmˈbuː spraʊt/ _(noun phrase)_: chồi măng; cách diễn đạt gần nghĩa nhưng ít phổ biến hơn
+- **young bamboo shoot** /jʌŋ ˌbæmˈbuː ʃuːt/ _(noun phrase)_: măng non
+- **edible bamboo shoot** /ˈed.ə.bəl ˌbæmˈbuː ʃuːt/ _(noun phrase)_: măng ăn được (cách diễn giải)
+
+### Word family
+
+These are **related words**, not derivatives of the full compound:
+
+- **bamboo** /bæmˈbuː/ _(noun)_: cây tre, cây trúc.  
+  _Example:_ Bamboo grows quickly in warm climates. → Tre phát triển nhanh ở khí hậu ấm.
+- **shoot** /ʃuːt/ _(noun)_: chồi non, mầm cây.  
+  _Example:_ New shoots appeared after the rain. → Những chồi non mọc lên sau cơn mưa.
+- **sprout** /spraʊt/ _(noun/verb)_: mầm; nảy mầm, mọc chồi.  
+  _Example:_ The seeds began to sprout. → Hạt bắt đầu nảy mầm.
+
+### Notes
+
+`Bamboo shoot` means `măng`, not `đọt tre` in most food contexts. Raw bamboo shoots of some species contain naturally occurring cyanogenic compounds; appropriate processing and cooking matter. The word itself does not indicate whether the food has been prepared safely.
+
+---
+
+## 964. Flavor enhancer /ˈfleɪ.vɚ ɪnˌhæn.sɚ/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** chất điều vị, chất tăng cường hương vị; thành phần giúp làm nổi bật hoặc tăng cảm nhận về vị của thức ăn.
+
+### Usage
+
+A `flavor enhancer` is an ingredient or food additive used to make existing flavors more noticeable. This category includes MSG but is not limited to MSG. Use `add a flavor enhancer` or `a flavor enhancer such as MSG`.
+
+### Examples
+
+1. **MSG is one type of flavor enhancer used in savory dishes.**  
+   → Bột ngọt là một loại chất điều vị dùng trong các món mặn.
+2. **The label lists two flavor enhancers among the ingredients.**  
+   → Nhãn sản phẩm liệt kê hai chất điều vị trong thành phần.
+
+### Common collocations
+
+- **natural flavor enhancer**: thành phần tăng hương vị có nguồn gốc tự nhiên
+- **food flavor enhancer**: chất điều vị dùng trong thực phẩm
+- **add flavor enhancers**: thêm các chất điều vị
+
+### Synonyms
+
+- **taste enhancer** /teɪst ɪnˌhæn.sɚ/ _(noun phrase)_: chất giúp tăng vị, gần nghĩa trong ngữ cảnh nấu ăn
+- **flavoring agent** /ˈfleɪ.vɚ.ɪŋ ˈeɪ.dʒənt/ _(noun phrase)_: chất tạo hương/vị; phạm vi rộng hơn, không nhất thiết là chất tăng cường vị sẵn có
+- **seasoning** /ˈsiː.zən.ɪŋ/ _(noun)_: gia vị hoặc việc nêm nếm; rộng hơn, không đồng nghĩa hoàn toàn
+
+### Word family
+
+- **flavor** /ˈfleɪ.vɚ/ _(noun/verb)_: hương vị; tạo hương vị.  
+  _Example:_ Mushrooms add flavor to the broth. → Nấm làm nước dùng đậm đà hơn.
+- **enhance** /ɪnˈhæns/ _(verb)_: tăng cường, làm nổi bật.  
+  _Example:_ A little salt can enhance flavor. → Một chút muối có thể làm vị món ăn nổi bật hơn.
+- **enhancement** /ɪnˈhæns.mənt/ _(noun)_: sự tăng cường, cải thiện.  
+  _Example:_ Flavor enhancement is one purpose of seasoning. → Tăng cường hương vị là một mục đích của việc nêm nếm.
+
+### Notes
+
+`Flavor enhancer` is an umbrella term; `MSG` is one specific substance. In British English, the spelling is `flavour enhancer`.
+
+---
+
+## 965. MSG (monosodium glutamate) /ˌem.esˈdʒiː/; /ˌmɑː.noʊˈsoʊ.di.əm ˈɡluː.tə.meɪt/
+
+- **Part of speech:** uncountable noun; abbreviation
+- **Vietnamese meaning:** bột ngọt, mì chính; monosodium glutamate (muối natri của axit glutamic), một chất điều vị tạo vị umami.
+
+### Usage
+
+`MSG` stands for `monosodium glutamate`. It is used to enhance savory or `umami` flavor. Say `add MSG to + dish`, `contain MSG`, or `MSG-free` when a product contains no added MSG under its labeling claim.
+
+### Examples
+
+1. **Some cooks add a small amount of MSG to soup.**  
+   → Một số người nấu ăn cho một ít bột ngọt vào canh.
+2. **This seasoning mix contains salt, sugar, and MSG.**  
+   → Hỗn hợp gia vị này chứa muối, đường và bột ngọt.
+
+### Common collocations
+
+- **add MSG**: thêm bột ngọt
+- **contain MSG**: có chứa bột ngọt
+- **monosodium glutamate (MSG)**: bột ngọt (tên hóa học đầy đủ)
+
+### Synonyms
+
+- **monosodium glutamate** /ˌmɑː.noʊˈsoʊ.di.əm ˈɡluː.tə.meɪt/ _(noun)_: tên đầy đủ của MSG
+- **bột ngọt / mì chính** _(Vietnamese nouns)_: hai cách gọi thông dụng trong tiếng Việt, không phải từ tiếng Anh
+- **E621** /ˌiː sɪks ˌtuː ˈwʌn/ _(additive code)_: mã phụ gia được sử dụng để chỉ monosodium glutamate trên một số nhãn
+
+### Word family
+
+These are **related chemistry and cooking terms**, not direct derivatives of the abbreviation:
+
+- **glutamate** /ˈɡluː.tə.meɪt/ _(noun)_: glutamat, dạng muối/ion của axit glutamic.  
+  _Example:_ Tomatoes naturally contain glutamate. → Cà chua có chứa glutamat tự nhiên.
+- **umami** /uːˈmɑː.mi/ _(noun/adjective)_: vị umami, vị ngọt thịt/đậm đà.  
+  _Example:_ Mushrooms have an umami taste. → Nấm có vị umami đậm đà.
+- **seasoning** /ˈsiː.zən.ɪŋ/ _(noun)_: gia vị, hỗn hợp gia vị.  
+  _Example:_ Read the seasoning label carefully. → Hãy đọc kỹ nhãn gia vị.
+
+### Notes
+
+`MSG` is **not** synonymous with `seasoning powder` (`hạt nêm`): a seasoning powder may contain MSG alongside salt, sugar, extracts, and other ingredients, or may contain no added MSG. The presence of MSG alone does not establish that food is unsafe; overall use and individual circumstances matter.
+
+---
+
+## 966. Seasoning powder /ˈsiː.zən.ɪŋ ˈpaʊ.dɚ/
+
+- **Part of speech:** countable or uncountable noun phrase depending on product/context
+- **Vietnamese meaning:** bột nêm, hạt nêm dạng bột, bột gia vị; hỗn hợp gia vị dạng bột dùng để nêm món ăn.
+
+### Usage
+
+`Seasoning powder` refers to a powdered seasoning mix. In Vietnamese cooking, it may describe `hạt nêm` or `bột nêm`, but `seasoning granules` or `seasoning mix` may be more precise for a granulated product. The ingredients vary by product.
+
+### Examples
+
+1. **Add a little seasoning powder, then taste the soup.**  
+   → Cho một ít bột nêm vào rồi nếm thử canh.
+2. **This seasoning powder contains salt, sugar, and mushroom extract.**  
+   → Loại bột nêm này có muối, đường và chiết xuất nấm.
+
+### Common collocations
+
+- **chicken seasoning powder**: bột nêm vị gà
+- **mushroom seasoning powder**: bột nêm nấm
+- **seasoning powder ingredients**: thành phần của bột nêm
+
+### Synonyms
+
+- **seasoning mix** /ˈsiː.zən.ɪŋ mɪks/ _(noun phrase)_: hỗn hợp gia vị; không nhất thiết dạng bột
+- **seasoning granules** /ˈsiː.zən.ɪŋ ˈɡræn.juːlz/ _(plural noun)_: hạt nêm dạng hạt
+- **bouillon powder** /ˈbuː.jɑːn ˈpaʊ.dɚ/ _(noun phrase)_: bột nêm/bột nước dùng cô đặc; thường tạo vị nước dùng và có thể nhiều muối
+
+### Word family
+
+- **season** /ˈsiː.zən/ _(verb)_: nêm gia vị.  
+  _Example:_ Season the soup lightly. → Nêm canh nhẹ tay.
+- **seasoning** /ˈsiː.zən.ɪŋ/ _(noun)_: gia vị hoặc việc nêm nếm.  
+  _Example:_ The dish needs more seasoning. → Món này cần nêm thêm gia vị.
+- **seasoned** /ˈsiː.zənd/ _(adjective)_: đã được nêm gia vị.  
+  _Example:_ The meat is already seasoned. → Thịt đã được ướp gia vị rồi.
+
+### Notes
+
+`Seasoning powder` is not automatically `MSG`. `Seasoning` can include many ingredients; read the label to determine what it contains. `Seasoning powder` generally refers to a mix; `spice powder` generally means powdered spices such as pepper, cumin, or turmeric.
+
+---
+
+## 967. Culinary /ˈkʌl.ɪ.ner.i/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** thuộc về ẩm thực, nấu nướng, nghệ thuật chế biến món ăn; dùng trong lĩnh vực nghề bếp.
+
+### Usage
+
+`Culinary` is a relatively formal adjective for anything related to cooking or the preparation of food. It appears in `culinary tradition`, `culinary arts`, and `culinary school`.
+
+### Examples
+
+1. **Vietnam has a rich culinary tradition.**  
+   → Việt Nam có truyền thống ẩm thực phong phú.
+2. **She enrolled in a culinary school to become a chef.**  
+   → Cô ấy đăng ký học trường đào tạo nghề bếp để trở thành đầu bếp.
+
+### Common collocations
+
+- **culinary tradition**: truyền thống ẩm thực
+- **culinary arts**: nghệ thuật nấu ăn, nghề bếp
+- **culinary experience**: trải nghiệm ẩm thực
+
+### Synonyms
+
+- **cooking-related** /ˈkʊk.ɪŋ rɪˌleɪ.tɪd/ _(adjective)_: liên quan đến nấu ăn; cách nói thông dụng
+- **gastronomic** /ˌɡæs.trəˈnɑː.mɪk/ _(adjective)_: thuộc nghệ thuật thưởng thức và đánh giá đồ ăn; trang trọng
+- **food-related** /fuːd rɪˌleɪ.tɪd/ _(adjective)_: liên quan đến thực phẩm; nghĩa rộng hơn
+
+### Word family
+
+These are **related culinary expressions**; not every item is a direct derivative:
+
+- **culinary arts** /ˈkʌl.ɪ.ner.i ɑːrts/ _(plural noun)_: nghệ thuật ẩm thực/nghề nấu ăn.  
+  _Example:_ He studied culinary arts. → Anh ấy học nghệ thuật nấu ăn.
+- **cuisine** /kwɪˈziːn/ _(noun)_: nền ẩm thực, phong cách nấu ăn.  
+  _Example:_ Vietnamese cuisine varies by region. → Ẩm thực Việt Nam khác nhau theo vùng miền.
+- **culinarily** /ˈkʌl.ɪ.ner.ə.li/ _(adverb, rare)_: về phương diện ẩm thực.  
+  _Example:_ The region is culinarily diverse. → Vùng này rất đa dạng về ẩm thực.
+
+### Notes
+
+Use `culinary` before a noun. `Culinary experience` is an experience of food and dining, while `cuisine` is the cooking style or food tradition itself.
+
+---
+
+## 968. Yin /jɪn/
+
+- **Part of speech:** uncountable noun; attributive noun/adjective in compounds
+- **Vietnamese meaning:** âm; nguyên lý “âm” trong quan niệm âm–dương truyền thống, thường gắn với tính tĩnh, mát, tối, hướng nội hoặc tiếp nhận.
+
+### Usage
+
+`Yin` is one half of the traditional Chinese philosophical concept `yin and yang`. It symbolizes complementary qualities, not a scientific classification of food or a measurable biological substance.
+
+### Examples
+
+1. **In traditional philosophy, yin and yang are complementary rather than simply good and bad.**  
+   → Trong triết học truyền thống, âm và dương bổ sung cho nhau chứ không đơn giản là tốt và xấu.
+2. **Some traditional food descriptions classify ingredients as yin or yang.**  
+   → Một số cách mô tả món ăn theo truyền thống phân loại nguyên liệu thành âm hoặc dương.
+
+### Common collocations
+
+- **yin and yang**: âm và dương
+- **yin energy**: năng lượng âm (trong cách diễn giải truyền thống)
+- **balance of yin and yang**: sự cân bằng âm dương
+
+### Synonyms
+
+- **the yin principle** /ðə jɪn ˈprɪn.sə.pəl/ _(noun phrase)_: nguyên lý âm trong triết học
+- **the receptive principle** /ðə rɪˈsep.tɪv ˈprɪn.sə.pəl/ _(interpretive phrase)_: nguyên lý tiếp nhận, một cách diễn giải biểu tượng
+- **the cooling aspect** /ðə ˈkuː.lɪŋ ˈæs.pekt/ _(interpretive phrase)_: khía cạnh mang tính mát, cách mô tả truyền thống; không hoàn toàn đồng nghĩa
+
+### Word family
+
+These are **related philosophical terms**, not derivational word forms:
+
+- **yang** /jɑːŋ/ _(noun)_: dương.  
+  _Example:_ Yang is paired with yin. → Dương đi đôi với âm.
+- **yin-yang** /ˌjɪn ˈjɑːŋ/ _(noun/adjective)_: âm dương.  
+  _Example:_ The yin-yang symbol represents complementary forces. → Biểu tượng âm dương thể hiện những lực bổ sung cho nhau.
+- **balance** /ˈbæl.əns/ _(noun/verb)_: sự cân bằng; cân bằng.  
+  _Example:_ Balance is central to the idea. → Sự cân bằng là cốt lõi của quan niệm này.
+
+### Notes
+
+`Yin` is not the same as a medical diagnosis such as `hypothermia` (hạ thân nhiệt). Traditional `yin/yang` food labels describe a cultural framework, not established nutritional categories.
+
+---
+
+## 969. Yang /jɑːŋ/
+
+- **Part of speech:** uncountable noun; attributive noun/adjective in compounds
+- **Vietnamese meaning:** dương; nguyên lý “dương” trong quan niệm âm–dương truyền thống, thường gắn với tính động, ấm/nóng, sáng, hướng ngoại.
+
+### Usage
+
+`Yang` is the counterpart of `yin` in traditional Chinese philosophical thought. It represents complementary qualities commonly associated with activity, warmth, and brightness.
+
+### Examples
+
+1. **Yang is traditionally associated with warmth and activity.**  
+   → Theo quan niệm truyền thống, dương gắn với sự ấm áp và tính năng động.
+2. **Some traditional dishes are described as more yang than others.**  
+   → Trong quan niệm truyền thống, một số món ăn được xem là có tính dương hơn những món khác.
+
+### Common collocations
+
+- **yin and yang**: âm và dương
+- **yang qualities**: những đặc tính mang tính dương theo quan niệm truyền thống
+- **yin-yang balance**: sự cân bằng âm dương
+
+### Synonyms
+
+- **the yang principle** /ðə jɑːŋ ˈprɪn.sə.pəl/ _(noun phrase)_: nguyên lý dương
+- **the active principle** /ði ˈæk.tɪv ˈprɪn.sə.pəl/ _(interpretive phrase)_: nguyên lý năng động; cách diễn giải biểu tượng
+- **the warming aspect** /ðə ˈwɔːr.mɪŋ ˈæs.pekt/ _(interpretive phrase)_: khía cạnh mang tính ấm/nóng theo quan niệm truyền thống, không phải từ đồng nghĩa hoàn toàn
+
+### Word family
+
+These are **related philosophical terms**, not derivational word forms:
+
+- **yin** /jɪn/ _(noun)_: âm.  
+  _Example:_ Yin and yang are often mentioned together. → Âm và dương thường được nhắc đến cùng nhau.
+- **yin-yang** /ˌjɪn ˈjɑːŋ/ _(noun/adjective)_: âm dương.  
+  _Example:_ The yin-yang diagram is widely recognized. → Hình âm dương được nhiều người biết đến.
+- **complementary** /ˌkɑːm.pləˈmen.tər.i/ _(adjective)_: bổ sung, tương hỗ.  
+  _Example:_ The two ideas are complementary. → Hai quan niệm này bổ sung cho nhau.
+
+### Notes
+
+`Yang` is not synonymous with scientifically measured heat or energy. In traditional Chinese philosophy, neither `yin` nor `yang` means simply `bad` or `good`.
+
+---
+
+## 970. Daikon radish /ˈdaɪ.kɑːn ˈræd.ɪʃ/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** củ cải trắng, đặc biệt là loại củ cải trắng dài thường gặp trong ẩm thực Nhật Bản và châu Á.
+
+### Usage
+
+`Daikon` is a type of large, generally white radish with a relatively mild flavor. Often `daikon` by itself is sufficient. Use `sliced daikon`, `pickled daikon`, or `daikon radish soup`.
+
+### Examples
+
+1. **Daikon radish gives the soup a naturally sweet taste.**  
+   → Củ cải trắng giúp món canh có vị ngọt tự nhiên.
+2. **She cut the daikon into thick slices before cooking it with pork bones.**  
+   → Cô ấy cắt củ cải trắng thành từng khoanh dày trước khi nấu với xương heo.
+
+### Common collocations
+
+- **pickled daikon**: củ cải trắng ngâm chua
+- **sliced daikon**: củ cải trắng thái lát
+- **daikon soup**: canh củ cải trắng
+
+### Synonyms
+
+- **white radish** /waɪt ˈræd.ɪʃ/ _(noun)_: củ cải trắng; từ dễ hiểu hơn, nghĩa có thể rộng hơn
+- **Japanese radish** /ˌdʒæp.əˈniːz ˈræd.ɪʃ/ _(noun)_: củ cải Nhật; tên gọi khác của daikon
+- **winter radish** /ˈwɪn.tɚ ˈræd.ɪʃ/ _(noun)_: củ cải mùa đông; tên gọi đôi khi dùng cho loại daikon
+
+### Word family
+
+These are **related ingredient terms** rather than derivatives:
+
+- **radish** /ˈræd.ɪʃ/ _(noun)_: củ cải (nhiều giống khác nhau).  
+  _Example:_ Radishes can be eaten raw or cooked. → Củ cải có thể ăn sống hoặc nấu chín.
+- **pickled** /ˈpɪk.əld/ _(adjective)_: được ngâm chua.  
+  _Example:_ Pickled daikon is served as a side dish. → Củ cải trắng ngâm chua được dùng làm món ăn kèm.
+- **root vegetable** /ruːt ˈvedʒ.tə.bəl/ _(noun)_: rau củ lấy phần rễ làm thực phẩm.  
+  _Example:_ Daikon is a root vegetable. → Củ cải trắng là một loại rau củ lấy phần rễ.
+
+### Notes
+
+`Daikon radish` is not the same as the small red round `radish` commonly seen in Western salads. In everyday Vietnamese, both may be called `củ cải`, so specify `củ cải trắng` when discussing daikon.
+
+---
+
+## 971. Growth stimulant /ɡroʊθ ˈstɪm.jə.lənt/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** chất kích thích tăng trưởng, chất thúc đẩy sự phát triển; tùy ngữ cảnh có thể dùng cho cây trồng, vật nuôi hoặc tế bào.
+
+### Usage
+
+A `growth stimulant` is a substance or treatment intended to encourage growth. In agriculture, it may refer to plant growth stimulants. For livestock, `growth promoter` is often a more precise term for something used to promote animal growth; the exact substance and regulations matter.
+
+### Examples
+
+1. **The farmer asked whether the product was a plant growth stimulant.**  
+   → Người nông dân hỏi sản phẩm đó có phải là chất kích thích sinh trưởng cho cây trồng hay không.
+2. **Food inspectors may test for residues of certain prohibited growth-promoting substances.**  
+   → Thanh tra an toàn thực phẩm có thể kiểm tra dư lượng của một số chất thúc đẩy tăng trưởng bị cấm.
+
+### Common collocations
+
+- **plant growth stimulant**: chất kích thích sinh trưởng cho cây trồng
+- **growth-promoting substance**: chất có tác dụng thúc đẩy tăng trưởng
+- **livestock growth promoter**: chất thúc đẩy tăng trưởng trong chăn nuôi
+
+### Synonyms
+
+- **growth promoter** /ɡroʊθ prəˈmoʊ.tɚ/ _(noun)_: chất thúc đẩy tăng trưởng; thường dùng trong nông nghiệp/chăn nuôi
+- **growth regulator** /ɡroʊθ ˈreɡ.jə.leɪ.tɚ/ _(noun)_: chất điều hòa sinh trưởng; có thể thúc đẩy **hoặc ức chế** tăng trưởng
+- **stimulant** /ˈstɪm.jə.lənt/ _(noun)_: chất kích thích nói chung; nghĩa rộng hơn
+
+### Word family
+
+- **stimulate** /ˈstɪm.jə.leɪt/ _(verb)_: kích thích, thúc đẩy.  
+  _Example:_ Light can stimulate plant growth. → Ánh sáng có thể thúc đẩy cây phát triển.
+- **stimulation** /ˌstɪm.jəˈleɪ.ʃən/ _(noun)_: sự kích thích.  
+  _Example:_ Growth stimulation depends on the organism. → Việc kích thích tăng trưởng phụ thuộc vào sinh vật.
+- **stimulant** /ˈstɪm.jə.lənt/ _(noun/adjective)_: chất kích thích; có tác dụng kích thích.  
+  _Example:_ This product is sold as a plant stimulant. → Sản phẩm này được bán như một chất kích thích sinh trưởng cho cây.
+
+### Notes
+
+Do not assume `growth stimulant` always means `hormone` (hormone tăng trưởng) or `antibiotic`. Different categories of substances have different functions and regulations. `Residue` means something remaining after use, not automatically proof of danger.
+
+---
+## 972. Antibiotic residue /ˌæn.ti.baɪˈɑː.tɪk ˈrez.ə.duː/
+
+- **Part of speech:** countable noun phrase (often plural: `antibiotic residues`)
+- **Vietnamese meaning:** dư lượng kháng sinh; lượng kháng sinh hoặc chất chuyển hóa còn sót lại trong thực phẩm, mô động vật, sữa hoặc môi trường sau khi sử dụng kháng sinh.
+
+### Usage
+
+`Antibiotic residue` refers to remnants of an antibiotic or related compounds after treatment. In food safety, the plural `antibiotic residues` is common. Use `test for antibiotic residues`, `antibiotic residues in meat`, and `residue limits`.
+
+### Examples
+
+1. **The laboratory tested the meat for antibiotic residues.**  
+   → Phòng thí nghiệm xét nghiệm mẫu thịt để kiểm tra dư lượng kháng sinh.
+2. **Farmers must follow the required withdrawal period after certain antibiotic treatments.**  
+   → Người chăn nuôi phải tuân thủ thời gian ngừng thuốc theo quy định sau một số liệu trình kháng sinh.
+3. **The presence of a residue does not by itself tell us whether a legal limit has been exceeded.**  
+   → Chỉ riêng việc phát hiện dư lượng chưa đủ để kết luận rằng mức giới hạn theo quy định đã bị vượt quá.
+
+### Common collocations
+
+- **antibiotic residues in food**: dư lượng kháng sinh trong thực phẩm
+- **test for antibiotic residues**: kiểm tra dư lượng kháng sinh
+- **maximum residue limit (MRL)**: giới hạn dư lượng tối đa
+
+### Synonyms
+
+- **residual antibiotic** /rɪˈzɪdʒ.u.əl ˌæn.ti.baɪˈɑː.tɪk/ _(noun phrase)_: lượng kháng sinh còn lại; không phải lúc nào cũng là thuật ngữ kiểm nghiệm chuẩn
+- **veterinary drug residue** /ˈvet.ər.ə.ner.i drʌɡ ˈrez.ə.duː/ _(noun phrase)_: dư lượng thuốc thú y; phạm vi **rộng hơn** dư lượng kháng sinh
+- **trace of antibiotic** /treɪs əv ˌæn.ti.baɪˈɑː.tɪk/ _(noun phrase)_: vết/lượng rất nhỏ của kháng sinh; mô tả chung, không thay cho kết quả định lượng
+
+### Word family
+
+- **antibiotic** /ˌæn.ti.baɪˈɑː.tɪk/ _(noun/adjective)_: thuốc kháng sinh; thuộc về kháng sinh.  
+  _Example:_ Antibiotics treat certain bacterial infections. → Thuốc kháng sinh dùng để điều trị một số bệnh nhiễm khuẩn.
+- **residue** /ˈrez.ə.duː/ _(noun)_: phần còn sót lại, dư lượng.  
+  _Example:_ The test found a chemical residue. → Xét nghiệm phát hiện dư lượng hóa chất.
+- **residual** /rɪˈzɪdʒ.u.əl/ _(adjective)_: còn sót lại, tồn dư.  
+  _Example:_ Residual chemicals may require monitoring. → Các hóa chất tồn dư có thể cần được giám sát.
+
+### Notes
+
+`Residue` means a remaining amount; whether it poses a risk depends on the substance and its level. `Antibiotic resistance` (`tình trạng kháng kháng sinh`) is a different concept: the ability of microorganisms to withstand antibiotics. Do not translate `antibiotic residue` as `kháng kháng sinh`.
+
+---
+
+## 973. Altogether /ˌɔːl.təˈɡeð.ɚ/
+
+- **Part of speech:** adverb
+- **Vietnamese meaning:** tổng cộng, tất cả là; hoàn toàn, hẳn; nhìn chung/xét tổng thể (trong cụm `altogether`, tùy ngữ cảnh).
+
+### Usage
+
+`Altogether` has three useful meanings: (1) **in total** (tổng cộng), (2) **completely** (hoàn toàn), and (3) **overall** (nhìn chung). It is one word and differs from `all together` (tất cả cùng nhau).
+
+### Examples
+
+1. **There were twenty guests altogether.**  
+   → Tổng cộng có hai mươi vị khách.
+2. **The two dishes taste altogether different.**  
+   → Hai món ăn có hương vị hoàn toàn khác nhau.
+3. **Altogether, it was an enjoyable trip.**  
+   → Nhìn chung, đó là một chuyến đi thú vị.
+
+### Common collocations
+
+- **altogether different**: hoàn toàn khác
+- **altogether impossible**: hoàn toàn không thể
+- **ten dollars altogether**: tổng cộng mười đô la
+
+### Synonyms
+
+- **in total** /ɪn ˈtoʊ.təl/ _(adverbial phrase)_: tổng cộng
+- **completely** /kəmˈpliːt.li/ _(adverb)_: hoàn toàn
+- **overall** /ˌoʊ.vɚˈɔːl/ _(adverb)_: nhìn chung, xét tổng thể
+
+### Word family
+
+These are **related expressions**; `altogether` has no common productive derivational family:
+
+- **all** /ɔːl/ _(determiner/pronoun/adverb)_: tất cả.  
+  _Example:_ All the students arrived. → Tất cả học sinh đều đến.
+- **together** /təˈɡeð.ɚ/ _(adverb)_: cùng nhau.  
+  _Example:_ We cooked together. → Chúng tôi nấu ăn cùng nhau.
+- **all together** /ɔːl təˈɡeð.ɚ/ _(adverbial phrase)_: tất cả cùng nhau, ở cùng một chỗ.  
+  _Example:_ We sat all together at one table. → Tất cả chúng tôi ngồi cùng nhau ở một bàn.
+
+### Notes
+
+Compare **`We paid $50 altogether`** (chúng tôi trả tổng cộng 50 đô) and **`We paid all together`** (chúng tôi cùng nhau trả tiền). `Altogether` does not mean `all at once` in every context.
+
+---
+
+## 974. Dissolved protein /dɪˈzɑːlvd ˈproʊ.tiːn/
+
+- **Part of speech:** noun phrase (usually uncountable `protein` for the substance)
+- **Vietnamese meaning:** protein hòa tan; chất đạm đã hòa tan trong chất lỏng như nước dùng.
+
+### Usage
+
+`Dissolved protein` refers to protein present in a liquid in dissolved form. For proteins that readily dissolve, `soluble protein` (`protein có khả năng hòa tan`) is also used. Heating can cause some proteins to **denature and coagulate**, forming particles or foam; dissolved protein and visible scum are not identical concepts.
+
+### Examples
+
+1. **Some proteins dissolve into the cooking water.**  
+   → Một số protein hòa tan vào nước nấu.
+2. **As the broth heats, some proteins can coagulate and rise to the surface.**  
+   → Khi nước dùng nóng lên, một số protein có thể đông tụ và nổi lên trên bề mặt.
+
+### Common collocations
+
+- **dissolved protein in broth**: protein hòa tan trong nước dùng
+- **soluble protein**: protein có khả năng hòa tan
+- **protein coagulation**: sự đông tụ protein
+
+### Synonyms
+
+- **protein in solution** /ˈproʊ.tiːn ɪn səˈluː.ʃən/ _(noun phrase)_: protein ở trạng thái hòa tan trong dung dịch
+- **solubilized protein** /ˈsɑː.ljə.bə.laɪzd ˈproʊ.tiːn/ _(noun phrase, technical)_: protein đã được làm cho hòa tan
+- **soluble protein** /ˈsɑː.ljə.bəl ˈproʊ.tiːn/ _(noun phrase)_: protein hòa tan được; nhấn mạnh **khả năng** hòa tan hơn là trạng thái hiện tại
+
+### Word family
+
+- **dissolve** /dɪˈzɑːlv/ _(verb)_: hòa tan, tan ra.  
+  _Example:_ Salt dissolves in hot water. → Muối hòa tan trong nước nóng.
+- **soluble** /ˈsɑː.ljə.bəl/ _(adjective)_: có thể hòa tan.  
+  _Example:_ Some proteins are water-soluble. → Một số protein có thể hòa tan trong nước.
+- **protein** /ˈproʊ.tiːn/ _(noun)_: protein, chất đạm.  
+  _Example:_ Eggs contain protein. → Trứng chứa chất đạm.
+
+### Notes
+
+Do not assume the foam on meat broth is entirely `dissolved protein` or entirely `dirt`. Heating can transform soluble proteins into **coagulated** material (`protein đông tụ`); foam may also include fat and air. A change in appearance alone does not measure nutritional value or food safety.
+
+---
+
+## 975. Zinc /zɪŋk/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** kẽm (nguyên tố hóa học, khoáng chất thiết yếu trong dinh dưỡng); kim loại kẽm dùng trong công nghiệp.
+
+### Usage
+
+`Zinc` is a chemical element (`Zn`) and an essential mineral needed in small amounts by the body. It is present in foods such as meat, seafood, beans, and nuts. In industry, zinc is used in metal coatings and alloys.
+
+### Examples
+
+1. **Oysters and some types of meat are good sources of zinc.**  
+   → Hàu và một số loại thịt là nguồn cung cấp kẽm tốt.
+2. **The steel was coated with zinc to help prevent corrosion.**  
+   → Thép được phủ kẽm để giúp chống ăn mòn.
+
+### Common collocations
+
+- **zinc deficiency**: tình trạng thiếu kẽm
+- **zinc-rich foods**: thực phẩm giàu kẽm
+- **zinc coating**: lớp phủ kẽm
+
+### Synonyms
+
+- **Zn** /ˌziː ˈen/ _(chemical symbol)_: ký hiệu hóa học của kẽm; không phải từ đồng nghĩa trong văn nói
+- **dietary zinc** /ˈdaɪ.ə.ter.i zɪŋk/ _(noun phrase)_: kẽm có trong chế độ ăn
+- **elemental zinc** /ˌel.əˈmen.təl zɪŋk/ _(noun phrase)_: lượng kẽm nguyên tố, khác với khối lượng toàn bộ hợp chất chứa kẽm
+
+### Word family
+
+These are **zinc-related compounds** rather than a large derivational family:
+
+- **zinc-rich** /ˈzɪŋk rɪtʃ/ _(adjective)_: giàu kẽm.  
+  _Example:_ The meal includes zinc-rich foods. → Bữa ăn có những thực phẩm giàu kẽm.
+- **zinc-coated** /ˈzɪŋk ˌkoʊ.tɪd/ _(adjective)_: được phủ kẽm.  
+  _Example:_ Zinc-coated steel resists rust. → Thép phủ kẽm có khả năng chống gỉ.
+- **galvanize** /ˈɡæl.və.naɪz/ _(verb)_: mạ kẽm để bảo vệ kim loại; cũng có nghĩa bóng là thúc đẩy hành động.  
+  _Example:_ They galvanized the metal fence. → Họ mạ kẽm hàng rào kim loại.
+
+### Notes
+
+`Zinc` is `kẽm`, **not** `sắt` (`iron`) or `canxi` (`calcium`). `Zinc supplement` means `viên/chế phẩm bổ sung kẽm`; this is different from ordinary zinc-containing food.
+
+---
+
+## 976. Odor (BrE: odour) /ˈoʊ.dɚ/
+
+- **Part of speech:** countable or uncountable noun
+- **Vietnamese meaning:** mùi; mùi khó chịu, mùi hôi (thường gặp, nhưng không phải lúc nào cũng mang nghĩa tiêu cực); đặc tính mùi của một chất.
+
+### Usage
+
+`Odor` means a smell. It often suggests an unpleasant or unusual smell, especially in descriptions of food spoilage, chemicals, or sanitation. But it can also be neutral in scientific writing. Use `a strong odor`, `an unpleasant odor`, or `an odor coming from + place`.
+
+### Examples
+
+1. **The meat had an unpleasant odor, so she decided not to use it.**  
+   → Thịt có mùi khó chịu nên cô ấy quyết định không dùng.
+2. **Some spices produce a strong but pleasant odor.**  
+   → Một số loại gia vị có mùi nồng nhưng dễ chịu.
+3. **A normal smell does not guarantee that food is safe.**  
+   → Thực phẩm có mùi bình thường không có nghĩa là chắc chắn an toàn.
+
+### Common collocations
+
+- **unpleasant odor**: mùi khó chịu, mùi hôi
+- **strong odor**: mùi nồng, mùi mạnh
+- **body odor**: mùi cơ thể
+
+### Synonyms
+
+- **smell** /smel/ _(noun)_: mùi; trung tính và thông dụng nhất
+- **scent** /sent/ _(noun)_: hương thơm; thường dễ chịu hoặc mang tính nhận diện
+- **stench** /stentʃ/ _(noun)_: mùi hôi thối nồng nặc; tiêu cực và mạnh hơn
+
+### Word family
+
+- **odorous** /ˈoʊ.dɚ.əs/ _(adjective)_: có mùi, thường là mùi mạnh hoặc khó chịu.  
+  _Example:_ The waste became odorous. → Rác thải bắt đầu bốc mùi.
+- **odorless** /ˈoʊ.dɚ.ləs/ _(adjective)_: không mùi.  
+  _Example:_ Carbon monoxide is an odorless gas. → Carbon monoxide là khí không mùi.
+- **deodorize** /diːˈoʊ.dɚ.aɪz/ _(verb)_: khử mùi.  
+  _Example:_ The product is designed to deodorize fabrics. → Sản phẩm được thiết kế để khử mùi vải.
+
+### Notes
+
+American English uses `odor`, British English uses `odour`. `Odor` does not automatically mean `hôi thối`; context determines whether the smell is neutral or unpleasant.
+
+---
+
+## 977. Compromise /ˈkɑːm.prə.maɪz/
+
+- **Part of speech:** countable/uncountable noun; transitive/intransitive verb
+- **Vietnamese meaning:** _(noun)_ sự thỏa hiệp, giải pháp dung hòa; sự nhượng bộ hoặc đánh đổi. _(verb)_ thỏa hiệp, nhượng bộ; làm tổn hại, làm suy giảm hoặc đe dọa (an toàn, chất lượng, bảo mật, sức khỏe); để lộ/làm mất an toàn (dữ liệu, tài khoản).
+
+### Usage
+
+`Compromise` has two main verb senses: **reach an agreement by making concessions** (`compromise with someone on something`) and **damage or weaken** something (`compromise safety/security/quality`). The noun can mean an agreement or a concession.
+
+### Examples
+
+1. **They reached a compromise about how to share household expenses.**  
+   → Họ đạt được thỏa thuận dung hòa về cách chia sẻ chi phí sinh hoạt.
+2. **Poor storage can compromise food safety.**  
+   → Bảo quản không đúng cách có thể làm ảnh hưởng đến an toàn thực phẩm.
+3. **The leaked password compromised the account.**  
+   → Việc lộ mật khẩu khiến tài khoản bị xâm phạm an toàn.
+
+### Common collocations
+
+- **reach a compromise**: đạt được thỏa hiệp/thỏa thuận dung hòa
+- **compromise on something**: nhượng bộ, thỏa hiệp về vấn đề gì
+- **compromise safety/security**: làm suy giảm mức độ an toàn/bảo mật
+
+### Synonyms
+
+- **negotiate** /nɪˈɡoʊ.ʃi.eɪt/ _(verb)_: thương lượng, đàm phán; không nhất thiết phải nhượng bộ
+- **jeopardize** /ˈdʒep.ɚ.daɪz/ _(verb)_: gây nguy hại, đe dọa; gần với nghĩa làm ảnh hưởng tiêu cực
+- **undermine** /ˌʌn.dɚˈmaɪn/ _(verb)_: làm suy yếu, làm giảm hiệu lực/niềm tin dần dần
+
+### Word family
+
+- **compromise** /ˈkɑːm.prə.maɪz/ _(noun/verb)_: thỏa hiệp; làm suy giảm an toàn/chất lượng.  
+  _Example:_ We need a reasonable compromise. → Chúng ta cần một giải pháp dung hòa hợp lý.
+- **compromising** /ˈkɑːm.prə.maɪ.zɪŋ/ _(adjective)_: có thể gây bất lợi, làm lộ điều nhạy cảm; hoặc mang tính nhượng bộ tùy ngữ cảnh.  
+  _Example:_ The photos put him in a compromising position. → Những bức ảnh đẩy anh ấy vào tình thế dễ bị bất lợi.
+- **uncompromising** /ˌʌnˈkɑːm.prə.maɪ.zɪŋ/ _(adjective)_: không chịu nhượng bộ, cứng rắn.  
+  _Example:_ She took an uncompromising stance on safety. → Cô ấy giữ lập trường cứng rắn về an toàn.
+
+### Notes
+
+In **`compromise the nutritional value`**, the meaning is `làm suy giảm/làm ảnh hưởng đến giá trị dinh dưỡng`, **not** `thỏa hiệp với giá trị dinh dưỡng`. In cybersecurity, a `compromised account` is a `tài khoản bị xâm phạm/bị mất an toàn`.
+
+---
+
+## 978. Blanch /blæntʃ/
+
+- **Part of speech:** transitive verb; intransitive verb in other senses
+- **Vietnamese meaning:** chần, trụng sơ thực phẩm trong nước sôi (hoặc hơi nóng) trong thời gian ngắn; tái mặt, nhợt đi (nghĩa khác, thường do sợ hãi).
+
+### Usage
+
+In cooking, `blanch + food` means briefly putting food into boiling water (or sometimes steam), often followed by cooling or rinsing. For meat, blanching may be used before further cooking. Outside cooking, `blanch at something` can mean turning pale in shock.
+
+### Examples
+
+1. **Blanch the pork bones briefly before making the broth.**  
+   → Chần sơ xương heo trước khi nấu nước dùng.
+2. **Blanch the vegetables, then transfer them to cold water.**  
+   → Chần rau rồi chuyển ngay sang nước lạnh.
+3. **She blanched at the unexpected news.**  
+   → Cô ấy tái mặt khi nghe tin bất ngờ.
+
+### Common collocations
+
+- **blanch vegetables**: chần rau
+- **blanch meat/bones**: chần thịt/xương
+- **blanch in boiling water**: chần trong nước sôi
+
+### Synonyms
+
+- **parboil** /ˌpɑːrˈbɔɪl/ _(verb)_: luộc sơ, nấu chín một phần trước khi chế biến tiếp; có thể lâu hơn `blanch`
+- **scald** /skɔːld/ _(verb)_: trụng bằng nước nóng, làm bỏng; không đồng nghĩa hoàn toàn trong kỹ thuật nấu ăn
+- **briefly boil** /ˈbriːf.li bɔɪl/ _(verb phrase)_: luộc trong thời gian ngắn; cách diễn giải thông dụng
+
+### Word family
+
+- **blanched** /blæntʃt/ _(adjective/past participle)_: đã chần; cũng có thể là nhợt nhạt.  
+  _Example:_ Blanched spinach cooks quickly. → Rau bina đã chần sẽ chín nhanh.
+- **blanching** /ˈblæn.tʃɪŋ/ _(noun/gerund)_: việc chần, trụng sơ.  
+  _Example:_ Blanching can soften vegetables. → Việc chần có thể làm rau mềm hơn.
+- **blanch** /blæntʃ/ _(verb)_: chần, trụng sơ.  
+  _Example:_ Blanch the beans for one minute. → Chần đậu trong một phút.
+
+### Notes
+
+`Blanch` is `chần/trụng sơ`, not `luộc chín kỹ` (`boil until fully cooked`). Blanching is a preparation method and **does not automatically make all meat safe to eat**; subsequent cooking may still be required.
+
+---
+
+## 979. Foam /foʊm/
+
+- **Part of speech:** countable/uncountable noun; transitive/intransitive verb
+- **Vietnamese meaning:** _(noun)_ bọt, lớp bọt nổi trên chất lỏng; mút/xốp dạng bọt. _(verb)_ sủi bọt, nổi bọt, tạo bọt.
+
+### Usage
+
+`Foam` consists of many small bubbles in a liquid or material. In cooking, foam may form on the surface of boiling soup or broth. It can also refer to foam materials used in cushions and packaging.
+
+### Examples
+
+1. **A layer of grayish foam formed on the surface of the broth.**  
+   → Một lớp bọt màu xám nhạt nổi lên trên bề mặt nước dùng.
+2. **Skim off the foam if you prefer a clearer soup.**  
+   → Hớt lớp bọt nếu bạn thích nước canh trong hơn.
+3. **The packaging is made from soft foam.**  
+   → Lớp bao bì được làm từ mút xốp mềm.
+
+### Common collocations
+
+- **foam on the surface**: bọt nổi trên bề mặt
+- **skim off the foam**: hớt bọt
+- **foam up**: nổi bọt, sủi bọt
+
+### Synonyms
+
+- **froth** /frɔːθ/ _(noun/verb)_: bọt nổi trên chất lỏng; thường dùng với sữa, bia hoặc sóng
+- **bubbles** /ˈbʌb.əlz/ _(plural noun)_: các bong bóng/bọt khí riêng lẻ
+- **scum** /skʌm/ _(noun)_: lớp váng/bọt hoặc cặn nổi bị coi là không mong muốn; sắc thái tiêu cực hơn
+
+### Word family
+
+- **foamy** /ˈfoʊ.mi/ _(adjective)_: có nhiều bọt, sủi bọt.  
+  _Example:_ The soup became foamy as it boiled. → Nước canh nổi nhiều bọt khi sôi.
+- **foaming** /ˈfoʊ.mɪŋ/ _(adjective/gerund)_: tạo bọt; việc sủi bọt.  
+  _Example:_ Foaming is visible near the edge of the pot. → Có thể thấy bọt nổi gần mép nồi.
+- **foam** /foʊm/ _(verb/noun)_: nổi bọt; bọt, mút xốp.  
+  _Example:_ The liquid began to foam. → Chất lỏng bắt đầu sủi bọt.
+
+### Notes
+
+A `foam` layer on broth does **not automatically mean dangerous contamination**. It may contain bubbles, proteins that have coagulated, fat, and other material. Skimming mainly changes the broth's appearance and sometimes flavor, not a guaranteed food-safety test.
+
+---
+
+## 980. Rinse /rɪns/
+
+- **Part of speech:** transitive/intransitive verb; countable noun
+- **Vietnamese meaning:** _(verb)_ tráng, xả/rửa sơ bằng nước để loại bỏ xà phòng, cặn hoặc chất bám trên bề mặt; súc (miệng). _(noun)_ lần tráng/xả nước.
+
+### Usage
+
+`Rinse` means washing something with clean water, often briefly and usually **without soap** at that stage. Common patterns are `rinse something with water`, `rinse something off`, and `rinse out a container`.
+
+### Examples
+
+1. **Rinse the vegetables under running water.**  
+   → Rửa rau dưới vòi nước chảy.
+2. **After washing the pot with detergent, rinse it thoroughly.**  
+   → Sau khi rửa nồi bằng nước rửa chén, hãy tráng sạch lại bằng nước.
+3. **Rinse your mouth with water after eating.**  
+   → Súc miệng bằng nước sau khi ăn.
+
+### Common collocations
+
+- **rinse thoroughly**: tráng/rửa lại thật kỹ
+- **rinse under running water**: rửa dưới vòi nước chảy
+- **rinse off the residue**: xả/rửa trôi phần cặn còn bám
+
+### Synonyms
+
+- **wash** /wɑːʃ/ _(verb)_: rửa; nghĩa rộng hơn, có thể dùng xà phòng hoặc chất tẩy rửa
+- **flush** /flʌʃ/ _(verb)_: xả nước để cuốn trôi; thường dùng cho đường ống hoặc vết thương theo ngữ cảnh
+- **swill** /swɪl/ _(verb, BrE)_: súc/tráng mạnh bằng nước, đặc biệt với bình hoặc cốc
+
+### Word family
+
+- **rinsing** /ˈrɪn.sɪŋ/ _(noun/gerund)_: việc tráng/xả nước.  
+  _Example:_ Proper rinsing removes soap residue. → Tráng kỹ giúp loại bỏ cặn xà phòng.
+- **rinsed** /rɪnst/ _(adjective/past participle)_: đã được tráng/rửa sơ.  
+  _Example:_ Put the rinsed vegetables in a clean bowl. → Cho rau đã rửa vào tô sạch.
+- **rinse** /rɪns/ _(noun/verb)_: lần tráng; tráng lại bằng nước.  
+  _Example:_ Give the cup a quick rinse. → Tráng nhanh chiếc cốc một lượt.
+
+### Notes
+
+`Rinse` does not always equal `sanitize` (`khử khuẩn`) or `sterilize` (`tiệt trùng`). Food-safety guidance may differ by food: for example, rinsing raw poultry can spread droplets around the sink; do not assume every raw food should be rinsed.
+
+---
+
+## 981. Skim off sth /skɪm ɔːf/
+
+- **Part of speech:** separable phrasal verb
+- **Vietnamese meaning:** hớt/vớt phần bọt, váng, dầu mỡ nổi trên bề mặt chất lỏng; gạt lấy lớp trên cùng của thứ gì.
+
+### Usage
+
+`Skim off` means removing material from the surface of a liquid, usually with a spoon or skimmer. Both `skim off the foam` and `skim the foam off` are correct. With a pronoun, say `skim it off`.
+
+### Examples
+
+1. **Use a spoon to skim off the foam from the broth.**  
+   → Dùng thìa hớt lớp bọt trên mặt nước dùng.
+2. **Let the soup cool, then skim off the fat.**  
+   → Để canh nguội rồi hớt lớp mỡ nổi lên.
+3. **She skimmed the cream off the milk.**  
+   → Cô ấy hớt lớp kem béo trên bề mặt sữa.
+
+### Common collocations
+
+- **skim off the foam**: hớt bọt
+- **skim off excess fat**: hớt bớt mỡ thừa
+- **skim the surface**: hớt/lướt lấy lớp trên bề mặt
+
+### Synonyms
+
+- **scoop off** /skuːp ɔːf/ _(phrasal verb)_: dùng thìa/muôi múc lấy phần nổi ở trên
+- **remove the surface layer** /rɪˈmuːv ðə ˈsɝː.fɪs ˈleɪ.ɚ/ _(verb phrase)_: loại bỏ lớp trên bề mặt (cách diễn giải)
+- **ladle off** /ˈleɪ.dəl ɔːf/ _(phrasal verb)_: dùng vá/muôi múc bỏ phần chất lỏng trên bề mặt
+
+### Word family
+
+- **skim** /skɪm/ _(verb)_: hớt lớp trên; đọc lướt.  
+  _Example:_ Skim the surface of the soup. → Hớt lớp trên bề mặt canh.
+- **skimming** /ˈskɪm.ɪŋ/ _(noun/gerund)_: việc hớt váng; việc đọc lướt.  
+  _Example:_ Skimming makes the broth look clearer. → Hớt váng giúp nước dùng trông trong hơn.
+- **skimmer** /ˈskɪm.ɚ/ _(noun)_: dụng cụ hớt bọt/hớt váng.  
+  _Example:_ Use a skimmer to remove the foam. → Dùng vá hớt bọt để vớt bọt đi.
+
+### Notes
+
+Different from `skim through a text` (`đọc lướt văn bản`), `skim off` in cooking means `hớt/vớt lớp nổi`. `Skim the foam off` and `skim off the foam` are both natural; **`skim it off`** is correct, but *skim off it* is not.
+
+---
+
+## 982. Crushed /krʌʃt/
+
+- **Part of speech:** adjective; past participle of `crush`
+- **Vietnamese meaning:** bị nghiền nát, đập vụn, giã dập, bóp nát; bị tổn thương/suy sụp tinh thần (nghĩa bóng).
+
+### Usage
+
+`Crushed` describes something broken, pressed, or flattened by force. In cooking, `crushed garlic` often means `tỏi đập dập`, while `crushed ice` means `đá đập nhỏ/đá xay vụn`. Emotionally, `feel crushed` means feeling devastated.
+
+### Examples
+
+1. **Add two cloves of crushed garlic to the soup.**  
+   → Cho hai tép tỏi đập dập vào canh.
+2. **She sprinkled crushed peanuts over the noodles.**  
+   → Cô ấy rắc đậu phộng giã nhỏ lên món mì.
+3. **He felt crushed after hearing the bad news.**  
+   → Anh ấy suy sụp khi nghe tin xấu.
+
+### Common collocations
+
+- **crushed garlic**: tỏi đập dập
+- **crushed ice**: đá đập vụn, đá xay nhỏ
+- **crushed peanuts**: đậu phộng giã/đập nhỏ
+
+### Synonyms
+
+- **smashed** /smæʃt/ _(adjective/past participle)_: bị đập vỡ/đập dập; thường mạnh và thô hơn
+- **ground** /ɡraʊnd/ _(adjective/past participle)_: đã xay/nghiền thành hạt nhỏ hoặc bột
+- **mashed** /mæʃt/ _(adjective/past participle)_: được nghiền nhuyễn, thường dùng cho thực phẩm mềm như khoai tây
+
+### Word family
+
+- **crush** /krʌʃ/ _(verb/noun)_: nghiền nát, bóp nát; sự nghiền ép.  
+  _Example:_ Crush the peppercorns lightly. → Đập dập nhẹ hạt tiêu.
+- **crushing** /ˈkrʌʃ.ɪŋ/ _(adjective/gerund)_: quá nặng nề, gây suy sụp; hành động nghiền nát.  
+  _Example:_ The defeat was crushing. → Thất bại ấy khiến họ suy sụp.
+- **crusher** /ˈkrʌʃ.ɚ/ _(noun)_: máy/dụng cụ nghiền, đập.  
+  _Example:_ The machine has a garlic crusher attachment. → Máy có bộ phận nghiền tỏi đi kèm.
+
+### Notes
+
+In recipes, **`crushed garlic`** (tỏi đập dập) is not always **`minced garlic`** (tỏi băm nhỏ). `Crushed` can refer to several different textures depending on how forcefully something is broken down.
+
+---
+
+## 983. Porridge /ˈpɔːr.ɪdʒ/
+
+- **Part of speech:** uncountable noun; countable noun when referring to types or servings in some contexts
+- **Vietnamese meaning:** cháo; món ngũ cốc (như yến mạch hoặc gạo) nấu với nước hoặc sữa đến khi mềm, sánh; cháo yến mạch trong ngữ cảnh phương Tây.
+
+### Usage
+
+`Porridge` broadly describes grains boiled or simmered until soft and thick. In **British English**, unqualified `porridge` most often means **oat porridge** (`cháo yến mạch`). For Vietnamese `cháo` made with rice, `rice porridge` or `congee` is often clearer.
+
+### Examples
+
+1. **I had a bowl of rice porridge with shredded chicken for breakfast.**  
+   → Tôi ăn một bát cháo gà xé vào bữa sáng.
+2. **Many people in Britain eat oat porridge with milk.**  
+   → Nhiều người ở Anh ăn cháo yến mạch nấu với sữa.
+3. **The porridge became thicker as it cooled.**  
+   → Cháo đặc hơn khi nguội.
+
+### Common collocations
+
+- **rice porridge**: cháo gạo
+- **oat porridge**: cháo yến mạch
+- **a bowl of porridge**: một bát cháo
+
+### Synonyms
+
+- **congee** /ˈkɑːn.dʒiː/ _(noun)_: cháo gạo kiểu châu Á; chính xác hơn khi dịch món `cháo` Việt Nam
+- **oatmeal** /ˈoʊt.miːl/ _(noun, chiefly AmE for prepared dish)_: cháo yến mạch
+- **gruel** /ˈɡruː.əl/ _(noun)_: cháo loãng, thường ít nguyên liệu; có thể mang sắc thái món ăn đơn sơ
+
+### Word family
+
+These are **related food terms**, rather than a conventional derivational family:
+
+- **porridge-like** /ˈpɔːr.ɪdʒ laɪk/ _(adjective)_: sệt, giống cháo.  
+  _Example:_ Cook the rice until it is porridge-like. → Nấu gạo đến khi sánh như cháo.
+- **congee** /ˈkɑːn.dʒiː/ _(noun)_: cháo gạo kiểu châu Á.  
+  _Example:_ Chicken congee is a comforting dish. → Cháo gà là món ăn ấm bụng.
+- **oats** /oʊts/ _(plural noun)_: yến mạch.  
+  _Example:_ She makes porridge from oats. → Cô ấy nấu cháo từ yến mạch.
+
+### Notes
+
+When translating Vietnamese `cháo`, `congee` is often more specific than `porridge`. `Porridge` on its own can make English speakers imagine **oatmeal**. Do not confuse `porridge` (cháo) with `soup` (canh/súp) or `broth` (nước dùng).
