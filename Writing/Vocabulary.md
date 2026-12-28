@@ -55978,3 +55978,601 @@ These are **related food terms**, rather than a conventional derivational family
 ### Notes
 
 When translating Vietnamese `cháo`, `congee` is often more specific than `porridge`. `Porridge` on its own can make English speakers imagine **oatmeal**. Do not confuse `porridge` (cháo) with `soup` (canh/súp) or `broth` (nước dùng).
+
+---
+## 984. Futile /ˈfjuː.taɪl/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** vô ích, không mang lại kết quả mong muốn; uổng công, phí công sức; bất thành, không có hy vọng thành công (khi nói về nỗ lực hoặc hành động).
+
+### Usage
+
+`Futile` describes an action or effort that cannot achieve its intended result, even if someone keeps trying. It is more formal and often stronger than `useless`, because it emphasizes **the lack of any meaningful prospect of success**. It is especially common in discussions of attempts, arguments, resistance, searches, and efforts to change something.
+
+Common structures:
+
+- `a futile attempt/effort to + verb`: một nỗ lực vô ích nhằm làm gì
+- `it is futile to + verb`: làm gì cũng vô ích / không có ích gì khi làm gì
+- `prove futile`: rốt cuộc không mang lại kết quả
+- `a futile exercise`: việc làm uổng công, không đem lại kết quả hữu ích
+
+### Examples
+
+1. **We spent hours looking for the missing key, but the search proved futile.**  
+   → Chúng tôi mất hàng giờ tìm chiếc chìa khóa thất lạc, nhưng cuối cùng vẫn không tìm thấy.
+2. **It would be futile to argue with him when he's this angry.**  
+   → Tranh cãi với anh ấy lúc đang tức giận như thế này chỉ tổ phí công.
+3. **She made one last futile attempt to save the relationship.**  
+   → Cô ấy cố gắng lần cuối để cứu vãn mối quan hệ, nhưng vẫn không thành.
+
+### Common collocations
+
+- **a futile attempt**: một nỗ lực vô ích, bất thành
+- **a futile effort**: một cố gắng uổng công
+- **prove futile**: rốt cuộc không có kết quả
+- **futile resistance**: sự kháng cự vô vọng
+
+### Synonyms
+
+- **pointless** /ˈpɔɪnt.ləs/ _(adjective)_: vô nghĩa, chẳng để làm gì; thường thân mật hơn
+- **fruitless** /ˈfruːt.ləs/ _(adjective)_: không mang lại kết quả; gần nghĩa với `futile`
+- **ineffective** /ˌɪn.ɪˈfek.tɪv/ _(adjective)_: không hiệu quả; vẫn có thể có chút kết quả nhưng không đạt mục tiêu
+
+### Word family
+
+- **futility** /fjuːˈtɪl.ə.ti/ _(uncountable noun)_: sự vô ích, tính chất uổng công.  
+  _Example:_ He finally recognized the futility of trying to change her mind. → Cuối cùng, anh ấy nhận ra rằng cố thay đổi suy nghĩ của cô ấy cũng vô ích.
+- **futilely** /ˈfjuː.taɪl.li/ _(adverb, rare)_: một cách vô ích; trong giao tiếp thường dùng `in vain` hoặc `without success`.  
+  _Example:_ They searched futilely for a solution. → Họ tìm giải pháp nhưng không đạt kết quả.
+- **futile** /ˈfjuː.taɪl/ _(adjective)_: vô ích, uổng công.  
+  _Example:_ Further discussion seemed futile. → Việc thảo luận thêm có vẻ chẳng đi đến đâu.
+
+### Notes
+
+`Futile` does **not** necessarily mean an action has no personal or emotional value; it means the action does not achieve the intended outcome. Compare `a futile search` (cuộc tìm kiếm không có kết quả) with `a meaningless search` (cuộc tìm kiếm không có ý nghĩa). Natural spoken alternatives include `It's no use`, `There's no point`, and `It's a waste of time`.
+
+---
+
+## 985. Dip /dɪp/
+
+- **Part of speech:** transitive and intransitive verb; countable noun
+- **Vietnamese meaning:** nhúng, chấm (đồ ăn vào nước chấm, vật vào chất lỏng); giảm nhẹ, sụt xuống trong thời gian ngắn (giá cả, nhiệt độ, doanh số); cúi/chúc xuống hoặc thấp dần; múc/lấy một ít bằng cách đưa vật vào; phần nước chấm/sốt chấm (danh từ); sự giảm nhẹ (danh từ).
+
+### Usage
+
+`Dip` has several common senses. In cooking, it often means **briefly putting something into a liquid or sauce**, rather than leaving it there. When talking about numbers, it describes a **small or often temporary decrease**. In descriptions of movement or landscapes, something may `dip` downward. The phrase `dip into savings` means taking some money out of savings for use.
+
+Common structures:
+
+- `dip sth into/in + liquid`: nhúng hoặc chấm thứ gì vào chất lỏng
+- `dip (slightly/sharply)`: giảm (nhẹ/mạnh) trong một khoảng thời gian
+- `a dip in + prices/sales/temperature`: sự sụt giảm của giá cả/doanh số/nhiệt độ
+- `dip into + savings/funds`: rút hoặc dùng một phần tiền tiết kiệm/quỹ
+- `a dip for + food`: nước chấm/sốt chấm dành cho món ăn
+
+### Examples
+
+1. **Dip the bread into the soup before you eat it.**  
+   → Hãy nhúng bánh mì vào súp trước khi ăn.
+2. **Sales dipped slightly after the holiday season.**  
+   → Doanh số giảm nhẹ sau mùa lễ.
+3. **We had to dip into our savings to pay for the repairs.**  
+   → Chúng tôi phải lấy một phần tiền tiết kiệm ra để trả chi phí sửa chữa.
+
+### Common collocations
+
+- **dip a biscuit in tea**: nhúng bánh quy vào trà
+- **dip into savings**: dùng đến tiền tiết kiệm
+- **a slight dip in sales**: doanh số sụt giảm nhẹ
+- **cheese dip**: sốt phô mai dùng để chấm
+
+### Synonyms
+
+- **dunk** /dʌŋk/ _(verb)_: nhúng vào chất lỏng; thường mạnh hoặc sâu hơn `dip`
+- **decrease** /dɪˈkriːs/ _(verb)_: giảm xuống; nghĩa chung hơn `dip`
+- **decline** /dɪˈklaɪn/ _(verb/noun)_: giảm sút; có thể kéo dài và nghiêm trọng hơn
+
+### Word family
+
+- **dip** /dɪp/ _(verb/noun)_: nhúng/chấm; giảm nhẹ; nước chấm.  
+  _Example:_ There was a dip in the temperature overnight. → Nhiệt độ giảm xuống trong đêm.
+- **dipped** /dɪpt/ _(past tense/past participle; adjective)_: đã nhúng/chấm; được phủ bằng cách nhúng.  
+  _Example:_ I bought chocolate-dipped strawberries. → Tôi mua dâu tây nhúng sô-cô-la.
+- **dipping** /ˈdɪp.ɪŋ/ _(gerund/adjective)_: việc nhúng/chấm; dùng để chấm.  
+  _Example:_ This sauce is great for dipping vegetables. → Loại sốt này rất hợp để chấm rau củ.
+
+### Notes
+
+`Dip` and `soak` are different: `dip` is usually brief, whereas `soak` often means ngâm một lúc. A `dip in prices` suggests a decrease, but it does **not** guarantee the prices will rise again. In the finance phrase `dip into savings`, `into` is necessary; do not say `dip savings` for this meaning.
+
+---
+
+## 986. [Amount of time]'s worth of savings /ˈwɝːθ əv ˈseɪ.vɪŋz/
+
+- **Part of speech:** noun phrase / quantity expression
+- **Vietnamese meaning:** số tiền tiết kiệm tương đương với một khoảng thời gian nhất định; khoản tiền tiết kiệm đủ để trang trải chi tiêu trong một khoảng thời gian nhất định (tùy ngữ cảnh); thành quả tiết kiệm tích lũy trong chừng ấy thời gian (nếu câu nói về thời gian dành để tiết kiệm).
+
+### Usage
+
+`Worth of savings` is **not normally a complete standalone expression**. English usually specifies an amount or period **before** `worth of`: `three months' worth of savings`, `a year's worth of savings`, or `six months' worth of living expenses in savings`. The intended meaning depends on context: it can refer to savings accumulated over a period, or a sum comparable to several months of expenses. For an emergency fund, `six months' worth of living expenses` is particularly clear.
+
+Common structures:
+
+- `a month's worth of + noun`: lượng thứ gì tương đương một tháng
+- `three months' worth of savings`: khoản tiết kiệm tương ứng ba tháng (xác định theo ngữ cảnh)
+- `have + period + worth of expenses saved`: có đủ tiền tiết kiệm để chi trả cho chừng ấy thời gian
+- `a year's worth of savings`: số tiền tích lũy hoặc tương đương một năm
+
+### Examples
+
+1. **The emergency repair cost us three months' worth of savings.**  
+   → Khoản sửa chữa khẩn cấp đã ngốn số tiền mà chúng tôi phải dành dụm suốt ba tháng.
+2. **We have about six months' worth of living expenses saved.**  
+   → Chúng tôi có khoản tiết kiệm đủ trang trải khoảng sáu tháng chi phí sinh hoạt.
+3. **She lost a year's worth of savings to a scam.**  
+   → Cô ấy mất số tiền đã dành dụm suốt một năm vì một vụ lừa đảo.
+
+### Common collocations
+
+- **a month's worth of savings**: khoản tiền dành dụm trong một tháng / tương đương một tháng, tùy ngữ cảnh
+- **six months' worth of expenses**: chi phí sinh hoạt tương đương sáu tháng
+- **a year's worth of work**: khối lượng công việc hoặc công sức của cả năm
+- **months' worth of savings**: khoản tiết kiệm tương ứng nhiều tháng
+
+### Synonyms
+
+- **savings accumulated over three months** /ˈseɪ.vɪŋz əˈkjuː.mjə.leɪ.tɪd ˈoʊ.vɚ θriː mʌnθs/ _(noun phrase)_: tiền tích lũy được trong ba tháng; rõ nghĩa về thời gian tích lũy
+- **three months of living expenses** /θriː mʌnθs əv ˈlɪv.ɪŋ ɪkˈspen.sɪz/ _(noun phrase)_: chi phí sinh hoạt trong ba tháng; rõ nghĩa về nhu cầu chi tiêu
+- **nest egg** /ˈnest ˌeɡ/ _(noun, informal)_: khoản tiền dành dụm, thường để dùng về lâu dài
+
+### Word family
+
+These are **related forms and constructions**, rather than a conventional word family for the full phrase:
+
+- **worth** /wɝːθ/ _(noun/preposition-like adjective)_: giá trị; đáng giá; tương đương giá trị.  
+  _Example:_ We bought a week's worth of groceries. → Chúng tôi mua lượng thực phẩm đủ dùng trong một tuần.
+- **save** /seɪv/ _(verb)_: tiết kiệm, dành dụm.  
+  _Example:_ They save part of every paycheck. → Họ dành dụm một phần tiền lương mỗi kỳ.
+- **savings** /ˈseɪ.vɪŋz/ _(plural noun)_: tiền tiết kiệm; khoản dành dụm.  
+  _Example:_ Their savings helped them through a difficult year. → Tiền tiết kiệm giúp họ vượt qua một năm khó khăn.
+
+### Notes
+
+Write **`a month's worth`** (one month) but **`two months' worth`** (plural months). Avoid interpreting `three months' worth of savings` automatically as money that will last three months: if you mean that, say `enough savings to cover three months of expenses`. By itself, `worth of savings` lacks the measure and sounds incomplete.
+
+---
+
+## 987. Take time off work /teɪk taɪm ɔːf wɝːk/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** xin nghỉ làm, nghỉ làm một thời gian; dành thời gian nghỉ khỏi công việc để nghỉ ngơi hoặc giải quyết việc cá nhân; nghỉ phép (khi được phép nghỉ theo quy định).
+
+### Usage
+
+`Take time off work` means not working during a period when you normally would, whether for rest, a holiday, health, or family responsibilities. It does **not** automatically mean the leave is paid, officially approved, or long. You can `take a day off`, `take a week off work`, or `take some time off`. In daily conversation, `take time off` is often enough when the work context is clear.
+
+Common structures:
+
+- `take + period + off work`: nghỉ làm trong bao lâu
+- `take time off work to + verb`: nghỉ làm để làm gì
+- `take time off for + noun`: nghỉ làm vì một việc nào đó
+- `ask for/request time off`: xin nghỉ phép/nghỉ làm
+
+### Examples
+
+1. **I need to take two days off work to look after my mother.**  
+   → Tôi cần xin nghỉ làm hai ngày để chăm sóc mẹ.
+2. **She took some time off after having her baby.**  
+   → Cô ấy nghỉ làm một thời gian sau khi sinh em bé.
+3. **Can you take Friday off work?**  
+   → Thứ Sáu bạn có xin nghỉ làm được không?
+
+### Common collocations
+
+- **take a day off work**: nghỉ làm một ngày
+- **take a week off**: nghỉ một tuần
+- **take time off to recover**: nghỉ làm để hồi phục
+- **paid time off (PTO)**: thời gian nghỉ có hưởng lương
+
+### Synonyms
+
+- **take leave** /teɪk liːv/ _(verb phrase)_: nghỉ phép, nghỉ theo chế độ; trang trọng hơn
+- **have a day off** /hæv ə deɪ ɔːf/ _(verb phrase)_: có một ngày nghỉ; không nhất thiết do chủ động xin
+- **take a break from work** /teɪk ə breɪk frəm wɝːk/ _(verb phrase)_: tạm nghỉ công việc, ngắt quãng công việc
+
+### Word family
+
+These are **related expressions** built from `time` and `off`:
+
+- **time off** /taɪm ɔːf/ _(noun phrase)_: thời gian nghỉ làm/nghỉ học.  
+  _Example:_ I have some time off next week. → Tuần tới tôi có vài ngày nghỉ.
+- **day off** /deɪ ɔːf/ _(countable noun phrase)_: ngày nghỉ.  
+  _Example:_ Monday is my day off. → Thứ Hai là ngày nghỉ của tôi.
+- **leave** /liːv/ _(noun)_: kỳ nghỉ phép hoặc thời gian được cho nghỉ.  
+  _Example:_ He is on parental leave. → Anh ấy đang nghỉ theo chế độ chăm sóc con.
+
+### Notes
+
+`Take time off work` refers to **time away from the job**. `Get off work` usually means **tan làm** at the end of a shift, e.g. `I get off work at six` → Tôi tan làm lúc sáu giờ. `Take off` by itself has many other meanings, including cất cánh, cởi đồ, and phát triển nhanh.
+
+---
+
+## 988. Let alone + noun / number / phrase / clause /ˌlet əˈloʊn/
+
+- **Part of speech:** fixed expression / conjunction-like phrase
+- **Vietnamese meaning:** huống chi, nói gì đến; chứ đừng nói đến; còn chưa ... thì làm sao ... (dùng để nhấn mạnh một điều còn khó đạt được hoặc còn khó tin hơn điều vừa nêu).
+
+### Usage
+
+`Let alone` introduces a second idea that is **even more difficult, extreme, or unlikely** than the first. It commonly follows a negative statement, although other contexts exist. It can be followed by **a number, noun phrase, verb phrase, or clause**; it is not specifically a construction for numbers. The two compared items should be logically parallel.
+
+Common structures:
+
+- `can't afford A, let alone B`: A còn không đủ khả năng chi trả, huống chi B
+- `can't + verb + one, let alone + number`: một còn không làm nổi, huống chi nhiều hơn
+- `not even A, let alone B`: ngay cả A còn không, nói gì đến B
+
+### Examples
+
+1. **I can't afford one day off work, let alone a whole week.**  
+   → Tôi còn không thể nghỉ làm một ngày, huống chi nghỉ cả tuần.
+2. **They can barely afford one child, let alone three.**  
+   → Nuôi một đứa con họ còn chật vật, huống chi ba đứa.
+3. **He doesn't even have a driver's license, let alone a car.**  
+   → Anh ấy còn chẳng có bằng lái xe, nói gì đến ô tô.
+
+### Common collocations
+
+- **let alone two or three**: huống chi hai hoặc ba
+- **let alone a family**: huống chi cả một gia đình
+- **let alone afford it**: huống chi có đủ tiền để mua/trả cho việc đó
+
+### Synonyms
+
+- **much less** /ˌmʌtʃ ˈles/ _(expression)_: huống chi, nói gì đến; rất gần nghĩa
+- **never mind** /ˌnev.ɚ ˈmaɪnd/ _(expression, in this use)_: nói gì đến, huống chi; thường thân mật
+- **not to mention** /ˌnɑːt tə ˈmen.ʃən/ _(expression)_: chưa kể đến; không phải lúc nào cũng diễn tả mức độ khó tăng dần
+
+### Word family
+
+The full phrase has **no conventional derivational word family**; these are useful related expressions:
+
+- **let alone** /ˌlet əˈloʊn/ _(expression)_: huống chi.  
+  _Example:_ I can't run a kilometer, let alone a marathon. → Một cây số tôi còn chạy không nổi, huống chi cả cuộc marathon.
+- **leave alone** /liːv əˈloʊn/ _(verb phrase)_: để yên, không làm phiền/đụng vào.  
+  _Example:_ Please leave him alone. → Làm ơn để anh ấy yên.
+- **much less** /ˌmʌtʃ ˈles/ _(expression)_: huống chi, nói gì đến.  
+  _Example:_ She can't pay the rent, much less buy a house. → Tiền thuê nhà cô ấy còn không trả nổi, huống chi mua nhà.
+
+### Notes
+
+Do not confuse `let alone` (huống chi) with `leave me alone` (để tôi yên) or `let someone alone` (để ai yên, ít thông dụng hơn). `Let alone + number` is natural **only when the number refers to something understood from the first clause**: `I couldn't feed one child, let alone three [children]`.
+
+---
+
+## 989. Never mind + noun / number / clause /ˌnev.ɚ ˈmaɪnd/
+
+- **Part of speech:** fixed expression / discourse marker
+- **Vietnamese meaning:** huống chi, nói gì đến (khi so sánh với điều còn khó hơn); thôi bỏ đi, không cần bận tâm nữa; không sao đâu, đừng lo (để trấn an hoặc rút lại điều vừa nói).
+
+### Usage
+
+`Never mind` has **two important uses**. First, like `let alone`, it may emphasize that the next thing is even less realistic or harder to achieve, including when followed by a number. Second, as a standalone response (`Never mind!`), it often means **“Thôi, khỏi cần”** or **“Không sao đâu”**, depending on the situation and tone. It is written as **two words**.
+
+Common structures:
+
+- `can't do A, never mind B`: A còn không làm được, huống chi B
+- `never mind + number`: huống chi [số lượng lớn hơn, dễ ngầm hiểu]
+- `Never mind. I found it.`: Thôi khỏi, tôi tìm thấy rồi.
+- `Never mind what + clause`: đừng bận tâm đến chuyện...
+
+### Examples
+
+1. **We can barely pay for one ticket, never mind four.**  
+   → Một vé chúng tôi còn khó trả nổi, huống chi bốn vé.
+2. **“Do you still need help?” “Never mind, I've worked it out.”**  
+   → “Bạn còn cần giúp không?” “Thôi khỏi, tôi tự giải quyết được rồi.”
+3. **Never mind what other people think; focus on what matters to you.**  
+   → Đừng quá bận tâm người khác nghĩ gì; hãy tập trung vào điều quan trọng đối với bạn.
+
+### Common collocations
+
+- **never mind two or three**: huống chi hai, ba (người/vật đã được nhắc đến)
+- **oh, never mind**: à thôi, bỏ đi / không sao đâu
+- **never mind that**: thôi đừng nói đến chuyện đó nữa
+- **never mind the details**: không cần bận tâm đến tiểu tiết
+
+### Synonyms
+
+- **let alone** /ˌlet əˈloʊn/ _(expression)_: huống chi; dùng cho nghĩa so sánh
+- **forget it** /fɚˈɡet ɪt/ _(expression)_: thôi bỏ đi; tùy giọng có thể nghe khó chịu
+- **don't worry about it** /doʊnt ˈwɝː.i əˈbaʊt ɪt/ _(expression)_: không sao đâu, đừng lo
+
+### Word family
+
+The phrase has **no standard derivational word family**; these are closely related expressions:
+
+- **never mind** /ˌnev.ɚ ˈmaɪnd/ _(expression)_: huống chi; thôi khỏi; không sao.  
+  _Example:_ Never mind, I don't need a ride anymore. → Thôi khỏi, tôi không cần đi nhờ xe nữa.
+- **mind** /maɪnd/ _(verb)_: phiền, bận tâm; chú ý.  
+  _Example:_ Do you mind if I open the window? → Bạn có phiền nếu tôi mở cửa sổ không?
+- **mindful** /ˈmaɪnd.fəl/ _(adjective)_: lưu tâm, ý thức rõ.  
+  _Example:_ Be mindful of your spending. → Hãy để ý đến việc chi tiêu của mình.
+
+### Notes
+
+**Spelling correction:** `nerver mind` → **`never mind`**. `Never mind three` and `let alone three` may be interchangeable in a comparison, but **`Never mind!` as a reply does not mean `Let alone!`**. In spoken conversation, the tone determines whether `never mind` is reassuring or dismissive.
+
+---
+
+## 990. Stick up (for sb) /stɪk ʌp/
+
+- **Part of speech:** phrasal verb; transitive phrasal verb in `stick sb up`
+- **Vietnamese meaning:** nhô lên, dựng đứng, chĩa lên (tóc, vật); lên tiếng bênh vực, bảo vệ ai (`stick up for sb`); chĩa vũ khí để cướp ai, cướp có vũ trang (`stick sb up`, chủ yếu tiếng Anh-Mỹ).
+
+### Usage
+
+`Stick up` **by itself** most commonly means **to project upward** or stand out vertically: `His hair sticks up.` To mean **defend or support someone**, you need the preposition **`for`**: `stick up for somebody`. In another separate use, `stick somebody up` means to rob someone by threatening them, typically with a weapon. The different grammatical patterns change the meaning dramatically.
+
+Common structures:
+
+- `sth sticks up`: thứ gì nhô/dựng lên
+- `stick up out of/from + place`: nhô lên khỏi một chỗ
+- `stick up for + sb/sth`: lên tiếng bênh vực ai/điều gì
+- `stick sb up`: dùng vũ khí uy hiếp để cướp ai
+- `a stick-up` _(noun)_: một vụ cướp có vũ trang (thân mật)
+
+### Examples
+
+1. **Your hair is sticking up at the back.**  
+   → Tóc phía sau đầu bạn đang vểnh lên kìa.
+2. **She always sticks up for her younger brother when people are unfair to him.**  
+   → Cô ấy luôn lên tiếng bênh vực em trai khi mọi người đối xử bất công với em.
+3. **The robber tried to stick up a convenience store.**  
+   → Tên cướp định dùng vũ khí đe dọa để cướp một cửa hàng tiện lợi.
+
+### Common collocations
+
+- **hair sticking up**: tóc dựng lên, tóc vểnh lên
+- **stick up for yourself**: tự đứng ra bảo vệ, bênh vực bản thân
+- **stick up for a friend**: lên tiếng bênh vực bạn bè
+- **a convenience-store stick-up**: vụ cướp có vũ trang tại cửa hàng tiện lợi
+
+### Synonyms
+
+- **protrude** /proʊˈtruːd/ _(verb)_: nhô ra; trang trọng hơn `stick up`
+- **defend** /dɪˈfend/ _(verb)_: bảo vệ, bênh vực; tương đương `stick up for` trong nhiều ngữ cảnh
+- **rob** /rɑːb/ _(verb)_: cướp; rộng hơn và không nhất thiết bằng vũ khí
+
+### Word family
+
+These are **related phrasal expressions**, rather than morphological derivatives:
+
+- **stick** /stɪk/ _(verb)_: dính, gắn, đâm/chọc; nhiều nghĩa khác.  
+  _Example:_ The note stuck to the fridge. → Tờ giấy ghi chú dính trên tủ lạnh.
+- **stick up for** /stɪk ʌp fɔːr/ _(phrasal verb)_: lên tiếng bảo vệ, bênh vực.  
+  _Example:_ You should stick up for yourself. → Bạn nên biết lên tiếng bảo vệ bản thân.
+- **stick-up** /ˈstɪk.ʌp/ _(countable noun, informal)_: vụ cướp có vũ trang.  
+  _Example:_ The police investigated a stick-up at the store. → Cảnh sát điều tra vụ cướp có vũ trang tại cửa hàng.
+
+### Notes
+
+Do **not** say `stick up someone` when you mean *bênh vực ai*; say `stick up **for** someone`. `Stick up` also differs from `stand up` (đứng dậy) and `stand up for someone` (đứng ra bảo vệ ai); `stand up for` is often a natural alternative to `stick up for`.
+
+---
+
+## 991. All day /ˌɔːl ˈdeɪ/
+
+- **Part of speech:** adverbial time phrase
+- **Vietnamese meaning:** cả ngày, suốt ngày; trong phần lớn hoặc toàn bộ thời gian ban ngày; suốt từ sáng đến tối (thường nói nhấn mạnh, không nhất thiết đúng từng phút).
+
+### Usage
+
+`All day` describes an activity or situation continuing for most or all of a day. It can emphasize duration or the speaker's frustration, depending on context. Unlike `every day`, it refers to **the length of time within a day**, not frequency across multiple days. `All day long` adds emphasis; `the whole day` has a closely related meaning.
+
+Common structures:
+
+- `work/study/wait + all day`: làm việc/học/chờ cả ngày
+- `all day long`: suốt cả ngày, nhấn mạnh hơn
+- `spend all day + V-ing`: dành cả ngày làm gì
+- `all day and all night`: suốt ngày đêm
+
+### Examples
+
+1. **I've been working on this report all day.**  
+   → Tôi làm bản báo cáo này suốt cả ngày nay.
+2. **The baby cried all day, so we barely got any rest.**  
+   → Em bé khóc suốt ngày nên chúng tôi hầu như chẳng được nghỉ ngơi.
+3. **I don't want to sit in front of a screen all day.**  
+   → Tôi không muốn ngồi trước màn hình suốt cả ngày.
+
+### Common collocations
+
+- **work all day**: làm việc cả ngày
+- **stay home all day**: ở nhà cả ngày
+- **all day long**: suốt cả ngày
+- **spend all day doing sth**: dành cả ngày làm gì
+
+### Synonyms
+
+- **the whole day** /ðə hoʊl deɪ/ _(noun phrase used adverbially)_: cả ngày
+- **throughout the day** /θruːˈaʊt ðə deɪ/ _(adverbial phrase)_: trong suốt ngày, ở nhiều thời điểm trong ngày
+- **from morning till night** /frəm ˈmɔːr.nɪŋ tɪl naɪt/ _(phrase)_: từ sáng đến tối
+
+### Word family
+
+These are **related time expressions**:
+
+- **daylong** /ˈdeɪ.lɔːŋ/ _(adjective)_: kéo dài cả ngày.  
+  _Example:_ They attended a daylong workshop. → Họ tham dự buổi tập huấn kéo dài cả ngày.
+- **daily** /ˈdeɪ.li/ _(adjective/adverb)_: hằng ngày; mỗi ngày.  
+  _Example:_ She goes for a daily walk. → Cô ấy đi bộ mỗi ngày.
+- **daytime** /ˈdeɪ.taɪm/ _(noun/adjective)_: ban ngày; thuộc về ban ngày.  
+  _Example:_ Daytime temperatures are higher. → Nhiệt độ ban ngày cao hơn.
+
+### Notes
+
+`All day` = **cả ngày hôm đó**; `every day` = **ngày nào cũng**. Compare `I study all day on Sundays` (Chủ nhật nào tôi cũng học cả ngày) and `I study every day` (Tôi học mỗi ngày). `All day` does not require `for`: `I waited all day` is more natural than `I waited for all day`.
+
+---
+
+## 992. Oath /oʊθ/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** lời thề, lời tuyên thệ trang trọng; lời cam kết thiêng liêng hoặc có tính ràng buộc đạo đức/pháp lý; lời thề sẽ nói sự thật (ở tòa); lời chửi thề (nghĩa cũ hoặc trang trọng, ít gặp hơn).
+
+### Usage
+
+`Oath` is a **serious, formal promise**, often involving a ceremony, a legal duty, or a deeply held belief. A witness may give evidence **under oath**, meaning they have formally promised to tell the truth. A doctor or official may `take an oath`. The word can also refer to a profane expression, but that use is much less common than the solemn-promise sense.
+
+Common structures:
+
+- `take/swear an oath`: tuyên thệ, thề một cách trang trọng
+- `under oath`: sau khi đã tuyên thệ, có trách nhiệm nói sự thật
+- `an oath of office`: lời tuyên thệ khi nhậm chức
+- `break/violate an oath`: thất hứa, vi phạm lời thề
+- `an oath to + verb`: lời thề sẽ làm gì
+
+### Examples
+
+1. **The witness promised to tell the truth under oath.**  
+   → Nhân chứng đã tuyên thệ sẽ nói sự thật trước tòa.
+2. **The president took the oath of office.**  
+   → Tổng thống tuyên thệ nhậm chức.
+3. **She made an oath never to betray her friends.**  
+   → Cô ấy thề sẽ không bao giờ phản bội bạn bè.
+
+### Common collocations
+
+- **take an oath**: tuyên thệ
+- **under oath**: đang chịu sự ràng buộc của lời tuyên thệ
+- **oath of office**: lời tuyên thệ nhậm chức
+- **break an oath**: phá bỏ lời thề
+
+### Synonyms
+
+- **vow** /vaʊ/ _(noun/verb)_: lời thề, lời nguyện; có thể mang tính cá nhân và cảm xúc hơn
+- **pledge** /pledʒ/ _(noun/verb)_: lời cam kết; cũng dùng trong chính trị hoặc các chiến dịch
+- **solemn promise** /ˈsɑː.ləm ˈprɑː.mɪs/ _(noun phrase)_: lời hứa trang trọng, nghiêm túc
+
+### Word family
+
+- **oath** /oʊθ/ _(noun)_: lời thề, lời tuyên thệ.  
+  _Example:_ He kept his oath despite the pressure. → Anh ấy vẫn giữ lời thề dù chịu nhiều áp lực.
+- **oaths** /oʊðz/ _(plural noun)_: những lời thề/lời tuyên thệ.  
+  _Example:_ The two officials took their oaths. → Hai quan chức đã tuyên thệ.
+- **oath-taking** /ˈoʊθ ˌteɪ.kɪŋ/ _(noun/adjective)_: việc tuyên thệ; thuộc lễ tuyên thệ.  
+  _Example:_ The oath-taking ceremony began at noon. → Buổi lễ tuyên thệ bắt đầu lúc trưa.
+
+### Notes
+
+The plural `oaths` is usually pronounced /oʊðz/ in American English. `Swear` can mean **thề** or **chửi thề**; `oath` is most often the noun for a **solemn promise**, not an everyday swear word. `Under oath` has a specifically legal or official force, unlike `I promise`.
+
+---
+
+## 993. Want some company /wɑːnt səm ˈkʌm.pə.ni/
+
+- **Part of speech:** conversational verb phrase / question pattern
+- **Vietnamese meaning:** muốn có người ở bên cho đỡ buồn; muốn có người ngồi cùng, đi cùng, trò chuyện cùng; muốn có người bầu bạn; muốn được ai đó đi cùng hoặc ở cùng mình.
+
+### Usage
+
+In `Do you want some company?`, **`company` means companionship** (sự bầu bạn), **not a business** (công ty). The speaker is offering to stay with someone, join them, or accompany them. The phrase can sound warm and supportive or simply friendly, depending on the context. `I could use some company` means the speaker would appreciate not being alone.
+
+Common structures:
+
+- `Do you want some company?`: Bạn có muốn có người ngồi/đi cùng không?
+- `Want some company?`: Có muốn mình ở cùng/đi cùng không? (thân mật)
+- `I could use some company`: Tôi cũng muốn có người bầu bạn một chút
+- `keep sb company`: ở bên/đi cùng cho ai đỡ buồn
+- `enjoy sb's company`: thích được ở bên ai
+
+### Examples
+
+1. **“I'm going for a walk.” “Want some company?”**  
+   → “Mình định đi dạo.” “Có muốn mình đi cùng không?”
+2. **She looked lonely, so I asked if she wanted some company.**  
+   → Thấy cô ấy có vẻ cô đơn nên tôi hỏi cô ấy có muốn có người ngồi cùng không.
+3. **I don't feel like being alone tonight. I could use some company.**  
+   → Tối nay tôi không muốn ở một mình. Có ai đó ở bên thì tốt quá.
+
+### Common collocations
+
+- **want some company**: muốn có người bầu bạn/đi cùng
+- **keep someone company**: ở bên ai cho đỡ buồn
+- **enjoy someone's company**: thích ở bên ai
+- **good company**: người bạn đồng hành dễ mến; sự hiện diện dễ chịu
+
+### Synonyms
+
+- **want someone to join you** /wɑːnt ˈsʌm.wʌn tə dʒɔɪn juː/ _(verb phrase)_: muốn ai đó tham gia hoặc đi cùng
+- **want some companionship** /wɑːnt səm kəmˈpæn.jən.ʃɪp/ _(verb phrase)_: muốn có người bầu bạn; trang trọng hơn
+- **not want to be alone** /nɑːt wɑːnt tə bi əˈloʊn/ _(verb phrase)_: không muốn ở một mình
+
+### Word family
+
+- **company** /ˈkʌm.pə.ni/ _(uncountable noun here)_: sự bầu bạn; người ở cùng.  
+  _Example:_ Thanks for the company. → Cảm ơn vì đã ở bên mình nhé.
+- **companion** /kəmˈpæn.jən/ _(countable noun)_: bạn đồng hành, người bầu bạn.  
+  _Example:_ He was a wonderful travel companion. → Anh ấy là một người bạn đồng hành tuyệt vời trong chuyến đi.
+- **companionship** /kəmˈpæn.jən.ʃɪp/ _(uncountable noun)_: sự bầu bạn, tình bạn đồng hành.  
+  _Example:_ Many older adults value companionship. → Nhiều người lớn tuổi rất coi trọng việc có người bầu bạn.
+
+### Notes
+
+`Some company` is normally **uncountable**, so do not use `a company` to mean *người bầu bạn*. `A company` usually means **một công ty/doanh nghiệp**. `Want some company?` is an abbreviated spoken question equivalent to `Do you want some company?`. It is not necessarily romantic.
+
+---
+
+## 994. Break up /breɪk ʌp/
+
+- **Part of speech:** intransitive and transitive phrasal verb; related noun `breakup`
+- **Vietnamese meaning:** chia tay, chấm dứt mối quan hệ tình cảm; tan rã, giải tán hoặc chia thành những nhóm/phần nhỏ; làm tan/giải tán một đám đông hay cuộc ẩu đả; vỡ ra, tách thành từng mảnh; tín hiệu âm thanh/hình ảnh bị ngắt quãng; nghỉ học/kết thúc kỳ học (một số cách dùng trong tiếng Anh-Anh).
+
+### Usage
+
+`Break up` is most often heard in daily conversation when a **romantic relationship ends**: `They broke up`. If you want to name the partner, use `break up with + person`. The phrase also describes groups splitting, crowds dispersing, objects being divided, and calls becoming unclear. As a transitive verb it is **separable** in some meanings: `break up a fight` / `break a fight up`.
+
+Common structures:
+
+- `break up (with sb)`: chia tay (với ai)
+- `break up after + period`: chia tay sau một khoảng thời gian
+- `break sth up`: chia nhỏ/làm tan rã thứ gì
+- `break up a fight`: can ngăn, giải tán một vụ ẩu đả
+- `the signal/voice is breaking up`: tín hiệu/giọng nói bị chập chờn, đứt quãng
+- `a breakup` _(noun)_: cuộc chia tay, sự tan vỡ
+
+### Examples
+
+1. **They broke up after dating for three years.**  
+   → Họ chia tay sau ba năm hẹn hò.
+2. **The teacher broke up the fight before anyone got hurt.**  
+   → Giáo viên can ngăn vụ đánh nhau trước khi có ai bị thương.
+3. **You're breaking up. Could you say that again?**  
+   → Tiếng bạn đang bị ngắt quãng. Bạn nói lại được không?
+
+### Common collocations
+
+- **break up with your boyfriend/girlfriend**: chia tay bạn trai/bạn gái
+- **a painful breakup**: một cuộc chia tay đau lòng
+- **break up a fight**: can ngăn một vụ đánh nhau
+- **break up into smaller groups**: chia thành những nhóm nhỏ hơn
+
+### Synonyms
+
+- **split up** /splɪt ʌp/ _(phrasal verb)_: chia tay; tách ra; gần nghĩa trong chuyện tình cảm và nhóm người
+- **separate** /ˈsep.ə.reɪt/ _(verb)_: tách ra, chia tách; rộng hơn, có thể không phải chia tay tình cảm
+- **end a relationship** /end ə rɪˈleɪ.ʃən.ʃɪp/ _(verb phrase)_: chấm dứt một mối quan hệ; cách diễn đạt rõ nghĩa
+
+### Word family
+
+- **break** /breɪk/ _(verb/noun)_: làm vỡ, hỏng; quãng nghỉ.  
+  _Example:_ I accidentally broke my phone screen. → Tôi vô tình làm vỡ màn hình điện thoại.
+- **breakup** /ˈbreɪk.ʌp/ _(countable noun)_: cuộc chia tay; sự tan rã.  
+  _Example:_ The breakup was difficult for both of them. → Cuộc chia tay khiến cả hai đều rất đau lòng.
+- **broken up** /ˌbroʊ.kən ˈʌp/ _(past participle/adjective phrase)_: đã chia tay/đã bị chia nhỏ hoặc tan rã.  
+  _Example:_ The large group was broken up into smaller teams. → Nhóm lớn được chia thành các đội nhỏ hơn.
+
+### Notes
+
+The verb is **two words**: `break up`, `breaks up`, `broke up`, `broken up`. The noun is usually **one word**: `a breakup`. Compare `We broke up` (Chúng tôi chia tay) with `We took a break` (Chúng tôi tạm nghỉ); a **break** in a relationship may be temporary, whereas a **breakup** means the relationship ended. Do not say `break up someone` for ending a relationship; say `break up with someone`.
