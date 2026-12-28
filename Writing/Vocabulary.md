@@ -56576,3 +56576,493 @@ Common structures:
 ### Notes
 
 The verb is **two words**: `break up`, `breaks up`, `broke up`, `broken up`. The noun is usually **one word**: `a breakup`. Compare `We broke up` (Chúng tôi chia tay) with `We took a break` (Chúng tôi tạm nghỉ); a **break** in a relationship may be temporary, whereas a **breakup** means the relationship ended. Do not say `break up someone` for ending a relationship; say `break up with someone`.
+
+---
+
+## 995. Come over /kʌm ˈoʊ.vɚ/
+
+- **Part of speech:** intransitive phrasal verb
+- **Vietnamese meaning:** ghé qua, sang chơi (thường là đến nhà hoặc nơi người nói đang ở); đi/tiến lại gần phía người nói; (cảm xúc, cảm giác) bất chợt tràn đến, bao trùm lấy ai. Trong `come over as`, nghĩa là tạo cho người khác ấn tượng rằng mình có đặc điểm nào đó.
+
+### Usage
+
+`Come over` most often means **to visit someone at their home or another place where they are**, usually in a friendly, informal context. The person who travels is the subject of `come over`.
+
+Common structures:
+
+- `come over`: ghé qua, sang chơi (khi địa điểm đã rõ trong ngữ cảnh)
+- `come over to + someone's place/house`: sang nhà ai
+- `come over for + dinner/coffee/a chat`: ghé qua để ăn tối/uống cà phê/trò chuyện
+- `come over here / come over to me`: lại đây/tiến về phía tôi
+- `a feeling came over + someone`: một cảm giác bất chợt tràn đến với ai
+- `come over as + adjective/noun` (especially BrE): tạo ấn tượng là ...
+
+Unlike `invite someone over`, `come over` describes **the visitor's action**, not the host's invitation.
+
+### Examples
+
+1. **Why don't you come over for dinner on Saturday?**  
+   → Hay là thứ Bảy này cậu sang nhà mình ăn tối nhé?
+2. **She came over to my place after work, and we talked for hours.**  
+   → Tan làm, cô ấy ghé nhà tôi rồi chúng tôi trò chuyện suốt mấy tiếng.
+3. **Come over here and look at this photo.**  
+   → Lại đây xem tấm ảnh này đi.
+4. **A sudden feeling of sadness came over me.**  
+   → Một nỗi buồn bất chợt tràn ngập trong tôi.
+
+### Common collocations
+
+- **come over tonight / tomorrow**: tối nay/ngày mai ghé qua
+- **come over to my house / my place**: sang nhà tôi
+- **come over for dinner / a drink / a chat**: ghé qua ăn tối/uống gì đó/trò chuyện
+- **come over here**: lại đây
+- **a feeling of relief came over someone**: cảm giác nhẹ nhõm bỗng tràn đến với ai
+
+### Synonyms
+
+- **drop by** /drɑːp baɪ/ _(phrasal verb)_: ghé qua, thường trong thời gian ngắn và không quá trang trọng
+- **stop by** /stɑːp baɪ/ _(phrasal verb)_: tạt qua, ghé qua (thường ngắn)
+- **visit** /ˈvɪz.ɪt/ _(verb)_: đến thăm; rộng và trang trọng hơn một chút
+- **come round / come around** /kʌm raʊnd/ /kʌm əˈraʊnd/ _(phrasal verb)_: ghé chơi, đến nhà ai (đặc biệt `come round` trong tiếng Anh-Anh)
+
+### Word family
+
+`Come over` is a phrasal verb; the expressions below are **related forms and phrasal verbs**, not all members of a traditional derivational word family.
+
+- **come** /kʌm/ _(verb)_: đến; `come–came–come`.  
+  _Example:_ Come and sit next to me. → Lại đây ngồi cạnh tôi nhé.
+- **come by** /kʌm baɪ/ _(phrasal verb)_: ghé qua; cũng có nghĩa kiếm được, có được thứ gì.  
+  _Example:_ Come by whenever you have time. → Cứ ghé qua khi nào cậu rảnh nhé.
+- **come over as** /kʌm ˈoʊ.vɚ æz/ _(phrasal verb)_: tạo ấn tượng là, có vẻ là.  
+  _Example:_ He comes over as a kind person. → Anh ấy tạo ấn tượng là một người tốt bụng.
+
+### Notes
+
+`Can you come over?` often implies **“Cậu sang nhà mình được không?”** if both people know the location. `Come over to my place` is natural; avoid `come over my place` when you mean “sang nhà tôi”. `Come over` is not necessarily a short visit: someone can come over and stay all evening. In the emotional meaning, `come over` does **not** mean visiting: `A strange feeling came over me` = “Một cảm giác lạ bất chợt tràn đến với tôi.”
+
+---
+
+## 996. Invite someone over /ɪnˈvaɪt ˈsʌm.wʌn ˈoʊ.vɚ/
+
+- **Part of speech:** transitive phrasal verb (`invite + object + over`)
+- **Vietnamese meaning:** mời ai đến nhà chơi, sang nhà ăn uống hoặc gặp gỡ; mời ai ghé qua nơi mình đang ở để tham gia một hoạt động thân mật.
+
+### Usage
+
+`Invite someone over` means **to ask someone to come to your home or another place you are hosting at**. It emphasizes the **host's invitation**, while `come over` emphasizes the **guest's visit**.
+
+Common structures:
+
+- `invite + someone + over`: mời ai sang chơi
+- `invite + someone + over for + dinner/coffee`: mời ai đến ăn tối/uống cà phê
+- `invite + someone + over to + someone's place`: mời ai đến nhà ai
+- `invite + someone + over to + verb`: mời ai đến để làm gì
+- `be invited over`: được mời sang chơi
+
+This phrasal verb is **separable**: `invite your friends over` and `invite them over` are natural. When the object is a pronoun, place it between `invite` and `over`.
+
+### Examples
+
+1. **We're thinking of inviting a few friends over for dinner.**  
+   → Chúng tôi đang tính mời vài người bạn sang nhà ăn tối.
+2. **She invited me over to watch a movie.**  
+   → Cô ấy mời tôi sang nhà xem phim.
+3. **Why don't you invite your parents over this weekend?**  
+   → Sao cuối tuần này cậu không mời bố mẹ đến nhà chơi?
+4. **They invited us over, but we couldn't make it.**  
+   → Họ mời chúng tôi sang chơi, nhưng chúng tôi không đến được.
+
+### Common collocations
+
+- **invite friends / family over**: mời bạn bè/gia đình đến nhà chơi
+- **invite someone over for dinner**: mời ai sang nhà ăn tối
+- **invite someone over for coffee**: mời ai sang nhà uống cà phê
+- **invite someone over to watch a film**: mời ai sang nhà xem phim
+- **invite the neighbors over**: mời hàng xóm sang chơi
+
+### Synonyms
+
+- **ask someone over** /æsk ˈsʌm.wʌn ˈoʊ.vɚ/ _(verb phrase)_: mời ai sang chơi; thân mật hơn
+- **have someone over** /hæv ˈsʌm.wʌn ˈoʊ.vɚ/ _(verb phrase)_: đón/tiếp ai đến nhà chơi, có khách đến nhà
+- **invite someone round** /ɪnˈvaɪt ˈsʌm.wʌn raʊnd/ _(verb phrase, BrE)_: mời ai sang nhà chơi
+- **invite someone to your home** /ɪnˈvaɪt ˈsʌm.wʌn tə jʊr hoʊm/ _(verb phrase)_: mời ai đến nhà; cách nói trực tiếp, rõ nghĩa
+
+### Word family
+
+- **invite** /ɪnˈvaɪt/ _(verb)_: mời, ngỏ lời mời.  
+  _Example:_ I invited her to my birthday party. → Tôi đã mời cô ấy đến dự sinh nhật.
+- **invitation** /ˌɪn.vɪˈteɪ.ʃən/ _(noun)_: lời mời, giấy mời.  
+  _Example:_ Thank you for the invitation. → Cảm ơn cậu vì lời mời.
+- **invitee** /ˌɪn.vaɪˈtiː/ _(noun)_: người được mời, khách mời (thường trong ngữ cảnh trang trọng).  
+  _Example:_ Each invitee received a confirmation email. → Mỗi người được mời đều nhận được email xác nhận.
+
+### Notes
+
+Compare: **`I invited her over`** = “Tôi mời cô ấy đến nhà chơi” (người mời thực hiện hành động); **`She came over`** = “Cô ấy đã sang chơi” (người đến thực hiện hành động). `Invite someone out` typically means inviting them on an outing, date, or meal **outside the home**. `Invite someone in` means inviting a person **inside** a building, often when they are already at the door. Use `invite her over`, not `invite over her`.
+
+---
+
+## 997. It's been ages / a while / a long time since + past simple /ɪts bɪn ˈeɪ.dʒɪz / ə waɪl / ə lɔːŋ taɪm sɪns/
+
+- **Part of speech:** fixed time-expression / present-perfect sentence pattern
+- **Vietnamese meaning:** đã lâu lắm rồi / đã một thời gian rồi kể từ lần cuối ...; lâu rồi không ...; đã khá lâu kể từ khi một sự việc xảy ra.
+
+### Usage
+
+Use **`It has been + time expression + since + clause`** to describe how much time has passed **since something last happened**. `It's` is short for **`It has`**, and `been` is its past participle.
+
+Main pattern:
+
+`It's been + ages / a while / a long time + since + subject + past-simple verb`
+
+- **`ages`**: rất lâu rồi, lâu lắm rồi; informal and often deliberately exaggerated
+- **`a while`**: một thời gian rồi, cũng lâu rồi; conversational and less emphatic
+- **`a long time`**: đã lâu rồi, một quãng thời gian dài; neutral and flexible
+
+Examples of equivalent meaning:
+
+- `It's been ages since I saw her.`
+- `It's been a long time since I last saw her.`
+- `I haven't seen her in ages.`
+
+The `since` clause often uses the **past simple** to identify a past event or the last occurrence of an activity. Present-perfect clauses after `since` can also occur in natural English, so the past-simple pattern is a highly useful default, **not the only grammatical possibility**.
+
+### Examples
+
+1. **It's been ages since we last saw each other.**  
+   → Lâu lắm rồi chúng ta mới gặp lại nhau / Đã lâu lắm rồi kể từ lần cuối chúng ta gặp nhau.
+2. **It's been a while since I talked to my old classmates.**  
+   → Đã một thời gian rồi tôi chưa trò chuyện với các bạn học cũ.
+3. **It's been a long time since we sat down and had a proper chat.**  
+   → Đã lâu lắm rồi chúng ta chưa ngồi xuống nói chuyện với nhau một cách tử tế, thoải mái.
+4. **It's been six months since I moved out of my parents' house.**  
+   → Đã sáu tháng trôi qua kể từ khi tôi dọn ra khỏi nhà bố mẹ.
+
+### Common collocations
+
+- **It's been ages since we last met**: lâu lắm rồi kể từ lần cuối chúng ta gặp nhau
+- **It's been a while since we talked**: cũng lâu rồi chúng ta chưa trò chuyện
+- **It's been a long time since I visited**: đã lâu rồi tôi chưa đến thăm
+- **It's been years since ...**: đã nhiều năm rồi kể từ khi ...
+- **It's been a while!**: lâu quá không gặp! (có thể dùng riêng trong lời chào)
+
+### Synonyms
+
+These are **equivalent or near-equivalent time expressions**, not single-word synonyms.
+
+- **I haven't ... in ages** /aɪ ˈhæv.ənt ... ɪn ˈeɪ.dʒɪz/ _(sentence pattern)_: đã lâu lắm rồi tôi chưa ...
+- **I haven't ... for a long time** /aɪ ˈhæv.ənt ... fɚ ə lɔːŋ taɪm/ _(sentence pattern)_: đã lâu rồi tôi chưa ...
+- **It's been quite some time since ...** /ɪts bɪn kwaɪt sʌm taɪm sɪns/ _(sentence pattern)_: cũng đã khá lâu kể từ khi ...
+- **Long time no see!** /ˌlɔːŋ taɪm noʊ ˈsiː/ _(informal greeting)_: lâu rồi không gặp!
+
+### Word family
+
+This is a **grammar pattern rather than an individual word**, so the following are useful related expressions.
+
+- **ages** /ˈeɪ.dʒɪz/ _(plural noun, informal time sense)_: lâu lắm, một quãng thời gian rất dài.  
+  _Example:_ I haven't been there for ages. → Lâu lắm rồi tôi chưa đến đó.
+- **a while** /ə waɪl/ _(noun phrase)_: một lúc, một khoảng thời gian.  
+  _Example:_ Let's stay here for a while. → Chúng ta ở đây thêm một lát nhé.
+- **since** /sɪns/ _(conjunction/preposition/adverb)_: kể từ khi, từ lúc; cũng có thể có nghĩa “vì”.  
+  _Example:_ I haven't seen him since graduation. → Tôi chưa gặp anh ấy kể từ khi tốt nghiệp.
+
+### Notes
+
+Do **not** say `It's been an ages` or `It's been long time`: use **`ages`** (no article), **`a while`**, or **`a long time`**. In `It's been ages since ...`, the `since` clause gives the **starting point**, whereas `for` introduces a **duration**, as in `I haven't seen her for years`. `It's been ages since I saw him` is very natural; `It's been ages since I've seen him` also occurs, particularly in conversational English. If the speaker is greeting someone, `It's been ages!` can stand alone.
+
+---
+
+## 998. Subject can't / couldn't help but + base verb /kænt / ˈkʊd.ənt help bət/
+
+- **Part of speech:** idiomatic verb pattern (`cannot/can't/could not/couldn't help but + bare infinitive`)
+- **Vietnamese meaning:** không thể không làm gì; không kìm được mà ...; chẳng thể ngăn bản thân khỏi việc ...; tự nhiên/bất giác ... (thường khi phản ứng trước một tình huống hoặc cảm xúc).
+
+### Usage
+
+**`Can't help but + base verb`** means that someone **cannot resist doing something** or feels an action or reaction is almost unavoidable. The verb after `but` is the **base form**, without `to` and without `-ing`.
+
+Structures:
+
+- `Subject + can't/cannot help but + V`: không thể không ... (hiện tại hoặc nhận định chung)
+- `Subject + couldn't/could not help but + V`: đã không thể kìm được mà ... (quá khứ)
+- `Subject + can't/couldn't help + V-ing`: cấu trúc tương đương, dùng dạng `-ing` và **không có `but`**
+
+Compare:
+
+- `I couldn't help but laugh.` = `I couldn't help laughing.` → Tôi không nhịn được cười.
+- `I can't help but wonder why ...` = `I can't help wondering why ...` → Tôi không khỏi tự hỏi tại sao ...
+
+This pattern is especially common with emotional, instinctive, or spontaneous reactions such as `laugh`, `smile`, `notice`, `feel`, `wonder`, and `think`.
+
+### Examples
+
+1. **I couldn't help but chuckle at his joke.**  
+   → Tôi không nhịn được mà bật cười khúc khích trước câu đùa của anh ấy.
+2. **When I saw her smile, I couldn't help but smile too.**  
+   → Khi thấy cô ấy mỉm cười, tôi cũng bất giác mỉm cười theo.
+3. **I can't help but wonder whether I made the right decision.**  
+   → Tôi không khỏi tự hỏi liệu mình đã đưa ra quyết định đúng hay chưa.
+4. **We couldn't help but feel sorry for the lost puppy.**  
+   → Chúng tôi không khỏi thấy thương chú chó con bị lạc.
+
+### Common collocations
+
+- **can't help but laugh / smile**: không nhịn được cười / bất giác mỉm cười
+- **can't help but notice**: không thể không nhận thấy
+- **can't help but wonder**: không khỏi tự hỏi
+- **can't help but feel**: không khỏi cảm thấy
+- **couldn't help but chuckle**: không nhịn được mà cười khúc khích
+
+### Synonyms
+
+- **can't resist + V-ing** /kænt rɪˈzɪst/ _(verb phrase)_: không cưỡng lại được việc làm gì; có thể bao hàm cám dỗ hoặc mong muốn
+- **can't stop + V-ing** /kænt stɑːp/ _(verb phrase)_: không thể ngừng làm gì; thường nhấn mạnh hành động đang tiếp diễn
+- **feel compelled to + V** /fiːl kəmˈpeld tə/ _(verb phrase)_: cảm thấy bị thôi thúc/buộc phải làm gì; mạnh và trang trọng hơn
+- **involuntarily** /ɪnˌvɑː.lənˈter.əl.i/ _(adverb)_: một cách không tự chủ; diễn đạt tính vô thức, không phải lúc nào cũng thay thế trực tiếp được
+
+### Word family
+
+The idiom is built around **`help`**, but the words below may have different meanings from the complete pattern.
+
+- **help** /help/ _(verb/noun)_: giúp đỡ; sự giúp đỡ.  
+  _Example:_ Can you help me carry this box? → Cậu giúp tôi bê chiếc hộp này được không?
+- **helpless** /ˈhelp.ləs/ _(adjective)_: bất lực, không thể tự xoay xở.  
+  _Example:_ I felt helpless when I saw the damage. → Tôi thấy bất lực khi chứng kiến thiệt hại đó.
+- **helplessly** /ˈhelp.ləs.li/ _(adverb)_: một cách bất lực.  
+  _Example:_ He watched helplessly as the bus drove away. → Anh ấy bất lực nhìn chiếc xe buýt chạy đi.
+
+### Notes
+
+Correct: **`I couldn't help but laugh`** and **`I couldn't help laughing`**. Incorrect for this meaning: `I couldn't help but laughing` or `I couldn't help but to laugh`. `Couldn't` is the past tense form of `can't` in these examples, but it can also express a hypothetical situation. The expression does **not** imply a literal physical inability: it often emphasizes a strong, natural emotional reaction. Do not confuse this idiom with the ordinary meaning of `help` (= hỗ trợ, giúp đỡ).
+
+---
+
+## 999. Time / space to myself /taɪm / speɪs tə maɪˈself/
+
+- **Part of speech:** noun phrase / idiomatic expression (`time/space + to + reflexive pronoun`)
+- **Vietnamese meaning:** **thời gian dành riêng cho bản thân, được ở một mình, không bị ai làm phiền** (`time to myself`); **không gian riêng, khoảng riêng tư chỉ dành cho mình** (`space to myself`).
+
+### Usage
+
+Use **`have/get/need/want some time to myself`** when you want or have time **alone**, away from other people's demands. Use **`have/need/want some space to myself`** when you want **privacy or a physical/personal space of your own**. The expression can sound gently firm without implying that you dislike other people.
+
+Common structures:
+
+- `have/get some time to myself`: có được chút thời gian riêng, được ở một mình một lúc
+- `need/want some time to myself`: cần/muốn chút thời gian cho riêng mình
+- `have/need some space to myself`: có/cần không gian riêng, không muốn bị làm phiền
+- `finally have the house/room to myself`: cuối cùng cũng có cả căn nhà/căn phòng cho riêng mình
+- `have something to oneself`: được dùng hoặc tận hưởng thứ gì mà không có người khác cùng tham gia
+
+The reflexive pronoun changes with the subject: `myself`, `yourself`, `herself`, `himself`, `ourselves`, `themselves`.
+
+### Examples
+
+1. **After a long day at work, I just want some time to myself.**  
+   → Sau một ngày làm việc dài, tôi chỉ muốn có chút thời gian ở một mình.
+2. **I love my family, but I still need some space to myself sometimes.**  
+   → Tôi yêu gia đình mình, nhưng đôi khi tôi vẫn cần có không gian riêng.
+3. **My roommates went out, so I finally had the apartment to myself.**  
+   → Các bạn cùng phòng ra ngoài, nên cuối cùng tôi cũng có cả căn hộ cho riêng mình.
+
+### Common collocations
+
+- **some quiet time to myself**: chút thời gian yên tĩnh ở một mình
+- **a little space to myself**: chút không gian riêng
+- **have the place to myself**: có cả nơi đó cho riêng mình
+- **enjoy some time to myself**: tận hưởng một chút thời gian riêng
+- **need time to unwind by myself**: cần thời gian ở một mình để thư giãn
+
+### Synonyms
+
+- **alone time** /əˈloʊn taɪm/ _(noun phrase)_: thời gian ở một mình; rất tự nhiên trong hội thoại
+- **personal space** /ˈpɝː.sən.əl speɪs/ _(noun phrase)_: không gian cá nhân; cũng có thể là khoảng cách cơ thể khi giao tiếp
+- **privacy** /ˈpraɪ.və.si/ _(noun)_: sự riêng tư, không bị người khác quan sát hoặc làm phiền
+- **time on my own** /taɪm ɑːn maɪ oʊn/ _(noun phrase)_: thời gian tự mình, không có người khác ở cùng
+
+### Word family
+
+This expression is built from common words rather than a single derivational word family:
+
+- **myself** /maɪˈself/ _(reflexive pronoun)_: chính tôi; bản thân tôi.  
+  _Example:_ I made dinner myself. → Chính tôi đã nấu bữa tối.
+- **personal** /ˈpɝː.sən.əl/ _(adjective)_: thuộc về cá nhân, riêng tư.  
+  _Example:_ Everyone needs personal space. → Ai cũng cần có không gian riêng.
+- **privacy** /ˈpraɪ.və.si/ _(noun)_: sự riêng tư.  
+  _Example:_ I value my privacy. → Tôi coi trọng sự riêng tư của mình.
+
+### Notes
+
+**`Time to myself`** emphasizes **being alone**; **`time for myself`** emphasizes **spending time on my own needs or well-being**, whether alone or not. For example, `I need some time for myself` can mean taking time to exercise or rest. `I want the house to myself` means nobody else is there. Do not confuse this expression with **`keep something to myself`**, which means *giữ kín điều gì, không nói cho người khác biết*.
+
+---
+
+## 1000. Cut back on /kʌt bæk ɑːn/
+
+- **Part of speech:** phrasal verb (`cut back on + noun / gerund`)
+- **Vietnamese meaning:** **cắt giảm, giảm bớt** lượng hoặc tần suất sử dụng/làm điều gì; **hạn chế** chi tiêu, ăn uống, thói quen hoặc hoạt động nào đó (thường chưa bỏ hẳn).
+
+### Usage
+
+Use **`cut back on something`** to say that you deliberately **reduce how much or how often** you use, spend, consume, or do something. It is common when discussing money, food, health habits, workload, and lifestyle. The past tense and past participle of `cut` are both **`cut`**.
+
+Common structures:
+
+- `cut back on + noun`: cắt giảm thứ gì (`cut back on coffee`, `cut back on expenses`)
+- `cut back on + V-ing`: giảm bớt việc làm gì (`cut back on eating out`)
+- `cut back on something to save money`: giảm thứ gì để tiết kiệm tiền
+- `cut back by + percentage/amount`: giảm một tỷ lệ hoặc lượng cụ thể
+- `cut back on something because ...`: hạn chế điều gì vì một lý do
+
+### Examples
+
+1. **I'm trying to cut back on coffee because I drink too much of it.**  
+   → Tôi đang cố uống ít cà phê lại vì tôi uống quá nhiều.
+2. **We need to cut back on eating out if we want to save money.**  
+   → Nếu muốn tiết kiệm tiền, chúng ta cần hạn chế ăn ngoài.
+3. **The company cut back on unnecessary spending last year.**  
+   → Năm ngoái, công ty đã cắt giảm những khoản chi không cần thiết.
+
+### Common collocations
+
+- **cut back on spending / expenses**: cắt giảm chi tiêu / các khoản chi
+- **cut back on sugar / salt / caffeine**: giảm lượng đường / muối / caffeine
+- **cut back on eating out**: giảm số lần ăn ngoài
+- **cut back on screen time**: giảm thời gian dùng màn hình
+- **cut back on working overtime**: giảm việc làm thêm giờ
+
+### Synonyms
+
+- **cut down on** /kʌt daʊn ɑːn/ _(phrasal verb)_: giảm bớt; gần như đồng nghĩa trong hầu hết ngữ cảnh thông thường
+- **reduce** /rɪˈduːs/ _(verb)_: giảm, cắt giảm; trung tính và rộng hơn
+- **scale back** /skeɪl bæk/ _(phrasal verb)_: thu hẹp quy mô, giảm mức độ hoạt động hoặc đầu tư
+- **limit** /ˈlɪm.ɪt/ _(verb)_: hạn chế, đặt giới hạn
+
+### Word family
+
+These are related expressions formed with `cut`:
+
+- **cut** /kʌt/ _(verb)_: cắt; giảm.  
+  _Example:_ We need to cut costs. → Chúng ta cần cắt giảm chi phí.
+- **cutback** /ˈkʌt.bæk/ _(countable noun)_: sự cắt giảm; thường dùng số nhiều `cutbacks`.  
+  _Example:_ The company announced budget cutbacks. → Công ty công bố các đợt cắt giảm ngân sách.
+- **cut down on** /kʌt daʊn ɑːn/ _(phrasal verb)_: cắt giảm lượng hoặc tần suất.  
+  _Example:_ She cut down on sugary drinks. → Cô ấy đã giảm uống đồ ngọt.
+
+### Notes
+
+**`Cut back on`** usually means **reduce, not eliminate**. Compare: `cut back on sugar` = *giảm ăn đường*; `cut out sugar` = *ngừng dùng/loại bỏ đường*. **`Cut back on + V-ing`** is correct because `on` is a preposition: `cut back on shopping` (not `cut back on shop`). The noun **`cutback`** is written as one word (`a cutback in spending`), unlike the verb phrase `cut back`.
+
+---
+
+## 1001. Less often /les ˈɔː.fən/
+
+- **Part of speech:** comparative adverb phrase (`less + frequency adverb`)
+- **Vietnamese meaning:** **ít thường xuyên hơn, thưa hơn, ít khi ... hơn trước**; giảm tần suất xảy ra hoặc làm một việc gì đó.
+
+### Usage
+
+**`Less often`** is the comparative form of the frequency adverb `often`. Use it to say that an action **happens fewer times within a period**, compared with the past, another person, or another activity. It typically appears **after the main verb or verb phrase**.
+
+Common structures:
+
+- `do something less often`: làm việc gì đó ít thường xuyên hơn
+- `less often than + someone/something`: ít thường xuyên hơn ai/điều gì
+- `less often than I used to`: ít thường xuyên hơn trước đây
+- `go/visit/eat out less often`: đi/ghé thăm/ăn ngoài ít lần hơn
+- `much/a little less often`: ít thường xuyên hơn nhiều / một chút
+
+### Examples
+
+1. **I eat out less often now because I'm trying to save money.**  
+   → Giờ tôi ít ăn ngoài hơn vì đang cố tiết kiệm tiền.
+2. **Since moving out, I see my parents less often than I used to.**  
+   → Từ khi chuyển ra ở riêng, tôi gặp bố mẹ ít thường xuyên hơn trước.
+3. **We talk less often these days, but we're still good friends.**  
+   → Dạo này chúng tôi ít nói chuyện với nhau hơn, nhưng vẫn là bạn tốt.
+
+### Common collocations
+
+- **meet / see someone less often**: ít gặp ai hơn
+- **eat out less often**: ít ăn ngoài hơn
+- **go shopping less often**: ít đi mua sắm hơn
+- **less often than before**: ít thường xuyên hơn trước
+- **a lot less often**: ít thường xuyên hơn hẳn
+
+### Synonyms
+
+- **less frequently** /les ˈfriː.kwənt.li/ _(adverb phrase)_: ít thường xuyên hơn; hơi trang trọng hơn
+- **not as often** /nɑːt æz ˈɔː.fən/ _(adverb phrase)_: không thường xuyên bằng
+- **more rarely** /mɔːr ˈrer.li/ _(adverb phrase)_: hiếm khi hơn; có thể hiểu được nhưng thường kém tự nhiên hơn `less often`
+- **on fewer occasions** /ɑːn ˈfjuː.ɚ əˈkeɪ.ʒənz/ _(adverbial phrase)_: vào ít dịp/lần hơn; trang trọng hơn
+
+### Word family
+
+- **often** /ˈɔː.fən/ _(adverb)_: thường xuyên.  
+  _Example:_ I often call my parents after work. → Tôi thường gọi điện cho bố mẹ sau giờ làm.
+- **more often** /mɔːr ˈɔː.fən/ _(adverb phrase)_: thường xuyên hơn.  
+  _Example:_ We should spend time together more often. → Chúng ta nên dành thời gian bên nhau thường xuyên hơn.
+- **frequency** /ˈfriː.kwən.si/ _(noun)_: tần suất.  
+  _Example:_ The frequency of our meetings has decreased. → Tần suất các buổi gặp của chúng tôi đã giảm.
+
+### Notes
+
+**`Less often`** describes **frequency**, not **duration**. `I go there less often` means *tôi đến đó ít lần hơn*, while `I stay there for less time` means *tôi ở đó trong thời gian ngắn hơn*. Contrast **`fewer times`** (đếm số lần cụ thể) and **`less often`** (nhấn mạnh tần suất): both can be correct, but `less often` is more natural for habits. Do not say `more less often`.
+
+---
+
+## 1002. Pick something up on the way over /pɪk ˈsʌm.θɪŋ ʌp ɑːn ðə weɪ ˈoʊ.vɚ/
+
+- **Part of speech:** phrasal-verb phrase (`pick up + object` + adverbial phrase `on the way over`)
+- **Vietnamese meaning:** **tiện đường ghé mua/lấy thứ gì đó khi đang sang chỗ ai**; **đón ai trên đường tới chơi** (khi tân ngữ là người); nhấn mạnh việc thực hiện thêm một việc trong lúc di chuyển đến địa điểm của người được nói tới.
+
+### Usage
+
+**`Pick something up`** in this context means **buy, collect, or get something**, usually during a short stop. **`On the way over`** means **while travelling to someone's home or where someone else is**, commonly for a visit. Together, the phrase describes a convenient errand made **before arriving**.
+
+Common structures:
+
+- `pick up + something + on the way over`: tiện đường sang đó ghé mua/lấy thứ gì
+- `pick + pronoun + up + on the way over`: tiện đường lấy nó/mang nó theo (`pick it up`, not `pick up it`)
+- `pick up + food/drinks/groceries`: ghé mua đồ ăn/đồ uống/đồ dùng
+- `pick + someone + up + on the way over`: tiện đường đón ai khi đang trên đường đến đó
+- `on my/your/the way over`: trên đường tôi/bạn/ai đó sang chỗ người kia
+
+### Examples
+
+1. **Do you want me to pick up some snacks on the way over?**  
+   → Cậu có muốn tớ tiện đường sang đó mua ít đồ ăn vặt không?
+2. **I'll pick up a bottle of water on my way over to your place.**  
+   → Trên đường sang nhà cậu, tớ sẽ tiện ghé mua một chai nước.
+3. **Can you pick up some milk on the way over? We're almost out.**  
+   → Trên đường sang đây, cậu tiện mua ít sữa được không? Nhà mình gần hết sữa rồi.
+
+### Common collocations
+
+- **pick up some snacks on the way over**: tiện mua đồ ăn vặt trên đường sang chơi
+- **pick up dinner on my way over**: ghé mua bữa tối trên đường sang đó
+- **pick up a few things on the way over**: tiện lấy/mua vài thứ trên đường sang
+- **pick you up on the way over**: tiện đường đến đón bạn
+- **stop by a store on the way over**: ghé cửa hàng trên đường sang
+
+### Synonyms
+
+- **grab something on the way** /ɡræb ˈsʌm.θɪŋ ɑːn ðə weɪ/ _(verb phrase, informal)_: tiện mua/lấy thứ gì trên đường
+- **get something on the way** /ɡet ˈsʌm.θɪŋ ɑːn ðə weɪ/ _(verb phrase)_: mua/lấy thứ gì trên đường; cách nói thông dụng
+- **stop by to buy something** /stɑːp baɪ tə baɪ ˈsʌm.θɪŋ/ _(verb phrase)_: tạt qua mua thứ gì
+- **collect something en route** /kəˈlekt ˈsʌm.θɪŋ ɑːn ˈruːt/ _(verb phrase)_: lấy/nhận thứ gì trên đường; trang trọng hơn
+
+### Word family
+
+These are **related phrasal verbs**, rather than a single derivational family:
+
+- **pick up** /pɪk ʌp/ _(phrasal verb)_: nhặt lên; mua/lấy/đón ai; học được một cách tự nhiên.  
+  _Example:_ I'll pick up some bread. → Tôi sẽ ghé mua ít bánh mì.
+- **pickup** /ˈpɪk.ʌp/ _(noun/adjective)_: việc đón/lấy hàng; xe bán tải; dùng trong các cụm danh từ.  
+  _Example:_ The store offers free pickup. → Cửa hàng có dịch vụ nhận hàng miễn phí.
+- **come over** /kʌm ˈoʊ.vɚ/ _(phrasal verb)_: ghé qua, sang chơi.  
+  _Example:_ Can you come over tonight? → Tối nay cậu sang chơi được không?
+
+### Notes
+
+`Pick up` is **separable**: `pick up the snacks` and `pick the snacks up` are both correct, but with a pronoun say **`pick them up`** (not `pick up them`). **`On the way over`** implies travel **toward another person's place**, whereas **`on the way home`** means *trên đường về nhà*. `Pick up` here usually refers to **obtaining** something, not the literal action of lifting it. In invitations, **`Should I pick anything up on the way over?`** is a natural, thoughtful offer: *Tớ có cần tiện mua gì trên đường sang không?*
