@@ -57781,3 +57781,1121 @@ Common structures:
 For a future time clause, say **`Once she has finished, she will call`**, not normally **`Once she will have finished, she will call`**. Use **`has`** for third-person singular and **`have`** for the others. `Once you finish` is also correct and often simpler; `once you have finished` puts a little more emphasis on the action being **complete**.
 
 ---
+## 1017. Apart /əˈpɑːrt/
+
+- **Part of speech:** adverb; also used predicatively as an adjective
+- **Vietnamese meaning:** cách nhau, tách rời nhau, xa nhau; riêng biệt; thành từng mảnh/từng phần; không tính đến, ngoài ra (trong cụm từ `apart from`).
+
+### Usage
+
+**`Apart`** describes people or things that are separated by physical distance, time, or circumstances. It can also describe something being separated into pieces. **`Apart from`** means either *except for* or *in addition to*, depending on the context.
+
+Common structures:
+
+- `live apart`: sống xa nhau, sống riêng
+- `be + distance/time + apart`: cách nhau một khoảng cách/thời gian
+- `take something apart`: tháo rời một vật
+- `apart from + noun/V-ing`: ngoại trừ; ngoài... ra
+
+### Examples
+
+1. **My brother and I live hundreds of kilometres apart.**  
+   → Anh trai tôi và tôi sống cách nhau hàng trăm cây số.
+2. **Their birthdays are only three days apart.**  
+   → Sinh nhật của họ chỉ cách nhau ba ngày.
+3. **He took the old clock apart to see how it worked.**  
+   → Anh ấy tháo chiếc đồng hồ cũ ra để xem nó hoạt động như thế nào.
+4. **Apart from the rent, I spend very little money each month.**  
+   → Ngoài tiền thuê nhà ra, mỗi tháng tôi tiêu rất ít tiền.
+
+### Common collocations
+
+- **live apart**: sống xa nhau, sống riêng
+- **grow apart**: dần trở nên xa cách
+- **fall apart**: tan rã, vỡ vụn; suy sụp
+- **tell two things apart**: phân biệt được hai thứ
+
+### Synonyms
+
+- **separately** /ˈsep.ər.ət.li/ _(adverb)_: riêng rẽ, tách biệt
+- **away from each other** _(phrase)_: cách xa nhau
+- **except for** _(prepositional phrase)_: ngoại trừ (one meaning of `apart from`)
+- **besides** /bɪˈsaɪdz/ _(preposition/adverb)_: ngoài... ra, bên cạnh đó (another meaning of `apart from`)
+
+### Word family
+
+- **apart from** _(prepositional phrase)_: ngoại trừ; ngoài... ra.  
+  _Example:_ Apart from English, she speaks French. → Ngoài tiếng Anh ra, cô ấy còn nói được tiếng Pháp.
+- **separate** /ˈsep.ər.ət/ _(adjective)_: riêng biệt, tách biệt.  
+  _Example:_ We have separate bedrooms. → Chúng tôi có phòng ngủ riêng.
+- **take apart** _(phrasal verb)_: tháo rời.  
+  _Example:_ Can you take this fan apart? → Bạn có thể tháo chiếc quạt này ra không?
+
+### Notes
+
+Distinguish **`apart`** (separated) from **`a part`** (a portion or component): `We live apart` means chúng tôi sống xa nhau, while `It's a part of my life` means đó là một phần cuộc sống của tôi. With a distance, say `We live five kilometres apart`, not `apart five kilometres`.
+
+---
+
+## 1018. Have a lot in common /hæv ə lɑːt ɪn ˈkɑː.mən/
+
+- **Part of speech:** verb phrase; idiomatic expression
+- **Vietnamese meaning:** có nhiều điểm chung, có nhiều nét tương đồng (về sở thích, tính cách, trải nghiệm, quan điểm...).
+
+### Usage
+
+**`Have a lot in common`** means that two or more people or things share many characteristics. When talking about relationships, it often refers to shared interests, values, experiences, or ways of thinking.
+
+Common structures:
+
+- `A and B have a lot in common`: A và B có nhiều điểm chung
+- `have a lot in common with someone`: có nhiều điểm chung với ai
+- `have something/nothing in common`: có điểm chung/không có điểm chung
+- `What do A and B have in common?`: A và B có điểm gì chung?
+
+### Examples
+
+1. **We get along well because we have a lot in common.**  
+   → Chúng tôi rất hợp nhau vì có nhiều điểm chung.
+2. **I have a lot in common with my roommate.**  
+   → Tôi và bạn cùng phòng có nhiều điểm chung.
+3. **At first, I thought we had nothing in common.**  
+   → Lúc đầu, tôi tưởng chúng tôi chẳng có điểm gì chung.
+
+### Common collocations
+
+- **have a lot in common with someone**: có nhiều điểm chung với ai
+- **have little in common**: có rất ít điểm chung
+- **have so much in common**: có rất nhiều điểm chung
+- **have something in common**: có điểm chung nào đó
+
+### Synonyms
+
+- **share many interests** _(verb phrase)_: có nhiều sở thích chung
+- **be similar in many ways** _(phrase)_: giống nhau về nhiều mặt
+- **have many things in common** _(verb phrase)_: có nhiều điểm chung
+
+### Word family
+
+- **common** /ˈkɑː.mən/ _(adjective)_: chung; phổ biến, thường gặp.  
+  _Example:_ We share a common goal. → Chúng tôi có chung một mục tiêu.
+- **in common** _(phrase)_: có chung, giống nhau ở điểm nào đó.  
+  _Example:_ What do these two books have in common? → Hai cuốn sách này có điểm gì chung?
+- **common ground** _(noun phrase)_: điểm tương đồng, cơ sở đồng thuận.  
+  _Example:_ We need to find some common ground. → Chúng ta cần tìm ra một số điểm có thể đồng thuận với nhau.
+
+### Notes
+
+Use **`with`** before the other person: `I have a lot in common with her`. Do not confuse having a lot in common (sharing similarities) with getting along well (having a good relationship); people can have different interests but still get along well.
+
+---
+
+## 1019. Within walking distance /wɪˈðɪn ˈwɔː.kɪŋ ˈdɪs.təns/
+
+- **Part of speech:** prepositional phrase
+- **Vietnamese meaning:** trong khoảng cách có thể đi bộ được; đủ gần để có thể đi bộ tới.
+
+### Usage
+
+**`Within walking distance`** describes a place that is close enough to reach comfortably on foot. It is commonly used when discussing accommodation, neighbourhoods, restaurants, shops, and public transport.
+
+Common structures:
+
+- `be within walking distance of + place`: ở đủ gần để đi bộ đến một nơi
+- `everything is within walking distance`: mọi thứ đều ở gần, có thể đi bộ tới
+- `be within easy walking distance of + place`: ở đủ gần để có thể dễ dàng đi bộ tới
+
+### Examples
+
+1. **My apartment is within walking distance of the university.**  
+   → Căn hộ của tôi ở đủ gần trường đại học để tôi có thể đi bộ đến trường.
+2. **Is there a supermarket within walking distance?**  
+   → Có siêu thị nào ở gần mà đi bộ tới được không?
+3. **Most restaurants are within walking distance of our hotel.**  
+   → Hầu hết các nhà hàng đều ở gần khách sạn của chúng tôi và có thể đi bộ tới.
+
+### Common collocations
+
+- **within walking distance of work**: đủ gần chỗ làm để đi bộ đến
+- **within walking distance of the station**: ở gần ga, có thể đi bộ tới
+- **within easy walking distance**: ở đủ gần để dễ dàng đi bộ tới
+- **within cycling distance**: đủ gần để đạp xe tới
+
+### Synonyms
+
+- **a short walk from** _(phrase)_: cách... một đoạn đi bộ ngắn
+- **close enough to walk to** _(phrase)_: đủ gần để đi bộ đến
+- **nearby** /ˌnɪrˈbaɪ/ _(adjective/adverb)_: ở gần (does not necessarily imply walking distance)
+
+### Word family
+
+- **walking distance** _(noun phrase)_: khoảng cách có thể đi bộ được.  
+  _Example:_ The library is within walking distance. → Thư viện ở đủ gần để đi bộ tới.
+- **walking** /ˈwɔː.kɪŋ/ _(noun/adjective)_: việc đi bộ; liên quan đến đi bộ.  
+  _Example:_ I bought a pair of walking shoes. → Tôi mua một đôi giày đi bộ.
+- **walkable** /ˈwɔː.kə.bəl/ _(adjective)_: thuận tiện cho việc đi bộ; có thể đi bộ được.  
+  _Example:_ It's a very walkable neighbourhood. → Khu phố này rất thuận tiện cho việc đi bộ.
+
+### Notes
+
+The usual pattern is **`within walking distance of`**, not `within walking distance to`. The phrase does not specify a fixed number of minutes or kilometres; what counts as walking distance depends on the person and the surroundings.
+
+---
+
+## 1020. Run-down /ˌrʌnˈdaʊn/
+
+- **Part of speech:** adjective
+- **Vietnamese meaning:** xuống cấp, cũ nát, xập xệ (nhà cửa, công trình, khu vực); mệt mỏi, uể oải, kiệt sức do thiếu nghỉ ngơi hoặc làm việc quá sức (người).
+
+### Usage
+
+**`Run-down`** describes a building or area in poor condition, often because it has not been properly maintained. It can also describe a person feeling tired and lacking energy, especially after a period of stress, illness, or overwork.
+
+Common structures:
+
+- `a run-down + building/place`: một công trình/nơi chốn xuống cấp
+- `look run-down`: trông xuống cấp; trông mệt mỏi
+- `feel run-down`: cảm thấy mệt mỏi, thiếu sức sống
+
+### Examples
+
+1. **They bought a run-down house and spent a year fixing it up.**  
+   → Họ mua một căn nhà xuống cấp và dành một năm để sửa sang lại.
+2. **The neighbourhood looked rather run-down.**  
+   → Khu phố trông khá xập xệ.
+3. **I've been feeling run-down lately because I haven't been sleeping well.**  
+   → Dạo gần đây tôi thấy mệt mỏi vì ngủ không ngon.
+
+### Common collocations
+
+- **a run-down house**: một căn nhà xập xệ
+- **a run-down neighbourhood**: một khu phố xuống cấp
+- **look run-down**: trông xuống cấp hoặc mệt mỏi
+- **feel a bit run-down**: cảm thấy hơi mệt mỏi, thiếu sức sống
+
+### Synonyms
+
+- **dilapidated** /dɪˈlæp.ə.deɪ.tɪd/ _(adjective)_: xuống cấp nghiêm trọng, đổ nát (buildings)
+- **shabby** /ˈʃæb.i/ _(adjective)_: cũ kỹ, tồi tàn
+- **worn out** /ˌwɔːrn ˈaʊt/ _(adjective)_: kiệt sức (people); cũ mòn (objects)
+- **exhausted** /ɪɡˈzɑː.stɪd/ _(adjective)_: kiệt sức
+
+### Word family
+
+- **run down** _(phrasal verb)_: có nhiều nghĩa, như chê bai ai/cái gì; để một thứ dần xuống cấp; cạn dần năng lượng.  
+  _Example:_ The building had been allowed to run down. → Tòa nhà đã bị bỏ mặc cho xuống cấp.
+- **rundown** /ˈrʌn.daʊn/ _(noun)_: bản tóm tắt, thông tin khái quát.  
+  _Example:_ Give me a quick rundown of the meeting. → Hãy tóm tắt nhanh cuộc họp cho tôi.
+- **run-down** _(adjective)_: xuống cấp; mệt mỏi, thiếu sức sống.  
+  _Example:_ I'm feeling a little run-down today. → Hôm nay tôi thấy hơi mệt mỏi.
+
+### Notes
+
+Distinguish **`run-down`** (adjective), **`run down`** (verb), and **`rundown`** (noun, especially a summary). `A run-down house` means a house in poor condition, not a house that is simply old.
+
+---
+
+## 1021. Put down roots /pʊt daʊn ruːts/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** an cư, định cư lâu dài; xây dựng cuộc sống ổn định và gắn bó với một nơi hoặc cộng đồng.
+
+### Usage
+
+**`Put down roots`** means to settle somewhere and develop a lasting connection to the place. It suggests more than simply living there: you may build relationships, find stable work, or establish a home. Literally, a plant puts down roots as it begins to grow in the soil.
+
+Common structures:
+
+- `put down roots in + place`: định cư và gắn bó lâu dài ở một nơi
+- `decide to put down roots`: quyết định an cư, ổn định cuộc sống
+- `be ready to put down roots`: sẵn sàng ổn định cuộc sống lâu dài
+
+### Examples
+
+1. **After years of moving around, she decided to put down roots in Da Nang.**  
+   → Sau nhiều năm chuyển chỗ ở liên tục, cô ấy quyết định an cư ở Đà Nẵng.
+2. **They want to put down roots somewhere quiet.**  
+   → Họ muốn ổn định cuộc sống lâu dài ở một nơi yên tĩnh.
+3. **I'm starting to put down roots in this city.**  
+   → Tôi đang dần xây dựng cuộc sống ổn định và gắn bó với thành phố này.
+
+### Common collocations
+
+- **put down roots in a new city**: an cư ở một thành phố mới
+- **start putting down roots**: bắt đầu ổn định và gắn bó ở một nơi
+- **finally put down roots**: cuối cùng cũng an cư
+- **be reluctant to put down roots**: chưa muốn ổn định lâu dài ở một nơi
+
+### Synonyms
+
+- **settle down** /ˌset.əl ˈdaʊn/ _(phrasal verb)_: ổn định cuộc sống, an cư
+- **establish oneself** _(verb phrase)_: tạo dựng chỗ đứng, ổn định cuộc sống
+- **make a home somewhere** _(verb phrase)_: xây dựng mái ấm ở một nơi
+
+### Word family
+
+- **root** /ruːt/ _(noun/verb)_: rễ cây; nguồn gốc, căn nguyên; bén rễ.  
+  _Example:_ The plant needs time to take root. → Cây cần thời gian để bén rễ.
+- **rooted** /ˈruː.tɪd/ _(adjective)_: có nguồn gốc từ; gắn bó sâu sắc với.  
+  _Example:_ Her traditions are deeply rooted in local culture. → Những truyền thống của cô ấy bắt nguồn sâu xa từ văn hóa địa phương.
+- **roots** _(plural noun)_: cội nguồn, gốc gác.  
+  _Example:_ He never forgot his roots. → Anh ấy không bao giờ quên cội nguồn của mình.
+
+### Notes
+
+`Move to a city` simply means chuyển đến một thành phố. `Put down roots in a city` implies a long-term sense of belonging. You do not have to own a house or start a family to put down roots somewhere.
+
+---
+
+## 1022. Grab a bite /ɡræb ə baɪt/
+
+- **Part of speech:** informal verb phrase
+- **Vietnamese meaning:** ăn chút gì đó; đi ăn nhanh, kiếm gì ăn (thường là một bữa đơn giản hoặc không mất nhiều thời gian).
+
+### Usage
+
+**`Grab a bite`** is a casual expression meaning to get something to eat, often when you do not have much time or do not want a formal meal. **`Grab a bite to eat`** is an extended form with the same meaning.
+
+Common structures:
+
+- `grab a bite`: ăn chút gì đó
+- `grab a bite with someone`: đi ăn cùng ai
+- `grab a bite before/after + noun/V-ing`: ăn chút gì trước/sau khi...
+
+### Examples
+
+1. **I'm hungry. Let's grab a bite before class.**  
+   → Tôi đói rồi. Đi ăn chút gì trước giờ học nhé.
+2. **Do you want to grab a bite after work?**  
+   → Tan làm bạn có muốn đi ăn gì đó không?
+3. **I didn't have time for lunch, so I grabbed a bite on the way home.**  
+   → Tôi không có thời gian ăn trưa nên ghé ăn gì đó trên đường về nhà.
+
+### Common collocations
+
+- **grab a quick bite**: ăn nhanh chút gì đó
+- **grab a bite to eat**: kiếm gì ăn
+- **grab a bite together**: đi ăn cùng nhau
+- **grab a bite on the way home**: ghé ăn gì đó trên đường về nhà
+
+### Synonyms
+
+- **get something to eat** _(verb phrase)_: kiếm gì đó để ăn
+- **have a quick meal** _(verb phrase)_: ăn một bữa nhanh
+- **have a snack** _(verb phrase)_: ăn nhẹ, ăn vặt (usually smaller than a meal)
+
+### Word family
+
+- **grab** /ɡræb/ _(verb)_: chộp lấy, nắm lấy; nhanh chóng lấy hoặc mua gì đó.  
+  _Example:_ I'll grab a coffee before the meeting. → Tôi sẽ mua một ly cà phê trước cuộc họp.
+- **bite** /baɪt/ _(noun/verb)_: miếng thức ăn; vết cắn; cắn.  
+  _Example:_ Can I have a bite of your sandwich? → Cho tôi ăn thử một miếng bánh mì của bạn nhé?
+- **a bite to eat** _(noun phrase)_: chút đồ ăn, một bữa ăn đơn giản.  
+  _Example:_ We stopped for a bite to eat. → Chúng tôi dừng lại để ăn chút gì đó.
+
+### Notes
+
+`Grab a bite` does not literally mean taking only one bite of food. It is informal and especially natural when suggesting a meal with friends. It can refer to a snack or a proper but casual meal.
+
+---
+
+## 1023. Whip up /wɪp ʌp/
+
+- **Part of speech:** separable phrasal verb
+- **Vietnamese meaning:** chế biến, làm nhanh một món ăn; tạo ra hoặc chuẩn bị nhanh một thứ gì đó; khuấy động, kích động (cảm xúc, dư luận, sự phấn khích...).
+
+### Usage
+
+**`Whip something up`** means to prepare something quickly, often with little preparation or whatever is available. It is particularly natural in cooking. It can also mean generating strong feelings or excitement among people.
+
+Common structures:
+
+- `whip up + a meal/dish`: làm nhanh một bữa ăn/món ăn
+- `whip something up`: nhanh chóng làm ra thứ gì
+- `whip up + excitement/anger/support`: khuấy động sự phấn khích/kích động sự tức giận/huy động sự ủng hộ
+
+### Examples
+
+1. **I can whip up a quick dinner with whatever's in the fridge.**  
+   → Tôi có thể làm nhanh một bữa tối từ những thứ có sẵn trong tủ lạnh.
+2. **She whipped up some pancakes for breakfast.**  
+   → Cô ấy làm nhanh vài chiếc bánh kếp cho bữa sáng.
+3. **I whipped up a simple website for my project.**  
+   → Tôi làm nhanh một trang web đơn giản cho dự án của mình.
+4. **The announcement whipped up excitement among the fans.**  
+   → Thông báo đó khiến người hâm mộ vô cùng phấn khích.
+
+### Common collocations
+
+- **whip up a meal**: làm nhanh một bữa ăn
+- **whip up something delicious**: chế biến nhanh một món ngon
+- **whip up a quick breakfast**: làm nhanh bữa sáng
+- **whip up excitement**: khuấy động sự phấn khích
+
+### Synonyms
+
+- **throw together** _(phrasal verb)_: làm nhanh từ những thứ có sẵn, không chuẩn bị cầu kỳ
+- **rustle up** _(phrasal verb)_: xoay xở chuẩn bị nhanh đồ ăn (informal)
+- **stir up** _(phrasal verb)_: khơi lên, kích động (feelings or trouble)
+
+### Word family
+
+- **whip** /wɪp/ _(verb)_: đánh, quất; đánh bông (nguyên liệu).  
+  _Example:_ Whip the cream until it thickens. → Đánh kem cho đến khi kem đặc lại.
+- **whipped cream** _(noun phrase)_: kem tươi đánh bông.  
+  _Example:_ She topped the cake with whipped cream. → Cô ấy phủ kem tươi đánh bông lên bánh.
+- **whip up** _(phrasal verb)_: làm nhanh; khuấy động.  
+  _Example:_ Don't worry. I'll whip something up. → Đừng lo. Tôi sẽ làm nhanh món gì đó.
+
+### Notes
+
+`Whip up` does not necessarily involve whisking ingredients. It emphasizes speed and ease. With a pronoun, say **`whip it up`**, not `whip up it`. Do not confuse `whip up a meal` with `whip cream`, which specifically describes beating cream.
+
+---
+
+## 1024. Pass the time /pæs ðə taɪm/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** làm gì đó để thời gian trôi qua (đỡ buồn chán khi chờ đợi hoặc lúc rảnh rỗi); giết thời gian, tiêu khiển.
+
+### Usage
+
+**`Pass the time`** means to occupy yourself with an activity, especially when waiting or when you have nothing more pressing to do. It has a neutral tone and does not necessarily suggest that the activity is a waste of time.
+
+Common structures:
+
+- `do something to pass the time`: làm gì đó để thời gian trôi qua
+- `pass the time by + V-ing`: giết thời gian bằng cách làm gì
+- `pass the time doing something`: làm gì đó để tiêu khiển
+
+### Examples
+
+1. **I read a book to pass the time while waiting for the bus.**  
+   → Tôi đọc sách cho đỡ buồn chán trong lúc chờ xe buýt.
+2. **We passed the time by chatting and playing cards.**  
+   → Chúng tôi trò chuyện và chơi bài cho thời gian trôi qua.
+3. **How do you usually pass the time on long journeys?**  
+   → Bạn thường làm gì cho đỡ buồn chán trong những chuyến đi dài?
+
+### Common collocations
+
+- **a way to pass the time**: một cách để tiêu khiển
+- **pass the time reading**: đọc sách cho qua thời gian
+- **pass the time while waiting**: làm gì đó cho đỡ chán trong lúc chờ
+- **help pass the time**: giúp thời gian trôi qua nhanh hơn
+
+### Synonyms
+
+- **kill time** _(idiom)_: giết thời gian, làm gì đó cho đỡ chán khi chờ
+- **keep oneself occupied** _(verb phrase)_: tìm việc gì đó làm để bản thân bận rộn
+- **while away the time** _(verb phrase)_: tiêu khiển, thư thả cho thời gian trôi qua
+
+### Word family
+
+- **pass** /pæs/ _(verb)_: đi qua; trôi qua; vượt qua, thi đỗ.  
+  _Example:_ Time passes quickly when you're having fun. → Thời gian trôi rất nhanh khi bạn đang vui.
+- **pastime** /ˈpæs.taɪm/ _(noun)_: thú tiêu khiển, hoạt động giải trí lúc rảnh.  
+  _Example:_ Gardening is my favourite pastime. → Làm vườn là thú tiêu khiển yêu thích của tôi.
+- **spend time** _(verb phrase)_: dành thời gian, sử dụng thời gian.  
+  _Example:_ I spend time with my family on Sundays. → Tôi dành thời gian cho gia đình vào Chủ nhật.
+
+### Notes
+
+`Pass the time` emphasizes making a period of waiting or inactivity feel shorter. `Spend time` simply describes how time is used. A **`pastime`** is an activity you enjoy doing in your spare time.
+
+---
+
+## 1025. Take up /teɪk ʌp/
+
+- **Part of speech:** separable phrasal verb
+- **Vietnamese meaning:** bắt đầu một sở thích, môn thể thao hoặc hoạt động mới; chiếm (thời gian, không gian); nhận lời, nắm lấy (lời đề nghị, cơ hội); đảm nhận (chức vụ, công việc); nêu và trao đổi một vấn đề; tiếp tục lại việc đang dang dở.
+
+### Usage
+
+**`Take up`** has several common meanings. With a hobby, it means to start doing it regularly. With space or time, it means to occupy or use that resource. It also means to accept an offer, begin a position, raise a matter for discussion, or resume something previously interrupted.
+
+Common structures:
+
+- `take up + a hobby/sport/V-ing`: bắt đầu một sở thích/môn thể thao/hoạt động
+- `take up + space/time`: chiếm không gian/thời gian
+- `take up + an offer/a position`: nhận lời đề nghị/đảm nhận chức vụ
+- `take something up with someone`: đem vấn đề ra trao đổi với ai
+- `take up where someone left off`: tiếp tục từ chỗ ai đã dừng lại
+
+### Examples
+
+1. **I took up jogging last month to get more exercise.**  
+   → Tháng trước tôi bắt đầu chạy bộ để vận động nhiều hơn.
+2. **This desk takes up too much space in my room.**  
+   → Chiếc bàn này chiếm quá nhiều chỗ trong phòng tôi.
+3. **Studying and working take up most of my day.**  
+   → Việc học và làm chiếm phần lớn thời gian trong ngày của tôi.
+4. **She took up a new position at a software company.**  
+   → Cô ấy bắt đầu đảm nhận một vị trí mới tại một công ty phần mềm.
+5. **I'll take this issue up with my manager.**  
+   → Tôi sẽ trao đổi vấn đề này với quản lý của mình.
+
+### Common collocations
+
+- **take up a new hobby**: bắt đầu một sở thích mới
+- **take up too much time**: chiếm quá nhiều thời gian
+- **take up space**: chiếm chỗ
+- **take up an offer**: nhận lời đề nghị
+- **take up a position**: đảm nhận một vị trí/chức vụ
+
+### Synonyms
+
+- **start doing** _(verb phrase)_: bắt đầu làm (an activity)
+- **occupy** /ˈɑː.kjə.paɪ/ _(verb)_: chiếm, sử dụng (space or time)
+- **accept** /əkˈsept/ _(verb)_: chấp nhận (an offer)
+- **raise** /reɪz/ _(verb)_: nêu lên (an issue)
+
+### Word family
+
+- **take up** _(phrasal verb)_: bắt đầu làm; chiếm; nhận lời, đảm nhận.  
+  _Example:_ I've decided to take up swimming. → Tôi quyết định bắt đầu tập bơi.
+- **take-up** /ˈteɪk.ʌp/ _(noun)_: mức độ tiếp nhận hoặc sử dụng một cơ hội, dịch vụ hay chính sách.  
+  _Example:_ The take-up of the new service was slow. → Người dùng đón nhận dịch vụ mới khá chậm.
+- **take on** _(phrasal verb)_: nhận làm, đảm nhận (trách nhiệm/công việc); tuyển dụng.  
+  _Example:_ I can't take on any more work at the moment. → Hiện tại tôi không thể nhận thêm công việc nào nữa.
+
+### Notes
+
+When referring to hobbies, use **`take up + noun/V-ing`**, such as `take up photography` or `take up painting`. Use `take it up` when a pronoun replaces the object. `Take up a hobby` means start doing it, whereas `give up a hobby` means stop doing it.
+
+---
+
+## 1026. Kill time /kɪl taɪm/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** giết thời gian; tìm việc gì đó làm cho đỡ chán trong lúc rảnh hoặc chờ đợi.
+
+### Usage
+
+**`Kill time`** is a common everyday idiom meaning to do something mainly because you are waiting or have nothing else to do. It often suggests that the activity is not particularly important, but it does not necessarily mean that the time is wasted.
+
+Common structures:
+
+- `do something to kill time`: làm gì đó để giết thời gian
+- `kill time by + V-ing`: giết thời gian bằng cách làm gì
+- `have + a period of time + to kill`: có một khoảng thời gian rảnh cần tìm gì đó làm
+
+### Examples
+
+1. **I played games on my phone to kill time while waiting for my friend.**  
+   → Tôi chơi game trên điện thoại để giết thời gian trong lúc chờ bạn.
+2. **We've got an hour to kill before the film starts.**  
+   → Chúng ta còn một tiếng chưa biết làm gì trước khi phim bắt đầu.
+3. **We wandered around the shopping centre just to kill time.**  
+   → Chúng tôi đi dạo quanh trung tâm thương mại chỉ để giết thời gian.
+
+### Common collocations
+
+- **kill time while waiting**: giết thời gian trong lúc chờ
+- **just to kill time**: chỉ để giết thời gian
+- **have some time to kill**: có chút thời gian rảnh chưa biết làm gì
+- **kill a couple of hours**: giết khoảng hai tiếng đồng hồ
+
+### Synonyms
+
+- **pass the time** _(idiom)_: làm gì đó cho thời gian trôi qua
+- **fill the time** _(verb phrase)_: tìm việc gì để lấp khoảng thời gian trống
+- **keep busy** _(verb phrase)_: tìm việc làm để giữ cho mình bận rộn
+
+### Word family
+
+- **kill** /kɪl/ _(verb)_: giết; tiêu diệt; làm mất đi.  
+  _Example:_ The loud music killed the mood. → Nhạc quá to làm mất cả không khí vui vẻ.
+- **time to kill** _(noun phrase)_: khoảng thời gian rảnh chưa có việc gì làm.  
+  _Example:_ I've got some time to kill. → Tôi đang có chút thời gian rảnh chưa biết làm gì.
+- **kill some time** _(verb phrase)_: giết chút thời gian.  
+  _Example:_ Let's get a coffee and kill some time. → Đi uống cà phê cho qua chút thời gian nhé.
+
+### Notes
+
+`Kill time` and `pass the time` are often interchangeable. `Kill time` sounds a little more casual and may emphasize having nothing better to do. Do not confuse it with `waste time`, which explicitly suggests using time unproductively.
+
+---
+
+## 1027. Hit the ground running /hɪt ðə ɡraʊnd ˈrʌn.ɪŋ/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** bắt tay ngay vào việc một cách chủ động và hiệu quả; nhanh chóng thích nghi và làm việc hiệu quả ngay từ đầu, không mất nhiều thời gian làm quen.
+
+### Usage
+
+**`Hit the ground running`** means to start a new job, project, or activity energetically and effectively from the very beginning. It often implies that someone is well prepared and can make progress without a long adjustment period.
+
+Common structures:
+
+- `hit the ground running in a new job`: nhanh chóng bắt nhịp và làm tốt công việc mới ngay từ đầu
+- `be ready to hit the ground running`: sẵn sàng bắt tay ngay vào việc
+- `help someone hit the ground running`: giúp ai bắt nhịp công việc ngay lập tức
+
+### Examples
+
+1. **I want to hit the ground running when I start my new job.**  
+   → Tôi muốn bắt nhịp và làm việc hiệu quả ngay khi bắt đầu công việc mới.
+2. **The training helped the new developers hit the ground running.**  
+   → Chương trình đào tạo giúp các lập trình viên mới nhanh chóng bắt tay vào làm việc hiệu quả.
+3. **We need to be prepared so we can hit the ground running on Monday.**  
+   → Chúng ta cần chuẩn bị kỹ để có thể bắt tay ngay vào việc một cách hiệu quả vào thứ Hai.
+
+### Common collocations
+
+- **hit the ground running on day one**: bắt nhịp công việc hiệu quả ngay từ ngày đầu tiên
+- **hit the ground running in a new role**: nhanh chóng thích nghi với vai trò mới
+- **be able to hit the ground running**: có khả năng bắt tay ngay vào việc một cách hiệu quả
+- **be ready to hit the ground running**: sẵn sàng làm việc hiệu quả ngay từ đầu
+
+### Synonyms
+
+- **get off to a flying start** _(idiom)_: có một khởi đầu rất thuận lợi, đầy ấn tượng
+- **get straight to work** _(verb phrase)_: bắt tay ngay vào việc
+- **get up to speed quickly** _(verb phrase)_: nhanh chóng nắm bắt và theo kịp công việc
+
+### Word family
+
+- **hit** /hɪt/ _(verb)_: đánh, đập, va vào; đạt đến.  
+  _Example:_ The team hit its target early. → Nhóm đã đạt mục tiêu sớm.
+- **get started** _(verb phrase)_: bắt đầu, bắt tay vào làm.  
+  _Example:_ Let's get started on the project. → Hãy bắt tay vào thực hiện dự án nào.
+- **a flying start** _(noun phrase)_: khởi đầu rất thuận lợi.  
+  _Example:_ The project got off to a flying start. → Dự án đã có một khởi đầu rất thuận lợi.
+
+### Notes
+
+This idiom is especially common in workplaces, job interviews, and project discussions. It means more than simply starting quickly: it suggests making useful progress immediately. The past tense of `hit` is also `hit`: `She hit the ground running last week`.
+
+---
+
+## 1028. Team player /ˈtiːm ˌpleɪ.ər/
+
+- **Part of speech:** countable noun
+- **Vietnamese meaning:** người có tinh thần đồng đội, biết hợp tác và phối hợp tốt với các thành viên trong nhóm; người đặt lợi ích chung của nhóm lên trên lợi ích riêng khi cần thiết.
+
+### Usage
+
+A **`team player`** is someone who works well with others, communicates effectively, supports teammates, and contributes towards shared goals. It is often used in job descriptions and discussions about professional or sports-related skills.
+
+Common structures:
+
+- `be a good team player`: là người có tinh thần đồng đội tốt
+- `be a real team player`: thực sự biết hợp tác và hỗ trợ đồng đội
+- `look for a team player`: tìm một người có khả năng làm việc nhóm tốt
+
+### Examples
+
+1. **She's a great team player who always helps her colleagues.**  
+   → Cô ấy có tinh thần đồng đội rất tốt và luôn giúp đỡ đồng nghiệp.
+2. **We're looking for someone who is both independent and a team player.**  
+   → Chúng tôi đang tìm một người vừa có khả năng làm việc độc lập, vừa biết phối hợp tốt với nhóm.
+3. **Being a good team player means listening to other people's ideas.**  
+   → Có tinh thần đồng đội tốt nghĩa là biết lắng nghe ý kiến của người khác.
+
+### Common collocations
+
+- **a good team player**: người có tinh thần đồng đội tốt
+- **a strong team player**: người có khả năng phối hợp và đóng góp tốt cho nhóm
+- **a real team player**: người thực sự có tinh thần đồng đội
+- **team player mentality**: tư duy coi trọng tinh thần đồng đội
+
+### Synonyms
+
+- **a collaborative person** _(noun phrase)_: người có tinh thần hợp tác
+- **a cooperative colleague** _(noun phrase)_: đồng nghiệp biết hợp tác
+- **a supportive teammate** _(noun phrase)_: người đồng đội luôn hỗ trợ người khác
+
+### Word family
+
+- **teamwork** /ˈtiːm.wɝːk/ _(uncountable noun)_: sự phối hợp, tinh thần làm việc nhóm.  
+  _Example:_ Good teamwork makes the project easier. → Sự phối hợp tốt trong nhóm giúp dự án dễ thực hiện hơn.
+- **teammate** /ˈtiːm.meɪt/ _(noun)_: đồng đội, thành viên cùng nhóm.  
+  _Example:_ My teammate helped me fix the bug. → Bạn cùng nhóm đã giúp tôi sửa lỗi.
+- **collaborative** /kəˈlæb.ər.ə.tɪv/ _(adjective)_: có tính hợp tác, phối hợp cùng nhau.  
+  _Example:_ We have a collaborative working environment. → Chúng tôi có môi trường làm việc đề cao sự hợp tác.
+
+### Notes
+
+A `team member` is simply someone who belongs to a team. A **`team player`** describes how well someone contributes and cooperates. Being a team player does not mean agreeing with everyone all the time. Use the article `a`: `I'm a team player`.
+
+---
+
+## 1029. Drop out /drɑːp aʊt/
+
+- **Part of speech:** intransitive phrasal verb
+- **Vietnamese meaning:** bỏ học, thôi học giữa chừng; rút khỏi, bỏ dở một khóa học, cuộc thi, chương trình hoặc hoạt động trước khi hoàn thành.
+
+### Usage
+
+**`Drop out`** means to stop taking part in something before completing it. It is especially common in education, where it describes leaving school, university, or a course before finishing. It can also describe withdrawing from a competition or other organized activity.
+
+Common structures:
+
+- `drop out of + school/university/course`: bỏ học/bỏ khóa học giữa chừng
+- `drop out of + competition/programme`: rút khỏi cuộc thi/chương trình
+- `decide to drop out`: quyết định bỏ dở, rút lui
+
+### Examples
+
+1. **He dropped out of university in his second year.**  
+   → Anh ấy bỏ học đại học vào năm thứ hai.
+2. **She had to drop out of the course because she was too busy with work.**  
+   → Cô ấy phải bỏ dở khóa học vì quá bận công việc.
+3. **Two runners dropped out of the race.**  
+   → Hai vận động viên chạy bộ đã bỏ cuộc giữa chừng.
+
+### Common collocations
+
+- **drop out of school**: bỏ học
+- **drop out of college/university**: bỏ học cao đẳng/đại học
+- **drop out of a course**: bỏ dở khóa học
+- **drop out of a competition**: rút khỏi cuộc thi
+
+### Synonyms
+
+- **quit** /kwɪt/ _(verb)_: bỏ, nghỉ hẳn
+- **withdraw from** /wɪðˈdrɔː frəm/ _(verb phrase)_: rút khỏi (more formal)
+- **leave before completing** _(verb phrase)_: rời bỏ trước khi hoàn thành
+
+### Word family
+
+- **dropout** /ˈdrɑːp.aʊt/ _(countable noun)_: người bỏ học hoặc bỏ dở một chương trình.  
+  _Example:_ He was a college dropout who later started a company. → Anh ấy từng bỏ học đại học giữa chừng rồi sau đó thành lập một công ty.
+- **dropout rate** _(noun phrase)_: tỷ lệ bỏ học/bỏ dở.  
+  _Example:_ The school wants to reduce its dropout rate. → Nhà trường muốn giảm tỷ lệ học sinh bỏ học.
+- **withdrawal** /wɪðˈdrɔː.əl/ _(noun)_: sự rút khỏi, sự rút lui.  
+  _Example:_ She announced her withdrawal from the competition. → Cô ấy thông báo rút khỏi cuộc thi.
+
+### Notes
+
+Say **`drop out of university`**, not `drop out university`. The verb is two words (`drop out`), while the noun is one word (`dropout`). `Drop out` normally suggests leaving before completion, unlike `graduate from university`. The past tense is `dropped out`.
+
+---
+
+## 1030. Tech-savvy /ˌtekˈsæv.i/
+
+- **Part of speech:** adjective (informal)
+- **Vietnamese meaning:** am hiểu công nghệ, thành thạo và biết cách sử dụng các thiết bị, phần mềm hoặc công cụ công nghệ một cách hiệu quả.
+
+### Usage
+
+**`Tech-savvy`** describes someone who understands technology and is confident and capable when using it. It does not necessarily mean that the person is a programmer or a technical expert. It can also describe a group, business, or workforce that understands and uses technology effectively.
+
+Common structures:
+
+- `be tech-savvy`: am hiểu, thành thạo công nghệ
+- `become more tech-savvy`: trở nên thành thạo công nghệ hơn
+- `a tech-savvy + person/group/customer`: người/nhóm/khách hàng am hiểu công nghệ
+
+### Examples
+
+1. **My younger sister is more tech-savvy than I am.**  
+   → Em gái tôi thành thạo công nghệ hơn tôi.
+2. **You don't have to be a programmer to be tech-savvy.**  
+   → Bạn không cần phải là lập trình viên mới có thể am hiểu công nghệ.
+3. **The company is looking for tech-savvy employees.**  
+   → Công ty đang tìm kiếm những nhân viên thành thạo công nghệ.
+
+### Common collocations
+
+- **a tech-savvy person**: người am hiểu công nghệ
+- **tech-savvy customers**: những khách hàng thành thạo công nghệ
+- **a tech-savvy generation**: thế hệ am hiểu công nghệ
+- **become more tech-savvy**: trở nên thành thạo công nghệ hơn
+
+### Synonyms
+
+- **technologically literate** _(adjective phrase)_: có kiến thức và kỹ năng sử dụng công nghệ
+- **digitally literate** _(adjective phrase)_: có kỹ năng sử dụng công nghệ số
+- **good with technology** _(adjective phrase)_: giỏi sử dụng công nghệ, thiết bị công nghệ
+
+### Word family
+
+- **tech** /tek/ _(noun, informal)_: công nghệ (short for `technology`).  
+  _Example:_ He works in tech. → Anh ấy làm trong lĩnh vực công nghệ.
+- **savvy** /ˈsæv.i/ _(adjective/noun)_: am hiểu, nhanh nhạy, có kiến thức và kinh nghiệm thực tế; sự am hiểu.  
+  _Example:_ She's a savvy shopper. → Cô ấy là người mua sắm rất thông minh và biết tính toán.
+- **tech literacy** _(noun phrase)_: khả năng hiểu và sử dụng công nghệ.  
+  _Example:_ Tech literacy is useful in many jobs. → Kỹ năng sử dụng công nghệ rất hữu ích trong nhiều công việc.
+
+### Notes
+
+Write **`tech-savvy`** with a hyphen, especially before a noun. It refers to practical competence with technology, not necessarily advanced technical knowledge. For general computer skills specifically, `computer-literate` is another useful expression.
+
+---
+
+## 1031. Set off /set ɔːf/
+
+- **Part of speech:** phrasal verb; intransitive when beginning a journey, usually separable and transitive in other senses
+- **Vietnamese meaning:** khởi hành, lên đường; kích hoạt, làm phát nổ hoặc khiến thiết bị báo động hoạt động; khơi mào, gây ra một chuỗi sự việc/phản ứng; làm nổi bật, tôn lên (vẻ đẹp, màu sắc...).
+
+### Usage
+
+**`Set off`** commonly means to start a journey. When it takes an object, it often means to trigger an alarm, a reaction, or a chain of events. It can also mean making something more noticeable or attractive through contrast.
+
+Common structures:
+
+- `set off for + destination`: khởi hành đến một nơi
+- `set off at + time`: khởi hành vào một thời điểm
+- `set off + alarm/fireworks/reaction`: kích hoạt chuông báo động/đốt pháo hoa/gây ra phản ứng
+- `set something off`: kích hoạt hoặc làm nổi bật thứ gì
+
+### Examples
+
+1. **We set off for the airport at six in the morning.**  
+   → Chúng tôi khởi hành đi đến sân bay lúc sáu giờ sáng.
+2. **The smoke from the kitchen set off the fire alarm.**  
+   → Khói từ nhà bếp làm chuông báo cháy reo lên.
+3. **His comment set off a heated discussion.**  
+   → Bình luận của anh ấy châm ngòi cho một cuộc thảo luận gay gắt.
+4. **The dark frame sets off the colours in the painting beautifully.**  
+   → Chiếc khung tối màu tôn lên màu sắc của bức tranh rất đẹp.
+
+### Common collocations
+
+- **set off early**: khởi hành sớm
+- **set off on a journey**: lên đường thực hiện một chuyến đi
+- **set off an alarm**: kích hoạt chuông báo động
+- **set off a chain reaction**: gây ra phản ứng dây chuyền
+- **set off fireworks**: đốt, bắn pháo hoa
+
+### Synonyms
+
+- **set out** /set aʊt/ _(phrasal verb)_: khởi hành; bắt đầu thực hiện một mục tiêu
+- **depart** /dɪˈpɑːrt/ _(verb)_: khởi hành, rời đi (more formal)
+- **trigger** /ˈtrɪɡ.ər/ _(verb)_: kích hoạt, gây ra
+- **accentuate** /əkˈsen.tʃu.eɪt/ _(verb)_: làm nổi bật, nhấn mạnh
+
+### Word family
+
+- **set** /set/ _(verb)_: đặt, thiết lập, cài đặt; có nhiều nghĩa tùy ngữ cảnh.  
+  _Example:_ I set my alarm for six. → Tôi đặt báo thức lúc sáu giờ.
+- **set out** _(phrasal verb)_: lên đường; bắt đầu thực hiện một việc với mục tiêu rõ ràng.  
+  _Example:_ They set out to build a useful app. → Họ bắt tay vào xây dựng một ứng dụng hữu ích.
+- **set off** _(phrasal verb)_: khởi hành; kích hoạt, gây ra.  
+  _Example:_ What time should we set off tomorrow? → Ngày mai chúng ta nên khởi hành lúc mấy giờ?
+
+### Notes
+
+`Set off for Da Lat` means khởi hành đi Đà Lạt; `set off an alarm` means làm chuông báo động kêu. With a pronoun in the transitive meaning, say `set it off`, not `set off it`. The verb `set` has the same base, past, and past participle forms: `set – set – set`.
+
+---
+
+## 1032. Jet lag /ˈdʒet ˌlæɡ/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** tình trạng mệt mỏi, rối loạn giấc ngủ và nhịp sinh học do bay qua nhiều múi giờ; tình trạng lệch múi giờ sau chuyến bay.
+
+### Usage
+
+**`Jet lag`** refers to the temporary tiredness or disruption of sleep and daily rhythms that can occur when travelling rapidly across time zones. Your body's internal clock has not yet adjusted to the destination's local time.
+
+Common structures:
+
+- `have jet lag`: bị lệch múi giờ sau chuyến bay
+- `suffer from jet lag`: gặp các triệu chứng do lệch múi giờ
+- `get over jet lag`: vượt qua tình trạng lệch múi giờ
+- `feel jet-lagged`: cảm thấy mệt mỏi do lệch múi giờ
+
+### Examples
+
+1. **I had terrible jet lag after flying from Vietnam to the US.**  
+   → Tôi bị lệch múi giờ rất nặng sau chuyến bay từ Việt Nam sang Mỹ.
+2. **It took me a few days to get over the jet lag.**  
+   → Tôi mất vài ngày mới hết mệt mỏi do lệch múi giờ.
+3. **She was still jet-lagged when she started work on Monday.**  
+   → Cô ấy vẫn còn mệt mỏi vì lệch múi giờ khi bắt đầu làm việc vào thứ Hai.
+
+### Common collocations
+
+- **suffer from jet lag**: gặp tình trạng mệt mỏi do lệch múi giờ
+- **experience jet lag**: bị lệch múi giờ
+- **get over jet lag**: hết tình trạng lệch múi giờ
+- **severe jet lag**: tình trạng lệch múi giờ nghiêm trọng
+
+### Synonyms
+
+- **time-zone adjustment difficulties** _(noun phrase)_: những khó khăn khi thích nghi với múi giờ mới (descriptive)
+- **travel-related circadian disruption** _(noun phrase)_: rối loạn nhịp sinh học liên quan đến việc di chuyển (more technical)
+
+### Word family
+
+- **jet-lagged** /ˈdʒet ˌlæɡd/ _(adjective)_: mệt mỏi, rối loạn nhịp sinh học do lệch múi giờ.  
+  _Example:_ I'm still a little jet-lagged. → Tôi vẫn còn hơi mệt vì lệch múi giờ.
+- **lag** /læɡ/ _(noun/verb)_: sự chậm trễ, độ trễ; chậm hơn, tụt lại phía sau.  
+  _Example:_ There's a slight lag in the video call. → Cuộc gọi video có độ trễ nhẹ.
+- **time zone** /ˈtaɪm ˌzoʊn/ _(noun)_: múi giờ.  
+  _Example:_ We live in different time zones. → Chúng tôi sống ở những múi giờ khác nhau.
+
+### Notes
+
+`Jet lag` is generally uncountable: `I have jet lag`, not `I have a jet lag`. To describe yourself, say `I'm jet-lagged`. Ordinary tiredness after travelling is not necessarily jet lag; jet lag specifically involves difficulty adjusting to a different time zone.
+
+---
+
+## 1033. Get away from it all /ɡet əˈweɪ frəm ɪt ɔːl/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** tạm rời xa mọi bộn bề, áp lực và lo toan thường ngày để thư giãn, nghỉ ngơi hoặc tìm lại sự bình yên.
+
+### Usage
+
+**`Get away from it all`** means to take a break from everyday responsibilities, work, stress, noise, or a busy routine. It often describes travelling somewhere quiet, but it can also refer to any meaningful break from daily pressures.
+
+Common structures:
+
+- `want/need to get away from it all`: muốn/cần tạm rời xa mọi bộn bề
+- `go somewhere to get away from it all`: đi đâu đó để thư giãn, thoát khỏi những lo toan thường ngày
+- `a place to get away from it all`: nơi có thể nghỉ ngơi, tạm tránh xa mọi bộn bề
+
+### Examples
+
+1. **I just want to spend a few days in the countryside and get away from it all.**  
+   → Tôi chỉ muốn ở quê vài ngày để tạm rời xa mọi bộn bề.
+2. **We rented a small cabin in the mountains to get away from it all.**  
+   → Chúng tôi thuê một căn nhà gỗ nhỏ trên núi để nghỉ ngơi, tránh xa những lo toan thường ngày.
+3. **Sometimes you need a weekend to get away from it all.**  
+   → Đôi khi bạn cần một cuối tuần để tạm gác lại mọi bộn bề và thư giãn.
+
+### Common collocations
+
+- **just want to get away from it all**: chỉ muốn tạm rời xa mọi bộn bề
+- **a chance to get away from it all**: cơ hội để tạm thoát khỏi những áp lực thường ngày
+- **somewhere quiet to get away from it all**: một nơi yên tĩnh để nghỉ ngơi, tránh xa mọi lo toan
+
+### Synonyms
+
+- **take a break from everything** _(verb phrase)_: tạm gác lại mọi việc để nghỉ ngơi
+- **escape the daily grind** _(verb phrase)_: thoát khỏi guồng quay công việc và sinh hoạt nhàm chán mỗi ngày
+- **unwind** /ʌnˈwaɪnd/ _(verb)_: thư giãn, giải tỏa căng thẳng
+
+### Word family
+
+- **get away** _(phrasal verb)_: đi xa để nghỉ ngơi; thoát khỏi.  
+  _Example:_ We hope to get away for the weekend. → Chúng tôi hy vọng có thể đi đâu đó nghỉ ngơi vào cuối tuần.
+- **getaway** /ˈɡet̬.ə.weɪ/ _(noun)_: chuyến đi nghỉ ngắn ngày; sự trốn thoát.  
+  _Example:_ We planned a weekend getaway. → Chúng tôi lên kế hoạch cho một chuyến đi nghỉ cuối tuần.
+- **get away from** _(verb phrase)_: rời xa, thoát khỏi.  
+  _Example:_ I wanted to get away from the noise. → Tôi muốn tránh xa tiếng ồn.
+
+### Notes
+
+`It all` refers broadly to the pressures or routines of everyday life, not to one particular object. The expression usually describes a temporary break, not abandoning responsibilities permanently. Distinguish `get away with something` (làm điều sai mà không bị phát hiện hoặc trừng phạt).
+
+---
+
+## 1034. Under the weather /ˌʌn.dər ðə ˈweð.ər/
+
+- **Part of speech:** idiomatic adjective phrase (informal)
+- **Vietnamese meaning:** cảm thấy không khỏe trong người, hơi ốm, uể oải hoặc khó chịu.
+
+### Usage
+
+**`Under the weather`** is a casual, indirect way to say that someone is feeling ill or generally unwell. It often suggests a minor or temporary illness rather than a serious medical condition.
+
+Common structures:
+
+- `be under the weather`: không được khỏe, hơi ốm
+- `feel under the weather`: cảm thấy không khỏe
+- `feel a bit under the weather`: cảm thấy hơi mệt, hơi ốm
+
+### Examples
+
+1. **I'm feeling a bit under the weather today.**  
+   → Hôm nay tôi thấy hơi không khỏe.
+2. **She stayed home because she was under the weather.**  
+   → Cô ấy ở nhà vì thấy không khỏe.
+3. **I've been feeling under the weather for the past couple of days.**  
+   → Mấy hôm nay tôi cảm thấy không được khỏe trong người.
+
+### Common collocations
+
+- **feel a bit under the weather**: cảm thấy hơi không khỏe
+- **be a little under the weather**: hơi ốm, hơi mệt
+- **still feel under the weather**: vẫn cảm thấy không khỏe
+
+### Synonyms
+
+- **feel unwell** _(verb phrase)_: cảm thấy không khỏe (neutral)
+- **feel a bit ill** _(verb phrase)_: cảm thấy hơi ốm
+- **feel off** _(verb phrase, informal)_: cảm thấy trong người không được như bình thường
+
+### Word family
+
+- **unwell** /ʌnˈwel/ _(adjective)_: không khỏe, bị ốm.  
+  _Example:_ He's been unwell since Monday. → Anh ấy không được khỏe từ thứ Hai.
+- **come down with something** _(phrasal verb)_: bắt đầu mắc một bệnh nào đó.  
+  _Example:_ I think I'm coming down with a cold. → Tôi nghĩ mình sắp bị cảm rồi.
+- **be off colour** _(idiom, British English)_: hơi không khỏe, không được sung sức.  
+  _Example:_ She's been a bit off colour lately. → Dạo gần đây cô ấy hơi không khỏe.
+
+### Notes
+
+The expression is idiomatic; it does not mean being affected by bad weather literally. It is usually softer and less alarming than `I'm very ill`. It normally refers to physical health, although the feeling may be rather general.
+
+---
+
+## 1035. Peace of mind /ˌpiːs əv ˈmaɪnd/
+
+- **Part of speech:** uncountable noun phrase
+- **Vietnamese meaning:** sự yên tâm, an tâm; trạng thái tinh thần thanh thản, không còn lo lắng hoặc bất an về điều gì đó.
+
+### Usage
+
+**`Peace of mind`** refers to the feeling of being calm and free from worry, especially because you know that something is safe, secure, or taken care of. It is commonly used when talking about family, finances, security, and important decisions.
+
+Common structures:
+
+- `give someone peace of mind`: giúp ai yên tâm
+- `for peace of mind`: để yên tâm hơn
+- `have peace of mind`: có được sự an tâm
+- `bring someone peace of mind`: đem lại sự an tâm cho ai
+
+### Examples
+
+1. **Knowing that my parents are safe gives me peace of mind.**  
+   → Biết bố mẹ mình vẫn an toàn giúp tôi yên tâm.
+2. **I always back up my important files for peace of mind.**  
+   → Tôi luôn sao lưu những tệp quan trọng để yên tâm hơn.
+3. **It's worth checking the door again if it gives you peace of mind.**  
+   → Nếu việc kiểm tra lại cửa giúp bạn yên tâm thì cũng đáng làm.
+
+### Common collocations
+
+- **give someone peace of mind**: giúp ai yên tâm
+- **for your own peace of mind**: để chính bạn cảm thấy yên tâm
+- **complete peace of mind**: sự an tâm hoàn toàn
+- **bring peace of mind**: đem lại sự an tâm
+
+### Synonyms
+
+- **reassurance** /ˌriː.əˈʃʊr.əns/ _(noun)_: sự trấn an, điều giúp người ta yên tâm
+- **a sense of security** _(noun phrase)_: cảm giác an toàn, yên tâm
+- **inner peace** _(noun phrase)_: sự bình yên, thanh thản trong tâm hồn (broader)
+
+### Word family
+
+- **peace** /piːs/ _(noun)_: hòa bình; sự yên tĩnh, bình yên.  
+  _Example:_ I just want some peace and quiet. → Tôi chỉ muốn có chút bình yên và yên tĩnh.
+- **peaceful** /ˈpiːs.fəl/ _(adjective)_: yên bình, thanh thản, êm đềm.  
+  _Example:_ It's a peaceful place to live. → Đây là một nơi ở rất yên bình.
+- **reassure** /ˌriː.əˈʃʊr/ _(verb)_: trấn an, làm ai yên tâm.  
+  _Example:_ She reassured me that everything was fine. → Cô ấy trấn an tôi rằng mọi chuyện vẫn ổn.
+
+### Notes
+
+Write **`peace of mind`**, not `piece of mind`. The separate idiom `give someone a piece of your mind` means thẳng thừng nói cho ai biết mình không hài lòng về họ. `Peace of mind` is usually uncountable, so say `It gives me peace of mind`.
+
+---
+
+## 1036. Splash out /splæʃ aʊt/
+
+- **Part of speech:** phrasal verb, usually intransitive (informal, especially British English)
+- **Vietnamese meaning:** chi mạnh tay, bỏ ra một khoản tiền lớn hơn bình thường để mua hoặc tận hưởng thứ gì đó; chịu chi, tự thưởng cho mình bằng một món khá đắt tiền.
+
+### Usage
+
+**`Splash out`** means to spend a substantial or unusually large amount of money on something, often something enjoyable, special, or luxurious. It frequently suggests treating yourself or someone else rather than simply paying for everyday necessities.
+
+Common structures:
+
+- `splash out on + noun`: chi mạnh tay cho thứ gì
+- `splash out + amount + on something`: bỏ ra một khoản tiền lớn cho thứ gì
+- `decide to splash out`: quyết định chi mạnh tay
+
+### Examples
+
+1. **I've decided to splash out on a new laptop.**  
+   → Tôi quyết định chi mạnh tay để mua một chiếc máy tính xách tay mới.
+2. **We splashed out on a nice hotel for our anniversary.**  
+   → Chúng tôi chịu chi để ở một khách sạn đẹp nhân dịp kỷ niệm.
+3. **I don't usually splash out, but it was my birthday.**  
+   → Bình thường tôi không hay chi mạnh tay, nhưng hôm đó là sinh nhật tôi.
+
+### Common collocations
+
+- **splash out on a holiday**: chi mạnh tay cho một kỳ nghỉ
+- **splash out on a nice meal**: chịu chi để thưởng thức một bữa ăn ngon
+- **splash out on something special**: bỏ nhiều tiền cho một thứ đặc biệt
+- **splash out a lot of money on something**: chi một khoản tiền lớn cho thứ gì
+
+### Synonyms
+
+- **splurge on** /splɝːdʒ ɑːn/ _(phrasal verb, especially common in American English)_: chi mạnh tay, vung tiền để tận hưởng thứ gì
+- **treat oneself to** _(verb phrase)_: tự thưởng cho mình bằng thứ gì
+- **spend lavishly** _(verb phrase)_: chi tiêu hào phóng, xa xỉ
+
+### Word family
+
+- **splash** /splæʃ/ _(noun/verb)_: tiếng nước bắn, vệt nước bắn; làm nước/chất lỏng bắn tung tóe.  
+  _Example:_ The children splashed water at each other. → Bọn trẻ té nước vào nhau.
+- **splash out** _(phrasal verb)_: chi mạnh tay, chịu chi.  
+  _Example:_ Let's splash out for once. → Thử chịu chi một lần xem nào.
+- **splurge** /splɝːdʒ/ _(noun/verb)_: khoản chi mạnh tay; chi mạnh tay.  
+  _Example:_ The expensive dinner was a rare splurge. → Bữa tối đắt tiền đó là một lần hiếm hoi chúng tôi chi mạnh tay.
+
+### Notes
+
+Use **`splash out on something`**, not `splash out for something` when naming the purchase. `Splash out` often has a positive or indulgent tone and does not automatically mean being wasteful or irresponsible. `Splurge on` is a particularly common American English equivalent.
+
+---
+
+## 1037. A bargain /ə ˈbɑːr.ɡən/
+
+- **Part of speech:** countable noun phrase; `bargain` can also be a verb
+- **Vietnamese meaning:** món hời, món đồ có giá rất tốt so với giá trị thực; món hàng đáng tiền, mua được với giá rất rẻ; thỏa thuận, giao kèo (another noun sense); mặc cả, thương lượng (verb).
+
+### Usage
+
+In everyday shopping, **`a bargain`** is something you buy for a surprisingly low or especially good price. It implies good value for money, rather than just a low price. As a noun, `bargain` can also mean an agreement between two parties. As a verb, it means to negotiate a price or the terms of an agreement.
+
+Common structures:
+
+- `be a bargain`: là một món hời, rất đáng tiền
+- `get something at a bargain price`: mua được thứ gì với mức giá rất hời
+- `strike/make a bargain with someone`: đạt được thỏa thuận với ai
+- `bargain with someone over a price`: mặc cả giá với ai
+
+### Examples
+
+1. **I bought this jacket for just 200,000 VND. It was a real bargain.**  
+   → Tôi mua chiếc áo khoác này chỉ với 200.000 đồng. Đúng là một món hời.
+2. **This laptop is a bargain at that price.**  
+   → Với mức giá đó, chiếc máy tính xách tay này rất đáng tiền.
+3. **She loves looking for bargains at the local market.**  
+   → Cô ấy thích tìm những món hàng có giá hời ở chợ địa phương.
+4. **We made a bargain: I'd cook, and she'd wash the dishes.**  
+   → Chúng tôi thỏa thuận với nhau: tôi sẽ nấu ăn, còn cô ấy sẽ rửa bát.
+5. **He bargained with the seller over the price.**  
+   → Anh ấy mặc cả giá với người bán.
+
+### Common collocations
+
+- **a real bargain**: một món hời thực sự
+- **an absolute bargain**: một món hời không thể chê được
+- **a bargain price**: mức giá rất hời
+- **hunt for bargains**: săn hàng giá hời
+- **strike a bargain**: đạt được một thỏa thuận
+
+### Synonyms
+
+- **a great deal** _(noun phrase)_: một món rất đáng tiền, một mức giá rất tốt
+- **a steal** /ə stiːl/ _(noun phrase, informal)_: một món hời, rẻ bất ngờ
+- **good value for money** _(noun phrase)_: đáng đồng tiền bỏ ra
+- **deal** /diːl/ _(noun)_: thỏa thuận, giao kèo; ưu đãi mua bán
+
+### Word family
+
+- **bargain** /ˈbɑːr.ɡən/ _(verb)_: mặc cả, thương lượng.  
+  _Example:_ You can often bargain at this market. → Bạn thường có thể mặc cả ở khu chợ này.
+- **bargaining** /ˈbɑːr.ɡən.ɪŋ/ _(noun)_: việc mặc cả, đàm phán hoặc thương lượng.  
+  _Example:_ After some bargaining, they agreed on a price. → Sau một hồi mặc cả, họ thống nhất được mức giá.
+- **bargain hunter** _(countable noun)_: người thích săn hàng giá hời.  
+  _Example:_ My mother is an experienced bargain hunter. → Mẹ tôi rất có kinh nghiệm săn hàng giá hời.
+
+### Notes
+
+`Cheap` simply means rẻ and can sometimes imply poor quality, whereas **`a bargain`** suggests that the thing is worth more than its price. Use `a bargain` for a single item and `bargains` for several items. Distinguish `It's a bargain` (Đó là món hời) from `I bargained with the seller` (Tôi mặc cả với người bán).
+
+---
