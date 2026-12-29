@@ -57066,3 +57066,718 @@ These are **related phrasal verbs**, rather than a single derivational family:
 ### Notes
 
 `Pick up` is **separable**: `pick up the snacks` and `pick the snacks up` are both correct, but with a pronoun say **`pick them up`** (not `pick up them`). **`On the way over`** implies travel **toward another person's place**, whereas **`on the way home`** means *trên đường về nhà*. `Pick up` here usually refers to **obtaining** something, not the literal action of lifting it. In invitations, **`Should I pick anything up on the way over?`** is a natural, thoughtful offer: *Tớ có cần tiện mua gì trên đường sang không?*
+
+---
+## 1003. Greens /ɡriːnz/
+
+- **Part of speech:** plural noun
+- **Vietnamese meaning:** rau xanh, đặc biệt là rau lá xanh dùng làm thức ăn; đôi khi là phần lá xanh của một loại rau. Trong ngữ cảnh chính trị, `the Greens` (viết hoa) có thể chỉ các đảng hoặc nhóm chính trị xanh.
+
+### Usage
+
+`Greens` most commonly refers to edible leafy vegetables such as spinach, kale, or mustard greens. It is generally plural when talking about vegetables. It does **not** mean green scenery or decorative plants—that is usually `greenery`. In a food discussion, `eat more greens` is a natural way to say *ăn thêm rau xanh*.
+
+Common structures:
+
+- `eat your greens`: ăn rau xanh trong bữa ăn
+- `a serving of greens`: một khẩu phần rau xanh
+- `leafy greens`: rau lá xanh
+
+### Examples
+
+1. **Try to eat more greens with your meals.**  
+   → Cố gắng ăn thêm rau xanh trong các bữa ăn nhé.
+2. **She served grilled fish with a side of greens.**  
+   → Cô ấy dọn cá nướng kèm một phần rau xanh.
+3. **These greens taste better when lightly cooked.**  
+   → Loại rau xanh này ngon hơn khi được nấu sơ.
+
+### Common collocations
+
+- **leafy greens**: rau lá xanh
+- **fresh greens**: rau xanh tươi
+- **a side of greens**: một phần rau xanh ăn kèm
+
+### Synonyms
+
+- **leafy vegetables**: rau lá xanh; cách nói rõ nghĩa hơn
+- **green vegetables**: các loại rau xanh; nghĩa rộng hơn
+- **salad greens**: rau xanh dùng làm salad; một nhóm nhỏ của `greens`
+
+### Word family
+
+- **green** _(adjective/noun)_: màu xanh lá; có màu xanh lá.  
+  _Example:_ The garden looks green after the rain. → Khu vườn trông xanh mướt sau mưa.
+- **leafy** _(adjective)_: có nhiều lá, nhiều tán lá.  
+  _Example:_ Leafy vegetables are common in Vietnamese cooking. → Rau lá xanh rất phổ biến trong ẩm thực Việt Nam.
+- **greenery** _(uncountable noun)_: cây cối, mảng xanh.  
+  _Example:_ The courtyard is full of greenery. → Sân trong có rất nhiều cây xanh.
+
+### Notes
+
+Do not confuse **`greens` (rau xanh để ăn)** with **`greenery` (cây cối/mảng xanh trong cảnh quan)**. The singular `a green` is not normally used to mean one vegetable in ordinary food conversations. `The Greens` with capitals may also be a political organization, depending on context.
+
+---
+
+## 1004. Greenery /ˈɡriː.nər.i/
+
+- **Part of speech:** uncountable noun
+- **Vietnamese meaning:** cây cối xanh tươi; mảng xanh, thảm thực vật trong cảnh quan; cành lá xanh dùng để trang trí.
+
+### Usage
+
+`Greenery` means green plants collectively, especially when they make a place look natural, pleasant, or peaceful. Use it for parks, gardens, hillsides, room decoration, or city landscapes. It is usually **uncountable**, so `some greenery` is natural but `many greeneries` is not.
+
+Common structures:
+
+- `be surrounded by greenery`: được bao quanh bởi cây xanh
+- `add greenery to + place`: thêm cây xanh vào một nơi
+- `a lot of greenery`: nhiều cây cối xanh tươi
+
+### Examples
+
+1. **The village is surrounded by beautiful greenery.**  
+   → Ngôi làng được bao quanh bởi cây cối xanh tươi tuyệt đẹp.
+2. **A few plants will add some greenery to your room.**  
+   → Một vài chậu cây sẽ làm căn phòng của bạn có thêm mảng xanh.
+3. **The city needs more parks and greenery.**  
+   → Thành phố cần thêm công viên và cây xanh.
+
+### Common collocations
+
+- **lush greenery**: cây cối xanh tươi um tùm
+- **surrounded by greenery**: được bao quanh bởi cây xanh
+- **add some greenery**: thêm một chút cây xanh
+
+### Synonyms
+
+- **vegetation**: thảm thực vật; mang tính khoa học/trang trọng hơn
+- **foliage**: tán lá, lá cây
+- **plant life**: giới thực vật; khái quát hơn
+
+### Word family
+
+- **green** _(adjective)_: xanh lá, xanh tươi.  
+  _Example:_ The hills turn green in the rainy season. → Những ngọn đồi trở nên xanh tươi vào mùa mưa.
+- **green** _(verb)_: làm xanh, trở nên xanh.  
+  _Example:_ The trees green up after the first rains. → Cây cối xanh trở lại sau những cơn mưa đầu mùa.
+- **greenness** _(uncountable noun)_: màu xanh, sự xanh tươi.  
+  _Example:_ The greenness of the valley was striking. → Màu xanh của thung lũng thật nổi bật.
+
+### Notes
+
+`Greenery` is an **uncountable collective noun**. Say `a lot of greenery`, not `many greeneries`. In descriptions of food, use **`greens`**, not `greenery`: `I eat greens every day`, rather than `I eat greenery every day`.
+
+---
+
+## 1005. Come to light /kʌm tə laɪt/
+
+- **Part of speech:** intransitive idiomatic verb phrase
+- **Vietnamese meaning:** được đưa ra ánh sáng; bị phanh phui, được phát hiện hoặc được biết đến (nhất là thông tin, sự thật trước đó bị che giấu).
+
+### Usage
+
+Something **comes to light** when it becomes known or is discovered, usually after being hidden or unnoticed. Facts, evidence, details, documents, and wrongdoing can come to light. The past tense is `came to light`; the present perfect is `has come to light`. The thing discovered is the grammatical subject.
+
+Common structures:
+
+- `new evidence comes to light`: xuất hiện bằng chứng mới
+- `it came to light that + clause`: người ta phát hiện ra rằng...
+- `bring something to light`: phơi bày, đưa điều gì ra ánh sáng (chủ động)
+
+### Examples
+
+1. **New details about the incident have come to light.**  
+   → Những tình tiết mới về vụ việc đã được hé lộ.
+2. **It came to light that the report contained false information.**  
+   → Người ta phát hiện ra rằng báo cáo có thông tin sai lệch.
+3. **The investigation brought several hidden problems to light.**  
+   → Cuộc điều tra đã phơi bày một số vấn đề bị che giấu.
+
+### Common collocations
+
+- **evidence comes to light**: bằng chứng được phát hiện
+- **new information comes to light**: thông tin mới được hé lộ
+- **bring the truth to light**: phơi bày sự thật
+
+### Synonyms
+
+- **emerge**: xuất hiện/lộ ra; thường chỉ thông tin
+- **be revealed**: được tiết lộ
+- **be uncovered**: bị phát hiện, phanh phui
+
+### Word family
+
+- **come to light** _(idiom)_: được phát hiện, được biết đến.  
+  _Example:_ The truth finally came to light. → Cuối cùng sự thật cũng được phơi bày.
+- **bring to light** _(verb phrase)_: đưa ra ánh sáng.  
+  _Example:_ The audit brought serious errors to light. → Cuộc kiểm toán đã phơi bày những sai sót nghiêm trọng.
+- **revelation** _(noun)_: sự tiết lộ, điều được hé lộ.  
+  _Example:_ The revelation surprised everyone. → Thông tin được hé lộ khiến mọi người bất ngờ.
+
+### Notes
+
+Compare **`come to light`** (the truth becomes known) with **`bring to light`** (someone reveals it). `Come to light` is common in news and investigations and often suggests previously concealed information; it does not simply mean turning on a light.
+
+---
+
+## 1006. Intelligence asset /ɪnˈtel.ɪ.dʒəns ˈæs.et/
+
+- **Part of speech:** countable noun phrase
+- **Vietnamese meaning:** nguồn tin hoặc nguồn lực phục vụ hoạt động tình báo; một người cung cấp thông tin tình báo (trong nhiều ngữ cảnh); đôi khi là công cụ, hệ thống hay nguồn lực có giá trị tình báo.
+
+### Usage
+
+In security and espionage contexts, an **`intelligence asset`** is a person, organization, resource, or capability that helps collect or provide intelligence. In news or fiction it frequently refers to a **human source**. The term is broader than `spy` and does not automatically mean the person is a trained intelligence officer.
+
+Common structures:
+
+- `an intelligence asset`: một nguồn tin/nguồn lực tình báo
+- `a valuable intelligence asset`: nguồn tình báo có giá trị
+- `identify an intelligence asset`: xác định một nguồn tin/nguồn lực tình báo
+
+### Examples
+
+1. **The journalist described the witness as a valuable intelligence asset.**  
+   → Nhà báo mô tả nhân chứng đó là một nguồn cung cấp tin tình báo có giá trị.
+2. **The report did not reveal the identity of the intelligence asset.**  
+   → Báo cáo không tiết lộ danh tính của nguồn tin tình báo.
+3. **An intelligence asset may be a person or a technical resource.**  
+   → Một nguồn lực tình báo có thể là con người hoặc một phương tiện kỹ thuật.
+
+### Common collocations
+
+- **human intelligence asset**: nguồn tin tình báo là con người
+- **valuable intelligence asset**: nguồn tin/nguồn lực tình báo có giá trị
+- **protect an intelligence asset**: bảo vệ nguồn tin/nguồn lực tình báo
+
+### Synonyms
+
+- **intelligence source**: nguồn tin tình báo; thường tập trung vào nguồn thông tin
+- **informant**: người cung cấp thông tin; không phải lúc nào cũng là nguồn tin tình báo
+- **human source**: nguồn tin con người
+
+### Word family
+
+- **intelligence** _(uncountable noun)_: thông tin tình báo; trí thông minh trong ngữ cảnh khác.  
+  _Example:_ The agency analyzed the intelligence it received. → Cơ quan đó phân tích thông tin tình báo họ nhận được.
+- **asset** _(countable noun)_: tài sản, nguồn lực có giá trị.  
+  _Example:_ Reliable sources are an important asset. → Các nguồn tin đáng tin cậy là một nguồn lực quan trọng.
+- **intelligence officer** _(countable noun phrase)_: sĩ quan hoặc nhân viên tình báo.  
+  _Example:_ The intelligence officer reviewed the report. → Nhân viên tình báo xem xét bản báo cáo.
+
+### Notes
+
+Here, **`intelligence` = thông tin tình báo**, not `trí thông minh`. An **asset** is not necessarily an employee, agent, or spy. `Intelligence source` is often more precise when you specifically mean a person who supplies information; `intelligence asset` can also denote nonhuman resources.
+
+---
+
+## 1007. Save some for later /seɪv sʌm fər ˈleɪ.tɚ/
+
+- **Part of speech:** verb phrase
+- **Vietnamese meaning:** để dành lại một ít để dùng/ăn/uống sau; giữ lại một phần cho lúc khác.
+
+### Usage
+
+Use **`save some for later`** when you do not want to use, eat, or drink everything now. `Some` stands for an amount or portion that the listener can identify from context (food, money, supplies, etc.). You can specify it: `save some cake for later` or `save some of the cake for later`.
+
+Common structures:
+
+- `save some for later`: để dành lại một ít
+- `save some of + noun + for later`: để dành một ít trong số...
+- `save + object + for later`: để dành thứ gì cho lúc khác
+
+### Examples
+
+1. **This cake is delicious, but I want to save some for later.**  
+   → Bánh này ngon thật, nhưng tôi muốn để dành một ít ăn sau.
+2. **Don’t finish all the soup—save some for later.**  
+   → Đừng ăn hết canh nhé—để dành một ít ăn sau.
+3. **I saved some of my allowance for later.**  
+   → Tôi để dành một phần tiền tiêu vặt để dùng sau.
+
+### Common collocations
+
+- **save some food for later**: để dành một ít đồ ăn
+- **save some of it for later**: để dành lại một phần trong số đó
+- **save the rest for later**: để dành phần còn lại
+
+### Synonyms
+
+- **set some aside**: để riêng ra, dành lại một phần
+- **keep some for later**: giữ lại một ít để dùng sau
+- **leave some for later**: chừa lại một ít cho lúc khác
+
+### Word family
+
+- **save** _(verb)_: tiết kiệm; giữ lại; cứu.  
+  _Example:_ Save a little money each month. → Hãy tiết kiệm một ít tiền mỗi tháng.
+- **savings** _(plural noun)_: tiền tiết kiệm.  
+  _Example:_ She used her savings to buy a laptop. → Cô ấy dùng tiền tiết kiệm để mua máy tính xách tay.
+- **leftovers** _(plural noun)_: đồ ăn thừa hoặc để lại sau bữa ăn.  
+  _Example:_ We had leftovers for lunch. → Chúng tôi ăn đồ còn lại từ bữa trước vào bữa trưa.
+
+### Notes
+
+`Some` can refer to **uncountable food** (`some rice`) or **plural items** (`some cookies`). When talking about a single specific thing, `save it for later` is more natural. `Save some for later` does not necessarily mean the food is already leftover; you are intentionally keeping a portion.
+
+---
+
+## 1008. Squeeze something into something /skwiːz ˈsʌm.θɪŋ ˈɪn.tuː ˈsʌm.θɪŋ/
+
+- **Part of speech:** transitive verb phrase
+- **Vietnamese meaning:** nhét, ép thứ gì vào chỗ chật; cố chen/chèn một việc vào lịch trình bận rộn; thu xếp để có chỗ hoặc thời gian cho việc gì.
+
+### Usage
+
+**`Squeeze A into B`** has a literal meaning—force A into a tight space—and a figurative meaning—make room or time for A in a busy schedule. It often suggests that the available space or time is limited. The object goes between `squeeze` and `into`.
+
+Common structures:
+
+- `squeeze + object + into + bag/space`: nhét thứ gì vào túi/chỗ chật
+- `squeeze + activity + into + schedule/day`: chen việc vào lịch/ngày
+- `squeeze + someone + into + an appointment slot`: cố sắp xếp lịch cho ai
+
+### Examples
+
+1. **I managed to squeeze all my clothes into one suitcase.**  
+   → Tôi đã xoay xở nhét hết quần áo vào một chiếc vali.
+2. **Can we squeeze a quick coffee into our schedule?**  
+   → Chúng ta có thể tranh thủ chen một buổi uống cà phê ngắn vào lịch không?
+3. **The doctor squeezed me into her schedule this afternoon.**  
+   → Bác sĩ đã cố thu xếp để tôi được khám vào chiều nay.
+
+### Common collocations
+
+- **squeeze something into a bag**: nhét thứ gì vào túi
+- **squeeze a meeting into the day**: chen một cuộc họp vào trong ngày
+- **squeeze in some exercise**: tranh thủ tập thể dục một chút
+
+### Synonyms
+
+- **fit something into something**: sắp xếp/cho vừa thứ gì vào...
+- **cram something into something**: nhồi nhét vào chỗ chật; mạnh hơn
+- **make room for something**: dành chỗ/thời gian cho điều gì
+
+### Word family
+
+- **squeeze** _(verb)_: ép, bóp; cố chen vào.  
+  _Example:_ Squeeze the bottle gently. → Bóp nhẹ chai.
+- **squeeze in** _(phrasal verb)_: chen vào, thu xếp thêm.  
+  _Example:_ I can squeeze in a short call. → Tôi có thể tranh thủ gọi nhanh một cuộc.
+- **squeezed** _(past participle/adjective)_: bị ép, bị nhét chặt.  
+  _Example:_ The clothes were squeezed into the bag. → Quần áo bị nhét chặt trong túi.
+
+### Notes
+
+Do not confuse **`squeeze something into something`** (*nhét/chen vào*) with **`squeeze something out of something`** (*ép/vắt ra*). `Squeeze in a meeting` is a common shorter form when the destination (`into my schedule`) is understood.
+
+---
+
+## 1009. Have it with something (food) /hæv ɪt wɪð ˈsʌm.θɪŋ/
+
+- **Part of speech:** verb phrase (have = eat/drink)
+- **Vietnamese meaning:** ăn/dùng món đó kèm với thứ gì; ăn chung món đó với cơm, bánh mì, rau, v.v.
+
+### Usage
+
+In food conversations, **`have`** often means **eat or drink**. `Have it with rice` means eat the food previously mentioned together with rice. The pronoun `it` refers to an already known dish or food; it is not an empty subject. Use `have + food A + with + food B` to describe a combination.
+
+Common structures:
+
+- `have it with + food`: ăn món đó cùng với món/đồ ăn khác
+- `have + dish + with + side dish`: ăn món chính kèm món ăn phụ
+- `What do you usually have it with?`: Bạn thường ăn món đó với gì?
+
+### Examples
+
+1. **This stew tastes great. I usually have it with rice.**  
+   → Món hầm này ngon lắm. Tôi thường ăn với cơm.
+2. **Do you have it with bread or noodles?**  
+   → Bạn ăn món đó với bánh mì hay mì?
+3. **I like grilled fish, especially when I have it with fresh vegetables.**  
+   → Tôi thích cá nướng, đặc biệt là khi ăn kèm rau sống.
+
+### Common collocations
+
+- **have it with rice**: ăn món đó với cơm
+- **have it with bread**: ăn món đó với bánh mì
+- **have it with vegetables**: ăn món đó kèm rau
+
+### Synonyms
+
+- **eat it with something**: ăn món đó với thứ gì
+- **serve it with something**: dọn món đó kèm thứ gì; nhấn mạnh cách phục vụ
+- **pair it with something**: kết hợp món đó với thứ gì; nhấn mạnh sự hợp vị
+
+### Word family
+
+- **have** _(verb)_: có; ăn/uống trong ngữ cảnh bữa ăn.  
+  _Example:_ I’ll have soup for lunch. → Tôi sẽ ăn súp vào bữa trưa.
+- **have with** _(verb phrase)_: ăn/uống kèm với.  
+  _Example:_ We have fish with rice. → Chúng tôi ăn cá với cơm.
+- **serve with** _(verb phrase)_: dọn ăn kèm.  
+  _Example:_ Serve the chicken with vegetables. → Dọn thịt gà ăn kèm rau.
+
+### Notes
+
+`Have it with rice` and `eat it with rice` have essentially the same meaning here. **`Have` is not the auxiliary verb in this sentence**; it means *eat*. If the dish is already clear, you may say `I have it with rice`; if not, name the dish: `I have chicken with rice`.
+
+---
+
+## 1010. Let's say /lets seɪ/
+
+- **Part of speech:** discourse phrase; informal expression
+- **Vietnamese meaning:** giả sử là, cứ cho là; ví dụ nhé; giả dụ; khoảng (khi đưa ra một con số mang tính ước lượng); thống nhất/chọn như vậy nhé (tùy ngữ cảnh).
+
+### Usage
+
+**`Let’s say`** introduces an example, imaginary situation, estimated number, or suggestion. It is widely used in everyday explanations. `Let’s` is short for `let us`. With a clause, it can mean `suppose that`; with a number, it can mean `approximately`; with a plan, it can propose a choice.
+
+Common structures:
+
+- `let's say + clause`: giả sử rằng...
+- `let's say + number`: ví dụ/khoảng chừng...
+- `let's say we + verb`: giả sử chúng ta... / hay là chúng ta...
+
+### Examples
+
+1. **Let's say you earn ten million dong a month. How much can you save?**  
+   → Giả sử bạn kiếm được mười triệu đồng một tháng. Bạn có thể tiết kiệm bao nhiêu?
+2. **It takes, let's say, twenty minutes to get there.**  
+   → Đi đến đó mất khoảng hai mươi phút chẳng hạn.
+3. **Let's say we meet at seven instead.**  
+   → Hay là chúng ta gặp nhau lúc bảy giờ nhé.
+
+### Common collocations
+
+- **let's say, for example**: giả sử lấy ví dụ là
+- **let's say you have...**: giả sử bạn có...
+- **let's say around ten**: cứ cho là khoảng mười
+
+### Synonyms
+
+- **suppose**: giả sử; thường dùng trước mệnh đề
+- **for example**: ví dụ như; không nhất thiết là giả định
+- **say**: giả sử/khoảng chừng; lối nói ngắn gọn
+
+### Word family
+
+- **say** _(verb)_: nói, cho rằng.  
+  _Example:_ What did she say? → Cô ấy đã nói gì?
+- **let** _(verb)_: cho phép; để cho.  
+  _Example:_ Let me explain. → Để tôi giải thích.
+- **suppose** _(verb)_: giả sử; cho rằng.  
+  _Example:_ Suppose we leave early. → Giả sử chúng ta đi sớm.
+
+### Notes
+
+**`Let’s say` is not always about actually saying words.** It often sets up a hypothetical case. The estimated number after it is **not claimed to be exact**. Distinguish `Let’s say we meet at six` (proposing a time) from `Let’s say we met at six` (imagining a past or unreal scenario, depending on context).
+
+---
+
+## 1011. End up in /end ʌp ɪn/
+
+- **Part of speech:** phrasal verb + preposition
+- **Vietnamese meaning:** rốt cuộc lại ở trong/đến một nơi; cuối cùng rơi vào một hoàn cảnh hoặc tình trạng nào đó (thường bất ngờ hoặc ngoài dự tính).
+
+### Usage
+
+Use **`end up in + place/situation`** to describe a final outcome, often after an unexpected chain of events. The situation may be positive or negative, although `end up in trouble/debt/hospital` frequently describes an unwanted result. `End up` also appears in other patterns: `end up doing`, `end up with something`, and `end up at a place`.
+
+Common structures:
+
+- `end up in + place`: cuối cùng lại ở một nơi
+- `end up in + trouble/debt/hospital`: rơi vào rắc rối/nợ nần/phải vào viện
+- `end up + V-ing`: cuối cùng lại làm gì
+
+### Examples
+
+1. **We took the wrong bus and ended up in another town.**  
+   → Chúng tôi lên nhầm xe buýt và cuối cùng lại đến một thị trấn khác.
+2. **Without a budget, it is easy to end up in debt.**  
+   → Nếu không lập ngân sách, rất dễ rơi vào cảnh nợ nần.
+3. **He ended up in hospital after the accident.**  
+   → Sau tai nạn, cuối cùng anh ấy phải nhập viện.
+
+### Common collocations
+
+- **end up in trouble**: rốt cuộc gặp rắc rối
+- **end up in debt**: cuối cùng mắc nợ
+- **end up in the wrong place**: cuối cùng đến nhầm nơi
+
+### Synonyms
+
+- **find oneself in**: bỗng nhận ra mình đang ở/rơi vào tình cảnh...
+- **wind up in**: cuối cùng rơi vào/đến; khá thân mật
+- **land in**: rơi vào; thường chỉ tình huống ngoài ý muốn
+
+### Word family
+
+- **end up** _(phrasal verb)_: rốt cuộc, cuối cùng trở thành/đi đến.  
+  _Example:_ We ended up staying home. → Cuối cùng chúng tôi lại ở nhà.
+- **ending** _(noun)_: kết thúc, đoạn kết.  
+  _Example:_ The movie has a surprising ending. → Bộ phim có cái kết bất ngờ.
+- **wind up** _(phrasal verb)_: cuối cùng lại ở/làm gì.  
+  _Example:_ She wound up working abroad. → Rốt cuộc cô ấy lại làm việc ở nước ngoài.
+
+### Notes
+
+Compare `end up **in** debt` (a situation), `end up **with** no money` (a final result/possession), and `end up **working** late` (an action). Both `in hospital` (BrE) and `in the hospital` (AmE) can be natural. Do not treat every outcome as negative; it can be positive, too.
+
+---
+
+## 1012. Sit out /sɪt aʊt/
+
+- **Part of speech:** transitive phrasal verb (separable)
+- **Vietnamese meaning:** không tham gia một hoạt động/vòng chơi/sự kiện; ngồi ngoài chờ cho đến khi điều gì qua đi; chờ đợi trong lúc một tình huống khó khăn kéo dài.
+
+### Usage
+
+**`Sit out`** often means **choose or be required not to take part** in a game, dance, event, or activity. It can also mean wait until a storm, conflict, or difficult period ends. Because it is separable, both `sit out the round` and `sit the round out` are possible; with a pronoun, say `sit it out`.
+
+Common structures:
+
+- `sit out + a game/round`: không tham gia một trận/vòng
+- `sit something out`: ngồi ngoài, chờ điều gì kết thúc
+- `sit out the storm`: ở yên chờ bão qua
+
+### Examples
+
+1. **My ankle hurts, so I’ll sit out this round.**  
+   → Mắt cá chân tôi đau nên vòng này tôi sẽ không tham gia.
+2. **She decided to sit out the discussion.**  
+   → Cô ấy quyết định không tham gia cuộc thảo luận.
+3. **We stayed inside and sat out the storm.**  
+   → Chúng tôi ở trong nhà và chờ cơn bão đi qua.
+
+### Common collocations
+
+- **sit out a game**: ngồi ngoài, không thi đấu một trận
+- **sit out a round**: không tham gia một lượt/vòng
+- **sit out a storm**: chờ cơn bão đi qua
+
+### Synonyms
+
+- **skip**: bỏ qua, không tham gia; rộng hơn
+- **opt out of**: chủ động không tham gia
+- **wait out**: chờ cho đến khi điều gì kết thúc
+
+### Word family
+
+- **sit** _(verb)_: ngồi.  
+  _Example:_ Please sit here. → Mời bạn ngồi đây.
+- **sat** _(past tense/participle)_: đã ngồi; dạng quá khứ của `sit`.  
+  _Example:_ He sat out the final match. → Anh ấy không tham gia trận cuối.
+- **sit in** _(phrasal verb)_: tham dự/quan sát một buổi học, cuộc họp; khác nghĩa.  
+  _Example:_ May I sit in on the class? → Tôi có thể dự thính buổi học không?
+
+### Notes
+
+**`Sit out`** means *not participate*; it does **not** mean leaving something out of a sentence or recipe. In `sit out the game`, you are not playing; in `sit out the storm`, you are waiting for it to pass. Past tense: `sat out`.
+
+---
+
+## 1013. Leave it out /liːv ɪt aʊt/
+
+- **Part of speech:** separable phrasal-verb phrase; informal imperative
+- **Vietnamese meaning:** bỏ nó ra/không đưa nó vào (món ăn, văn bản, danh sách...); trong tiếng Anh-Anh, “Leave it out!” còn có thể nghĩa là “Thôi đi! Đừng có thế nữa!”
+
+### Usage
+
+**`Leave something out`** means **omit** something from a group, recipe, text, or activity. `Leave it out` uses the object pronoun `it`, so the pronoun must appear before `out`. In informal British English, **`Leave it out!`** is an annoyed or playful instruction to stop behaving or talking in a certain way.
+
+Common structures:
+
+- `leave it out`: bỏ nó ra, không cho vào
+- `leave + ingredient/detail + out of + noun`: bỏ nguyên liệu/chi tiết ra khỏi...
+- `leave it out!` (BrE): thôi đi, đừng làm vậy nữa
+
+### Examples
+
+1. **I don’t like onions, so please leave them out.**  
+   → Tôi không thích hành, nên làm ơn đừng cho hành vào nhé.
+2. **That detail isn’t important. You can leave it out.**  
+   → Chi tiết đó không quan trọng. Bạn có thể bỏ đi.
+3. **Oh, leave it out! You're making too much noise.**  
+   → Thôi đi! Bạn đang làm ồn quá đấy.
+
+### Common collocations
+
+- **leave it out of the recipe**: bỏ nguyên liệu đó ra khỏi công thức
+- **leave out unnecessary details**: lược bỏ chi tiết không cần thiết
+- **leave the onions out**: không cho hành vào
+
+### Synonyms
+
+- **omit**: bỏ/lược đi; trang trọng hơn
+- **exclude**: loại ra, không bao gồm
+- **skip**: bỏ qua; có thể bỏ một bước
+
+### Word family
+
+- **leave** _(verb)_: rời đi; để lại; bỏ ra.  
+  _Example:_ Leave the bag by the door. → Để túi cạnh cửa.
+- **left out** _(adjective/participial phrase)_: bị bỏ sót, bị cho ra ngoài.  
+  _Example:_ I felt left out of the conversation. → Tôi cảm thấy bị gạt ra ngoài cuộc trò chuyện.
+- **omission** _(noun)_: sự bỏ sót, điều bị lược bỏ.  
+  _Example:_ The omission changed the meaning. → Việc bỏ sót ấy làm thay đổi ý nghĩa.
+
+### Notes
+
+Because `leave out` is separable, **`leave it out`** is correct, but **`leave out it`** is not. Contrast `leave it out` (omit it) with `sit it out` (not participate/wait through it). `Leave it out!` meaning *Thôi đi!* is especially British informal usage.
+
+---
+
+## 1014. Right away /raɪt əˈweɪ/
+
+- **Part of speech:** adverbial phrase
+- **Vietnamese meaning:** ngay lập tức, ngay bây giờ; không chậm trễ, làm ngay.
+
+### Usage
+
+**`Right away`** means **immediately**, with no intentional delay. It is natural in everyday speech, instructions, and promises. It often comes at the end of a clause, but can be placed near the beginning for emphasis. It does not require an urgent or dangerous situation.
+
+Common structures:
+
+- `do something right away`: làm ngay việc gì
+- `right away, + clause`: ngay lập tức...
+- `I’ll + verb + right away`: tôi sẽ làm ngay
+
+### Examples
+
+1. **I’ll send you the address right away.**  
+   → Tôi sẽ gửi địa chỉ cho bạn ngay.
+2. **Please call me right away if anything changes.**  
+   → Nếu có gì thay đổi, hãy gọi cho tôi ngay nhé.
+3. **She recognized him right away.**  
+   → Cô ấy nhận ra anh ấy ngay lập tức.
+
+### Common collocations
+
+- **call someone right away**: gọi ai ngay
+- **reply right away**: trả lời ngay
+- **notice something right away**: nhận ra điều gì ngay lập tức
+
+### Synonyms
+
+- **immediately**: ngay lập tức; trung tính/trang trọng hơn
+- **straight away**: ngay lập tức; đặc biệt thông dụng trong BrE
+- **at once**: ngay lập tức; có thể mạnh hơn
+
+### Word family
+
+- **away** _(adverb)_: đi xa, ở xa; thành phần của cụm từ.  
+  _Example:_ She walked away. → Cô ấy bước đi.
+- **right now** _(adverbial phrase)_: ngay bây giờ; nhấn mạnh thời điểm hiện tại.  
+  _Example:_ I’m busy right now. → Ngay bây giờ tôi đang bận.
+- **immediate** _(adjective)_: tức thì, ngay lập tức.  
+  _Example:_ We need an immediate response. → Chúng tôi cần phản hồi ngay.
+
+### Notes
+
+`Right away` means *without delay*; **`right now`** can mean *at this very moment* (`I’m eating right now`). `I’ll do it right away` is a natural promise. `Straight away` is a common British equivalent.
+
+---
+
+## 1015. There's some left /ðerz sʌm left/
+
+- **Part of speech:** existential sentence pattern
+- **Vietnamese meaning:** vẫn còn một ít; vẫn còn lại một phần nào đó (thường là đồ ăn, đồ uống, tiền, vật dụng...).
+
+### Usage
+
+**`There’s some left`** says that **a quantity remains** after some has been used, eaten, or taken. `Some` refers to something understood from the conversation. For example, after talking about soup, `There’s some left` means *Vẫn còn một ít canh*. With a clearly plural noun, formal grammar uses `there are some ... left`, though `there’s some ... left` is common in informal speech.
+
+Common structures:
+
+- `there's some left`: vẫn còn một ít
+- `there's some + uncountable noun + left`: vẫn còn một ít...
+- `there are some + plural noun + left`: vẫn còn một vài...
+
+### Examples
+
+1. **Do we have any rice? — Yes, there's some left.**  
+   → Còn cơm không? — Có, vẫn còn một ít.
+2. **There's some soup left in the pot.**  
+   → Trong nồi vẫn còn một ít canh.
+3. **There are some cookies left if you want one.**  
+   → Vẫn còn vài chiếc bánh quy nếu bạn muốn ăn một chiếc.
+
+### Common collocations
+
+- **there's some food left**: vẫn còn một ít đồ ăn
+- **there's some rice left**: vẫn còn một ít cơm
+- **there are some pieces left**: vẫn còn vài miếng
+
+### Synonyms
+
+- **some remains**: vẫn còn lại một phần; trang trọng hơn
+- **there is a little left**: vẫn còn một ít; thường dùng với lượng không đếm được
+- **we still have some**: chúng ta vẫn còn một ít
+
+### Word family
+
+- **leave** _(verb)_: để lại, chừa lại.  
+  _Example:_ Please leave some for me. → Làm ơn chừa lại một ít cho tôi.
+- **left** _(past participle/adjective)_: còn lại, được để lại.  
+  _Example:_ There are two slices left. → Còn lại hai lát.
+- **leftover** _(adjective/noun)_: còn thừa, đồ ăn thừa.  
+  _Example:_ We used leftover rice for breakfast. → Chúng tôi dùng cơm nguội còn lại cho bữa sáng.
+
+### Notes
+
+Contrast **`there's some left`** (an unspecified amount remains) with **`there's one left`** (one item remains) and **`there are two left`** (two items remain). `Some` may stand in for a plural or uncountable noun, but with a **stated plural noun** standard written English prefers `there are some cookies left`, not `there is some cookies left`.
+
+---
+
+## 1016. Once + subject + has/have + past participle /wʌns ... hæz/hæv .../
+
+- **Part of speech:** temporal subordinate-clause pattern (present perfect)
+- **Vietnamese meaning:** một khi/sau khi ai đã làm xong một việc thì...; ngay khi một hành động được hoàn tất, một hành động khác sẽ diễn ra.
+
+### Usage
+
+**`Once + subject + has/have + V3`** introduces a **time clause** describing an action completed before another action. It often refers to the future even though it uses the **present perfect**, not `will have`. This emphasizes completion: `Once you have finished your homework, you can relax.` A simple present clause (`Once you finish...`) is also natural, often with nearly the same meaning.
+
+Common structures:
+
+- `Once + I/you/we/they + have + V3, + main clause`: sau khi... thì...
+- `Once + he/she/it + has + V3, + main clause`: sau khi... thì...
+- `main clause + once + subject + has/have + V3`: đảo vị trí mệnh đề thời gian
+
+### Examples
+
+1. **Once you've finished your homework, we can go out.**  
+   → Sau khi bạn làm xong bài tập, chúng ta có thể ra ngoài.
+2. **Once she has checked the document, she'll send it to you.**  
+   → Sau khi cô ấy kiểm tra xong tài liệu, cô ấy sẽ gửi cho bạn.
+3. **I'll wash the dishes once we've finished eating.**  
+   → Tôi sẽ rửa bát sau khi chúng ta ăn xong.
+
+### Common collocations
+
+- **once you have finished**: một khi bạn đã hoàn thành
+- **once she has arrived**: sau khi cô ấy đã đến
+- **once we have received it**: sau khi chúng tôi đã nhận được nó
+
+### Synonyms
+
+- **after + clause**: sau khi...; nhấn mạnh thứ tự thời gian
+- **as soon as + clause**: ngay khi...; nhấn mạnh sự nhanh chóng
+- **when + clause**: khi...; rộng nghĩa hơn và có thể không nhấn mạnh hoàn tất
+
+### Word family
+
+- **once** _(conjunction/adverb)_: một khi; một lần.  
+  _Example:_ Once you are ready, tell me. → Khi bạn sẵn sàng, hãy cho tôi biết.
+- **have finished** _(present-perfect verb phrase)_: đã hoàn thành.  
+  _Example:_ I have finished my work. → Tôi đã làm xong việc.
+- **completion** _(noun)_: sự hoàn thành.  
+  _Example:_ Completion of the task is required. → Cần phải hoàn thành công việc đó.
+
+### Notes
+
+For a future time clause, say **`Once she has finished, she will call`**, not normally **`Once she will have finished, she will call`**. Use **`has`** for third-person singular and **`have`** for the others. `Once you finish` is also correct and often simpler; `once you have finished` puts a little more emphasis on the action being **complete**.
+
+---
