@@ -58899,3 +58899,1166 @@ Common structures:
 `Cheap` simply means rẻ and can sometimes imply poor quality, whereas **`a bargain`** suggests that the thing is worth more than its price. Use `a bargain` for a single item and `bargains` for several items. Distinguish `It's a bargain` (Đó là món hời) from `I bargained with the seller` (Tôi mặc cả với người bán).
 
 ---
+## 1038. That + much/many/adjective/adverb /ðæt/
+
+- **Part of speech:** degree adverb used with quantifiers, adjectives, and adverbs
+- **Vietnamese meaning:** đến mức đó, tới mức ấy, nhiều đến vậy, đến thế, như vậy, ngần ấy (chỉ số lượng hoặc mức độ mà người nói đang đề cập, hình dung hay so sánh); trong câu phủ định, `not that + adjective/adverb` thường mang nghĩa không ... đến thế, không ... lắm.
+
+### Usage
+
+**1. `That + much/many`: an amount or number**
+
+As a degree modifier, `that` points to a particular amount, number, or degree that is understood from the context. It can be a quantity already mentioned or a degree the speaker assumes, observes, or finds surprising.
+
+- `that much + uncountable noun`: nhiều ... đến vậy
+- `that many + plural countable noun`: nhiều ... đến vậy
+- `that much / that many` without a following noun: ngần ấy, nhiều đến thế (when the thing being discussed is understood)
+- `verb + that much`: làm gì/nhiều đến mức đó; đến mức đó
+
+Examples:
+
+- `I didn't know it used that much water.` → Tôi không biết nó sử dụng nhiều nước đến thế.
+- `Do that many people use the app?` → Có nhiều người sử dụng ứng dụng đến vậy sao?
+- `I didn't spend that much.` → Tôi không tiêu nhiều đến thế.
+
+**2. `That + adjective/adverb`: a degree**
+
+- `be + that + adjective`: ... đến mức đó
+- `not be + that + adjective`: không ... đến thế; không ... lắm
+- `verb + that + adverb`: làm gì đến mức đó
+- `that + much + comparative`: hơn đến mức đó (e.g. `that much better`, tốt hơn đến vậy)
+
+Examples:
+
+- `Is it really that difficult?` → Nó thực sự khó đến thế sao?
+- `It's not that expensive.` → Nó không đắt đến thế.
+- `I didn't expect her to finish that quickly.` → Tôi không ngờ cô ấy hoàn thành nhanh đến vậy.
+- `Is the new version really that much faster?` → Phiên bản mới thực sự nhanh hơn đến vậy sao?
+
+This use of `that` is especially natural in questions, negative sentences, and expressions of surprise. It is also possible in an affirmative sentence: `It really is that simple.` → Nó thực sự đơn giản đến thế đấy.
+
+**3. Understanding `that` in context**
+
+`That doesn't mean you lose that much every time the water goes around.`
+
+→ Điều đó không có nghĩa là cứ mỗi vòng tuần hoàn, bạn lại mất từng ấy nước.
+
+- The first `that` is a demonstrative pronoun: it refers to a previous statement (điều đó).
+- The second `that` modifies `much`: it refers to the amount already mentioned (ngần ấy).
+- `You lose that much` does not need the word `water` because the thing being measured is already understood.
+- `Every time the water goes around` expresses repetition: mỗi lần nước tuần hoàn.
+
+### Examples
+
+1. **I didn't realize the repair would cost that much.**  
+   → Tôi không ngờ việc sửa chữa lại tốn nhiều tiền đến thế.
+2. **We don't need that many chairs for the meeting.**  
+   → Chúng ta không cần nhiều ghế đến vậy cho cuộc họp.
+3. **The test wasn't that hard.**  
+   → Bài kiểm tra không khó đến thế.
+4. **How did you learn to speak English that fluently?**  
+   → Bạn đã học thế nào để nói tiếng Anh lưu loát đến vậy?
+5. **You don't have to worry that much about it.**  
+   → Bạn không cần phải lo lắng về chuyện đó đến mức ấy.
+6. **I didn't think the restaurant would be that busy on a Monday.**  
+   → Tôi không nghĩ nhà hàng lại đông khách đến vậy vào thứ Hai.
+
+### Common collocations
+
+- **that much money/water/time**: nhiều tiền/nước/thời gian đến vậy
+- **that many people/questions**: nhiều người/câu hỏi đến vậy
+- **not that difficult**: không khó đến thế
+- **that quickly/slowly**: nhanh/chậm đến vậy
+- **not that much**: không nhiều đến thế
+- **that much better**: tốt hơn đến mức đó
+
+### Synonyms
+
+- **so** /soʊ/ _(degree adverb)_: đến thế, đến vậy; often expresses a strong degree without needing a specific reference.
+- **to that extent** _(adverbial phrase)_: đến mức đó, tới mức ấy; more explicit and formal.
+- **as much as that** _(quantity expression)_: nhiều đến ngần ấy (when a particular amount is being compared).
+
+### Word family
+
+- **this much / this many** _(quantity patterns)_: nhiều đến chừng này, ngần này; often points to a quantity being shown or indicated now.  
+  _Example:_ We only need this much rice. → Chúng ta chỉ cần ngần này gạo thôi.
+- **so much / so many** _(quantity patterns)_: rất nhiều, nhiều đến vậy.  
+  _Example:_ Why are there so many people here? → Sao ở đây lại có nhiều người đến vậy?
+- **that + noun** _(demonstrative determiner pattern)_: cái/điều/lượng ... đó.  
+  _Example:_ Can we reuse that water? → Chúng ta có thể tái sử dụng lượng nước đó không?
+
+### Notes
+
+- **`That much` vs. `that many`:** use `much` with uncountable nouns (money, water, time) and `many` with plural countable nouns (people, books, messages). Say `that many people`, not `that much people`.
+- **`That` vs. `very` vs. `so`:** `very expensive` simply means rất đắt; `so expensive` often emphasizes how expensive something is; `that expensive` points to a degree understood or implied by the situation. These can overlap, but are not interchangeable in every context.
+- **`Not that hard` vs. `not very hard`:** both may mean không khó lắm. The former often responds to an expectation or an imagined degree: không khó đến mức bạn nghĩ.
+- Do not confuse degree `that` with the demonstrative in `that book` or the conjunction in `I think that he is right`.
+
+---
+
+## 1039. Go around (movement, circulation, and distribution) /ɡoʊ əˈraʊnd/
+
+- **Part of speech:** intransitive phrasal verb; also `go + around + noun` with `around` as a preposition
+- **Vietnamese meaning:** đi vòng quanh, đi qua các nơi; quay vòng, tuần hoàn; lan truyền (tin tức, tin đồn, bệnh...); có đủ để chia cho mọi người (trong cụm `enough ... to go around`); ghé qua nhà/nơi nào đó (especially British English, depending on context).
+
+### Usage
+
+**`Go around`** has several meanings depending on what is moving or circulating.
+
+**1. Physical movement or rotation**
+
+- `go around + object/place`: đi vòng quanh một vật/nơi
+- `go around in circles`: đi vòng vòng; lặp đi lặp lại mà không tiến triển
+- `go around the system/loop`: đi một vòng qua hệ thống/vòng tuần hoàn
+
+When the subject is water moving through a closed system, `go around` can mean tuần hoàn, chảy qua một vòng tuần hoàn.
+
+**2. Information or illness spreading**
+
+- `a rumour is going around`: một tin đồn đang lan truyền
+- `a cold is going around`: bệnh cảm đang lây lan, nhiều người đang bị cảm
+
+**3. Enough for everyone**
+
+- `there is enough + uncountable noun + to go around`: có đủ ... cho mọi người
+- `there are enough + plural noun + to go around`: có đủ ... để chia cho mọi người
+
+**4. Visiting someone**
+
+In conversational British English, `go around to someone's house` can mean ghé qua nhà ai. `Go round` is a common British form.
+
+The separate pattern `go around + V-ing` often describes repeated behaviour (e.g. `go around spreading rumours`). See entry 882 for that pattern.
+
+### Examples
+
+1. **We went around the building looking for the entrance.**  
+   → Chúng tôi đi vòng quanh tòa nhà để tìm lối vào.
+2. **The water goes around the system again and again.**  
+   → Nước tuần hoàn qua hệ thống hết lần này đến lần khác.
+3. **There's a rumour going around that the company is moving.**  
+   → Đang có tin đồn lan truyền rằng công ty sắp chuyển địa điểm.
+4. **There's enough food to go around.**  
+   → Có đủ đồ ăn cho tất cả mọi người.
+5. **We keep going around in circles instead of solving the problem.**  
+   → Chúng ta cứ luẩn quẩn mãi mà không giải quyết được vấn đề.
+6. **I went around to my friend's place after work.**  
+   → Tôi ghé nhà bạn mình sau giờ làm.
+
+### Common collocations
+
+- **go around the Earth**: quay quanh Trái Đất
+- **go around the system**: tuần hoàn qua hệ thống
+- **go around in circles**: đi vòng vòng; luẩn quẩn
+- **a rumour going around**: tin đồn đang lan truyền
+- **enough money to go around**: đủ tiền để chia cho mọi người
+
+### Synonyms
+
+- **circle** /ˈsɝː.kəl/ _(verb)_: đi vòng quanh, quay quanh
+- **circulate** /ˈsɝː.kjə.leɪt/ _(verb)_: lưu thông, tuần hoàn; lan truyền
+- **spread** /spred/ _(verb)_: lan ra, lan truyền
+- **visit** /ˈvɪz.ɪt/ _(verb)_: ghé thăm (the visiting sense)
+
+### Word family
+
+- **around** /əˈraʊnd/ _(adverb/preposition)_: xung quanh, vòng quanh, đây đó.  
+  _Example:_ We walked around the lake. → Chúng tôi đi bộ quanh hồ.
+- **circulation** /ˌsɝː.kjəˈleɪ.ʃən/ _(noun)_: sự lưu thông, sự tuần hoàn, sự lưu hành.  
+  _Example:_ The pump keeps the water in circulation. → Máy bơm giúp nước tiếp tục tuần hoàn.
+- **recirculate** /ˌriːˈsɝː.kjə.leɪt/ _(verb)_: cho tuần hoàn trở lại, tiếp tục lưu thông trong hệ thống.  
+  _Example:_ The machine recirculates the water. → Chiếc máy cho nước tuần hoàn trở lại.
+
+### Notes
+
+`The water goes around` describes circulation. `He goes around telling people that...` describes habitual behaviour. `There's enough to go around` refers to sufficient supply. These are distinct uses of the same expression. For technical writing, `circulate` or `recirculate` is usually more precise than `go around`.
+
+---
+
+## 1040. Go back around /ɡoʊ bæk əˈraʊnd/
+
+- **Part of speech:** verb phrase (a composition of `go back` and `around`)
+- **Vietnamese meaning:** đi vòng trở lại, quay lại bằng cách đi vòng; đi qua một vòng nữa, tuần hoàn trở lại (trong ngữ cảnh chuyển động theo vòng lặp).
+
+### Usage
+
+Unlike some fixed phrasal verbs, **`go back around`** gets its meaning largely from its parts:
+
+- `go`: di chuyển
+- `back`: trở lại một nơi hoặc đường đi trước đó
+- `around`: đi theo một đường vòng, đi vòng quanh
+
+It can describe returning somewhere by going around an obstacle or travelling around a route again. With a fluid or other material in a closed loop, it can describe that material returning through the circuit. If the intended emphasis is simply another complete cycle, `go around again` or `circulate again` is often clearer.
+
+Common structures:
+
+- `go back around to + place`: đi vòng trở lại một nơi
+- `go back around the building/block`: đi vòng trở lại quanh tòa nhà/dãy phố
+- `go around again`: đi thêm một vòng nữa
+- `go back through the system`: quay trở lại và đi qua hệ thống một lần nữa
+
+### Examples
+
+1. **We missed the entrance, so we had to go back around the block.**  
+   → Chúng tôi đi lố lối vào nên phải vòng lại quanh dãy phố.
+2. **Let's go back around to the front of the building.**  
+   → Hãy đi vòng trở lại phía trước tòa nhà.
+3. **The water is cooled and then goes back around the system.**  
+   → Nước được làm mát rồi lại tuần hoàn qua hệ thống.
+4. **The bus goes around again after a short stop.**  
+   → Xe buýt chạy thêm một vòng nữa sau khi dừng một lúc.
+
+### Common collocations
+
+- **go back around the block**: đi vòng trở lại quanh dãy phố
+- **go back around to the other side**: đi vòng trở lại phía bên kia
+- **go around again**: đi thêm một vòng
+- **go back through the loop**: quay trở lại và đi qua vòng tuần hoàn
+
+### Synonyms
+
+- **go around again** _(verb phrase)_: đi một vòng nữa
+- **loop back** /luːp bæk/ _(phrasal verb)_: vòng trở lại điểm/vị trí trước đó
+- **return via a different route** _(verb phrase)_: quay lại bằng một đường khác
+- **recirculate** /ˌriːˈsɝː.kjə.leɪt/ _(verb)_: tuần hoàn trở lại (technical or fluid context)
+
+### Word family
+
+- **go back** _(phrasal verb)_: quay lại, trở về; có từ trước (in a temporal context).  
+  _Example:_ I need to go back home. → Tôi cần quay về nhà.
+- **loop** /luːp/ _(noun/verb)_: vòng lặp, đường vòng; đi theo vòng.  
+  _Example:_ The bus runs in a loop. → Xe buýt chạy theo một tuyến đường vòng khép kín.
+- **come back around** _(verb phrase)_: quay vòng trở lại, đi tới vị trí đang được đề cập lần nữa.  
+  _Example:_ Wait here until the bus comes back around. → Hãy chờ ở đây cho đến khi xe buýt chạy vòng trở lại.
+
+### Notes
+
+Compare the meanings:
+
+- `go back`: quay lại (does not describe the route)
+- `go around`: đi vòng quanh/tuần hoàn (does not necessarily imply returning)
+- `go around again`: đi thêm một vòng nữa
+- `go back around`: đi vòng trở lại; context determines the route and whether another full cycle is intended
+
+Do not memorize `go back around` as a single idiom with only one Vietnamese translation. In formal technical writing, `the water recirculates` is often the clearest way to express water flowing through a loop repeatedly.
+
+---
+
+## 1041. Push back /pʊʃ bæk/
+
+- **Part of speech:** phrasal verb; transitive and intransitive
+- **Vietnamese meaning:** đẩy lùi, đẩy ra sau; hoãn, lùi thời điểm của cuộc họp/sự kiện/thời hạn; phản đối, phản bác, chống lại hoặc không dễ dàng chấp nhận một ý kiến, đề xuất hay yêu cầu.
+
+### Usage
+
+**1. Opposition or disagreement**
+
+When people **`push back against/on something`**, they actively resist, challenge, or question it instead of accepting it without discussion.
+
+- `push back against + policy/decision/pressure`: phản đối, chống lại chính sách/quyết định/áp lực
+- `push back on + claim/estimate/request`: phản bác, chất vấn hoặc không đồng tình với một nhận định/ước tính/yêu cầu
+- `push back`: lên tiếng phản đối, phản biện
+
+`Push back on` is especially natural in workplace discussions and when questioning an argument or figure. `Push back against` works particularly well for opposition to a policy, pressure, or broader trend. There is considerable overlap.
+
+**2. Postponement**
+
+- `push something back`: dời một việc sang thời điểm muộn hơn
+- `push something back to + new date/time`: dời sang ngày/giờ mới
+- `push something back by + time period`: dời muộn hơn một khoảng thời gian
+
+**3. Physical movement**
+
+- `push someone/something back`: đẩy ai/cái gì lùi lại
+
+### Examples
+
+1. **Some employees pushed back against the new policy.**  
+   → Một số nhân viên lên tiếng phản đối chính sách mới.
+2. **I'd like to push back on that estimate. How did you come up with it?**  
+   → Tôi muốn phản biện con số ước tính đó. Bạn đã tính ra nó bằng cách nào?
+3. **The team pushed back when the manager asked them to work overtime.**  
+   → Cả nhóm lên tiếng phản đối khi quản lý yêu cầu họ làm thêm giờ.
+4. **Can we push the meeting back to Friday?**  
+   → Chúng ta có thể dời cuộc họp sang thứ Sáu không?
+5. **We had to push the deadline back by two weeks.**  
+   → Chúng tôi phải lùi thời hạn thêm hai tuần.
+6. **She pushed her chair back and stood up.**  
+   → Cô ấy đẩy ghế ra sau rồi đứng dậy.
+
+### Common collocations
+
+- **push back against criticism**: phản bác, chống lại những lời chỉ trích
+- **push back on a proposal**: phản đối hoặc chất vấn một đề xuất
+- **push back on an assumption**: chất vấn một giả định
+- **push back a deadline**: lùi thời hạn
+- **push a meeting back by an hour**: dời cuộc họp muộn hơn một tiếng
+
+### Synonyms
+
+- **challenge** /ˈtʃæl.ɪndʒ/ _(verb)_: chất vấn, đặt nghi vấn, phản biện
+- **resist** /rɪˈzɪst/ _(verb)_: chống lại, kháng cự
+- **object to** /əbˈdʒekt tuː/ _(verb phrase)_: phản đối
+- **postpone** /poʊstˈpoʊn/ _(verb)_: trì hoãn, dời sang thời điểm sau
+- **delay** /dɪˈleɪ/ _(verb)_: làm chậm, trì hoãn
+
+### Word family
+
+- **pushback** /ˈpʊʃ.bæk/ _(uncountable noun, usually; sometimes countable in specialized uses)_: sự phản đối, sự phản ứng chống lại.  
+  _Example:_ The decision received a lot of pushback from customers. → Quyết định đó vấp phải nhiều phản đối từ khách hàng.
+- **push** /pʊʃ/ _(verb/noun)_: đẩy; thúc đẩy; sự thúc đẩy.  
+  _Example:_ She pushed the door open. → Cô ấy đẩy cửa mở ra.
+- **bring forward** _(phrasal verb)_: dời một sự kiện đến thời điểm sớm hơn (especially British English).  
+  _Example:_ They brought the meeting forward to Tuesday. → Họ dời cuộc họp lên thứ Ba.
+
+### Notes
+
+Use `push back against/on something` for disagreement, but `push something back` for postponement. A helpful distinction: `push the meeting back to 3 p.m.` gives the new time; `push it back by an hour` gives the amount of delay. Write the verb in two words (`push back`) and the noun in one word (`pushback`). In professional discussions, pushback can be constructive and does not necessarily mean arguing aggressively.
+
+---
+
+## 1042. Vary from A to A /ˈver.i frəm ... tə .../
+
+- **Part of speech:** verb pattern (variation across people, places, occasions, or individual units)
+- **Vietnamese meaning:** khác nhau tùy từng người/nơi/trường hợp; thay đổi theo từng ngày, từng thời điểm, từng đối tượng; không giống nhau giữa các đối tượng thuộc cùng một nhóm.
+
+### Usage
+
+**1. `Vary from A to A`: different members of the same category**
+
+Repeating the same singular noun after `from` and `to` creates a pattern meaning that something differs between individual members of a group or between occasions.
+
+- `vary from person to person`: khác nhau tùy từng người
+- `vary from country to country`: khác nhau tùy từng quốc gia
+- `vary from day to day`: thay đổi theo từng ngày
+- `vary from case to case`: khác nhau tùy từng trường hợp
+- `vary from one company to another`: khác nhau giữa công ty này và công ty khác
+
+The repeated noun typically does not take an article in these fixed patterns: `from person to person`, not `from a person to a person`.
+
+**2. `Vary from A to B`: a range**
+
+A and B can instead be different values, levels, or endpoints.
+
+- `Prices vary from $20 to $50.` → Giá dao động từ 20 đến 50 đô la.
+- `The results vary from excellent to disappointing.` → Kết quả dao động từ rất tốt đến đáng thất vọng.
+
+This meaning is about a range, rather than emphasizing differences between members of one category.
+
+**3. Other useful ways to express variation**
+
+- `vary depending on + noun/clause`: thay đổi tùy thuộc vào...
+- `vary according to + noun`: thay đổi tùy theo...
+- `vary by + category`: khác nhau theo từng nhóm/tiêu chí
+- `vary across + plural noun`: có sự khác biệt giữa các nhóm/khu vực
+- `vary considerably / widely / slightly`: khác biệt đáng kể / rất nhiều / đôi chút
+
+### Examples
+
+1. **The amount of water used can vary from system to system.**  
+   → Lượng nước sử dụng có thể khác nhau tùy từng hệ thống.
+2. **The cost of living varies from city to city.**  
+   → Chi phí sinh hoạt khác nhau tùy từng thành phố.
+3. **My workload varies from day to day.**  
+   → Khối lượng công việc của tôi thay đổi theo từng ngày.
+4. **Prices vary from 50,000 to 150,000 VND.**  
+   → Giá dao động từ 50.000 đến 150.000 đồng.
+5. **Delivery times vary depending on where you live.**  
+   → Thời gian giao hàng thay đổi tùy nơi bạn sống.
+6. **The requirements vary from one project to another.**  
+   → Yêu cầu khác nhau giữa dự án này và dự án khác.
+
+### Common collocations
+
+- **vary from person to person**: khác nhau tùy từng người
+- **vary from place to place**: khác nhau tùy từng nơi
+- **vary from year to year**: thay đổi theo từng năm
+- **vary from case to case**: khác nhau tùy trường hợp
+- **vary widely across regions**: có sự khác biệt rất lớn giữa các khu vực
+- **vary according to circumstances**: thay đổi tùy hoàn cảnh
+
+### Synonyms
+
+- **differ from person to person** _(verb phrase)_: khác nhau tùy từng người
+- **change from day to day** _(verb phrase)_: thay đổi theo từng ngày
+- **depend on** /dɪˈpend ɑːn/ _(verb phrase)_: phụ thuộc vào (expresses the determining factor)
+- **range from A to B** _(verb pattern)_: dao động trong khoảng từ A đến B
+
+### Word family
+
+- **variation** /ˌver.iˈeɪ.ʃən/ _(noun)_: sự khác biệt, sự biến đổi, mức độ dao động; biến thể.  
+  _Example:_ There is considerable variation in prices across cities. → Giá cả có sự chênh lệch đáng kể giữa các thành phố.
+- **variable** /ˈver.i.ə.bəl/ _(adjective/noun)_: có thể thay đổi, không cố định; biến số.  
+  _Example:_ Delivery times are highly variable. → Thời gian giao hàng rất dễ thay đổi.
+- **various** /ˈver.i.əs/ _(adjective)_: nhiều loại khác nhau, đa dạng.  
+  _Example:_ We considered various options. → Chúng tôi đã cân nhắc nhiều phương án khác nhau.
+- **variety** /vəˈraɪ.ə.t̬i/ _(noun)_: sự đa dạng; nhiều loại khác nhau.  
+  _Example:_ The shop sells a variety of products. → Cửa hàng bán nhiều loại sản phẩm khác nhau.
+
+### Notes
+
+`Vary from person to person` does not imply that everyone's experience is completely different; it simply says the experience is not uniform. With a singular subject, use `varies`; with a plural subject, use `vary`: `The cost varies`, but `Costs vary`. Distinguish `vary from A to A` (across individual units) from `vary from A to B` (a range between endpoints).
+
+---
+
+## 1043. Heat /hiːt/
+
+- **Part of speech:** mainly uncountable noun; transitive and intransitive verb; countable noun in certain specialized senses
+- **Vietnamese meaning:** nhiệt, nhiệt lượng, sức nóng, hơi nóng, cái nóng; mức lửa hoặc mức nhiệt khi nấu ăn; sự căng thẳng, gay gắt, áp lực (figurative); làm nóng, đun nóng, sưởi ấm; nóng lên (verb); một lượt thi đấu vòng loại (countable noun in sports).
+
+### Usage
+
+**1. Heat as a noun: warmth, thermal energy, or hot conditions**
+
+- `produce/generate heat`: sinh nhiệt, tạo ra nhiệt
+- `absorb/release heat`: hấp thụ/tỏa nhiệt
+- `transfer/remove heat`: truyền nhiệt/lấy nhiệt ra
+- `waste heat`: nhiệt thải, phần nhiệt dư sinh ra trong một quá trình
+- `the summer heat`: cái nóng mùa hè
+
+In engineering, `heat` refers specifically to energy transferred because of a temperature difference. In everyday speech, it can refer more broadly to thermal energy, warmth, or the sensation of being hot.
+
+**2. Heat as a noun: cooking**
+
+- `over low/medium/high heat`: ở lửa nhỏ/vừa/lớn
+- `turn the heat up/down`: tăng/giảm lửa hoặc mức nhiệt
+- `remove something from the heat`: nhấc thứ gì ra khỏi bếp/nguồn nhiệt
+
+**3. Heat as a verb**
+
+- `heat something`: làm nóng, đun nóng
+- `heat something up`: làm nóng lên, hâm nóng
+- `heat up`: nóng lên; trở nên căng thẳng hoặc sôi nổi (figurative)
+
+**4. Common figurative expressions**
+
+- `in the heat of the moment`: trong lúc nóng giận/xúc động nhất thời
+- `feel the heat`: cảm nhận rõ sức ép, chịu áp lực ngày càng lớn
+- `take the heat`: hứng chịu sự chỉ trích, chịu trách nhiệm hoặc áp lực
+- `the heat is on`: tình hình đang căng thẳng, áp lực đang tăng lên
+
+### Examples
+
+1. **The servers generate a lot of heat while they're running.**  
+   → Các máy chủ tỏa ra nhiều nhiệt khi đang hoạt động.
+2. **Instead of letting the heat go to waste, we can use it to warm the building.**  
+   → Thay vì để nguồn nhiệt đó bị lãng phí, chúng ta có thể dùng nó để sưởi ấm tòa nhà.
+3. **I don't like going outside in the summer heat.**  
+   → Tôi không thích ra ngoài giữa cái nóng mùa hè.
+4. **Heat the oil over medium heat.**  
+   → Làm nóng dầu ở lửa vừa.
+5. **Could you heat up the leftovers for me?**  
+   → Bạn hâm nóng phần đồ ăn còn lại giúp tôi được không?
+6. **The debate heated up when they discussed the budget.**  
+   → Cuộc tranh luận trở nên gay gắt khi họ bàn về ngân sách.
+7. **He said something hurtful in the heat of the moment.**  
+   → Trong lúc nóng giận nhất thời, anh ấy đã nói điều khiến người khác tổn thương.
+
+### Common collocations
+
+- **generate heat**: sinh nhiệt, tỏa nhiệt
+- **dissipate heat**: tản nhiệt
+- **waste heat**: nhiệt thải, nhiệt dư
+- **heat transfer**: sự truyền nhiệt
+- **heat exchanger**: bộ trao đổi nhiệt
+- **heat something up**: làm nóng, hâm nóng
+- **over low heat**: ở lửa nhỏ
+- **in the heat of the moment**: trong lúc nóng giận/xúc động nhất thời
+
+### Synonyms
+
+- **warmth** /wɔːrmθ/ _(noun)_: hơi ấm, sự ấm áp (often pleasant and less intense)
+- **thermal energy** _(noun phrase)_: năng lượng nhiệt (related technical term, not an exact synonym of heat in physics)
+- **warm up** /wɔːrm ʌp/ _(phrasal verb)_: làm ấm, ấm lên; khởi động
+- **hot conditions** _(noun phrase)_: điều kiện thời tiết/nhiệt độ nóng
+
+### Word family
+
+- **hot** /hɑːt/ _(adjective)_: nóng, có nhiệt độ cao.  
+  _Example:_ The water is too hot to touch. → Nước nóng quá, không thể chạm vào.
+- **heating** /ˈhiː.t̬ɪŋ/ _(noun)_: việc làm nóng, hệ thống sưởi.  
+  _Example:_ The house has central heating. → Ngôi nhà có hệ thống sưởi trung tâm.
+- **heater** /ˈhiː.t̬ər/ _(countable noun)_: máy sưởi, thiết bị làm nóng.  
+  _Example:_ We bought a small heater for the room. → Chúng tôi mua một chiếc máy sưởi nhỏ cho căn phòng.
+- **heated** /ˈhiː.t̬ɪd/ _(adjective)_: được làm nóng; gay gắt, sôi nổi.  
+  _Example:_ They had a heated argument. → Họ đã có một cuộc tranh cãi gay gắt.
+- **overheat** /ˌoʊ.vɚˈhiːt/ _(verb)_: quá nóng, làm quá nóng.  
+  _Example:_ The computer overheated. → Máy tính bị quá nóng.
+
+### Notes
+
+- `Heat` is a noun or verb; `hot` is an adjective. Say `The room is hot` or `There is a lot of heat coming from the machine`, not `The room is heat`.
+- `Temperature` is a measure of how hot or cold something is. `Heat` and `temperature` are related but not identical.
+- `Heat up the soup` often means hâm nóng canh; `warm up the soup` suggests making it warmer.
+- `Waste heat` is a noun phrase (nhiệt thải), whereas `waste heat` with `waste` as a verb means lãng phí nhiệt. `Let heat go to waste` clearly expresses the latter idea.
+- For sports, `a heat` can mean one preliminary race: `She won her heat.` → Cô ấy về nhất ở lượt thi đấu vòng loại của mình.
+
+---
+
+## 1044. Sound + adjective vs. sound like + noun/clause /saʊnd/ /saʊnd laɪk/
+
+- **Part of speech:** linking-verb patterns; `sound` is also a noun and an ordinary (non-linking) verb
+- **Vietnamese meaning:** nghe có vẻ, nghe chừng, có vẻ là (dựa vào những gì nghe được hoặc được kể); nghe giống như, nghe như thể, nghe có vẻ giống với... (when followed by `like`).
+
+### Usage
+
+Both **`sound + adjective`** and **`sound like + noun/clause`** express an impression based on what you hear or the information someone gives you. They can describe actual sounds, but they often describe your reaction to an idea, explanation, story, or situation.
+
+**1. `Subject + sound(s) + adjective`**
+
+Use `sound` as a linking verb when an adjective describes the subject.
+
+- `That sounds good.` → Nghe hay đấy./Nghe có vẻ ổn đấy.
+- `The idea sounds interesting.` → Ý tưởng đó nghe có vẻ thú vị.
+- `You sound tired.` → Nghe giọng bạn có vẻ mệt.
+- `It sounds expensive.` → Nghe có vẻ đắt đấy.
+
+Here, `good`, `interesting`, `tired`, and `expensive` are adjectives. They describe the subject rather than how an action is performed. Therefore, use `sounds good`, not `sounds well` to mean nghe có vẻ hay/ổn.
+
+**2. `Subject + sound(s) like + noun/noun phrase`**
+
+Use `like` before a noun phrase when comparing something to another thing or identifying what it appears to be.
+
+- `That sounds like a good idea.` → Nghe có vẻ là một ý hay đấy.
+- `It sounds like a lot of work.` → Nghe có vẻ phải làm khá nhiều việc.
+- `You sound like your father.` → Bạn nghe giống bố bạn (e.g. in voice or manner of speaking).
+- `That sounds like fun.` → Nghe vui đấy!
+
+For a directly comparable pair:
+
+- `The trip sounds exciting.` → Chuyến đi nghe có vẻ thú vị. (`exciting` = adjective)
+- `The trip sounds like an exciting experience.` → Chuyến đi nghe có vẻ là một trải nghiệm thú vị. (`an exciting experience` = noun phrase)
+
+**3. `Subject + sound(s) like + subject + verb`**
+
+In everyday English, `like` can also introduce a clause that expresses what you think is likely to be true based on what you hear. It is not limited to literal similarity.
+
+- `It sounds like you're having a good time.` → Nghe có vẻ bạn đang rất vui.
+- `It sounds like we need a new plan.` → Nghe chừng chúng ta cần một kế hoạch mới.
+- `It sounds like he forgot about the meeting.` → Nghe có vẻ anh ấy đã quên cuộc họp.
+
+A more formal alternative is `sound as if/as though + clause`:
+
+- `It sounds as if something has gone wrong.` → Nghe có vẻ như đã có chuyện không ổn xảy ra.
+
+`It sounds like he is tired` and `He sounds tired` have similar meanings, but the first gives a whole proposition, whereas the second describes him directly.
+
+**4. Questions, tense, and negation**
+
+- `How does that sound?` → Bạn thấy thế nào?/Nghe có ổn không?
+- `What does it sound like?` → Nó nghe giống tiếng gì?/Nghe có vẻ như thế nào?
+- `Does that sound good to you?` → Bạn thấy như thế có ổn không?
+- `It doesn't sound like a good idea.` → Nghe có vẻ đó không phải là ý hay.
+- `It sounded interesting.` → Lúc nghe thì có vẻ thú vị.
+
+**5. Sound as an ordinary verb**
+
+Sometimes `sound` means to make a noise or signal, rather than express an impression.
+
+- `The alarm sounded.` → Chuông báo động reo lên.
+- `They sounded the alarm.` → Họ phát tín hiệu báo động.
+
+### Examples
+
+1. **Let's have dinner together tonight. — That sounds great!**  
+   → Tối nay đi ăn cùng nhau nhé. — Nghe hay đấy!
+2. **That sounds like a great idea.**  
+   → Nghe có vẻ là một ý tưởng rất hay.
+3. **You sound a little upset. Is everything okay?**  
+   → Nghe giọng bạn có vẻ hơi buồn/bực. Mọi chuyện vẫn ổn chứ?
+4. **It sounds like you've had a busy day.**  
+   → Nghe chừng hôm nay bạn đã có một ngày bận rộn.
+5. **The explanation sounds simple, but applying it sounds like a challenge.**  
+   → Lời giải thích nghe có vẻ đơn giản, nhưng áp dụng nó nghe có vẻ là một thử thách.
+6. **We could meet at seven. How does that sound?**  
+   → Chúng ta có thể gặp nhau lúc bảy giờ. Bạn thấy thế nào?
+7. **It sounds like rain.**  
+   → Nghe giống tiếng mưa./Nghe chừng trời đang mưa. (Depending on the context.)
+
+### Common collocations
+
+- **sound good/great**: nghe hay, nghe ổn, nghe tuyệt đấy
+- **sound reasonable/plausible**: nghe có vẻ hợp lý/có lý
+- **sound familiar**: nghe quen quen
+- **sound like a plan**: nghe có vẻ là một kế hoạch tốt; được đấy, cứ vậy nhé
+- **sound like fun**: nghe có vẻ vui
+- **sound like a lot of work**: nghe có vẻ phải làm nhiều việc
+- **sound as if something is wrong**: nghe có vẻ như có chuyện không ổn
+
+### Synonyms
+
+- **seem + adjective** /siːm/ _(linking-verb pattern)_: có vẻ như... (a general impression, not necessarily based on hearing)
+- **look + adjective** /lʊk/ _(linking-verb pattern)_: trông có vẻ... (mainly based on appearance or visible evidence)
+- **appear to be** _(verb pattern)_: có vẻ là... (often more formal)
+- **give the impression that...** _(verb pattern)_: tạo cảm giác/ấn tượng rằng...
+
+### Word family
+
+- **sound** /saʊnd/ _(noun)_: âm thanh, tiếng động.  
+  _Example:_ I heard a strange sound outside. → Tôi nghe thấy một tiếng động lạ bên ngoài.
+- **sound** /saʊnd/ _(adjective)_: vững chắc, hợp lý, đáng tin cậy (a different sense).  
+  _Example:_ That's a sound argument. → Đó là một lập luận vững chắc.
+- **sounding** /ˈsaʊn.dɪŋ/ _(adjective component)_: nghe có vẻ... (in compounds such as `natural-sounding`).  
+  _Example:_ I want to write more natural-sounding sentences. → Tôi muốn viết những câu nghe tự nhiên hơn.
+- **sound as if/as though** _(linking-verb pattern)_: nghe có vẻ như thể...  
+  _Example:_ You sound as though you need a break. → Nghe có vẻ bạn cần nghỉ ngơi một chút.
+
+### Notes
+
+Remember these three productive patterns:
+
+- **`sound + adjective`** → `It sounds interesting.`
+- **`sound like + noun phrase`** → `It sounds like an interesting idea.`
+- **`sound like + clause`** → `It sounds like you have an interesting idea.`
+
+Do not say `It sounds like interesting` when `interesting` is a standalone adjective, or normally `It sounds a good idea` in everyday standard English; use `It sounds interesting` or `It sounds like a good idea`.
+
+`Sound` often reacts to spoken or reported information, even when the conversation is in writing. If a friend texts you an invitation, `Sounds great!` is still natural. Compare `You sound tired` (from the voice or what the person says), `You look tired` (from appearance), and `You seem tired` (from a general impression).
+
+---
+
+## 1045. Add it all up /æd ɪt ɔːl ʌp/
+
+- **Part of speech:** separable phrasal-verb phrase
+- **Vietnamese meaning:** cộng tất cả lại, tính tổng toàn bộ các khoản/con số; gộp tất cả các yếu tố lại để xét tổng thể; trong các cách dùng khác của `add up`: có lý, hợp lý, khớp với nhau; tích lũy dần thành một lượng đáng kể.
+
+### Usage
+
+**1. `Add something up`: calculate the total**
+
+`Add it all up` means to combine all the relevant amounts to find the total. `It` refers collectively to the amounts or information already being discussed, and `all` emphasizes that nothing is left out.
+
+- `add up the numbers`: cộng các con số lại
+- `add the numbers up`: cộng các con số lại
+- `add it all up`: cộng tất cả lại
+- `add them all up`: cộng tất cả chúng lại (when referring to multiple separate items)
+- `when you add it all up, ...`: khi cộng tất cả lại, ...
+
+**2. `Add up to + total`: the resulting amount**
+
+The subject is the amounts being combined. The expression states what total they produce.
+
+- `These expenses add up to $100.` → Những khoản chi này cộng lại thành 100 đô la.
+- `It all adds up to a substantial sum.` → Tất cả cộng lại thành một khoản đáng kể.
+
+**3. `Add up`: accumulate over time**
+
+Small or individually insignificant things can become considerable when combined.
+
+- `Small expenses add up.` → Những khoản chi nhỏ cộng dồn lại cũng thành một khoản đáng kể.
+- `A few minutes here and there can add up.` → Vài phút chỗ này chỗ kia cộng dồn lại cũng thành một khoảng thời gian đáng kể.
+
+**4. `Add up`: make logical sense**
+
+- `Something doesn't add up.` → Có điều gì đó không hợp lý/không khớp.
+- `The story doesn't add up.` → Câu chuyện có chỗ không hợp lý.
+- `Now it all adds up.` → Giờ thì mọi chuyện đều khớp với nhau rồi.
+
+In this sense, you are evaluating whether the facts fit together, not necessarily performing arithmetic.
+
+### Examples
+
+1. **If you add it all up, we spent almost two million VND this weekend.**  
+   → Nếu cộng tất cả các khoản lại, cuối tuần này chúng ta đã tiêu gần hai triệu đồng.
+2. **Here are the individual costs. Can you add them all up?**  
+   → Đây là từng khoản chi phí. Bạn cộng tất cả lại giúp tôi được không?
+3. **The monthly subscriptions add up to quite a lot.**  
+   → Các khoản phí đăng ký hằng tháng cộng lại cũng thành một khoản khá lớn.
+4. **Each purchase is small, but they quickly add up.**  
+   → Mỗi lần mua đều không tốn nhiều, nhưng cộng dồn lại thì rất nhanh thành một khoản lớn.
+5. **His explanation doesn't add up.**  
+   → Lời giải thích của anh ấy có điều gì đó không hợp lý.
+6. **When you add it all up, the project requires more resources than we expected.**  
+   → Khi tính tổng tất cả các yếu tố, dự án cần nhiều nguồn lực hơn chúng ta dự kiến.
+
+### Common collocations
+
+- **add it all up**: cộng/tính tổng tất cả lại
+- **add up the costs**: cộng tất cả các khoản chi phí
+- **add up to a total of...**: cộng lại thành tổng số...
+- **small expenses add up**: những khoản chi nhỏ cộng dồn thành khoản lớn
+- **the numbers don't add up**: các con số không khớp với nhau
+- **something doesn't quite add up**: có gì đó không thật sự hợp lý
+
+### Synonyms
+
+- **total up** /ˈtoʊ.t̬əl ʌp/ _(phrasal verb)_: cộng lại để tính tổng
+- **calculate the total** _(verb phrase)_: tính tổng
+- **amount to** /əˈmaʊnt tuː/ _(verb phrase)_: lên tới, tổng cộng là
+- **accumulate** /əˈkjuː.mjə.leɪt/ _(verb)_: tích lũy, cộng dồn
+- **make sense** _(verb phrase)_: có lý, dễ hiểu, hợp lý (the logical sense of `add up`)
+
+### Word family
+
+- **add** /æd/ _(verb)_: thêm vào; cộng.  
+  _Example:_ Add five to ten. → Cộng năm vào mười.
+- **addition** /əˈdɪʃ.ən/ _(noun)_: phép cộng; sự bổ sung, phần được thêm vào.  
+  _Example:_ The calculation involves simple addition. → Phép tính chỉ cần thực hiện phép cộng đơn giản.
+- **cumulative** /ˈkjuː.mjə.lə.t̬ɪv/ _(adjective)_: mang tính tích lũy, cộng dồn.  
+  _Example:_ Small changes can have a large cumulative effect. → Những thay đổi nhỏ có thể tạo ra tác động tích lũy rất lớn.
+- **total** /ˈtoʊ.t̬əl/ _(noun/adjective/verb)_: tổng số; tổng cộng; cộng lại thành.  
+  _Example:_ What's the total? → Tổng cộng là bao nhiêu?
+
+### Notes
+
+Because `add up` is separable in the calculation sense, use `add it up`, not `add up it`. `Add it all up` is an action performed by someone, while `it all adds up` means the amounts accumulate or the facts make sense, depending on context. `Add up to` introduces the resulting total.
+
+---
+
+## 1046. How did you come up with that number? — Asking how a figure, idea, or answer was obtained /kʌm ʌp wɪð/
+
+- **Part of speech:** interrogative and embedded-question patterns; `come up with` is an inseparable phrasal verb
+- **Vietnamese meaning:** bạn đã tính ra/đưa ra con số đó bằng cách nào? Bạn dựa vào đâu để có được con số đó? Bạn đã nghĩ ra ý tưởng/câu trả lời/giải pháp đó như thế nào? (depending on the object).
+
+### Usage
+
+**1. The core expression: `come up with + noun`**
+
+`Come up with something` means to produce, think of, devise, or find something, such as an idea, solution, plan, answer, number, or the money needed for something. When used with a figure, the speaker asks how that figure was obtained; the process might involve calculation, estimation, research, or judgment.
+
+- `come up with a number/figure`: tính ra, đưa ra một con số
+- `come up with an estimate`: đưa ra một con số ước tính
+- `come up with an idea`: nghĩ ra ý tưởng
+- `come up with a solution`: nghĩ ra/tìm ra một giải pháp
+- `come up with the money`: xoay xở để có đủ tiền
+
+`Come up with` does not necessarily mean inventing a number without evidence. A figure may be carefully calculated. On the other hand, in a skeptical tone, the question may imply doubt about whether the number is justified.
+
+**2. How to form a direct question**
+
+For a completed action, use:
+
+`How + did + subject + come up with + object?`
+
+- `How did you come up with that number?` → Bạn đã tính ra con số đó bằng cách nào?
+- `How did they come up with this idea?` → Họ đã nghĩ ra ý tưởng này như thế nào?
+
+In the present simple, use:
+
+`How + do/does + subject + come up with + object?`
+
+- `How do you come up with your estimates?` → Bạn thường đưa ra các con số ước tính của mình bằng cách nào?
+- `How does the system come up with its recommendations?` → Hệ thống đưa ra các đề xuất bằng cách nào?
+
+With another auxiliary or modal, place it before the subject:
+
+- `How have researchers come up with their estimates in the past?` → Trước đây, các nhà nghiên cứu đã đưa ra những con số ước tính bằng cách nào? (present perfect; `How did you come up with this estimate?` is often more natural when asking about one completed calculation).
+- `How can we come up with a better solution?` → Làm sao chúng ta có thể nghĩ ra một giải pháp tốt hơn?
+
+Remember: after `did`, use `come`, not `came`.
+
+**3. How to use the same idea in an embedded question**
+
+When the question becomes part of a larger sentence, the embedded clause uses statement word order. Do not keep the direct-question inversion or add `do/does/did` merely to form a question.
+
+- Direct: `How did you come up with that number?`
+- Embedded: `Can you explain how you came up with that number?`
+
+→ Bạn có thể giải thích cách bạn tính ra con số đó không?
+
+- `I wonder how they came up with the estimate.` → Tôi tự hỏi họ đã đưa ra con số ước tính đó như thế nào.
+- `I'd like to understand how the system comes up with these results.` → Tôi muốn hiểu hệ thống tạo ra những kết quả này bằng cách nào.
+- `Do you know how she calculated the total?` → Bạn có biết cô ấy tính tổng bằng cách nào không?
+
+Here, `came`, `comes`, and `calculated` carry the tense inside the embedded clause.
+
+**4. Choose an expression according to what exactly you want to know**
+
+A. **Ask how the number was calculated**
+
+- `How did you calculate that?` → Bạn đã tính cái đó như thế nào?
+- `How did you get that number?` → Bạn tính ra/lấy con số đó bằng cách nào?
+- `How did you work that out?` → Bạn đã tính ra/suy ra điều đó thế nào? (common conversational English, especially British English)
+- `How did you arrive at that figure?` → Bạn đã đi đến con số đó bằng cách nào? (more formal; useful for reports and professional discussions)
+- `How did you reach that conclusion?` → Bạn đã đi đến kết luận đó như thế nào?
+
+B. **Ask where a number or information came from**
+
+- `Where did that number come from?` → Con số đó từ đâu ra?
+- `What's the source of that figure?` → Nguồn của con số đó là gì?
+- `What data did you use?` → Bạn đã sử dụng dữ liệu nào?
+
+These questions emphasize the source rather than the method of calculation.
+
+C. **Ask what assumptions or evidence support a number**
+
+- `What is that estimate based on?` → Con số ước tính đó dựa trên cơ sở nào?
+- `What assumptions did you make?` → Bạn đã đưa ra những giả định nào?
+- `How did you estimate that cost?` → Bạn đã ước tính khoản chi phí đó như thế nào?
+- `How accurate is that estimate?` → Con số ước tính đó chính xác đến mức nào?
+
+D. **Ask someone to show or explain the process**
+
+- `Could you walk me through the calculation?` → Bạn có thể giải thích từng bước của phép tính cho tôi không?
+- `Could you show me how you worked that out?` → Bạn có thể chỉ cho tôi cách bạn tính ra điều đó không?
+- `Can you break that figure down for me?` → Bạn có thể phân tích con số đó thành từng phần cho tôi hiểu không?
+- `How did you figure that out?` → Bạn đã tìm ra/suy ra điều đó bằng cách nào?
+
+**5. How to answer these questions**
+
+- `I calculated it by + V-ing.` → Tôi tính nó bằng cách...
+- `I got it by + V-ing.` → Tôi có được con số đó bằng cách...
+- `It's based on + data/evidence/assumptions.` → Nó dựa trên dữ liệu/bằng chứng/giả định...
+- `I looked at + noun + and then + verb...` → Tôi xem xét... rồi sau đó...
+- `I divided A by B.` → Tôi lấy A chia cho B.
+- `I added those amounts together.` → Tôi cộng những khoản đó lại.
+- `It's just a rough estimate.` → Đó chỉ là một con số ước tính sơ bộ.
+
+### Examples
+
+1. **You said the project would cost 20 million VND. How did you come up with that number?**  
+   → Bạn nói dự án sẽ tốn 20 triệu đồng. Bạn đã tính ra con số đó bằng cách nào?
+2. **How does your application come up with its recommendations?**  
+   → Ứng dụng của bạn đưa ra các đề xuất bằng cách nào?
+3. **I'm curious how the researchers came up with that estimate.**  
+   → Tôi tò mò không biết các nhà nghiên cứu đã đưa ra con số ước tính đó bằng cách nào.
+4. **Could you explain how you arrived at that figure?**  
+   → Bạn có thể giải thích cách bạn đi đến con số đó không?
+5. **What is your estimate based on? — It's based on the data we collected last month.**  
+   → Con số ước tính của bạn dựa trên cơ sở nào? — Nó dựa trên dữ liệu chúng tôi thu thập vào tháng trước.
+6. **Where did that percentage come from? — I worked it out by dividing the number of completed tasks by the total number of tasks and converting the result to a percentage.**  
+   → Tỷ lệ phần trăm đó từ đâu ra? — Tôi tính bằng cách lấy số nhiệm vụ đã hoàn thành chia cho tổng số nhiệm vụ rồi chuyển kết quả thành phần trăm.
+7. **Can you walk me through the calculation? I'd like to understand how you got that result.**  
+   → Bạn có thể giải thích từng bước của phép tính cho tôi không? Tôi muốn hiểu bạn đã tính ra kết quả đó như thế nào.
+8. **How did you come up with the name for your app?**  
+   → Bạn đã nghĩ ra tên cho ứng dụng của mình như thế nào?
+9. **We need to come up with a solution that works for everyone.**  
+   → Chúng ta cần nghĩ ra một giải pháp phù hợp với tất cả mọi người.
+
+### Common collocations
+
+- **come up with a number/figure**: tính ra, đưa ra một con số
+- **come up with a rough estimate**: đưa ra một con số ước tính sơ bộ
+- **come up with an idea/solution**: nghĩ ra một ý tưởng/giải pháp
+- **come up with an explanation**: đưa ra lời giải thích
+- **arrive at a conclusion/figure**: đi đến kết luận/con số
+- **be based on data**: dựa trên dữ liệu
+- **work out the total**: tính ra tổng số
+- **walk someone through a calculation**: trình bày từng bước của phép tính cho ai hiểu
+
+### Synonyms
+
+- **think of** /θɪŋk əv/ _(phrasal verb)_: nghĩ ra, nảy ra ý tưởng
+- **devise** /dɪˈvaɪz/ _(verb)_: nghĩ ra, xây dựng (a plan, method, or solution)
+- **calculate** /ˈkæl.kjə.leɪt/ _(verb)_: tính toán, tính ra
+- **work out** /wɝːk aʊt/ _(phrasal verb)_: tính ra, tìm ra câu trả lời hoặc cách giải quyết
+- **arrive at** /əˈraɪv æt/ _(verb phrase)_: đi đến (a figure, conclusion, or decision)
+- **figure out** /ˈfɪɡ.jɚ aʊt/ _(phrasal verb)_: tìm ra, hiểu ra, suy ra
+
+### Word family
+
+- **figure** /ˈfɪɡ.jɚ/ _(noun)_: con số, số liệu; hình dáng, nhân vật (other senses).  
+  _Example:_ Are these figures correct? → Những số liệu này có chính xác không?
+- **estimate** /ˈes.tə.mət/ _(noun)_; /ˈes.tə.meɪt/ _(verb)_: con số ước tính; ước tính.  
+  _Example:_ This is only a rough estimate. → Đây chỉ là một con số ước tính sơ bộ.
+- **calculation** /ˌkæl.kjəˈleɪ.ʃən/ _(noun)_: phép tính, sự tính toán.  
+  _Example:_ Let me check the calculation again. → Để tôi kiểm tra lại phép tính.
+- **assumption** /əˈsʌmp.ʃən/ _(noun)_: giả định, điều được cho là đúng.  
+  _Example:_ Our estimate is based on two key assumptions. → Con số ước tính của chúng tôi dựa trên hai giả định chính.
+- **come up** _(phrasal verb)_: xuất hiện, phát sinh, được đề cập (distinct from `come up with`).  
+  _Example:_ An unexpected problem came up during the meeting. → Một vấn đề bất ngờ phát sinh trong cuộc họp.
+
+### Notes
+
+The general rule is to choose a question based on your intention, not memorize one fixed expression:
+
+- Method → `How did you calculate that?`
+- Origin → `Where did that number come from?`
+- Basis → `What is that based on?`
+- Detailed reasoning → `Could you walk me through it?`
+- Ideas and solutions → `How did you come up with that?`
+
+`How you came up with that number` is not normally a complete direct question on its own. Say `How did you come up with that number?` or embed the statement-order clause in a larger sentence, such as `Can you explain how you came up with that number?`
+
+`Come up with` is inseparable: `come up with it`, not `come it up with`. Its forms are `come – came – come`. The polite opener `Could you explain...` is useful when questioning someone else's figures without sounding confrontational.
+
+---
+
+## 1047. It goes back even further than that — Go back + time expressions /ɡoʊ bæk/
+
+- **Part of speech:** temporal verb phrase and comparative degree pattern
+- **Vietnamese meaning:** chuyện đó còn có từ lâu hơn thế nữa; nguồn gốc/lịch sử của nó còn có từ trước cả thời điểm đó; có thể truy ngược về một thời điểm xa hơn nữa.
+
+### Usage
+
+**1. The temporal meaning of `go back`**
+
+Besides meaning quay lại or trở về physically, `go back` can describe how far into the past something can be traced. It is commonly used for the history of a tradition, practice, relationship, problem, discovery, or event.
+
+- `go back to + past time/event`: có từ, bắt nguồn từ một thời điểm/sự kiện trong quá khứ
+- `go back + a period of time`: có lịch sử từ ... trước, đã có từ ... trước
+- `go back a long way`: có từ rất lâu, đã gắn bó với nhau từ rất lâu
+
+Examples:
+
+- `This tradition goes back to the nineteenth century.` → Truyền thống này có từ thế kỷ XIX.
+- `Our friendship goes back ten years.` → Tình bạn của chúng tôi đã có từ mười năm trước.
+- `We go back a long way.` → Chúng tôi đã quen biết nhau từ rất lâu rồi.
+
+**2. Grammar of `It goes back even further than that`**
+
+- `It`: the thing or history being discussed.
+- `goes back`: có từ trước, có thể truy ngược về quá khứ.
+- `further`: comparative of `far`; here it means farther into the past, not physical distance.
+- `even`: emphasizes the comparative (còn ... hơn nữa, thậm chí còn ... hơn).
+- `than that`: establishes the comparison; `that` refers to the date, time, level, or point previously mentioned.
+
+The speaker is correcting or extending an earlier point about history:
+
+A: `Did this tradition start in the 1980s?` → Truyền thống này bắt đầu từ những năm 1980 à?
+
+B: `Actually, it goes back even further than that.` → Thực ra nó còn có từ lâu hơn thế nữa.
+
+Two natural arrangements are:
+
+- `It goes back even further than that.`
+- `It goes even further back than that.`
+
+Both refer to a point further into the past.
+
+**3. Reusable comparative pattern: `even + comparative + than ...`**
+
+- `even earlier than we thought`: còn sớm hơn chúng ta tưởng
+- `even more expensive than that`: còn đắt hơn thế nữa
+- `even better than expected`: còn tốt hơn mong đợi
+- `even further into the past`: còn xa hơn nữa về quá khứ
+
+`Even` can emphasize an unexpected comparison. `Much/far/a lot` can emphasize the size of a difference: `It goes much further back` → Nó đã có từ lâu hơn rất nhiều.
+
+**4. Other ways to talk about historical origins**
+
+- `date back to + time`: có từ thời điểm...
+- `date back + a period`: đã có từ ... trước
+- `have its roots in + time/place/event`: có nguồn gốc từ...
+- `trace something back to + origin`: truy tìm nguồn gốc của thứ gì về...
+- `originate in + time/place`: bắt nguồn từ...
+- `exist long before + time/event`: tồn tại từ rất lâu trước...
+
+### Examples
+
+1. **People think the custom began a hundred years ago, but it goes back even further than that.**  
+   → Mọi người nghĩ phong tục này bắt đầu cách đây một trăm năm, nhưng thực ra nó còn có từ lâu hơn thế nữa.
+2. **The history of this building goes back more than two hundred years.**  
+   → Lịch sử của tòa nhà này có từ hơn hai trăm năm trước.
+3. **My interest in computers goes back to my childhood.**  
+   → Niềm yêu thích máy tính của tôi có từ thời thơ ấu.
+4. **We've known each other for years. We go back a long way.**  
+   → Chúng tôi đã quen nhau nhiều năm. Chúng tôi quen biết nhau từ rất lâu rồi.
+5. **The problem goes much further back than last year's decision.**  
+   → Vấn đề đã tồn tại từ rất lâu trước quyết định của năm ngoái.
+6. **This method is even more effective than we expected.**  
+   → Phương pháp này còn hiệu quả hơn chúng tôi mong đợi.
+
+### Common collocations
+
+- **go back to ancient times**: có từ thời cổ đại
+- **go back centuries**: có từ nhiều thế kỷ trước
+- **go back a long way**: có từ rất lâu; quen biết nhau từ lâu
+- **go back even further**: có từ lâu hơn nữa
+- **date back to the early 1900s**: có từ những năm đầu thế kỷ XX
+- **trace the origins back to...**: truy nguồn gốc về...
+
+### Synonyms
+
+- **date back to** _(verb phrase)_: có từ, bắt nguồn từ một thời điểm
+- **have a history stretching back to** _(verb phrase)_: có lịch sử kéo dài từ...
+- **have its origins in** _(verb phrase)_: có nguồn gốc từ...
+- **predate** /ˌpriːˈdeɪt/ _(verb)_: có trước, xuất hiện trước một thứ/sự kiện khác
+- **be older than previously thought** _(phrase)_: có từ lâu hơn người ta từng nghĩ
+
+### Word family
+
+- **go back** _(phrasal verb)_: quay lại; có từ trước.  
+  _Example:_ I need to go back to the office. → Tôi cần quay lại văn phòng.
+- **back in + past time** _(time expression)_: hồi..., vào thời...  
+  _Example:_ I started learning English back in high school. → Tôi bắt đầu học tiếng Anh hồi còn học cấp ba.
+- **far – further/farther – furthest/farthest** _(adjective/adverb forms)_: xa – xa hơn – xa nhất; `further` is particularly natural for figurative extension.  
+  _Example:_ Let's look further back in history. → Hãy nhìn lại một giai đoạn xa hơn trong lịch sử.
+- **historical roots** _(noun phrase)_: nguồn gốc lịch sử.  
+  _Example:_ The custom has deep historical roots. → Phong tục này có nguồn gốc lịch sử lâu đời.
+
+### Notes
+
+`It goes back to 1990` means the thing originated in or can be traced to 1990. `It goes back further than that` means its origins are earlier than the time already mentioned. `It goes back to 1990` is not the same as `It went back to 1990` in a time-travel or retrospective narrative. In the normal historical-origin sense, the present tense is natural for something whose history still exists today.
+
+`Further` in this sentence describes temporal distance, not additional information. It is not necessary to say `more further` because `further` is already comparative.
+
+---
+
+## 1048. Why + bare infinitive? — Why let all that heat go to waste? /waɪ let/
+
+- **Part of speech:** elliptical interrogative pattern; rhetorical question or suggestion; includes the causative/permissive pattern `let + object + bare infinitive`
+- **Vietnamese meaning:** tại sao lại làm gì? Việc gì phải làm gì?/Cớ gì phải làm gì? Tại sao lại để ... bị lãng phí? (often expresses that an action is unnecessary, unreasonable, or avoidable); `Why not + bare infinitive?` thường có nghĩa sao không thử/làm gì nhỉ?
+
+### Usage
+
+**1. The reusable grammar: `Why + bare infinitive?`**
+
+In this compact question pattern, `why` is followed directly by the base form of a verb (the bare infinitive: the infinitive without `to`). There is no overt subject and no finite auxiliary such as `do` or `did`. The person responsible for the action is understood from the situation, often `you`, `we`, or people in general.
+
+Pattern:
+
+`Why + V (base form) + ...?`
+
+It often challenges the reason for doing something and suggests that the action might be unnecessary or unwise. In Vietnamese, it can be translated naturally as tại sao lại phải..., việc gì phải..., or tại sao lại...
+
+- `Why wait?` → Việc gì phải chờ?/Sao lại phải chờ?
+- `Why spend more than you need to?` → Việc gì phải tiêu nhiều tiền hơn mức cần thiết?
+- `Why buy a new phone when this one still works?` → Việc gì phải mua điện thoại mới khi chiếc này vẫn còn dùng được?
+- `Why worry about something you can't change?` → Tại sao phải lo lắng về chuyện mà bạn không thể thay đổi?
+
+The question can be genuine, but it is frequently rhetorical: the speaker already believes there is little reason to take the action.
+
+**2. Breakdown of the original sentence**
+
+`Why let all that heat go to waste?`
+
+→ Tại sao lại để ngần ấy nhiệt bị lãng phí?/Sao lại bỏ phí cả nguồn nhiệt đó?
+
+The sentence contains two different bare infinitives at two grammatical levels:
+
+`Why + [let + [all that heat] + [go to waste]]?`
+
+- `Why`: tại sao, cớ gì.
+- `let`: the base-form verb directly after `why` (cho phép, để cho).
+- `all that heat`: the object of `let` (toàn bộ lượng nhiệt đó, ngần ấy nhiệt).
+- `go`: a second bare infinitive, required by the structure `let + object + verb`.
+- `go to waste`: bị lãng phí, trở nên vô ích vì không được tận dụng.
+
+The first bare infinitive (`let`) belongs to the question pattern. The second (`go`) belongs to the `let` construction. In `go to waste`, `to` is a preposition and `waste` is a noun, not an infinitive verb.
+
+Depending on the context, you could expand the idea into a full finite question such as `Why should we let all that heat go to waste?` or `Why would we let all that heat go to waste?` → Tại sao chúng ta lại phải để nguồn nhiệt đó bị lãng phí? The compact original does not specify one particular omitted subject or modal.
+
+**3. The reusable grammar: `let + object + bare infinitive`**
+
+`Let` means allow, permit, or not prevent an action. It is followed by an object and a bare infinitive, NOT normally `to + verb`.
+
+Pattern:
+
+`Subject + let(s)/let + object + base-form verb + ...`
+
+- `Let me explain.` → Để tôi giải thích.
+- `She let him leave early.` → Cô ấy cho phép anh ấy về sớm.
+- `Don't let the food spoil.` → Đừng để thức ăn bị hỏng.
+- `Don't let this opportunity go to waste.` → Đừng để cơ hội này bị bỏ phí.
+- `Let's not let our efforts go to waste.` → Chúng ta đừng để công sức của mình trở nên uổng phí.
+
+The object can be a person or a thing. In `let the heat go to waste`, the heat is not literally given permission; the speaker means allowing an avoidable outcome to happen.
+
+**4. The noun phrase: `all that heat`**
+
+- `all`: toàn bộ, tất cả
+- `that`: demonstrative determiner (đó, ấy)
+- `heat`: uncountable noun (nhiệt, lượng nhiệt)
+
+Reusable patterns:
+
+- `all that + uncountable noun`: toàn bộ lượng ... đó
+- `all this + uncountable noun`: toàn bộ lượng ... này
+- `all those + plural countable noun`: tất cả những ... đó
+- `all these + plural countable noun`: tất cả những ... này
+
+Examples:
+
+- `all that water`: toàn bộ lượng nước đó
+- `all that money`: ngần ấy tiền
+- `all that effort`: ngần ấy công sức
+- `all those resources`: tất cả những nguồn lực đó
+
+Compare `that heat` (lượng nhiệt đó) with `that much heat` (lượng nhiệt lớn đến thế/ngần ấy nhiệt) and `all that heat` (toàn bộ lượng nhiệt đó). See entry 1038 for the degree use of `that`.
+
+**5. The expression: `go to waste`**
+
+It means that something valuable is wasted because it is not used properly or not used at all.
+
+- `something goes to waste`: thứ gì bị lãng phí, bị bỏ phí
+- `let something go to waste`: để thứ gì bị lãng phí
+- `don't let something go to waste`: đừng để thứ gì bị lãng phí
+- `put something to good use`: tận dụng tốt, sử dụng thứ gì một cách hữu ích (the opposite idea)
+
+**6. Related question patterns**
+
+A. `Why not + bare infinitive?` → Sao không làm gì nhỉ?
+
+This usually offers a suggestion or an alternative.
+
+- `Why not reuse the water?` → Sao không tái sử dụng nước nhỉ?
+- `Why not use that heat to warm the building?` → Sao không dùng nguồn nhiệt đó để sưởi ấm tòa nhà?
+
+B. `Why + do/does/did + subject + base verb?` → Tại sao ai đó làm/đã làm gì?
+
+This explicitly identifies the subject and asks for the reason behind an actual or habitual action.
+
+- `Why do they waste so much energy?` → Tại sao họ lại lãng phí nhiều năng lượng như vậy?
+- `Why did you throw the food away?` → Tại sao bạn lại vứt đồ ăn đi?
+
+C. `Why + should/would + subject + base verb?` → Tại sao ai đó nên/lại làm gì?
+
+- `Why should we wait another week?` → Tại sao chúng ta lại phải chờ thêm một tuần?
+- `Why would anyone waste that opportunity?` → Tại sao lại có người bỏ phí cơ hội đó chứ?
+
+D. `Why don't/doesn't + subject + base verb?` with an explicit subject can also offer a suggestion or ask for a reason, e.g. `Why don't we reuse the water?` → Sao chúng ta không tái sử dụng nước nhỉ?
+
+### Examples
+
+1. **Why pay more when you can get the same product for less?**  
+   → Việc gì phải trả nhiều tiền hơn khi bạn có thể mua cùng một sản phẩm với giá thấp hơn?
+2. **Why let good food go to waste?**  
+   → Sao lại để đồ ăn ngon bị bỏ phí?
+3. **Why throw away all that useful information?**  
+   → Sao lại bỏ đi ngần ấy thông tin hữu ích?
+4. **Don't let all your hard work go to waste.**  
+   → Đừng để bao công sức của bạn trở nên uổng phí.
+5. **Why not put that extra space to good use?**  
+   → Sao không tận dụng phần không gian dư ra đó nhỉ?
+6. **Why leave the task until tomorrow when we can finish it today?**  
+   → Việc gì phải để công việc đến ngày mai khi hôm nay chúng ta có thể làm xong?
+7. **Why should we let a small disagreement ruin our friendship?**  
+   → Tại sao chúng ta lại để một bất đồng nhỏ phá hỏng tình bạn?
+8. **Let's save the leftovers rather than let them go to waste.**  
+   → Hãy giữ lại đồ ăn thừa thay vì để chúng bị lãng phí.
+
+### Common collocations
+
+- **why bother?**: việc gì phải mất công?
+- **why wait?**: việc gì phải chờ?
+- **why not give it a try?**: sao không thử xem?
+- **let good food go to waste**: để đồ ăn ngon bị bỏ phí
+- **let an opportunity go to waste**: bỏ phí một cơ hội
+- **let all that effort go to waste**: để ngần ấy công sức trở nên uổng phí
+- **put something to good use**: tận dụng tốt thứ gì
+
+### Synonyms
+
+- **what's the point of + V-ing?** _(question pattern)_: làm việc đó thì có ích gì? (often challenges the usefulness of an action)
+- **why should we + verb?** _(question pattern)_: tại sao chúng ta lại phải/nên làm gì?
+- **why don't we + verb?** _(question pattern)_: sao chúng ta không làm gì nhỉ? (a suggestion)
+- **waste something** _(verb phrase)_: lãng phí thứ gì
+- **fail to make use of something** _(verb phrase)_: không tận dụng được thứ gì
+
+### Word family
+
+- **let** /let/ _(verb)_: cho phép, để cho.  
+  _Example:_ Let me help you. → Để tôi giúp bạn.
+- **allow** /əˈlaʊ/ _(verb)_: cho phép, tạo điều kiện cho.  
+  _Example:_ The design allows us to reuse the water. → Thiết kế này cho phép chúng ta tái sử dụng nước.  
+  _Grammar:_ `allow + object + to-infinitive`, unlike `let + object + bare infinitive`.
+- **waste** /weɪst/ _(noun/verb)_: sự lãng phí, chất thải; lãng phí.  
+  _Example:_ Don't waste your time on that. → Đừng lãng phí thời gian vào việc đó.
+- **wasteful** /ˈweɪst.fəl/ _(adjective)_: gây lãng phí, có tính lãng phí.  
+  _Example:_ That's a wasteful use of resources. → Đó là cách sử dụng tài nguyên gây lãng phí.
+- **make use of** _(verb phrase)_: tận dụng, sử dụng.  
+  _Example:_ We should make use of the resources we already have. → Chúng ta nên tận dụng những nguồn lực mình sẵn có.
+
+### Notes
+
+The three most useful patterns to remember are:
+
+- `Why + base verb ...?` → question/challenge an unnecessary action.
+- `Why not + base verb ...?` → suggest an alternative.
+- `Why + auxiliary/modal + subject + base verb ...?` → ask a full question with an explicit subject.
+
+Say `Why wait?` (not `Why to wait?`) for the compact question. Say `Let it go to waste` (not `Let it to go to waste`). The `to` in `go to waste` is part of the fixed expression and does not make `go` a to-infinitive.
+
+A very practical way to combine the patterns is: `Why let it go to waste when we could put it to good use?` → Sao lại để nó bị lãng phí khi chúng ta có thể tận dụng nó một cách hữu ích?
+
+---
