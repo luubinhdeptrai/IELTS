@@ -60062,3 +60062,635 @@ Say `Why wait?` (not `Why to wait?`) for the compact question. Say `Let it go to
 A very practical way to combine the patterns is: `Why let it go to waste when we could put it to good use?` → Sao lại để nó bị lãng phí khi chúng ta có thể tận dụng nó một cách hữu ích?
 
 ---
+## 1050. Blend /blend/
+
+- **Part of speech:** transitive or intransitive verb, countable noun
+- **Vietnamese meaning:** trộn đều, xay nhuyễn, pha trộn, kết hợp, hòa quyện vào nhau. Danh từ chỉ hỗn hợp, loại được pha từ nhiều thành phần hoặc sự kết hợp hài hòa giữa nhiều yếu tố.
+
+### Usage
+
+Imagine making a banana smoothie. You **blend** the banana with milk. As the machine runs, the flavours **blend**. The drink is **a blend of** banana and milk. The same word describes what you do, what happens to the ingredients, and the result.
+
+- `blend A with B` → trộn, xay hoặc kết hợp A với B
+- `blend A and B together` → trộn A và B lại với nhau
+- `blend until smooth` → xay đến khi hỗn hợp nhuyễn mịn
+- `A and B blend well` → A và B hòa quyện hoặc kết hợp ăn ý với nhau
+- `a blend of A and B` → sự kết hợp giữa A và B
+
+In a recipe, the tools and ingredients tell you whether `blend` means *trộn đều* or *xay nhuyễn*. In music, design and writing, it often means that different elements work well together.
+
+### Examples
+
+1. **Blend the mango with a little milk until smooth.**  
+   → Xay xoài với một ít sữa cho đến khi nhuyễn mịn.
+2. **The two singers' voices blend beautifully.**  
+   → Giọng của hai ca sĩ hòa quyện với nhau rất hay.
+3. **The house blends traditional design with modern comforts.**  
+   → Căn nhà kết hợp lối thiết kế truyền thống với những tiện nghi hiện đại.
+4. **This coffee is a blend of beans from two different regions.**  
+   → Loại cà phê này được phối trộn từ hạt cà phê của hai vùng khác nhau.
+
+### Common collocations
+
+- **blend the ingredients** — trộn đều hoặc xay các nguyên liệu
+- **blend well together** — hòa quyện với nhau, kết hợp ăn ý
+- **a blend of spices** — hỗn hợp gia vị
+- **a blend of old and new** — sự kết hợp giữa nét xưa và nét hiện đại
+
+### Synonyms
+
+- **mix** /mɪks/ _(verb)_ — trộn, pha, dùng được trong nhiều tình huống
+- **combine** /kəmˈbaɪn/ _(verb)_ — kết hợp, gộp lại
+- **purée** /pjʊˈreɪ/ _(verb)_ — xay hoặc nghiền thực phẩm thành hỗn hợp nhuyễn mịn
+- **mixture** /ˈmɪks.tʃɚ/ _(noun)_ — hỗn hợp, sự pha trộn
+
+### Word family
+
+- **blender** /ˈblen.dɚ/ _(noun)_ — máy xay sinh tố.  
+  _Example_ — I put the fruit in the blender. → Tôi cho trái cây vào máy xay.
+- **blended** /ˈblen.dɪd/ _(adjective)_ — được pha trộn, được kết hợp.  
+  _Example_ — Our school offers blended learning. → Trường mình kết hợp học trực tiếp với học trực tuyến.
+- **blending** /ˈblen.dɪŋ/ _(noun)_ — việc pha trộn, sự hòa quyện.  
+  _Example_ — The painting shows a subtle blending of colours. → Các màu sắc trong bức tranh hòa quyện với nhau rất tinh tế.
+
+### Notes
+
+`Mix` is a broad word. You can mix nuts and raisins and still see every piece. `Blend` often draws attention to how evenly or harmoniously things come together. In `a blend of coffee beans`, the beans can still be whole.
+
+---
+
+## 1051. Blend in /blend ɪn/
+
+- **Part of speech:** intransitive phrasal verb, also a separable transitive phrasal verb in cooking
+- **Vietnamese meaning:** hòa vào đám đông hoặc môi trường xung quanh, trông giống những người hay vật chung quanh nên ít gây chú ý, dễ lẫn vào nền. Khi nấu ăn, cụm này còn có nghĩa là cho thêm một nguyên liệu vào rồi trộn đều.
+
+### Usage
+
+**`Blend in`** is useful when you want to describe someone or something that attracts little attention because it looks or behaves like everything around it.
+
+- `blend in` → hòa vào xung quanh, không gây chú ý
+- `blend in with + people/surroundings` → hòa lẫn với mọi người hoặc cảnh vật xung quanh
+- `blend into + crowd/background` → lẫn vào đám đông hoặc chìm vào nền
+- `blend in + ingredient` or `blend + ingredient + in` → cho một nguyên liệu vào rồi trộn đều
+
+The person or thing that becomes less noticeable is the subject in `The bird blends in`. In a recipe such as `Blend in the butter`, the cook adds an ingredient to an existing mixture.
+
+### Examples
+
+1. **I wore jeans and a T-shirt so I'd blend in with the other students.**  
+   → Mình mặc quần jean và áo thun để trông giống các bạn sinh viên khác, đỡ gây chú ý.
+2. **The bird was hard to spot because it blended in with the dry leaves.**  
+   → Con chim lẫn vào đám lá khô nên rất khó nhìn thấy.
+3. **The architect chose local stone to help the house blend in with its surroundings.**  
+   → Kiến trúc sư chọn đá địa phương để căn nhà hài hòa với cảnh quan xung quanh.
+4. **Add the butter and blend it in with a fork.**  
+   → Cho bơ vào rồi dùng nĩa trộn đều.
+
+### Common collocations
+
+- **try to blend in** — cố hòa vào mọi người để khỏi gây chú ý
+- **blend in with the crowd** — hòa lẫn vào đám đông
+- **blend into the background** — chìm vào nền, trở nên khó nhận ra
+- **blend in perfectly** — hòa vào xung quanh đến mức rất khó phân biệt
+
+### Synonyms
+
+- **go unnoticed** _(verb phrase)_ — không bị ai để ý
+- **merge into** /mɝːdʒ ˈɪn.tuː/ _(verb phrase)_ — hòa vào đến mức khó phân biệt ranh giới
+- **fit in** /fɪt ɪn/ _(phrasal verb)_ — hòa nhập, thích nghi và được một tập thể chấp nhận
+
+### Word family
+
+- **blend** /blend/ _(verb)_ — kết hợp, hòa quyện.  
+  _Example_ — The colours blend well. → Các màu này phối với nhau rất hài hòa.
+- **blend into** _(verb phrase)_ — hòa lẫn vào.  
+  _Example_ — His dark coat blended into the night. → Chiếc áo khoác sẫm màu của anh ấy lẫn vào bóng đêm.
+- **stand out** _(phrasal verb, opposite)_ — nổi bật, dễ nhận ra.  
+  _Example_ — Her yellow coat made her stand out. → Chiếc áo khoác màu vàng khiến cô ấy nổi bật hẳn lên.
+
+### Notes
+
+**`Blend in`** is about how noticeable you are. **`Fit in`** is about feeling accepted or finding your place in a group. You can experience one without the other.
+
+**I blended in on my first day, but it took me weeks to feel like I fit in.**  
+→ Ngày đầu tiên, trông mình cũng như bao người khác, nhưng phải mất mấy tuần mình mới cảm thấy thật sự hòa nhập.
+
+---
+
+## 1052. Be in your element /bi ɪn jʊr ˈel.ə.mənt/
+
+- **Part of speech:** idiom, usually with `be` or `feel`
+- **Vietnamese meaning:** được làm đúng sở trường, ở trong môi trường hợp với mình nên cảm thấy rất thoải mái, hào hứng và tự tin. Tùy ngữ cảnh có thể dịch là “như cá gặp nước” hoặc “đúng sở trường rồi”.
+
+### Usage
+
+Someone is **in their element** when an activity or situation suits them so well that they enjoy it and feel confident doing it. The possessive word changes with the person experiencing that feeling.
+
+| Subject | Natural expression | Vietnamese |
+|---|---|---|
+| I | I'm in my element. | Đúng sở trường của mình rồi. |
+| You | You're in your element. | Bạn đúng là như cá gặp nước. |
+| She | She's in her element. | Cô ấy được làm đúng sở trường. |
+| We | We're in our element. | Đúng là môi trường hợp với bọn mình. |
+| They | They're in their element. | Họ được làm đúng việc mình thích và làm tốt. |
+
+Use `when + clause` to name the situation, `in + place` to give the setting, or an `-ing` phrase to describe the activity.
+
+### Examples
+
+1. **I'm in my element when I'm tracking down a tricky bug.**  
+   → Gặp lỗi khó cần lần ra nguyên nhân là đúng sở trường của mình rồi.
+2. **My dad's in his element in the kitchen, especially when he's cooking for a crowd.**  
+   → Vào bếp là bố mình như cá gặp nước, nhất là khi nấu cho đông người ăn.
+3. **She was in her element showing the kids how to plant tomatoes.**  
+   → Được chỉ cho bọn trẻ cách trồng cà chua, cô ấy hào hứng và tự tin hẳn lên.
+4. **I felt out of my element at the reception because I didn't know anyone.**  
+   → Ở buổi tiệc đón khách, mình thấy lạc lõng vì chẳng quen ai.
+
+### Common collocations
+
+- **be completely in your element** — cảm thấy vô cùng thoải mái vì được làm đúng sở trường
+- **be in your element on stage** — lên sân khấu là như cá gặp nước
+- **feel in your element** — cảm thấy mình được ở đúng môi trường phù hợp
+- **feel out of your element** — cảm thấy lạc lõng, lúng túng trong hoàn cảnh lạ lẫm
+
+### Synonyms
+
+- **feel right at home** _(idiom)_ — cảm thấy rất tự nhiên, thoải mái như ở nhà
+- **be in your comfort zone** _(idiom)_ — ở trong vùng quen thuộc, nơi mình thấy an tâm
+- **be in your happy place** _(informal expression)_ — ở nơi hoặc làm điều khiến mình đặc biệt vui thích
+
+### Word family
+
+- **element** /ˈel.ə.mənt/ _(noun)_ — yếu tố, thành phần. Trong thành ngữ này, từ này gợi môi trường phù hợp với một người.  
+  _Example_ — Timing is a key element of comedy. → Biết chọn đúng thời điểm là yếu tố quan trọng khi diễn hài.
+- **out of your element** _(opposite idiom)_ — ở trong tình huống không quen nên thiếu tự tin.  
+  _Example_ — He felt out of his element on stage. → Lên sân khấu, anh ấy thấy lúng túng.
+
+### Notes
+
+In `in someone's element`, `someone's` is a placeholder. If you are describing yourself, say **`I'm in my element`**. A useful distinction from entry 1051 is that you can be very noticeable and still be in your element. A singer performing a solo is a good example.
+
+---
+
+## 1053. Be spoiled for choice /bi spɔɪld fɚ tʃɔɪs/
+
+- **Part of speech:** idiom, also `be spoilt for choice`
+- **Vietnamese meaning:** có quá nhiều lựa chọn hấp dẫn đến mức không biết nên chọn cái nào, tha hồ lựa, nhiều thứ ưng ý đến mức khó chọn.
+
+### Usage
+
+Use **`be spoiled for choice`** when several options appeal to you. The speaker usually sounds pleased about having so many good options, even if making a decision is difficult.
+
+- `be spoiled for choice when it comes to + noun/V-ing` → riêng về khoản… thì tha hồ chọn
+- `with + options, subject + be spoiled for choice` → có sẵn nhiều lựa chọn như vậy nên… tha hồ chọn
+- `be spoiled for choice at + place` → đến nơi đó thì tha hồ lựa
+
+### Examples
+
+1. **There are three bakeries on my street, so I'm spoiled for choice every morning.**  
+   → Trên con đường nhà mình ở có tới ba tiệm bánh nên sáng nào mình cũng tha hồ chọn.
+2. **We were spoilt for choice. Every dessert on the menu looked delicious.**  
+   → Bọn mình chẳng biết chọn món nào vì món tráng miệng nào trong thực đơn trông cũng ngon.
+3. **When it comes to finding a quiet café to study in, you're spoiled for choice around here.**  
+   → Muốn tìm một quán cà phê yên tĩnh để học thì quanh đây có rất nhiều quán cho bạn chọn.
+4. **With so many colours to choose from, I was spoiled for choice.**  
+   → Có bao nhiêu màu đẹp, mình chẳng biết chọn màu nào.
+
+### Common collocations
+
+- **be absolutely spoiled for choice** — có vô số lựa chọn hấp dẫn, chẳng biết nên chọn cái nào
+- **be spoiled for choice when it comes to food** — về khoản ăn uống thì tha hồ lựa
+- **leave visitors spoilt for choice** — khiến du khách có quá nhiều lựa chọn hay đến mức khó quyết định
+
+### Synonyms
+
+- **have plenty to choose from** _(verb phrase)_ — có nhiều thứ để lựa chọn
+- **have your pick of something** _(idiom)_ — được tùy thích chọn trong số nhiều thứ
+- **have so many good options that it's hard to choose** _(description)_ — có nhiều lựa chọn hấp dẫn đến nỗi khó quyết định
+
+### Word family
+
+- **spoil** /spɔɪl/ _(verb)_ — chiều chuộng, nuông chiều quá mức, làm hỏng.  
+  _Example_ — My grandparents spoil me whenever I visit. → Lần nào mình về thăm, ông bà cũng chiều mình hết mực.
+- **choose** /tʃuːz/ _(verb)_ — chọn, lựa chọn.  
+  _Example_ — I can't choose between these two. → Mình không biết nên chọn cái nào trong hai cái này.
+- **choice** /tʃɔɪs/ _(noun)_ — sự lựa chọn, quyền lựa chọn, phương án có thể chọn.  
+  _Example_ — We have a choice of three desserts. → Bọn mình được chọn một trong ba món tráng miệng.
+
+### Notes
+
+Keep `choice` singular in this idiom. `Spoilt` is common in British English, and `spoiled` is also standard. In `a spoiled child`, the word can sound critical. In `spoiled for choice`, it conveys the pleasant problem of having several appealing options.
+
+---
+
+## 1054. Couch /kaʊtʃ/
+
+- **Part of speech:** countable noun, also a transitive verb in formal writing
+- **Vietnamese meaning:** ghế sofa, ghế dài có đệm và tựa lưng, ghế dài hoặc giường hẹp để nằm khám. Khi là động từ, `couch` có nghĩa là diễn đạt một ý bằng cách lựa chọn lời lẽ nhất định.
+
+### Usage
+
+In conversation, a **couch** is usually a comfortable seat long enough for several people to sit on. We normally sit, lie or sleep **on the couch**. In a medical setting, an `examination couch` is a narrow padded surface for a patient to lie on.
+
+As a verb, `couch` describes how someone puts an idea into words. This sense is often used in the passive.
+
+- `sit/lie on the couch` → ngồi/nằm trên ghế sofa
+- `fall asleep on the couch` → ngủ quên trên ghế sofa
+- `couch something in + language/terms` → diễn đạt điều gì bằng lời lẽ như thế nào
+- `be couched in + language/terms` → được diễn đạt bằng lời lẽ như thế nào
+
+### Examples
+
+1. **I fell asleep on the couch halfway through the film.**  
+   → Mình xem phim được nửa chừng thì ngủ quên trên ghế sofa.
+2. **You can sleep on the couch if you miss the last bus.**  
+   → Nếu lỡ chuyến xe buýt cuối thì bạn cứ ngủ lại trên ghế sofa nhé.
+3. **I found my keys between the couch cushions.**  
+   → Mình tìm thấy chìa khóa trong khe giữa mấy tấm đệm ghế sofa.
+4. **She couched her criticism in very polite terms.**  
+   → Cô ấy dùng lời lẽ rất nhã nhặn để góp ý phê bình.
+
+### Common collocations
+
+- **stretch out on the couch** — nằm duỗi người trên ghế sofa
+- **curl up on the couch** — nằm cuộn mình trên ghế sofa
+- **a couch cushion** — đệm ghế sofa hoặc gối tựa trên ghế
+- **be couched in vague terms** — được diễn đạt bằng lời lẽ mơ hồ
+
+### Synonyms
+
+- **sofa** /ˈsoʊ.fə/ _(noun)_ — ghế sofa, gần như tương đương trong ngữ cảnh phòng khách
+- **settee** /seˈtiː/ _(noun, especially British English)_ — ghế dài có đệm và tựa lưng
+- **phrase** /freɪz/ _(verb)_ — diễn đạt, đặt lời
+- **word** /wɝːd/ _(verb)_ — lựa lời để diễn đạt một ý
+
+### Word family
+
+- **couched** /kaʊtʃt/ _(past participle)_ — được diễn đạt, được trình bày bằng lời.  
+  _Example_ — The warning was couched in technical language. → Lời cảnh báo được viết bằng ngôn ngữ chuyên môn.
+- **couch potato** /ˈkaʊtʃ pəˌteɪ.t̬oʊ/ _(informal noun)_ — người suốt ngày ngồi lì xem tivi, ít vận động.  
+  _Example_ — I was a real couch potato last weekend. → Cuối tuần rồi mình cứ nằm ườn xem tivi suốt.
+
+### Notes
+
+For furniture, `couch` and `sofa` usually refer to the same thing. The fixed expression in the next entry uses `couch`. In `She couched her request in polite terms`, the words after `in` tell you how she expressed the request.
+
+---
+
+
+## 1055. A couch potato /ə ˈkaʊtʃ pəˌteɪ.t̬oʊ/
+
+- **Part of speech:** countable noun, informal and often humorous
+- **Vietnamese meaning:** người lười vận động, dành phần lớn thời gian rảnh để ngồi lì hoặc nằm ườn xem tivi, xem phim. Thường dùng để tự trêu mình hoặc trêu người quen.
+
+### Usage
+
+A **couch potato** spends a lot of free time sitting or lying around, especially watching TV. You can use the phrase playfully about yourself after a lazy weekend. When you use it about someone else, it can sound judgmental.
+
+- `be a couch potato` → là người hay ngồi lì xem tivi, ít vận động
+- `be a bit of a couch potato` → hơi lười vận động, khá thích nằm ườn xem phim
+- `turn into a couch potato` → dần trở nên lười vận động, cứ rảnh là nằm xem tivi
+- `spend the weekend being a couch potato` → dành cả cuối tuần nằm ườn xem phim
+
+### Examples
+
+1. **I'm a bit of a couch potato on Sundays. I make coffee and watch old films.**  
+   → Chủ nhật mình hơi lười vận động. Mình pha cà phê rồi cứ thế ngồi xem phim cũ.
+2. **I used to be a couch potato, but now I play badminton with my neighbours after work.**  
+   → Trước đây cứ tan làm là mình nằm ườn xem tivi. Giờ mình đi đánh cầu lông với hàng xóm.
+3. **We were complete couch potatoes over the holidays. We watched two whole seasons of that show.**  
+   → Suốt kỳ nghỉ, hai đứa mình cứ ngồi lì xem phim. Bọn mình xem hết hẳn hai mùa của bộ đó.
+
+### Common collocations
+
+- **a real couch potato** — người đúng kiểu cứ rảnh là nằm ườn xem tivi
+- **a bit of a couch potato** — người hơi lười vận động
+- **a couch potato lifestyle** — lối sống ít vận động, dành nhiều thời gian ngồi xem tivi
+
+### Synonyms
+
+- **a very inactive person** _(noun phrase)_ — người rất ít vận động, diễn đạt trung tính hơn
+- **a TV addict** _(informal noun phrase)_ — người mê xem tivi đến mức khó dứt ra
+- **someone who spends hours in front of the TV** _(description)_ — người dành hàng giờ ngồi trước tivi
+
+### Word family
+
+- **couch** /kaʊtʃ/ _(noun)_ — ghế sofa.  
+  _Example_ — Come sit on the couch with me. → Lại đây ngồi với mình trên ghế sofa đi.
+- **couch potatoes** _(plural noun)_ — những người hay nằm ườn xem tivi.  
+  _Example_ — We were both couch potatoes that weekend. → Cuối tuần đó cả hai đứa mình đều nằm ườn xem tivi suốt.
+- **sedentary** /ˈsed.ən.ter.i/ _(related adjective)_ — ít vận động, phải ngồi nhiều.  
+  _Example_ — I have a sedentary job. → Công việc của mình đòi hỏi phải ngồi nhiều.
+
+### Notes
+
+`I'm a homebody` means *mình thích ở nhà*. A homebody might spend all weekend cooking or gardening. `I'm a couch potato` adds the idea of spending a lot of time sitting around. The plural is `couch potatoes`.
+
+---
+
+## 1056. The daily grind /ðə ˌdeɪ.li ˈɡraɪnd/
+
+- **Part of speech:** noun phrase, usually singular
+- **Vietnamese meaning:** guồng quay công việc và cuộc sống lặp đi lặp lại hằng ngày khiến người ta mệt mỏi hoặc chán ngán, những việc đều đều nhưng vất vả ngày nào cũng phải làm.
+
+### Usage
+
+Use **`the daily grind`** to describe the familiar routine of getting up, commuting, working and doing chores when it starts to feel tiring or monotonous. The speaker's attitude matters. A morning routine can be enjoyable. Calling it a `grind` tells us that it feels like hard work.
+
+**When do you use `the` or `a`?**
+
+- **`The daily grind`** names a familiar part of everyday life. It is the usual expression in `get back to the daily grind` or `take a break from the daily grind`.
+- **`A daily grind`** describes a particular activity as a tiring task that recurs every day. It works well after `become`, `turn into` or `feel like`. For example, `The commute became a daily grind` means *Dần dần, chuyện đi làm mỗi ngày trở thành một cực hình.*
+
+### Examples
+
+1. **After a week by the sea, it was hard to get back to the daily grind.**  
+   → Sau một tuần nghỉ ở biển, mình thấy thật khó quay lại guồng công việc hằng ngày.
+2. **Sometimes I just need a break from the daily grind.**  
+   → Đôi khi mình chỉ muốn tạm thoát khỏi những việc cứ lặp đi lặp lại mỗi ngày.
+3. **I used to enjoy the drive to work, but the traffic has turned it into a daily grind.**  
+   → Trước kia mình thích tự lái xe đi làm, nhưng từ ngày đường sá hay kẹt, sáng nào đi làm cũng thấy cực.
+4. **For me, the worst part of the daily grind is spending two hours on the bus.**  
+   → Trong những việc ngày nào cũng phải làm, mình ngán nhất là ngồi xe buýt hai tiếng.
+
+### Common collocations
+
+- **escape the daily grind** — tạm thoát khỏi guồng quay công việc thường ngày
+- **a break from the daily grind** — quãng nghỉ để tạm gác những công việc lặp đi lặp lại
+- **back to the daily grind** — lại quay về với guồng công việc hằng ngày
+- **turn into a daily grind** — dần trở thành việc ngày nào cũng phải làm đến phát ngán
+
+### Synonyms
+
+- **the daily routine** /ðə ˌdeɪ.li ruːˈtiːn/ _(noun phrase)_ — những việc thường làm hằng ngày, sắc thái trung tính
+- **the same old routine** _(informal noun phrase)_ — những việc quanh đi quẩn lại vẫn thế
+- **drudgery** /ˈdrʌdʒ.ɚ.i/ _(uncountable noun)_ — công việc cực nhọc, nhàm chán và kéo dài
+
+### Word family
+
+- **grind** /ɡraɪnd/ _(verb, past tense and past participle `ground`)_ — xay, nghiền.  
+  _Example_ — I ground some coffee beans this morning. → Sáng nay mình xay một ít hạt cà phê.
+- **a grind** _(singular noun)_ — một việc vất vả, làm mãi đến phát chán.  
+  _Example_ — Entering those figures by hand was a real grind. → Nhập từng con số đó bằng tay đúng là vừa cực vừa chán.
+- **grinding** /ˈɡraɪn.dɪŋ/ _(adjective)_ — nặng nhọc, kéo dài đến kiệt sức.  
+  _Example_ — The team struggled with a grinding schedule. → Cả nhóm chật vật với lịch làm việc dày đặc, kéo dài đến kiệt sức.
+
+### Notes
+
+For the general idea *tạm thoát khỏi guồng quay thường ngày*, learn **`get away from the daily grind`** as a complete phrase. When you want to explain which specific task has become tiresome, try **`Doing X has become a daily grind`**.
+
+---
+
+## 1057. Quite a/an, a quite, quite the and the quite /kwaɪt/
+
+- **Part of speech:** degree adverb used with adjectives and noun phrases
+- **Vietnamese meaning:** khá, tương đối, rất, hẳn, hoàn toàn. Khi nhấn mạnh cả một người, sự vật hoặc trải nghiệm, có thể dịch là “đúng là…”, “quả là…”, “ra dáng… thật” hoặc “ghê đấy”.
+
+### Usage
+
+**1. Why is `quite a good book` the usual order?**
+
+Start with `a good book`. You want to say that the book is *khá hay*. English gives `quite` a special position before `a/an` in this pattern. The normal way to say it is **`quite a good book`**. Other degree words have their own usual positions.
+
+| Starting phrase | Add a degree word | Vietnamese |
+|---|---|---|
+| a good book | a fairly good book | một cuốn sách khá hay |
+| a good book | a very good book | một cuốn sách rất hay |
+| a good book | quite a good book | một cuốn sách khá hay |
+| an interesting book | quite an interesting book | một cuốn sách khá thú vị |
+
+The position of each degree word is a convention of English. A useful way to remember why `quite` can come before the article is that it can also introduce a whole noun phrase, even when there is no adjective.
+
+- `That was quite [a long walk].` → Đoạn đường đi bộ đó khá dài đấy.
+- `That was quite [a walk]!` → Đi bộ một quãng ra trò đấy!
+
+In the second sentence, the listener infers what was remarkable about the walk. Perhaps it was long, tiring or unusually enjoyable. Context supplies that information.
+
+**2. Can you say `a quite + adjective + noun`?**
+
+Yes. In **`a [quite different] problem`**, the words `quite different` go together. This order is particularly natural when `quite` has a strong sense such as *completely* or *entirely*. It can also occur with ordinary adjectives, although many speakers prefer `quite a/an` in everyday descriptions.
+
+- `It was quite a long meeting.` → Cuộc họp khá dài. This is a natural everyday choice.
+- `It was a quite long meeting.` → Cuộc họp khá dài. This order is possible but less usual here.
+- `We tried a quite different approach.` → Bọn mình thử một cách tiếp cận khác hẳn.
+- `We tried quite a different approach.` → Bọn mình thử một cách tiếp cận khác hẳn.
+
+Both versions with `different` work. The position alone cannot tell you exactly how strong `quite` is. The adjective, context, tone of voice and variety of English all matter. British speakers often use `quite good` for moderate praise. American speakers may use it for stronger praise.
+
+**3. How do I choose `a` or `an`?**
+
+Listen to the sound **immediately after the article**. Moving `quite` changes that sound.
+
+- `quite an interesting idea` → `an` comes before the vowel sound at the start of `interesting`.
+- `a quite interesting idea` → `a` comes before the consonant sound /k/ in `quite`.
+- `quite a useful idea` → `a` comes before the /j/ sound at the start of `useful`, as in `you`.
+
+For the everyday meaning *một ý tưởng khá thú vị*, the first version is a useful default. The spelling `an quite interesting idea` is incorrect because `quite` starts with /k/.
+
+**4. What changes with `the`?**
+
+`The` identifies a particular person or thing. In some familiar expressions, `quite the + noun phrase` adds a strong or playful judgment.
+
+- **`You've become quite the chef!`** → Dạo này bạn ra dáng đầu bếp thật đấy!  
+  The speaker is impressed or teasing affectionately. You can add an adjective inside the phrase too. `She's become quite the little chef!` → Cô bé ra dáng đầu bếp lắm rồi đấy!
+- **`He's quite the local celebrity.`** → Ở vùng này anh ấy cũng nổi tiếng ra trò đấy.  
+  The whole description `the local celebrity` gets emphasis.
+- **`I thought she'd be upset. Quite the opposite — she was delighted.`** → Mình tưởng cô ấy sẽ buồn. Ai ngờ ngược lại hẳn, cô ấy mừng lắm.  
+  `Quite the opposite` is a familiar expression meaning *hoàn toàn ngược lại*.
+
+The sequence **`the + quite + adjective + noun`** can occur when `the` identifies a particular thing and `quite` modifies the adjective inside the description.
+
+- **`We talked about the quite different roles of teachers and parents.`**  
+  → Chúng tôi bàn về vai trò rất khác nhau của giáo viên và cha mẹ.  
+  Read it as `the [quite different] roles of teachers and parents`. We know which roles are under discussion.
+
+For an ordinary comment about a specific room, **`The room was quite small`** is a simple and natural choice. For *đó là một căn phòng khá nhỏ*, say **`It was quite a small room`**. Switching `a` to `the` in this last sentence would change how the listener interprets it.
+
+**5. A quick way to build your own sentences**
+
+| What you want to say | Pattern | Example |
+|---|---|---|
+| Nhận xét về một vật đã xác định | `The + noun + be + quite + adjective` | The couch is quite comfortable. |
+| Miêu tả một người hoặc vật bằng danh từ số ít | `quite a/an + adjective + noun` | It's quite a comfortable couch. |
+| Nhấn mạnh điều gì đó gây ấn tượng | `quite a/an + noun` | That was quite a surprise! |
+| Nhận xét ai đó ra dáng một vai trò nào đó | `quite the + noun phrase` | You're quite the storyteller! |
+
+### Examples
+
+1. **The walk back to the hotel was quite long.**  
+   → Đường đi bộ về khách sạn khá dài.
+2. **It was quite a long walk back to the hotel.**  
+   → Từ đó đi bộ về khách sạn cũng khá xa.
+3. **That's quite an unusual name. Where does it come from?**  
+   → Tên này khá lạ đấy. Nó có nguồn gốc từ đâu vậy?
+4. **What we found was a quite different problem.**  
+   → Vấn đề bọn mình phát hiện ra lại khác hẳn.
+5. **You've become quite the baker since you bought that oven!**  
+   → Từ ngày mua cái lò đó, bạn làm bánh ra trò thật đấy!
+6. **I wasn't bored. Quite the opposite — I didn't want the class to end.**  
+   → Mình chẳng chán chút nào. Ngược lại, mình còn chẳng muốn buổi học kết thúc.
+
+### Common collocations
+
+- **quite a good idea** — một ý khá hay
+- **quite an achievement** — quả là một thành tích đáng nể
+- **quite a challenge** — một thử thách ra trò
+- **a quite different matter** — một chuyện khác hẳn
+- **quite the opposite** — hoàn toàn ngược lại
+- **quite the expert** — đúng là chuyên gia rồi đấy, có thể là khen hoặc trêu tùy giọng điệu
+
+### Synonyms
+
+- **fairly** /ˈfer.li/ _(adverb)_ — khá, tương đối. `A fairly long walk` → một quãng đi bộ khá dài.
+- **very** /ˈver.i/ _(adverb)_ — rất. `A very long walk` → một quãng đi bộ rất dài.
+- **completely** /kəmˈpliːt.li/ _(adverb)_ — hoàn toàn. `A completely different plan` → một kế hoạch khác hẳn.
+
+### Word family
+
+The following expressions use the same adverb with different meanings.
+
+- **quite a few** _(quantity expression)_ — khá nhiều, đi với danh từ đếm được số nhiều.  
+  _Example_ — Quite a few students stayed behind. → Khá nhiều sinh viên đã ở lại.
+- **quite a bit of** _(quantity expression)_ — khá nhiều, thường đi với danh từ không đếm được.  
+  _Example_ — That saved us quite a bit of time. → Nhờ vậy mà bọn mình tiết kiệm được khá nhiều thời gian.
+- **not quite** _(adverb phrase)_ — chưa hẳn, chưa hoàn toàn, còn thiếu một chút.  
+  _Example_ — That's not quite what I meant. → Ý mình hơi khác một chút.
+
+### Notes
+
+**Try moving from a description to a noun phrase.**
+
+1. `The film was quite interesting.` → `It was quite an interesting film.`
+2. `The journey was quite long.` → `It was quite a long journey.`
+3. `The book was very useful.` → `It was a very useful book.`
+
+The third example shows why it helps to learn the order with each degree word. For everyday conversation, remember **`quite a good book`**, **`a very good book`** and **`the book is quite good`**.
+
+For more on word order, see [Cambridge Grammar on adjective position](https://dictionary.cambridge.org/grammar/british-grammar/adjective-phrases-position) and the [Oxford Learner's Dictionaries entry for quite](https://www.oxfordlearnersdictionaries.com/definition/english/quite).
+
+---
+
+
+## 1058. The beaten track, off the beaten track /ðə ˌbiː.tən ˈtræk/ /ɔːf ðə ˌbiː.tən ˈtræk/
+
+- **Part of speech:** noun phrase, common in the idiom `off the beaten track`
+- **Vietnamese meaning:** `the beaten track` là lối mòn do nhiều người đi qua, tuyến đường quen thuộc hoặc lối đi quen thuộc theo nghĩa bóng. `Off the beaten track` chỉ nơi nằm ngoài tuyến đường quen thuộc, ít người lui tới, ít du khách biết đến, hoặc một hướng đi khác với cách thông thường.
+
+### Usage
+
+Imagine a path through tall grass. After many people use the same route, the grass gets flattened and a path appears. That image helps explain `beaten` in **`the beaten track`**.
+
+In travel writing, **`off the beaten track`** describes a place that most visitors miss. It could be a village in the mountains or a café down a side street in a busy city. A place can be close by and still be little known.
+
+- `be a little off the beaten track` → nằm hơi khuất, ít người biết tới
+- `get/go off the beaten track` → rời những tuyến quen thuộc để khám phá nơi ít người đến
+- `stay on the beaten track` → đi theo những tuyến đường quen thuộc
+- `off the beaten path` → cách nói tương đương, rất phổ biến trong tiếng Anh Mỹ
+
+### Examples
+
+1. **We left the main road and followed a well-beaten track through the fields.**  
+   → Bọn mình rời đường lớn rồi đi theo một lối mòn rõ nét băng qua những cánh đồng.
+2. **The café is a little off the beaten track, so you could easily miss it.**  
+   → Quán cà phê nằm hơi khuất, ít người qua lại nên bạn rất dễ đi ngang mà không để ý.
+3. **We wanted to get off the beaten track and see a few villages that tour buses don't visit.**  
+   → Bọn mình muốn rời các tuyến du lịch quen thuộc để ghé vài ngôi làng mà xe chở khách du lịch thường không đến.
+4. **If you prefer to stay on the beaten track, the main sights are all within walking distance.**  
+   → Nếu bạn thích đi theo tuyến quen thuộc thì những điểm tham quan chính đều gần nhau, có thể đi bộ từ chỗ này sang chỗ khác.
+
+### Common collocations
+
+- **a village off the beaten track** — ngôi làng ít du khách lui tới
+- **somewhere off the beaten track** — một nơi nằm ngoài những tuyến đường quen thuộc
+- **well off the beaten track** — cách xa hẳn các tuyến đường thường có người qua lại
+- **venture off the beaten path** — thử đi khám phá những nơi ít người đặt chân đến
+
+### Synonyms
+
+- **little-known** /ˌlɪt̬.əlˈnoʊn/ _(adjective)_ — ít người biết đến
+- **out of the way** _(adjective phrase)_ — ở nơi khuất nẻo, hơi bất tiện để đến
+- **away from the tourist crowds** _(phrase)_ — tránh xa những nơi đông khách du lịch
+
+### Word family
+
+- **beat – beat – beaten** /biːt/ /biːt/ /ˈbiː.tən/ _(verb forms)_ — đập, đánh, đè hoặc nện cho phẳng trong một số ngữ cảnh.  
+  _Example_ — Years of foot traffic had beaten the earth flat. → Bao năm người qua lại đã làm mặt đất ở đó nén chặt và phẳng lì.
+- **a well-beaten path** _(noun phrase)_ — con đường mòn đã có nhiều người đi qua, hướng đi quen thuộc.  
+  _Example_ — A well-beaten path led down to the river. → Một lối mòn rõ nét dẫn xuống bờ sông.
+- **track** /træk/ _(noun)_ — đường mòn, lối đi, dấu vết.  
+  _Example_ — We followed a narrow track into the woods. → Bọn mình men theo một lối mòn hẹp vào rừng.
+
+### Notes
+
+The small word **`off`** changes the direction of the meaning. `The beaten track` is the familiar route. `Off the beaten track` takes you away from it. To say *Mình thích khám phá những nơi ít người biết*, try **`I like exploring places off the beaten track.`**
+
+---
+
+## 1059. See eye to eye /siː ˌaɪ tə ˈaɪ/
+
+- **Part of speech:** idiomatic verb phrase
+- **Vietnamese meaning:** đồng quan điểm, có cùng cách nhìn, nhất trí với nhau về một vấn đề. `We don't see eye to eye` thường có nghĩa là “bọn mình bất đồng quan điểm” hoặc “hai bên chưa thống nhất được với nhau”.
+
+### Usage
+
+**`See eye to eye`** means that two or more people have the same opinion. The person and the topic can both appear in the sentence. Use **`with`** for the person and **`on`** or **`about`** for the topic.
+
+- `A and B see eye to eye.` → A và B đồng quan điểm với nhau.
+- `A sees eye to eye with B.` → A có cùng quan điểm với B.
+- `A and B see eye to eye on something.` → A và B nhất trí với nhau về một việc.
+- `A sees eye to eye with B on something.` → A đồng quan điểm với B về một việc.
+- `see eye to eye on how/what/whether + clause` → nhất trí về cách làm, điều cần làm hoặc việc có nên làm điều gì hay không
+
+**Build the sentence one part at a time.**
+
+1. `We don't see eye to eye.` → Bọn mình bất đồng quan điểm.
+2. `I don't see eye to eye with my teammate.` → Mình và bạn cùng nhóm bất đồng quan điểm.
+3. `I don't see eye to eye with my teammate on how to divide the work.` → Mình và bạn cùng nhóm chưa thống nhất được cách chia việc.
+
+### Examples
+
+1. **My sister and I see eye to eye on most things.**  
+   → Hai chị em mình đồng quan điểm về hầu hết mọi chuyện.
+2. **I don't always see eye to eye with my dad, but I value his advice.**  
+   → Mình với bố đôi lúc cũng bất đồng quan điểm, nhưng mình vẫn rất quý những lời khuyên của bố.
+3. **We agree on the goal, but we don't see eye to eye on how to get there.**  
+   → Bọn mình thống nhất được mục tiêu rồi, nhưng vẫn chưa nhất trí về cách thực hiện.
+4. **Do you and your roommate see eye to eye about having guests over?**  
+   → Bạn và bạn cùng phòng có cùng quan điểm về chuyện mời khách tới chơi không?
+5. **We finally saw eye to eye on which features to build first.**  
+   → Cuối cùng cả nhóm cũng thống nhất được nên làm những tính năng nào trước.
+
+### Common collocations
+
+- **see eye to eye with someone** — có cùng quan điểm với ai
+- **see eye to eye on an issue** — nhất trí về một vấn đề
+- **not always see eye to eye** — đôi lúc bất đồng quan điểm
+- **rarely see eye to eye** — hiếm khi đồng quan điểm
+- **see eye to eye on almost everything** — đồng quan điểm về hầu như mọi chuyện
+
+### Synonyms
+
+- **agree with someone on something** _(verb phrase)_ — đồng ý với ai về một việc
+- **share someone's view** _(verb phrase)_ — có cùng quan điểm với ai
+- **be of the same mind** _(idiom)_ — cùng chung ý kiến, đồng lòng
+- **be on the same page** _(informal idiom)_ — hiểu thống nhất với nhau về tình hình hoặc việc cần làm
+
+### Word family
+
+These related expressions use `eye` in different ways.
+
+- **look someone in the eye** _(verb phrase)_ — nhìn thẳng vào mắt ai.  
+  _Example_ — He looked me in the eye and apologised. → Anh ấy nhìn thẳng vào mắt tôi và xin lỗi.
+- **make eye contact** _(verb phrase)_ — giao tiếp bằng mắt, nhìn vào mắt nhau.  
+  _Example_ — We made eye contact across the room. → Đứng ở hai phía căn phòng, hai đứa chạm mắt nhau.
+- **see something through someone else's eyes** _(idiom)_ — nhìn nhận một việc từ góc nhìn của người khác.  
+  _Example_ — I tried to see it through her eyes. → Mình thử nhìn chuyện đó từ góc độ của cô ấy.
+
+### Notes
+
+**`We don't always see eye to eye`** leaves room for agreement on other occasions. **`We never see eye to eye`** is much stronger. It means *Bọn mình chẳng bao giờ đồng quan điểm cả*.
+
+Remember the whole expression **`see eye to eye`** for agreement. `We looked each other in the eye` describes two people looking directly at each other. They could still disagree completely.
+
+---
