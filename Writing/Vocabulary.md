@@ -60694,3 +60694,222 @@ These related expressions use `eye` in different ways.
 Remember the whole expression **`see eye to eye`** for agreement. `We looked each other in the eye` describes two people looking directly at each other. They could still disagree completely.
 
 ---
+## 1060. Pay off /peɪ ˈɔːf/
+
+- **Part of speech:** intransitive phrasal verb for results, separable transitive phrasal verb for payments
+- **Vietnamese meaning:** mang lại kết quả tốt, đem lại thành quả, công sức bỏ ra cuối cùng cũng được đền đáp, một quyết định tỏ ra đúng đắn • trả hết, thanh toán dứt điểm một khoản nợ • đưa tiền để mua chuộc ai hoặc để họ giữ im lặng.
+
+### Usage
+
+**1. `Something pays off` — công sức bỏ ra mang lại kết quả**
+
+Make the effort, decision or risk the subject. The sentence can end at `off`. You can then describe the result in another sentence or in a clause beginning with `when`.
+
+- `Hard work pays off.` → Chăm chỉ rồi sẽ có kết quả.
+- `The risk paid off.` → Lần đó liều một phen mà thành công.
+- `Doing something paid off.` → Việc làm đó cuối cùng cũng mang lại kết quả.
+- `It paid off in the end.` → Cuối cùng cũng bõ công.
+
+**2. `Pay off a debt` — trả hết nợ**
+
+The person making the payment is the subject. The object names the debt or loan. `Pay off` tells us the remaining balance has been paid in full.
+
+- `pay off a loan` = `pay a loan off` → trả hết một khoản vay
+- `pay it off` → trả hết khoản đó
+- `be paid off` → đã được thanh toán hết
+
+**3. `Pay someone off` — trả tiền cho ai đó để đạt được mục đích**
+
+In a story about a witness or an official, this can suggest a bribe or an attempt to buy someone's silence. In other contexts, it can mean paying someone everything you owe them. Look for clues about why the money changed hands.
+
+### Examples
+
+1. **I practised English for ten minutes every day. It finally paid off when I had to give a presentation in English.**  
+   → Mỗi ngày mình luyện tiếng Anh mười phút. Đến lúc phải thuyết trình bằng tiếng Anh, mình mới thấy công luyện tập quả là xứng đáng.
+2. **Writing those tests paid off. They caught a bug just before we released the update.**  
+   → Viết mấy bài kiểm thử đó đúng là bõ công. Nhờ chúng mà nhóm mình phát hiện được một lỗi ngay trước khi phát hành bản cập nhật.
+3. **I'm still paying off my student loan.**  
+   → Mình vẫn đang trả dần khoản vay hồi còn đi học.
+4. **I made the last payment yesterday. I've finally paid it off.**  
+   → Hôm qua mình trả khoản cuối cùng. Vậy là cuối cùng mình cũng trả hết nợ rồi.
+5. **In the film, someone tries to pay off a witness.**  
+   → Trong phim, có người tìm cách mua chuộc một nhân chứng.
+
+### Common collocations
+
+- **all that hard work finally paid off** — bao nhiêu công sức cuối cùng cũng được đền đáp
+- **start to pay off** — bắt đầu đem lại kết quả
+- **pay off in the long run** — về lâu dài sẽ mang lại lợi ích
+- **pay off a debt in full** — trả hết toàn bộ khoản nợ
+- **pay off a mortgage** — trả hết khoản vay thế chấp mua nhà
+
+### Synonyms
+
+- **bear fruit** /ber fruːt/ _(idiom)_ — đem lại thành quả, thường sau một thời gian nỗ lực
+- **be worth it** _(verb phrase)_ — đáng công, đáng tiền hoặc đáng để làm
+- **settle a debt** _(verb phrase)_ — thanh toán dứt điểm một khoản nợ
+- **bribe** /braɪb/ _(verb)_ — hối lộ, mua chuộc
+
+### Word family
+
+- **pay – paid – paid** /peɪ/ /peɪd/ /peɪd/ _(verb forms)_ — trả tiền, thanh toán.  
+  _Example_ — I paid the bill yesterday. → Hôm qua mình đã thanh toán hóa đơn.
+- **payoff** /ˈpeɪ.ɔːf/ _(countable noun)_ — thành quả, lợi ích thu được, đôi khi là tiền mua chuộc.  
+  _Example_ — The biggest payoff was having more time with my family. → Điều quý nhất mình nhận được là có thêm thời gian bên gia đình.
+- **pay back** /peɪ ˈbæk/ _(phrasal verb)_ — trả lại tiền đã vay, trả tiền cho người đã cho mình vay.  
+  _Example_ — I'll pay you back on Friday. → Thứ Sáu mình sẽ trả lại tiền cho bạn.
+
+### Notes
+
+Compare these two sentences. The position of `it` changes its job and the meaning of the sentence.
+
+- **It paid off.** → Việc đó đã đem lại kết quả. `It` refers to an effort or a decision.
+- **I paid it off.** → Mình đã trả hết khoản đó. `It` refers to a debt or loan.
+
+`Pay back` draws attention to returning borrowed money. `Pay off` draws attention to clearing a debt. You can say `I paid back half of what I borrowed`. Once you say `I've paid off the loan`, the listener understands that nothing remains to be paid.
+
+---
+
+## 1061. Hand off /hænd ˈɔːf/
+
+- **Part of speech:** separable phrasal verb, especially common in American English
+- **Vietnamese meaning:** bàn giao công việc, chuyển trách nhiệm hoặc chuyển một việc cho người khác xử lý tiếp • chuyển một yêu cầu hoặc tác vụ sang bộ phận hay chương trình khác xử lý • trong bóng bầu dục Mỹ, trao bóng tận tay cho đồng đội.
+
+### Usage
+
+**`Hand something off to someone`** describes a change in who handles the next part of a task. Picture a support agent who has collected the details of a problem. An engineer then takes over the investigation. The agent **hands the case off to the engineer**.
+
+- `hand off a task to someone` → bàn giao một việc cho ai xử lý tiếp
+- `hand a task off to someone` → chuyển một việc cho ai làm tiếp
+- `hand it off to someone` → chuyển việc đó cho ai
+- `hand off to someone` → chuyển phần tiếp theo cho ai khi công việc đã rõ trong ngữ cảnh
+
+In software, a system can also hand work off to another component. A `background worker` is a program or process that handles jobs separately from the part responding to the user.
+
+### Examples
+
+1. **Before I go on holiday, I'll hand off the project to Mai.**  
+   → Trước khi đi nghỉ, mình sẽ bàn giao dự án cho Mai.
+2. **I've checked the details. Can you hand it off to the billing team now?**  
+   → Mình kiểm tra thông tin rồi. Giờ bạn chuyển vụ này cho bộ phận phụ trách hóa đơn xử lý tiếp được không?
+3. **I'll cover the first two slides and then hand off to Linh for the demo.**  
+   → Mình sẽ trình bày hai slide đầu rồi chuyển sang cho Linh giới thiệu cách ứng dụng hoạt động.
+4. **The API hands the image-processing job off to a background worker and sends a response to the user.**  
+   → API giao việc xử lý ảnh cho một tiến trình chạy nền rồi gửi phản hồi cho người dùng.
+5. **The quarterback handed the ball off to a teammate.**  
+   → Tiền vệ chính trao bóng tận tay cho một đồng đội.
+
+### Common collocations
+
+- **hand off a task** — bàn giao một công việc
+- **hand off responsibility for something** — bàn giao trách nhiệm về một việc cho người khác
+- **hand a customer off to another agent** — chuyển khách hàng sang cho nhân viên khác hỗ trợ
+- **hand off a request to another service** — chuyển một yêu cầu sang dịch vụ khác xử lý
+- **a smooth handoff** — việc bàn giao suôn sẻ, không làm gián đoạn công việc
+
+### Synonyms
+
+- **hand over** /hænd ˈoʊ.vɚ/ _(phrasal verb)_ — giao lại, bàn giao tài liệu, quyền kiểm soát hoặc trách nhiệm
+- **pass something on to someone** _(verb phrase)_ — chuyển tiếp thông tin, đồ vật hoặc công việc cho ai
+- **delegate** /ˈdel.ə.ɡeɪt/ _(verb)_ — giao việc hoặc ủy quyền cho người khác, thường khi mình có thẩm quyền phân công
+- **transfer** /trænsˈfɝː/ _(verb)_ — chuyển người, cuộc gọi, công việc hoặc trách nhiệm sang nơi khác
+
+### Word family
+
+- **handoff** /ˈhænd.ɔːf/ _(countable noun, also `hand-off`)_ — việc bàn giao, thời điểm chuyển giao.  
+  _Example_ — We lost some information during the handoff. → Một số thông tin đã bị thất lạc trong lúc bàn giao.
+- **handover** /ˈhændˌoʊ.vɚ/ _(noun)_ — việc bàn giao, buổi bàn giao.  
+  _Example_ — We have a short handover at the end of each shift. → Cuối mỗi ca, bọn mình dành ít phút để bàn giao công việc.
+- **take over** /teɪk ˈoʊ.vɚ/ _(related phrasal verb)_ — tiếp quản, nhận làm tiếp phần việc của người khác.  
+  _Example_ — Mai will take over while I'm away. → Mai sẽ tiếp quản công việc trong thời gian mình đi vắng.
+
+### Notes
+
+**Who is giving the work, and who is receiving it?** Both sentences below describe the same transfer from different points of view.
+
+- `I handed the task off to Mai.` → Mình bàn giao công việc cho Mai.
+- `Mai took over the task from me.` → Mai nhận bàn giao công việc từ mình.
+
+With a pronoun, put it between `hand` and `off`. Use **`hand it off`** or **`hand them off`**. Write the verb as two words in `We hand off tasks every Friday`. The noun in `a smooth handoff` is commonly one word.
+
+---
+
+## 1062. Parity UK /ˈpær.ə.ti/ US /ˈper.ə.t̬i/
+
+- **Part of speech:** noun, usually uncountable in the sense of equality
+- **Vietnamese meaning:** sự ngang bằng, ngang nhau hoặc tương đương về một phương diện cụ thể như lương, vị thế, tính năng hoặc hiệu năng • trong toán học, tính chẵn lẻ của số nguyên • trong tin học, tính chẵn lẻ của số bit có giá trị 1 trong một dãy bit.
+
+### Usage
+
+**1. Equal in what respect? — Ngang nhau về mặt nào?**
+
+`Parity` is useful when comparing two groups or systems on a particular measure. The word before `parity` often names that measure. In `pay parity`, you are comparing pay. In `feature parity`, you are comparing what users can do.
+
+- `achieve/reach parity with + person, group or system` → đạt mức ngang bằng với ai, nhóm nào hoặc hệ thống nào
+- `parity between A and B` → sự ngang bằng giữa A và B
+- `be at parity with B` → đang ở mức ngang bằng với B
+- `maintain parity across + platforms` → duy trì sự tương đương giữa các nền tảng
+
+**2. Software development — Sự tương đương giữa các phiên bản hoặc môi trường**
+
+- **Feature parity** means two products or versions offer equivalent features within the scope being compared. Suppose you can export a report on the website, but the mobile app only lets you view it. Adding export to the app closes that particular gap. The buttons can still be in different places.
+- **Performance parity** means two systems perform at a comparable level on the measure being discussed, such as response time under the same workload.
+- **Dev/prod parity** means keeping the development environment and the live production environment as similar as practical. Using the same type of database in both environments is one example. Each environment can still have its own data and settings.
+
+**3. Maths and computing — Tính chẵn lẻ**
+
+An integer's `parity` tells you whether it is even or odd. The numbers 3 and 9 have the same parity because both are odd. Their values are different.
+
+In a bit sequence, `even parity` means the number of 1s is even. For example, `1010` has two 1s. `1110` has three 1s, so it has odd parity.
+
+### Examples
+
+1. **The employees are asking for pay parity with colleagues who do the same work at the other branch.**  
+   → Nhân viên đang đề nghị được trả lương ngang với đồng nghiệp làm cùng công việc ở chi nhánh kia.
+2. **The mobile app has finally reached feature parity with the web version.**  
+   → Cuối cùng ứng dụng di động cũng có đủ các tính năng như bản web.
+3. **We want to maintain feature parity between the Android and iOS apps.**  
+   → Bọn mình muốn duy trì bộ tính năng tương đương trên hai bản ứng dụng Android và iOS.
+4. **Using PostgreSQL both locally and in production helps us improve dev/prod parity.**  
+   → Dùng PostgreSQL cả trên máy lập trình viên lẫn trong môi trường vận hành thực tế giúp hai môi trường này giống nhau hơn.
+5. **The two versions have reached performance parity, but the newer one uses less memory.**  
+   → Hai phiên bản hiện có hiệu năng ngang nhau, nhưng bản mới dùng ít bộ nhớ hơn.
+6. **Adding two to an integer doesn't change its parity.**  
+   → Cộng thêm 2 vào một số nguyên thì tính chẵn lẻ của số đó vẫn giữ nguyên.
+
+### Common collocations
+
+- **pay parity** — sự ngang bằng về mức lương
+- **gender parity** — sự ngang bằng giữa các giới về một chỉ số cụ thể, chẳng hạn tỷ lệ tham gia
+- **feature parity** — sự tương đương về tính năng
+- **dev/prod parity** — mức độ tương đồng giữa môi trường phát triển và môi trường vận hành thực tế
+- **reach parity with a competitor** — bắt kịp và đạt mức ngang bằng với đối thủ
+- **a parity bit** — bit chẵn lẻ, một bit được thêm vào để tổng số bit 1 là chẵn hoặc lẻ theo quy ước
+
+### Synonyms
+
+- **equality** /iˈkwɑː.lə.t̬i/ _(noun)_ — sự bằng nhau, bình đẳng, dùng được trong nhiều ngữ cảnh
+- **equivalence** /ɪˈkwɪv.əl.əns/ _(noun)_ — sự tương đương về giá trị, ý nghĩa hoặc chức năng
+- **be on a par with** _(idiom)_ — ngang tầm, ngang ngửa với, cách diễn đạt tự nhiên khi trò chuyện
+
+### Word family
+
+- **par** /pɑːr/ _(noun, in `on a par with`)_ — mức ngang bằng khi so sánh.  
+  _Example_ — The food here is on a par with what we had in Da Nang. → Đồ ăn ở đây ngon ngang ngửa những món mình đã ăn ở Đà Nẵng.
+- **disparity** /dɪˈsper.ə.t̬i/ _(noun)_ — sự chênh lệch, cách biệt đáng kể.  
+  _Example_ — There's a large pay disparity between the two groups. → Mức lương của hai nhóm chênh nhau khá nhiều.
+- **equal** /ˈiː.kwəl/ _(related adjective)_ — bằng nhau, ngang nhau.  
+  _Example_ — The two teams have an equal number of players. → Hai đội có số người chơi bằng nhau.
+
+### Notes
+
+A quick way to choose the preposition is to look at where the two sides of the comparison appear.
+
+- **A has reached parity with B.** → A đã đạt mức ngang bằng với B.
+- **There is parity between A and B.** → A và B đang ở mức ngang bằng.
+
+For casual conversation, `The app can now do everything the website can` is often easier to understand than `The app has reached feature parity with the website`. In a technical discussion, the shorter term is useful when everyone knows which features are being compared.
+
+For further reading, see [Cambridge Dictionary on parity](https://dictionary.cambridge.org/dictionary/english/parity) and [The Twelve-Factor App on dev/prod parity](https://12factor.net/dev-prod-parity).
+
+---
